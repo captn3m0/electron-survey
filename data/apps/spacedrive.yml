@@ -60,3 +60,8 @@ aur_downloads:
   name: Spacedrive-linux-x86_64.deb
   arch: any
   source: aur-bin
+dead: true
+dead_kind: not-electron
+dead_reason: Built on Tauri (Rust) rather than Electron, despite active development.
+dead_source: https://v2.spacedrive.com/overview/introduction
+dead_checked: '2026-08-28'

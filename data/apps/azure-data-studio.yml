@@ -36,3 +36,9 @@ aur_downloads:
   name: mdatp_101.26052.0011_amd64.deb
   arch: any
   source: aur-bin
+dead: true
+dead_kind: discontinued
+dead_reason: Microsoft officially retired ADS on 2026-02-28; no further updates or
+  security fixes.
+dead_source: https://devblogs.microsoft.com/azure-sql/azure-data-studio-is-retired-move-your-azure-sql-workflow-to-vs-code-in-10-minutes/
+dead_checked: '2026-08-28'

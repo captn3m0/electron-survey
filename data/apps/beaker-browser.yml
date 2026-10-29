@@ -38,3 +38,9 @@ aur_downloads:
   name: Beaker.Browser-1.1.0.AppImage
   arch: any
   source: aur-bin
+dead: true
+dead_kind: discontinued
+dead_reason: Creator publicly announced shutting the project down in 2021; repo archived
+  2022-12-27.
+dead_source: https://github.com/beakerbrowser/beaker
+dead_checked: '2026-08-28'

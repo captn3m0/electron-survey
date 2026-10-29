@@ -11,3 +11,9 @@ name: Flow
 aur_votes: 10
 homebrew_disabled: true
 homebrew_disable_reason: unreachable
+dead: true
+dead_kind: discontinued
+dead_reason: getflow.com does not resolve; Homebrew cask disabled 2025-11-05 as download
+  URL unreachable.
+dead_source: https://formulae.brew.sh/api/cask/flow-desktop.json
+dead_checked: '2026-08-28'

@@ -36,3 +36,8 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+unmaintained: true
+unmaintained_reason: gorilla-devs/GDLauncher repo archived and superseded by GDLauncher
+  Carbon; cask deprecated, disables 2026-09-01.
+unmaintained_source: https://github.com/gorilla-devs/GDLauncher
+unmaintained_checked: '2026-08-28'

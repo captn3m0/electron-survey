@@ -51,3 +51,8 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2023-09-04'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+unmaintained: true
+unmaintained_reason: Both original and current upstream repos stale since 2019-2020;
+  homebrew cask unsigned/gatekeeper-failing.
+unmaintained_source: https://github.com/lanayotech/vagrant-manager
+unmaintained_checked: '2026-08-28'

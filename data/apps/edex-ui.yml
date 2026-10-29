@@ -32,3 +32,8 @@ evidence:
   source: https://github.com/GitSquared/edex-ui/releases/download/v2.2.8/eDEX-UI-Linux-arm64.AppImage
   found_in: eDEX-UI-Linux-arm64.AppImage
   signal: which-electron rg signal
+unmaintained: true
+unmaintained_reason: Author publicly archived the repo in Oct 2021 announcing the
+  project's archival; still downloadable.
+unmaintained_source: https://github.com/GitSquared/edex-ui/discussions/1176
+unmaintained_checked: '2026-08-28'

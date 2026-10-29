@@ -65,3 +65,8 @@ aur_downloads:
   name: boost-note-local-linux.deb
   arch: any
   source: aur-bin
+unmaintained: true
+unmaintained_reason: GitHub repo archived; Homebrew cask deprecated 2025-11-30 as
+  unmaintained.
+unmaintained_source: https://github.com/BoostIO/BoostNote-App
+unmaintained_checked: '2026-08-28'

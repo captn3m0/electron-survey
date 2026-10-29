@@ -35,3 +35,8 @@ evidence:
   reconstructed: true
 brew_installs: 1000
 last_commit: '2024-11-12'
+unmaintained: true
+unmaintained_reason: Repo stagnant since 2024-11, no release since 2022-10; community
+  fork NewKap made for macOS fixes.
+unmaintained_source: https://github.com/wulkano/kap/issues/1270
+unmaintained_checked: '2026-08-28'
