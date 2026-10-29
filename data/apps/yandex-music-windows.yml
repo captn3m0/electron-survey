@@ -34,3 +34,8 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 last_commit: '2025-09-25'
+unmaintained: true
+unmaintained_reason: Repo cucumber-sp/yandex-music-linux is archived on GitHub; last
+  push 2025-09-25.
+unmaintained_source: https://github.com/cucumber-sp/yandex-music-linux
+unmaintained_checked: '2026-08-28'

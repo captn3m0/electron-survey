@@ -46,3 +46,9 @@ evidence:
   source: https://github.com/OpenBazaar/openbazaar-desktop/releases/download/v2.4.10/OpenBazaar2-2.4.10-full.nupkg
   found_in: OpenBazaar2-2.4.10-full.nupkg
   signal: which-electron fingerprint signal (2 signals agreed)
+dead: true
+dead_kind: discontinued
+dead_reason: Repo archived; OB1 shut down the OpenBazaar network/infrastructure in
+  2021.
+dead_source: https://www.coindesk.com/business/2021/07/15/openbazaar-co-founder-explains-why-web-3s-answer-to-ebay-folded-its-tents
+dead_checked: '2026-08-28'

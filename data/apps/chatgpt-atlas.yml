@@ -46,3 +46,9 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: discontinued
+dead: true
+dead_kind: discontinued
+dead_reason: OpenAI shut down ChatGPT Atlas browser; Homebrew cask disabled 2026-08-26
+  as discontinued.
+dead_source: https://tidbits.com/2026/07/13/openai-shuffles-chatgpt-apps-kills-atlas-browser-improves-voice/
+dead_checked: '2026-08-28'

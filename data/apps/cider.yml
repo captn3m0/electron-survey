@@ -17,3 +17,8 @@ evidence:
   source: https://github.com/ciderapp/Cider/archive/refs/heads/main.zip
 electron_src: https://github.com/ciderapp/Cider/archive/refs/heads/main.zip
 electron_src_commit: '2024-12-10'
+unmaintained: true
+unmaintained_reason: ciderapp/Cider (v1) repo archived; last commit 2024-12-10, successor
+  Cider 2 lives in a separate repo.
+unmaintained_source: https://github.com/ciderapp/Cider
+unmaintained_checked: '2026-08-28'

@@ -25,3 +25,8 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:ed99fe76a230
+unmaintained: true
+unmaintained_reason: GitHub repo lodeapp/lode is archived; last release v0.36.0 published
+  2024-09-26.
+unmaintained_source: https://github.com/lodeapp/lode
+unmaintained_checked: '2026-08-28'

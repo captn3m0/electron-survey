@@ -26,3 +26,8 @@ evidence:
   source: https://github.com/Riceneeder/electronic-wechat/releases/download/v2.3.2-6/electronic-wechat_2.3.2_amd64.deb
   found_in: electronic-wechat_2.3.2_amd64.deb
   signal: which-electron rg signal
+unmaintained: true
+unmaintained_reason: Repo archived, no commits since 2022-12-26; upstream WeChat blocks
+  third-party clients like this.
+unmaintained_source: https://github.com/Riceneeder/electronic-wechat
+unmaintained_checked: '2026-08-28'

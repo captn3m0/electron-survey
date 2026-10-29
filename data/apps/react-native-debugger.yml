@@ -46,3 +46,8 @@ evidence:
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2023-10-21'
+unmaintained: true
+unmaintained_reason: No commits since 2023-10-21 and no release since 2023-07-31,
+  over 24 months of inactivity.
+unmaintained_source: https://github.com/jhen0409/react-native-debugger
+unmaintained_checked: '2026-08-28'

@@ -30,3 +30,8 @@ homebrew_deprecation_reason: unmaintained
 homebrew_disabled: true
 homebrew_disable_reason: unmaintained
 last_commit: '2025-09-26'
+unmaintained: true
+unmaintained_reason: Homebrew flagged unmaintained 2024-07-28, disabled 2025-07-28,
+  cask removed 2026-07-29.
+unmaintained_source: https://github.com/Homebrew/homebrew-cask/commits/c006c28466711b9c95040f0a058398022c2c0a8d
+unmaintained_checked: '2026-08-28'

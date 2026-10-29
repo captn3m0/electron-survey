@@ -53,3 +53,9 @@ latest: v26.11.0-0
 src: https://github.com/hoppscotch/releases/archive/refs/tags/v26.11.0-0.zip
 brew_installs: 1000
 last_commit: '2026-11-23'
+dead: true
+dead_kind: not-electron
+dead_reason: Desktop app migrated from Electron to Tauri (Rust); no longer an Electron
+  app.
+dead_source: https://hoppscotch.com/blog/introducing-hoppscotch-desktop-application
+dead_checked: '2026-08-28'

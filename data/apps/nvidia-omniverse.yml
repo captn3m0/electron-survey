@@ -10,3 +10,9 @@ downloads:
   version: 2.0.86.136
 we_tried: we1.2.1:urls:b1a7ec588242
 brew_installs: 1000
+dead: true
+dead_kind: discontinued
+dead_reason: NVIDIA retired the Omniverse Launcher desktop app on 2025-10-01; no longer
+  distributed as a desktop app.
+dead_source: https://docs.omniverse.nvidia.com/launcher/latest/index.html
+dead_checked: '2026-08-28'

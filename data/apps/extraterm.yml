@@ -33,3 +33,9 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+dead: true
+dead_kind: not-electron
+dead_reason: Current dev line (v0.60.0+) was rewritten from Electron to Qt/NodeGui
+  in 2022; no longer Electron.
+dead_source: https://extraterm.org/news/2022/04/26/extraterm-v0.60.0-released.html
+dead_checked: '2026-08-28'

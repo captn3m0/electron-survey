@@ -30,3 +30,8 @@ aur_downloads:
   name: LICENSE.txt
   arch: any
   source: aur-bin
+unmaintained: true
+unmaintained_reason: Microsoft archived the BotFramework-Emulator repo; last release
+  v4.15.1 was 2024-10-01.
+unmaintained_source: https://github.com/microsoft/BotFramework-Emulator
+unmaintained_checked: '2026-08-28'

@@ -34,3 +34,8 @@ evidence:
   reconstructed: true
 aur_votes: 10
 last_commit: '2022-03-23'
+unmaintained: true
+unmaintained_reason: No commits or releases since 2022-03-23 (only v1.0.0 ever shipped);
+  not archived but stale.
+unmaintained_source: https://github.com/paologiua/tilde
+unmaintained_checked: '2026-08-28'
