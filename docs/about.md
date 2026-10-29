@@ -17,8 +17,25 @@ figure is hand-entered.
 
 The starting point is [electron/electron-apps](https://github.com/electron/electron-apps),
 the community registry of Electron applications, pulled in as a submodule and
-flattened to one YAML file per app in `data/apps/`. Entries that are clearly
-gone — dead repositories, dead download links — are marked `dead` and excluded.
+flattened to one YAML file per app in `data/apps/`.
+
+Two liveness flags keep the corpus honest, and both carry a reason, a source
+link and the date they were checked:
+
+- **`dead`** — out of scope. Either the app is discontinued (the vendor retired
+  it, the download links are gone) or it is not an Electron app at all — several
+  well-known "Electron apps" have since been rewritten on Tauri, Qt or CEF.
+  These are excluded from every figure on this site.
+- **`unmaintained`** — still installable, but upstream has stopped: the
+  repository is archived, or there has been no commit *and* no release in
+  24 months, or Homebrew disabled the cask as unmaintained. These stay in the
+  data and are measured normally, flagged in the tables. An app that is still
+  cutting releases is never marked unmaintained, however old its Electron.
+
+The {{ site.data.summary.coverage.unmaintained }} apps currently flagged
+unmaintained were reviewed one by one against the GitHub API and the vendors'
+own announcements; the rest of the corpus has not been reviewed to that depth
+yet, so absence of a flag is not proof of life.
 
 ## Detecting the Electron version
 
@@ -107,8 +124,24 @@ Two things this is not:
 Counts are cached in `data/cves.yml`, keyed by both Chromium build and Electron
 release, and refreshed with the rest of the data.
 
-**Colour** comes from [endoflife.date](https://endoflife.date/electron)'s
-support status for the app's Electron major:
+## Support windows
+
+Electron maintains its {{ site.data.summary.electron.supported | size }} most
+recent major lines and drops the rest, on a schedule published by
+[endoflife.date](https://endoflife.date/electron). Each app page names the
+newest release in the app's *own* major line and how far behind it that app is
+— the part of the gap a patch bump would close without any breaking upgrade —
+alongside the newest Electron overall
+({{ site.data.summary.electron.current.latest }}, out on
+{{ site.data.summary.electron.current.latest_on }}).
+
+The distinction matters: an app on a supported major that has fallen behind on
+patches is a maintenance lapse, while an app on an end-of-life major cannot get
+the fixes at all without a version upgrade. Only
+{{ site.data.summary.electron.on_supported_pct }}% of the apps we resolve are on
+a supported line.
+
+**Colour** comes from the same source, for the app's Electron major:
 
 - <span class="st st-green">green</span> — the major is still supported and
   receiving backported fixes.

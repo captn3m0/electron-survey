@@ -9,6 +9,7 @@ layout: default
 {%- assign app = page.app -%}
 {%- assign app_id = app.id -%}
 {%- assign f = site.data.freshness[app_id] -%}
+{%- assign newest = site.data.summary.electron.current -%}
 
 <div class="app-head">
   <h1>{{ app.name | default: app_id }}</h1>
@@ -18,6 +19,8 @@ layout: default
 <p>
   {% if app.homepage %}<span class="st st-green" title="Among the most-used apps we track">Featured</span>{% if f %} · {% endif %}{% endif %}
   {%- if f %}<span class="st st-{{ f.status }}">Electron {{ f.electron }}</span>{% if f.chromium %} · Chromium {{ f.chromium }}{% endif %}{% endif %}
+  {%- if app.unmaintained %} · <span class="st st-orange" title="{{ app.unmaintained_reason }}">unmaintained</span>{% endif %}
+  {%- if app.dead %} · <span class="st st-red">{% if app.dead_kind == 'not-electron' %}not an Electron app{% else %}discontinued{% endif %}</span>{% endif %}
 </p>
 {% endif %}
 
@@ -48,11 +51,24 @@ layout: default
   <tr><th>Chromium</th><td>{{ f.chromium | default: '—' }}{% if f.chromium_majors_behind > 0 %} — {{ f.chromium_majors_behind }} majors behind {{ site.data.summary.current.chromium_major }}{% endif %}</td></tr>
   <tr><th>Support</th><td>
     {%- if f.eol -%}
-      <span class="st st-{{ f.status }}">end-of-life</span> — Electron {{ f.major }} no longer receives security fixes
+      <span class="st st-{{ f.status }}">end-of-life</span> — Electron {{ f.major }} stopped receiving security fixes{% if f.eol_on %} on {{ f.eol_on }}{% endif %}
     {%- else -%}
-      <span class="st st-green">supported</span> — Electron {{ f.major }} still receives backported fixes
+      <span class="st st-green">supported</span> — Electron {{ f.major }} receives backported fixes{% if f.eol_on %} until {{ f.eol_on }}{% if f.eol_in_days %}, {{ f.eol_in_days }} days from now{% endif %}{% endif %}
     {%- endif -%}
   </td></tr>
+  {% if f.latest_in_major %}
+  <tr><th>Newest in the {{ f.major }} line</th><td>
+    {{ f.latest_in_major }}{% if f.latest_in_major_on %} <span class="muted">({{ f.latest_in_major_on }})</span>{% endif %}
+    {%- if f.patches_behind > 0 %} — {{ f.patches_behind }} patch release{% if f.patches_behind > 1 %}s{% endif %} newer{% if f.stream_days_behind %}, {{ f.stream_days_behind }} days of fixes{% endif %} this app could take without leaving Electron {{ f.major }}
+    {%- else %} — this app is already on it
+    {%- endif -%}
+  </td></tr>
+  {% endif %}
+  {% if newest %}
+  <tr><th>Newest Electron</th><td>
+    {{ newest.latest }} <span class="muted">({{ newest.latest_on }})</span> on Chromium {{ newest.chromium_major }}, supported until {{ newest.eol_on }}
+  </td></tr>
+  {% endif %}
   {% if f.cves_total %}
   <tr><th>Open Chromium CVEs</th><td>
     <span class="st st-red">{{ f.cves_critical }} critical</span>
@@ -60,7 +76,6 @@ layout: default
     <span class="muted">of {{ f.cves_total }} recorded against Chromium and fixed in a build newer than {{ f.chromium }}</span>
   </td></tr>
   {% endif %}
-  {% if f.patches_behind > 0 %}<tr><th>Within its line</th><td>{{ f.patches_behind }} newer patch release{% if f.patches_behind > 1 %}s{% endif %} available, up to {{ f.latest_in_major }}</td></tr>{% endif %}
   {% if f.age_label %}<tr><th>That release</th><td>shipped {{ f.age_label }}</td></tr>{% endif %}
   {% if app.method %}<tr><th>Detected via</th><td><code>{{ app.method }}</code></td></tr>{% endif %}
 </table>
@@ -146,7 +161,8 @@ layout: default
   </td></tr>{% endif %}
   {% if app.aur %}<tr><th>AUR</th><td>{% for p in app.aur %}<a href="https://aur.archlinux.org/packages/{{ p }}">{{ p }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}{% if app.aur_votes %} — {{ app.aur_votes }}+ votes{% endif %}</td></tr>{% endif %}
   {% if app.additionalAUR %}<tr><th>AUR variants</th><td class="muted">{{ app.additionalAUR | join: ', ' }} <small>(folded, not counted separately)</small></td></tr>{% endif %}
-  {% if app.dead %}<tr><th>Status</th><td>marked dead — not processed</td></tr>{% endif %}
+  {% if app.dead %}<tr><th>Status</th><td><span class="st st-red">{% if app.dead_kind == 'not-electron' %}not an Electron app{% else %}discontinued{% endif %}</span>{% if app.dead_reason %} — {{ app.dead_reason }}{% endif %}{% if app.dead_source %} <a href="{{ app.dead_source }}">source</a>{% endif %}{% if app.dead_checked %} <span class="muted">(checked {{ app.dead_checked }})</span>{% endif %}</td></tr>
+  {%- elsif app.unmaintained %}<tr><th>Status</th><td><span class="st st-orange">unmaintained</span>{% if app.unmaintained_reason %} — {{ app.unmaintained_reason }}{% endif %}{% if app.unmaintained_source %} <a href="{{ app.unmaintained_source }}">source</a>{% endif %}{% if app.unmaintained_checked %} <span class="muted">(checked {{ app.unmaintained_checked }})</span>{% endif %}</td></tr>{% endif %}
 </table>
 
 {% if app.downloads %}

@@ -1,11 +1,11 @@
-import json
 import pathlib
 from datetime import datetime, timezone
 from typing import Any
 
 import click
 
-from commands import DATA_DIR, cli, load_apps
+from commands import DATA_DIR, cli, eol, load_apps
+from commands.electron_index import parse_version
 
 
 def _load_version_dates() -> dict[str, datetime]:
@@ -18,9 +18,11 @@ def _load_version_dates() -> dict[str, datetime]:
         parts = line.split("\t")
         if len(parts) == 2:
             try:
-                result[parts[0].strip()] = datetime.fromisoformat(parts[1].strip())
+                dt = datetime.fromisoformat(parts[1].strip())
             except ValueError:
-                pass
+                continue
+            # Every consumer subtracts these from an aware "now".
+            result[parts[0].strip()] = dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     return result
 
 
@@ -35,39 +37,29 @@ def _relative_age(dt: datetime) -> str:
     return f"{years}y {months}mo ago" if months else f"{years}y ago"
 
 
-def _supported_electron_versions() -> set[str]:
-    """Return the set of latest.name values for non-EOL Electron releases."""
-    import urllib.request
-    with urllib.request.urlopen("https://endoflife.date/api/v1/products/electron") as resp:
-        data = json.loads(resp.read())
-    return {
-        r["latest"]["name"]
-        for r in data["result"]["releases"]
-        if not r["isEol"] and r.get("latest")
-    }
-
-
 @cli.command("report")
 def report() -> None:
     """Generate REPORT.md from data/apps/."""
     apps: list[dict[str, Any]] = load_apps()
 
     try:
-        supported = _supported_electron_versions()
-        click.echo(f"Supported Electron releases: {len(supported)}")
+        supported_majors = {s.major for s in eol.supported()}
+        click.echo(f"Supported Electron majors: {sorted(supported_majors, reverse=True)}")
     except Exception as exc:
-        click.echo(f"Warning: could not fetch EOL data: {exc}", err=True)
-        supported = set()
+        click.echo(f"Warning: could not read endoflife.date data: {exc}", err=True)
+        supported_majors = set()
 
     version_dates = _load_version_dates()
 
-    rows = [a for a in apps if "electron" in a]
+    rows = [a for a in apps if "electron" in a and not a.get("dead")]
     rows.sort(key=lambda a: a.get("name") or a["id"])
 
     lines = [
         "# Electron version report",
         "",
-        f"Apps with detected Electron version: {len(rows)} / {len(apps)}",
+        f"Apps with detected Electron version: {len(rows)} / "
+        f"{sum(1 for a in apps if not a.get('dead'))} tracked "
+        f"({len(apps)} known, {sum(1 for a in apps if a.get('dead'))} out of scope)",
         "",
         "| App | Electron | Age | Method |",
         "| --- | -------- | --- | ------ |",
@@ -80,8 +72,11 @@ def report() -> None:
         app_label = f"[{name}]({website})" if website else name
         if repo:
             app_label += f" [[repo]]({repo})"
+        if a.get("unmaintained"):
+            app_label += " *(unmaintained)*"
         electron = a.get("electron", "")
-        flag = " ⚠️" if supported and electron not in supported else ""
+        major = (parse_version(electron) or (None,))[0]
+        flag = " ⚠️" if supported_majors and major not in supported_majors else ""
         dt = version_dates.get(electron)
         age = _relative_age(dt) if dt else ""
         method = a.get("method", "")

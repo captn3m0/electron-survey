@@ -23,7 +23,7 @@ def test_candidate_urls_filters_and_orders():
         ]
     }
     urls = we._candidate_urls(entry)
-    assert urls == ["https://x/App.deb", "https://x/App.dmg"]
+    assert urls == [(we._TIER_OTHER, "https://x/App.deb"), (we._TIER_OTHER, "https://x/App.dmg")]
 
 
 def test_candidate_urls_dedupes():
@@ -31,7 +31,19 @@ def test_candidate_urls_dedupes():
         "downloads": [{"url": "https://x/App.AppImage"}],
         "packages": [{"url": "https://x/App.AppImage"}],
     }
-    assert we._candidate_urls(entry) == ["https://x/App.AppImage"]
+    assert we._candidate_urls(entry) == [(we._TIER_OTHER, "https://x/App.AppImage")]
+
+
+def test_candidate_urls_ranks_cask_and_aur_bin_above_generic():
+    entry = {
+        "downloads": [
+            {"url": "https://x/App.dmg", "source": "homebrew"},
+            {"url": "https://x/Other.deb"},
+        ],
+        "aur_downloads": [{"url": "https://x/App-bin.tar.gz"}],
+    }
+    tiers = [t for t, _ in we._candidate_urls(entry)]
+    assert tiers == [we._TIER_HOMEBREW, we._TIER_AUR_BIN, we._TIER_OTHER]
 
 
 def test_signature_includes_epoch_and_latest():

@@ -11,7 +11,10 @@ Output:
 
     generated: '2026-07-22'
     current:  {electron_major, chromium_major}
-    coverage: {apps, dead, tracked, detected, detected_pct}
+    electron: {current, supported[], on_supported, on_supported_pct}
+              – the endoflife.date support table plus how many tracked apps
+                sit on each still-supported major
+    coverage: {apps, dead, unmaintained, tracked, detected, detected_pct}
     featured: {apps, detected, green/orange/red, eol, median_*, ..., ids}
               – stats + ordered ids for apps flagged ``homepage: true``
     overall:  {same shape, ids}   – stats + ordered ids for every non-dead app
@@ -28,7 +31,7 @@ from typing import Any
 import click
 import yaml
 
-from commands import DATA_DIR, cli, load_apps
+from commands import DATA_DIR, cli, electron_index, eol, load_apps
 
 
 def _median(values: list[int]) -> int:
@@ -46,11 +49,12 @@ def _bucket(ids: list[str], fresh: dict[str, dict]) -> dict[str, Any]:
     """Aggregate freshness over a set of app ids."""
     rows = [fresh[i] for i in ids if i in fresh]
     counts = collections.Counter(r["status"] for r in rows)
-    eol = sum(1 for r in rows if r["eol"])
+    eol_count = sum(1 for r in rows if r["eol"])
     lags = [r["chromium_days_behind"] for r in rows if r.get("chromium_days_behind") is not None]
     majors = [r["chromium_majors_behind"] for r in rows if r.get("chromium_majors_behind") is not None]
     crit = [r["cves_critical"] for r in rows if r.get("cves_critical") is not None]
     high = [r["cves_high"] for r in rows if r.get("cves_high") is not None]
+    stream = [r["stream_days_behind"] for r in rows if r.get("stream_days_behind") is not None]
     return {
         "apps": len(ids),
         "detected": len(rows),
@@ -61,10 +65,11 @@ def _bucket(ids: list[str], fresh: dict[str, dict]) -> dict[str, Any]:
         "green_pct": _pct(counts["green"], len(rows)),
         "orange_pct": _pct(counts["orange"], len(rows)),
         "red_pct": _pct(counts["red"], len(rows)),
-        "eol": eol,
-        "eol_pct": _pct(eol, len(rows)),
+        "eol": eol_count,
+        "eol_pct": _pct(eol_count, len(rows)),
         "median_days_behind": _median(lags),
         "median_majors_behind": _median(majors),
+        "median_stream_days_behind": _median(stream),
         "median_cves_critical": _median(crit),
         "median_cves_high": _median(high),
         # Apps shipping a build with at least one unpatched critical Chromium CVE.
@@ -93,18 +98,28 @@ def summary() -> None:
     apps = {a["id"]: a for a in load_apps()}
     dead = sum(1 for a in apps.values() if a.get("dead"))
 
-    current_chromium = max(
-        (r["chromium_major"] for r in fresh.values() if r.get("chromium_major")), default=0
-    )
-    current_electron = max((r["major"] for r in fresh.values() if r.get("major")), default=0)
-    for r in fresh.values():
-        current_electron = max(current_electron, r["major"] + r.get("majors_behind", 0))
-        if r.get("chromium_major"):
-            current_chromium = max(
-                current_chromium, r["chromium_major"] + (r.get("chromium_majors_behind") or 0)
-            )
+    stream = eol.current()
+    current_electron = stream.major if stream else 0
+    current_chromium = electron_index.current_chromium_major()
 
-    featured_ids = [aid for aid, a in apps.items() if a.get("homepage")]
+    on_major = collections.Counter(r["major"] for r in fresh.values() if r.get("major"))
+    supported_majors = [
+        {
+            "major": s.major,
+            "latest": s.latest,
+            "latest_on": s.latest_on.isoformat() if s.latest_on else None,
+            "released": s.released.isoformat() if s.released else None,
+            "eol_on": s.eol_on.isoformat() if s.eol_on else None,
+            "eol_in_days": eol.days_until_eol(s.major),
+            "chromium_major": s.chromium_major,
+            "apps": on_major.get(s.major, 0),
+        }
+        for s in eol.supported()
+    ]
+    on_supported = sum(m["apps"] for m in supported_majors)
+
+    unmaintained = sum(1 for a in apps.values() if a.get("unmaintained"))
+    featured_ids = [aid for aid, a in apps.items() if a.get("homepage") and not a.get("dead")]
     all_ids = [aid for aid, a in apps.items() if not a.get("dead")]
 
     major_counts = collections.Counter(
@@ -117,9 +132,16 @@ def summary() -> None:
     out = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "current": {"electron_major": current_electron, "chromium_major": current_chromium},
+        "electron": {
+            "current": dict(supported_majors[0]) if supported_majors else None,
+            "supported": supported_majors,
+            "on_supported": on_supported,
+            "on_supported_pct": _pct(on_supported, len(fresh)),
+        },
         "coverage": {
             "apps": len(apps),
             "dead": dead,
+            "unmaintained": unmaintained,
             "tracked": len(apps) - dead,
             "detected": len(fresh),
             "detected_pct": _pct(len(fresh), len(apps) - dead),
@@ -136,5 +158,6 @@ def summary() -> None:
         f"Wrote {path}: {f['detected']}/{f['apps']} featured apps detected, "
         f"{f['eol_pct']}% end-of-life, median {f['median_days_behind']}d behind Chromium, "
         f"median {f['median_cves_critical']} critical / {f['median_cves_high']} high CVEs open "
-        f"(current Electron {current_electron} / Chromium {current_chromium})"
+        f"({out['electron']['on_supported_pct']}% of resolved apps on a supported major; "
+        f"current Electron {current_electron} / Chromium {current_chromium})"
     )

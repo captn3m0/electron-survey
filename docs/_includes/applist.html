@@ -33,7 +33,7 @@
         {% assign app = site.data.apps[id] %}
         {% assign f = site.data.freshness[id] %}
         <tr>
-          <td class="app"><a href="{{ id | prepend: '/apps/' | append: '.html' | relative_url }}">{{ app.name | default: id }}</a></td>
+          <td class="app"><a href="{{ id | prepend: '/apps/' | append: '.html' | relative_url }}">{{ app.name | default: id }}</a>{% if app.unmaintained %} <span class="st st-orange" title="{{ app.unmaintained_reason }}">unmaintained</span>{% endif %}</td>
           {% if f %}
           <td data-sort="{{ f.major }}"><span class="st st-{{ f.status }}" title="{{ f.majors_behind }} Electron major(s) behind{% if f.eol %} · end-of-life{% endif %}">{{ f.electron }}</span></td>
           <td data-sort="{{ f.chromium_major | default: 0 }}">{% if f.chromium_major %}{{ f.chromium_major }}{% if f.chromium_majors_behind > 0 %} <span class="muted">−{{ f.chromium_majors_behind }}</span>{% endif %}{% else %}—{% endif %}</td>

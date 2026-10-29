@@ -53,6 +53,52 @@ layout: default
   <li><span class="n">{{ s.overall.median_days_behind }}</span><span class="k">median days behind, all apps</span></li>
 </ul>
 
+<h2 id="electron">What Electron supports today</h2>
+
+{%- assign e = s.electron -%}
+<p>
+  Electron maintains the
+  <strong>{{ e.supported | size }}</strong> most recent major lines and drops the
+  rest, per <a href="https://endoflife.date/electron">endoflife.date</a>. The
+  newest release is <strong>{{ e.current.latest }}</strong>, out
+  {{ e.current.latest_on }} on Chromium {{ e.current.chromium_major }}. Only
+  <strong>{{ e.on_supported }}</strong> of the
+  {{ s.coverage.detected }} apps we can resolve
+  (<strong>{{ e.on_supported_pct }}%</strong>) are on any of these lines at all.
+</p>
+
+<div class="table-wrap">
+  <table class="data">
+    <thead>
+      <tr>
+        <th>Electron</th>
+        <th>Latest release</th>
+        <th>Chromium</th>
+        <th>Supported until</th>
+        <th class="num">Tracked apps on it</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for line in e.supported %}
+      <tr>
+        <td><span class="st st-green">{{ line.major }}</span></td>
+        <td>{{ line.latest }} <span class="muted">({{ line.latest_on }})</span></td>
+        <td>{{ line.chromium_major }}</td>
+        <td>{{ line.eol_on }} <span class="muted">({{ line.eol_in_days }}d)</span></td>
+        <td class="num">{{ line.apps }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<p class="muted">
+  Staying inside your own major is the cheap half of the fix: the median
+  resolved app is <strong>{{ s.overall.median_stream_days_behind }} days</strong>
+  behind the newest patch release of the major it already ships — fixes it could
+  take without a single breaking upgrade.
+</p>
+
 <h2 id="featured">Featured apps</h2>
 
 <p>

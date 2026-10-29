@@ -1,195 +1,112 @@
 # CLAUDE.md
 
-Guidance for Claude Code working in this repo.
-
-## What this project does
-
-Measures the lag between Chromium security fixes and end users of Electron
-apps. Each Electron release pins a Chromium version; app maintainers must
-manually upgrade. This repo tracks which Electron version each known app
-ships and cross-references against Electron's stable release dates.
+Measures how far behind Chromium's security fixes the users of Electron apps
+are. Each Electron release pins a Chromium; maintainers upgrade by hand.
 
 ## Run things
 
-Local Python is managed with `uv` — always invoke commands as
-`uv run main.py <command>`. Python ≥ 3.14 (see `pyproject.toml`).
+Always `uv run main.py <command>`; never bare Python. Python >= 3.14.
 
-Pipeline (each step writes back to `data/apps/`):
+    extract-apps            repos/electron-apps -> data/apps/
+    fetch-versions          npm -> data/versions.txt
+    process github.com      releases + asset URLs
+    process source          src archives, detect from lockfiles
+    process which-electron  binary fingerprint (opt-in); --aur likewise
+    popularity              popularity signals -> data/apps/*.yml
+    cves                    NVD Chrome CVEs -> data/cves.yml
+    freshness               staleness + CVEs -> data/freshness.yml
+    summary                 site headline figures -> data/summary.yml
+    support                 Electron support table + corpus distance
+    stats / report
 
-    uv run main.py extract-apps        # repos/electron-apps → data/apps/
-    uv run main.py fetch-versions      # npm electron releases → data/versions.txt
-    uv run main.py process github.com  # latest releases + asset URLs
-    uv run main.py process source      # download src archives, detect electron
-    uv run main.py process which-electron  # binary fingerprint via captn3m0/which-electron (opt-in)
-    uv run main.py process --aur       # AUR package match (opt-in)
-    uv run main.py popularity          # homepage/aur_votes/brew_installs → each data/apps/<id>.yml
-    uv run main.py cves                # NVD Chrome CVEs → data/cves.yml
-    uv run main.py freshness           # staleness + CVE counts → data/freshness.yml
-    uv run main.py summary             # site headline figures → data/summary.yml
-    uv run main.py stats
-    uv run main.py report              # writes REPORT.md
-
-The last four are order-dependent: `freshness` reads `data/cves.yml`, and
-`summary` reads `freshness.yml` plus the per-app popularity fields `popularity`
-already wrote into `data/apps/*.yml`.
-
-To re-run one app after editing its sources, pass `--app <id>` (repeatable):
-
-    uv run main.py process which-electron --app lens   # re-fingerprint one app
-    uv run main.py freshness --app lens                # splice one row, others left as-is
-
-`process --app` restricts the corpus walk to the named ids; `freshness --app`
-recomputes only those rows and splices them into the existing `data/freshness.yml`
-without re-dating every other app. `summary` is a global rollup (no per-app mode) —
-just re-run it after a single-app `freshness`.
-
-Set `GITHUB_TOKEN` (or `GH_TOKEN`) for the `github.com` processor.
-
-External meta files (AUR index, Homebrew casks, Electron headers) are pulled
-by `make all` into `meta/`. `uv run main.py cves` caches its own NVD download
-in `meta/chrome-cves.json` and reuses it unless passed `--refresh`.
+The last five are order-dependent: `freshness` reads `cves.yml`; `summary` and
+`support` read `freshness.yml` plus each app's popularity fields. `--app <id>`
+(repeatable) restricts `process`/`freshness`; `freshness --app` splices rows in,
+so re-run `summary` after. `GITHUB_TOKEN`/`GH_TOKEN` feeds the github.com
+processor. `make all` builds `meta/`; `cves` reuses its own NVD cache unless
+passed `--refresh`.
 
 ## Layout
 
-- `main.py` — Click entry point; just calls `commands.cli`.
-- `commands/` — one Click subcommand per file, registered via
-  `commands/__init__.py`. Shared helpers (`load_apps`, `write_app`,
-  `DATA_DIR`, `APPS_DATA_DIR`) also live there.
-- `steps/` — auto-discovered processors. The filename is treated as a
-  domain (e.g. `github.com.py`); a processor matches an entry when its
-  `repository` URL has that netloc, unless the module exports a custom
-  `matches(entry)` callable. Set `AUTO = False` to opt out of default runs
-  (e.g. `aur.py`, `homebrew.py`).
-- `commands/electron_index.py` — not a command: shared access to
-  `meta/electron-index.json` (Electron version → release date + bundled
-  Chromium), with a live-fetch fallback. This is what turns an Electron
-  version into a Chromium one.
-- `processors/` — non-step helpers (currently just the npm fetcher).
-- `repos/electron-apps/` — submodule, the upstream app registry.
-- `meta/` — locally cached external indexes (built by `make`).
-- `docs/` — the Jekyll website; see "Website" below.
-- `zips/`, `src/` — download / extraction caches; not committed.
+- `commands/` — one Click subcommand per file, registered in `__init__.py`,
+  which also holds `load_apps`, `write_app`, `DATA_DIR`, `APPS_DATA_DIR`.
+- `commands/electron_index.py` — not a command: Electron version -> release date
+  + bundled Chromium, live-fetch fallback.
+- `commands/eol.py` — not a command: endoflife.date support streams (per major:
+  EOL date, newest patch, Chromium major). Sole reader of that API — don't
+  re-fetch it anywhere else.
+- `steps/` — auto-discovered processors; the filename is the `repository` netloc
+  it matches (`github.com.py`) unless the module exports `matches(entry)`.
+  `AUTO = False` opts out of default runs.
+- `meta/`, `zips/`, `src/` — caches, not committed.
 
-## Data files
+## Data
 
-All app data lives in `data/apps/`, one YAML file per app, named `<id>.yml`.
-Each file is a dict with `id` and optional `name`, `repository`, `website`,
-`downloads`, `packages`, `aur`, `homebrew`, `electron`, `method`, `src`,
-`electron_src_commit` (the `last_commit` a no-release repo's branch archive
-was last read at — see "Don't" below), `latest`, `last_commit` (ISO date the
-repo was last pushed to), `dead`, `homepage`, `aur_votes`, `brew_installs`
-(popularity signals — see `commands/popularity.py`), `homebrew_deprecated` /
-`homebrew_disabled` (+ `_reason` — carried forward from the matched cask's own
-status by `steps/homebrew.py`), etc. Loaded via `commands.load_apps()` and
-written via `commands.write_app(entry)`.
+One YAML file per app in `data/apps/<id>.yml`, via `load_apps()`/`write_app()`.
+Two download lists coexist: `downloads` (`{url, name, version?, checksum?}`,
+written by `github.com`/`static-downloads`, read by `source`) and `packages`
+(`{url, format, os, arch?}`, hand-curated). A `packages` URL on github.com earns
+the entry a top-level `repository:`.
 
-Two flavours of download list coexist on the same entry:
+Committed: `data/versions.txt` (`<version>\t<ISO date>`), `data/cves.yml`
+(unpatched Chromium CVE counts keyed by `by_chromium`, `by_chromium_major`,
+`by_electron`), `REPORT.md`. Gitignored, regenerated at every publish:
+`data/freshness.yml`, `data/summary.yml`.
 
-- `downloads` — `[{url, name, version?, checksum?}]`. Populated by the
-  `github.com` and `static-downloads` processors and used by the `source`
-  processor.
-- `packages` — `[{url, format, os, arch?}]`. Manually curated stable
-  download URLs (formerly `data/zoo-extra.yml`) for apps not covered by
-  GitHub releases or whose installers live off-GitHub. When any package
-  URL points at github.com, the entry gets a top-level `repository:` so
-  the `github.com` processor can detect the bundled Electron version.
+### Liveness
 
-Other data:
+- `dead: true` — out of scope: discontinued, or not built on Electron. Skipped
+  by `process` and `freshness`, excluded from every rollup. Carries `dead_kind`
+  (`discontinued` | `not-electron`), `dead_reason`, `dead_source`, `dead_checked`.
+- `unmaintained: true` — still shipping, upstream stopped (repo archived, or no
+  commit *and* no release in 24 months, or Homebrew disabled it as unmaintained).
+  Stays fully tracked and measured; only labelled. Carries `unmaintained_reason`,
+  `unmaintained_source`, `unmaintained_checked`.
 
-- `data/versions.txt` — committed. Tab-separated `<version>\t<ISO date>` for
-  every stable Electron release (excluding nightly/alpha).
-- `data/cves.yml` — committed. Unpatched Chromium CVE counts by severity,
-  keyed by `by_chromium` (exact build), `by_chromium_major` and `by_electron`.
-- `data/freshness.yml` — **not committed** (gitignored). Per app: `electron`,
-  `major`, `age_days`, `eol`, `majors_behind`, `patches_behind`, `status`,
-  `chromium`, `chromium_majors_behind`, `chromium_days_behind`,
-  `cves_critical/high/total`. Regenerated from committed data at every site
-  publish (`.github/workflows/pages.yml`), so it's always current without
-  being a diff on every run.
-- `data/summary.yml` — **not committed** (gitignored), same reasoning.
-  Per-tier and overall rollups plus `worst`, used for the site's headline
-  figures so Liquid never loops over 2000 apps.
-- `REPORT.md` — committed, generated by `uv run main.py report`.
-
-Popularity is no longer a separate file — `uv run main.py popularity` writes
-`homepage` / `aur_votes` / `brew_installs` directly onto each
-`data/apps/<id>.yml` (see `commands/popularity.py`).
-
-## Website
-
-`docs/` is a Jekyll site using Sakura CSS, published to GitHub Pages by
-`.github/workflows/pages.yml` (the data workflows call it via `workflow_call`
-because their commits carry `[skip ci]`).
-
-- `docs/_data` is a **symlink to `../data`**, so everything above is available
-  as `site.data.<name>`.
-- One page per app is generated by the **`jekyll-datapage_gen` gem** (`page_gen`
-  in `_config.yml`), which passes the record in as `page.app`; look everything
-  else up by `page.app.id`. Don't reintroduce a hand-rolled generator plugin.
-- `docs/_plugins/pretty_json.rb` only adds a `pretty_json` Liquid filter for the
-  raw-data block. An unregistered filter is silently passed through by Liquid,
-  so the publish workflow greps a built page to assert it really ran.
-- Listing tables come from `_includes/applist.html`; sorting/filtering is
-  progressive enhancement in `assets/js/table.js` (every numeric cell carries
-  `data-sort`).
-- The site leads with the `homepage: true` featured set (see
-  `commands/popularity.py`); everything else stays reachable but
-  de-emphasised.
+Both are audit-set with a source URL. An app still cutting releases is never
+unmaintained, however old its Electron.
 
 ## Conventions
 
-- Per-app YAML is written with `default_flow_style=False`, `sort_keys=False`,
-  unicode preserved. Always go through `write_app()` so writes stay atomic.
-- Processors return a partial dict (or `None`) and the runner merges it
-  into the entry; processors must not mutate `entry` directly.
-- `repository:` is the canonical "this lives on host X" key — the
-  `github.com` processor keys off it. Adding a `repository:` URL is
-  enough to bring an entry into the GitHub release / source-detection
-  pipeline.
-- Entries marked `dead: true` are skipped by `process`.
-- `we_tried` means "which-electron downloaded and read *every* candidate
-  artefact and still found nothing" — never "we had a go". It is only written
-  when no download failed, so a transient network error re-queues the app
-  instead of retiring it. `stats` prints the running total as `we-exhausted`;
-  a jump there means artefacts stopped being fetchable.
-- Any processor that sets `electron` must also return an `evidence` block
-  naming what it actually read: `{kind, source, found_in, signal}` where `kind`
-  is `binary` / `lockfile` / `manifest` / `aur-depends`, `source` is the URL of
-  the artefact examined, `found_in` is the file or package inside it, and
-  `signal` is a one-line human explanation. The site renders this as the
-  "How we know" block, so a version with no evidence looks unsupported.
-  `evidence.reconstructed: true` marks records rebuilt by `evidence-backfill`
-  rather than observed directly.
-- A resolved app is never re-fingerprinted, so which-electron results keep both
-  their version *and* their missing provenance indefinitely. Set
-  `WHICH_ELECTRON_BACKFILL_EVIDENCE=1` to re-claim those apps (bounded by the
-  usual `--limit` / deadline); it also refreshes versions read from binaries.
-- The `source` processor's preference order for detecting an electron
-  version is: `package-lock.json` > `yarn.lock` > `pnpm-lock.yaml` >
-  `package.json` (range resolved against `data/versions.txt`).
-- Cross-processor precedence for the `electron` version, highest confidence
-  first: **(1)** which-electron fingerprint of a **Homebrew cask** binary
-  (`downloads` entry tagged `source: homebrew`, tier 0) > **(2)** which-electron
-  fingerprint of an **AUR `-bin`** binary (`aur_downloads`, tagged
-  `source: aur-bin`, resolved from the package's `.SRCINFO` by `steps/aur-bin.py`,
-  tier 1) > **(3)** the **github `source`** lockfile/manifest (and any other
-  tier-2 github/static download asset, which never overrides the source
-  lockfile) > **(4)** the **`aur-depends`** `Depends: electron<major>` major
-  guess (lowest). which-electron treats tiers 1–2 as an *override*: a cask or
-  `-bin` binary supersedes a version that was only inferred from github source
-  or AUR depends, but never overrides an existing which-electron binary result.
+- Per-app YAML: `default_flow_style=False`, `sort_keys=False`, unicode kept;
+  always through `write_app()` so writes stay atomic.
+- Processors return a partial dict (or `None`); the runner merges it. Never
+  mutate `entry`. `repository:` is the canonical "lives on host X" key — adding
+  one pulls an entry into the release/source pipeline.
+- `we_tried` means which-electron read *every* candidate artefact and still
+  found nothing, never "we had a go". Only written when no download failed, so a
+  network error re-queues instead of retiring. `stats` shows it as
+  `we-exhausted`; a jump means artefacts stopped being fetchable.
+- Any processor setting `electron` must return `evidence: {kind, source,
+  found_in, signal}` (`kind`: `binary`/`lockfile`/`manifest`/`aur-depends`); the
+  site renders it as "How we know", and a version without it looks unsupported.
+  `evidence.reconstructed: true` marks records rebuilt by `evidence-backfill`.
+  Resolved apps are never re-fingerprinted, so old results keep their missing
+  provenance — `WHICH_ELECTRON_BACKFILL_EVIDENCE=1` re-claims them.
+- `source` detection order: `package-lock.json` > `yarn.lock` > `pnpm-lock.yaml`
+  > `package.json` (range resolved against `versions.txt`).
+- `electron` precedence, most confident first: which-electron on a Homebrew cask
+  binary (tier 0) > on an AUR `-bin` binary (tier 1) > github `source`
+  lockfile/manifest and other tier-2 assets > the `aur-depends` major guess.
+  Tiers 0–1 override a version merely inferred, never another fingerprint.
+
+## Site
+
+`docs/` is Jekyll + Sakura CSS, published by `.github/workflows/pages.yml` (data
+workflows call it via `workflow_call` because their commits carry `[skip ci]`).
+`docs/_data` symlinks to `../data`. Per-app pages come from the
+**`jekyll-datapage_gen` gem** (`page_gen` in `_config.yml`), which passes the
+record in as `page.app` — don't hand-roll a generator plugin. Liquid silently
+passes unregistered filters through, so the publish workflow greps a built page
+to assert `_plugins/pretty_json.rb` ran. Listings live in
+`_includes/applist.html`; `assets/js/table.js` sorts on `data-sort` cells.
 
 ## Don't
 
 - Don't run Python directly — always `uv run`.
-- Don't hand-edit `data/apps/*.yml` for fields the processors own
-  (`downloads`, `electron`, `method`, `latest`, `src`, `last_commit`,
-  `electron_src_commit`); they'll be overwritten on the next `process` run.
-  `repository`, `website`, `name`,
-  `dead`, the opt-out flags (`aur: false`, `homebrew: false`), and
-  `homepage_pin: true` (forces `homepage: true` past `popularity`'s
-  AUR-vote/Homebrew-install computation — see `commands/popularity.py`) are
-  safe to set manually.
-- Don't commit `zips/` or `src/`.
-- Don't compute site-wide aggregates in Liquid — add them to
-  `commands/summary.py` instead, so page renders stay cheap.
+- Don't hand-edit processor-owned fields (`downloads`, `electron`, `method`,
+  `latest`, `src`, `last_commit`, `electron_src_commit`). Safe by hand:
+  `repository`, `website`, `name`, the liveness fields, the opt-outs (`aur:
+  false`, `homebrew: false`) and `homepage_pin: true`.
+- Don't commit `zips/` or `src/`; don't compute site-wide aggregates in Liquid —
+  add them to `summary.py`.

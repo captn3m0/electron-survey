@@ -7,7 +7,8 @@ from tests.steploader import load_step
 aur = load_step("aur.py")
 
 _FAKE_META = """[
- {"Name":"foo-bin","URL":"https://foo.example.com/download","Depends":[]},
+ {"Name":"foo-bin","URL":"https://foo.example.com/","Depends":[]},
+ {"Name":"deep-bin","URL":"https://deep.example.com/products/other","Depends":[]},
  {"Name":"bar","URL":"https://github.com/barorg/bar","Depends":[]},
  {"Name":"slack-desktop","URL":"https://slack.com/","Depends":[]}
 ]"""
@@ -39,6 +40,11 @@ def test_match_by_website_domain(fake_meta):
     assert result["aur"] == ["foo-bin"]
     # non-github upstream URL: no repository recovered
     assert "repository" not in result
+
+
+def test_domain_match_rejects_unrelated_product_path(fake_meta):
+    # Shared domain but disjoint paths: too weak to claim the package is ours.
+    assert aur.process({"id": "nope", "website": "https://deep.example.com/ours"}) is None
 
 
 def test_match_by_id_recovers_github_repo(fake_meta):
