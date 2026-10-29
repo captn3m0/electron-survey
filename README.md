@@ -1,17 +1,18 @@
 # electronic-survey
 
-Measures the lag between Chromium security fixes and end users of Electron
-applications receiving them.
+Measures the lag between Chromium security fixes and Electron application users
+receiving them.
 
-Each bundled Electron release ships a pinned Chromium. App maintainers must
-manually upgrade. This project tracks which Electron version each app ships,
-cross-referenced against known CVE fix dates, to quantify that lag at scale.
+Each bundled Electron release ships a pinned Chromium, and app maintainers must
+upgrade by hand. This project tracks which Electron version each app ships,
+cross-referenced against Electron's support windows and known CVE fix dates, to
+quantify that lag at scale.
 
 ## Data pipeline
 
     extract-apps            pull app registry into data/apps/
     fetch-versions          pull stable Electron release list from npm
-    make all                build meta/ indexes (AUR, Homebrew, Electron headers)
+    make all                build meta/ indexes (AUR, Homebrew, Electron, EOL)
     process github.com      fetch latest release + download links per app
     process homebrew        match Homebrew casks, add macOS download URLs
     process source          download source archives, detect from lockfiles
@@ -21,18 +22,18 @@ cross-referenced against known CVE fix dates, to quantify that lag at scale.
     dedupe                  drop entries duplicating another's repository
     download-audit          probe artefacts the fingerprinter can't fetch
     evidence-backfill       rebuild provenance for pre-existing detections
-    popularity              rank apps into tiers -> data/popularity.yml
+    popularity              write reach signals onto each data/apps/<id>.yml
     cves                    unpatched Chromium CVEs per version -> data/cves.yml
     freshness               per-app Electron/Chromium staleness -> data/freshness.yml
     summary                 headline figures for the site -> data/summary.yml
+    support                 Electron support table + how far the corpus sits behind
     stats                   summary counts
     report                  write REPORT.md
 
 Detection is layered cheapest-first: lockfiles and AUR/Homebrew metadata cost
-nothing per app, and `which-electron` (which downloads each binary) is the
-last resort. Pass `--source-fast` to `process source` to skip apps that
-already have a version. `which-electron` records a `we_tried` marker so a
-binary is only re-fetched when a new release ships.
+nothing per app, and `which-electron` (which downloads each binary) is the last
+resort. `--source-fast` skips apps that already have a version; a `we_tried`
+marker keeps a binary from being re-fetched until a new release ships.
 
 ## Usage
 
@@ -40,67 +41,57 @@ binary is only re-fetched when a new release ships.
 
 Set `GITHUB_TOKEN` to avoid rate limiting on the github.com processor.
 
+`uv run main.py support` prints the current picture:
+
+    Current stream: Electron 44 — latest 44.0.0 (2026-08-25), Chromium M152,
+    EOL 2027-03-02 (in 186d)
+
+...followed by every still-supported major, its newest patch release, and how
+many tracked apps are on it.
+
 ## Data
 
-- `data/apps/` — one YAML file per app, release metadata + detected Electron version
-- `data/versions.txt` — all stable Electron releases
-- `data/popularity.yml` — reach score and tier per app (AUR votes / Homebrew installs)
+- `data/apps/` — one YAML file per app: release metadata, detected Electron
+  version, provenance, popularity signals, and liveness (`dead` for
+  discontinued or non-Electron apps, `unmaintained` for ones still shipping
+  whose upstream has stopped — each with a reason, a source URL and a date).
+- `data/versions.txt` — all stable Electron releases and their dates
 - `data/cves.yml` — unpatched Chromium CVE counts by severity, keyed by both
   Chromium build and Electron release
-- `data/freshness.yml` — per app: Electron and Chromium version, how far behind,
-  days of exposure, open CVE counts, support status
-- `data/summary.yml` — rolled-up headline figures per tier, for the website
-- `zips/` — cached source archives (not committed)
-- `src/` — extracted source trees, cleaned up after each parse (not committed)
+- `data/freshness.yml` — per app: Electron and Chromium version, how far behind
+  its own major line and the newest one, days of exposure, open CVE counts
+- `data/summary.yml` — rolled-up headline figures and the endoflife.date
+  support table, for the website
+- `zips/`, `src/` — download and extraction caches (not committed)
 
-Everything under `data/` is committed, so the site and any other consumer can
-use it without re-running the pipeline or hitting the upstream APIs.
+Everything under `data/` except the two derived files is committed, so the site
+and any other consumer can use it without re-running the pipeline.
 
 ## Website
 
 `docs/` is a Jekyll site (Sakura CSS) built from `data/` and published to GitHub
 Pages by `.github/workflows/pages.yml`. `docs/_data` is a symlink to `data/`,
-and pages per app are generated by `jekyll-datapage_gen`, so it needs a normal
-build rather than GitHub Pages' safe mode — the workflow runs
-`bundle exec jekyll build` and uploads the result.
+and per-app pages are generated by `jekyll-datapage_gen`, so it needs a normal
+build rather than GitHub Pages' safe mode.
 
     cd docs && bundle install
     bundle exec jekyll serve     # http://localhost:4000/electron-survey/
 
-The data workflows call the publish workflow directly when they finish, because
-their commits carry `[skip ci]`.
-
-**First-time setup:** set Settings → Pages → Source to **GitHub Actions** once.
-The workflow also asks `actions/configure-pages` to enable Pages itself, but
-that API call wants a broader scope than the default workflow token carries, so
-don't count on it.
+The data workflows call the publish workflow directly, because their commits
+carry `[skip ci]`. **First-time setup:** set Settings → Pages → Source to
+**GitHub Actions** once; the workflow's own enablement call needs a broader
+scope than the default token carries.
 
 ## Sources
 
 - [electron/electron-apps](https://github.com/electron/electron-apps) — app registry (submodule)
-- [which-electron](https://github.com/captn3m0/which-electron)
-- [electron-fingerprints](https://github.com/captn3m0/electron-fingerprints)
+- [endoflife.date](https://endoflife.date/electron) — Electron support windows
+- [which-electron](https://github.com/captn3m0/which-electron) and
+  [electron-fingerprints](https://github.com/captn3m0/electron-fingerprints)
 
-## Sources considered but not adopted
-
-Measured, and skipped — none exposes the bundled **Electron** version, and
-their download artefacts aren't fingerprintable by which-electron, so they add
-cost without coverage:
-
-- **Chocolatey / winget** — package `Version` is the *app* version, not
-  Electron. Chocolatey `.nupkg` files usually download the installer at
-  install time (nothing to fingerprint); winget has no lightweight package
-  index and its installer URLs mostly point back to the GitHub releases we
-  already cover.
-- **Flathub / Snap** — the API gives the app version and release date, not
-  Electron; flatpak/snap images aren't formats which-electron reads.
-- **GitLab / Codeberg source archives** — only a handful of tracked apps are
-  hosted there; not worth a dedicated processor.
-- **Scraping app websites for a repo link** — the apps still missing a
-  `repository` are overwhelmingly proprietary (no public source), so this
-  yields almost nothing. For these the only signal is which-electron on the
-  distributed binary.
-
-The one cheap win kept: the `aur` processor recovers a GitHub `repository`
-from a matched package's upstream URL, pulling the app into the source
-pipeline.
+Measured and skipped, because none exposes the bundled **Electron** version and
+their artefacts aren't fingerprintable: Chocolatey and winget (the package
+version is the app's, and installers are fetched at install time), Flathub and
+Snap (app version only, unreadable image formats), GitLab and Codeberg source
+archives (a handful of apps), and scraping app websites for a repo link (the
+apps still missing one are overwhelmingly closed-source).

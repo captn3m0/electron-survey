@@ -5,6 +5,14 @@ import click
 from commands import cli, load_apps
 
 
+def _has_source(a: dict[str, Any]) -> bool:
+    """True when some artefact exists that a processor could still read."""
+    return bool(
+        a.get("downloads") or a.get("download_urls") or a.get("homebrew")
+        or a.get("chocolatey") or a.get("winget") or a.get("flathub")
+    )
+
+
 @cli.command("stats")
 def stats() -> None:
     """Print processing statistics for data/apps/."""
@@ -12,15 +20,14 @@ def stats() -> None:
 
     total = len(apps)
     dead = sum(1 for a in apps if a.get("dead"))
+    unmaintained = sum(1 for a in apps if a.get("unmaintained"))
     alive = [a for a in apps if not a.get("dead")]
     with_version = sum(1 for a in alive if "electron" in a)
     remaining = [a for a in alive if "electron" not in a]
-    def has_source(a: Any) -> bool:
-        return bool(a.get("downloads") or a.get("download_urls") or a.get("homebrew") or a.get("chocolatey") or a.get("winget") or a.get("flathub"))
 
-    with_downloads = sum(1 for a in remaining if has_source(a))
-    with_aur = sum(1 for a in remaining if not has_source(a) and a.get("aur"))
-    no_idea = sum(1 for a in remaining if not has_source(a) and not a.get("aur"))
+    with_downloads = sum(1 for a in remaining if _has_source(a))
+    with_aur = sum(1 for a in remaining if not _has_source(a) and a.get("aur"))
+    no_idea = sum(1 for a in remaining if not _has_source(a) and not a.get("aur"))
     # Apps which-electron inspected in full and still couldn't identify. This
     # used to be where apps went to die silently: the marker was also written
     # when an artefact failed to download, so an app could be retired without
@@ -30,6 +37,7 @@ def stats() -> None:
 
     click.echo(f"total:          {total}")
     click.echo(f"dead:           {dead}")
+    click.echo(f"unmaintained:   {unmaintained}")
     click.echo(f"with-version:   {with_version}")
     click.echo(f"with-downloads: {with_downloads}")
     click.echo(f"with-aur:       {with_aur}")
@@ -43,14 +51,11 @@ def unresolved(count: int) -> None:
     """List apps with no electron version, no downloads, and no AUR match."""
     apps = load_apps()
 
-    def has_source(a: Any) -> bool:
-        return bool(a.get("downloads") or a.get("download_urls") or a.get("homebrew") or a.get("chocolatey") or a.get("winget") or a.get("flathub"))
-
     no_idea = [
         a for a in apps
         if not a.get("dead")
         and "electron" not in a
-        and not has_source(a)
+        and not _has_source(a)
         and not a.get("aur")
     ]
 

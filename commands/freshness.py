@@ -1,46 +1,45 @@
 """Compute per-app Electron freshness and write data/freshness.yml.
 
 For every app with a detected ``electron`` version, record how stale that
-Electron (and therefore Chromium) is, from three sources:
+Electron (and therefore Chromium) is, from three sources: ``data/versions.txt``
+(every stable release + its date), ``commands.eol`` (endoflife.date support
+windows per major line) and ``commands.electron_index`` (the Chromium build
+each release bundles).
 
-  * ``data/versions.txt``      – every stable Electron release + its date.
-  * ``meta/eol-electron.json`` – endoflife.date support/EOL per major line
-                                 (falls back to the live API if absent).
-  * ``meta/electron-index.json`` – the Chromium build each Electron release
-                                 bundles (see ``commands.electron_index``).
-
-Output (consumed by the docs/ site; data/ is symlinked to docs/_data):
+Output row, consumed by the docs/ site (data/ is symlinked to docs/_data):
 
     <id>:
       electron: "37.6.0"
       major: 37
-      age_label: "6mo ago"       # age of that exact release
-      age_days: 187              # same, as a sortable number
+      age_label: "6mo ago"          # age of that exact release
+      age_days: 187                 # same, as a sortable number
       eol: true
-      majors_behind: 6           # current stable major − this major
-      latest_in_major: "37.10.3" # newest patch in the same major line
-      patches_behind: 4          # newer stable releases in that major line
-      status: red                # green=supported, orange=recently EOL, red=old
-      chromium: "128.0.6613.186" # Chromium this Electron bundles
+      eol_on: '2026-01-13'          # when this major stopped getting fixes
+      eol_in_days: -227             # days until that; negative once past
+      majors_behind: 6              # newest supported major − this major
+      latest_in_major: "37.10.3"    # newest patch in the same major line
+      latest_in_major_on: '2025-11-26'
+      patches_behind: 4             # newer stable releases in that major line
+      stream_days_behind: 258       # age gap to that newest patch — the part
+                                    # of the lag a patch bump alone would close
+      status: red                   # green=supported, orange=recently EOL, red=old
+      chromium: "128.0.6613.186"    # Chromium this Electron bundles
       chromium_major: 128
       chromium_majors_behind: 6
-      chromium_days_behind: 412  # days since a newer Chromium major reached
-                                 # stable Electron — the exposure window
-      cves_critical: 155         # Chromium CVEs of each severity that were
-      cves_high: 929             # fixed in a build newer than this one, i.e.
-      cves_total: 1882           # still open in what this app ships
+      chromium_days_behind: 412     # days since a newer Chromium major reached
+                                    # stable Electron — the exposure window
+      cves_critical: 155            # Chromium CVEs of each severity fixed in a
+      cves_high: 929                # build newer than this one, i.e. still open
+      cves_total: 1882              # in what this app ships
 
 ``chromium_days_behind`` is the headline number: from the day stable Electron
 first shipped Chromium *major + 1*, every security fix that landed only in that
-newer major is one this app cannot receive as a patch.
-
-A version is coloured by how long its major has been end-of-life, so the
-signal ages automatically as new Electron majors ship.
+newer major is one this app cannot receive as a patch. ``stream_days_behind``
+is the cheap half of it — how much of the gap the app could close without ever
+leaving its own major line.
 """
 
 import collections
-import json
-import pathlib
 from datetime import datetime, timezone
 
 import click
@@ -48,26 +47,12 @@ import yaml
 
 from commands import DATA_DIR, cli, load_apps
 from commands import cves as cve_data
-from commands import electron_index
+from commands import electron_index, eol
 from commands.electron_index import parse_version as _parse_ver
 from commands.report import _load_version_dates, _relative_age
 
-_META = pathlib.Path("meta")
-_EOL_META = _META / "eol-electron.json"
-_EOL_URL = "https://endoflife.date/api/v1/products/electron/"
-
 # A major EOL more recently than this many months is "orange"; older is "red".
 _ORANGE_MONTHS = 6
-
-
-def _load_eol_releases() -> list[dict]:
-    if _EOL_META.exists():
-        data = json.loads(_EOL_META.read_text())
-    else:
-        import urllib.request
-        with urllib.request.urlopen(_EOL_URL) as resp:
-            data = json.loads(resp.read())
-    return data["result"]["releases"]
 
 
 @cli.command("freshness")
@@ -81,13 +66,9 @@ def freshness(app_ids: tuple[str, ...]) -> None:
         if t:
             by_major[t[0]].append(t)
 
-    eol_by_major: dict[int, dict] = {}
-    for rec in _load_eol_releases():
-        try:
-            eol_by_major[int(rec["name"])] = rec
-        except (ValueError, KeyError):
-            continue
-    current_major = max(eol_by_major) if eol_by_major else max(by_major, default=0)
+    streams = eol.by_major()
+    current_stream = eol.current()
+    current_major = current_stream.major if current_stream else max(by_major, default=0)
 
     try:
         current_chromium = electron_index.current_chromium_major()
@@ -102,10 +83,15 @@ def freshness(app_ids: tuple[str, ...]) -> None:
         click.echo("warning: data/cves.yml missing; CVE counts omitted (run `main.py cves`)", err=True)
 
     now = datetime.now(timezone.utc)
+    today = now.date()
     wanted = set(app_ids)
+    retired: set[str] = set()
     out: dict[str, dict] = {}
     for app in load_apps():
         if wanted and app["id"] not in wanted:
+            continue
+        if app.get("dead"):
+            retired.add(app["id"])
             continue
         raw = app.get("electron")
         if not raw:
@@ -114,24 +100,21 @@ def freshness(app_ids: tuple[str, ...]) -> None:
         if not t:
             continue
         major = t[0]
-        rec = eol_by_major.get(major)
-        eol = bool(rec and rec.get("isEol"))
+        stream = streams.get(major)
+        is_eol = bool(stream and stream.is_eol)
 
-        latest_in_major = (rec or {}).get("latest", {}).get("name") if rec else None
+        latest_in_major = stream.latest if stream else None
         if not latest_in_major and by_major.get(major):
             latest_in_major = ".".join(map(str, max(by_major[major])))
         patches_behind = sum(1 for o in by_major.get(major, []) if o > t)
 
-        if not eol:
+        eol_on = stream.eol_on.isoformat() if stream and stream.eol_on else None
+        eol_in_days = (stream.eol_on - today).days if stream and stream.eol_on else None
+
+        if not is_eol:
             status = "green"
         else:
-            months = None
-            if rec and rec.get("eolFrom"):
-                try:
-                    d = datetime.fromisoformat(rec["eolFrom"]).replace(tzinfo=timezone.utc)
-                    months = (now - d).days / 30
-                except ValueError:
-                    pass
+            months = -eol_in_days / 30 if eol_in_days is not None else None
             status = "orange" if months is not None and months < _ORANGE_MONTHS else "red"
 
         chromium = electron_index.chromium_for(str(raw)) if current_chromium else None
@@ -142,15 +125,23 @@ def freshness(app_ids: tuple[str, ...]) -> None:
             chromium_days_behind = max((now - since).days, 0) if since else 0
 
         dt = dates.get(str(raw))
+        latest_on = stream.latest_on if stream else None
+        stream_days_behind = (
+            max((latest_on - dt.date()).days, 0) if latest_on and dt else None
+        )
         out[app["id"]] = {
             "electron": str(raw),
             "major": major,
             "age_label": _relative_age(dt) if dt else None,
             "age_days": (now - dt).days if dt else None,
-            "eol": eol,
+            "eol": is_eol,
+            "eol_on": eol_on,
+            "eol_in_days": eol_in_days,
             "majors_behind": max(current_major - major, 0),
             "latest_in_major": latest_in_major,
+            "latest_in_major_on": latest_on.isoformat() if latest_on else None,
             "patches_behind": patches_behind,
+            "stream_days_behind": stream_days_behind,
             "status": status,
             "chromium": chromium,
             "chromium_major": chromium_major,
@@ -172,8 +163,12 @@ def freshness(app_ids: tuple[str, ...]) -> None:
         existing: dict[str, dict] = yaml.safe_load(path.read_text()) if path.exists() else {}
         for app_id, row in out.items():
             existing[app_id] = row
+        for app_id in retired:
+            existing.pop(app_id, None)
         path.write_text(yaml.dump(existing, default_flow_style=False, allow_unicode=True, sort_keys=False))
-        missing = sorted(wanted - out.keys())
+        missing = sorted(wanted - out.keys() - retired)
+        if retired:
+            click.echo(f"dropped {len(retired)} row(s) for dead app(s): {', '.join(sorted(retired))}")
         if missing:
             click.echo(f"warning: no electron version to compute for {', '.join(missing)}; left unchanged", err=True)
         updated = ", ".join(f"{a}={out[a]['electron']} ({out[a]['status']})" for a in sorted(out))
@@ -184,7 +179,8 @@ def freshness(app_ids: tuple[str, ...]) -> None:
     c = collections.Counter(v["status"] for v in out.values())
     lags = sorted(v["chromium_days_behind"] for v in out.values() if v["chromium_days_behind"] is not None)
     median = lags[len(lags) // 2] if lags else 0
+    latest = current_stream.latest if current_stream else "?"
     click.echo(f"Wrote {path}: {len(out)} apps  "
                f"green={c['green']} orange={c['orange']} red={c['red']}  "
-               f"(current Electron {current_major} / Chromium {current_chromium}, "
+               f"(current Electron {latest} / Chromium {current_chromium}, "
                f"median {median}d behind)")
