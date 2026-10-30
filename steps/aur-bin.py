@@ -46,12 +46,15 @@ _SESSION.headers["User-Agent"] = (
 # A `-bin` package ships a prebuilt vendor binary. Exclude VCS/prerelease
 # channels (`-git`, `-nightly`, …) that track a moving target rather than the
 # stable release users run.
-_PRERELEASE_PKG = re.compile(r"-(?:git|nightly|beta|alpha)$", re.IGNORECASE)
+_PRERELEASE_PKG = re.compile(
+    r"-(?:git|nightly|beta|alpha|canary|insiders?|develop|preview)(?:-bin)?$", re.IGNORECASE
+)
 
 # Skip artefacts whose filename marks them as a prerelease build. Boundary-aware
 # to avoid false positives (mirrors which-electron._SKIP_NAME).
 _PRERELEASE_FILE = re.compile(
-    r"(?:^|[-_@./])(?:nightly|beta|alpha)(?:[-_.]|$)|-git(?:[-_.]|$)",
+    r"(?:^|[-_@./])(?:nightly|beta|alpha|canary|insiders?|develop|preview|rc\d*)(?:[-_.]|$)"
+    r"|-git(?:[-_.]|$)",
     re.IGNORECASE,
 )
 

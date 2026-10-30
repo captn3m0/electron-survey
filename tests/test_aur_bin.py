@@ -43,3 +43,9 @@ def test_process_clears_stale_urls_when_nothing_resolves(monkeypatch, tmp_path):
     (tmp_path / "app-bin-3.0.0-1.SRCINFO").write_text("pkgbase = app-bin\n")
     out = ab.process({"id": "a", "aur": ["app-bin"], "aur_downloads": [{"url": "old"}]})
     assert out == {"aur_downloads": [], "aur_bin_versions": {"app-bin": "3.0.0-1"}}
+
+
+def test_prerelease_channel_packages_are_skipped():
+    entry = {"aur": ["code-insiders-bin", "visual-studio-code-insiders-bin", "affine-canary-bin",
+                     "visual-studio-code-bin", "tangent-dev-bin"]}
+    assert ab._bin_packages(entry) == ["visual-studio-code-bin", "tangent-dev-bin"]

@@ -86,14 +86,14 @@ _GOOD_EXT = re.compile(
     r"\.(zip|dmg|appimage|tar\.gz|tar\.bz2|tar\.xz|deb|rpm|7z|exe|nupkg)$",
     re.IGNORECASE,
 )
-# Also drop prerelease artefacts (nightly/beta/alpha channels, VCS `-git`
+# Also drop prerelease artefacts (nightly/beta/canary/insiders…, VCS `-git`
 # builds): a prerelease binary carries the wrong release channel's Electron and
 # must not override a stable source/binary detection. Boundary-aware so real
 # tokens like "betaflight" or a "beta.example.com" path segment aren't caught by
 # a bare substring.
 _SKIP_NAME = re.compile(
     r"-setup\b|setup\.exe$|\.blockmap$|RELEASES$|latest.*\.yml$"
-    r"|(?:^|[-_@./])(?:nightly|beta|alpha)(?:[-_.]|$)"
+    r"|(?:^|[-_@./])(?:nightly|beta|alpha|canary|insiders?|develop|preview|rc\d*)(?:[-_.]|$)"
     r"|-git(?:[-_.]|$)",
     re.IGNORECASE,
 )
