@@ -229,3 +229,70 @@ def test_backfill_flag_reclaims_only_binary_results_missing_evidence(monkeypatch
     assert we.matches(binary_with_evidence) is False
     # A lockfile reading is not this processor's to re-derive.
     assert we.matches(lockfile_result) is False
+
+
+@pytest.mark.parametrize("url,yes", [
+    ("https://update.code.visualstudio.com/latest/linux-deb-x64/stable", True),
+    ("https://x/download?os=linux", True),
+    ("https://x/App-1.0.deb", False),
+    ("https://x/app/1.2.3", False),
+    ("https://raw.githubusercontent.com/o/r/v1/LICENSE", False),
+    ("https://github.com/o/r/releases/download/v1/RELEASES-windows-x64", False),
+    ("https://github.com/amd/gaia/releases/download/v0.25.1/gaia-linux-amd64", False),
+])
+def test_extensionless(url, yes):
+    assert we._extensionless(url) is yes
+
+
+def test_candidate_urls_keep_extensionless_redirects_last():
+    entry = {"downloads": [{"url": "https://x/latest/linux/stable"}, {"url": "https://x/App.dmg"}]}
+    assert [u for _, u in we._candidate_urls(entry)] == ["https://x/App.dmg", "https://x/latest/linux/stable"]
+
+
+class _Resp:
+    def __init__(self, url, headers=None, body=b"data"):
+        self.url, self.headers, self.body = url, headers or {}, body
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        return False
+
+    def raise_for_status(self):
+        pass
+
+    def iter_content(self, chunk_size):
+        yield self.body
+
+
+def test_served_name_prefers_content_disposition():
+    r = _Resp("https://cdn/x/blob", {"content-disposition": 'attachment; filename="code_1.143.1_amd64.deb"'})
+    assert we._served_name(r) == "code_1.143.1_amd64.deb"
+    assert we._served_name(_Resp("https://cdn/x/code_1.143.1_amd64.deb?sig=1")) == "code_1.143.1_amd64.deb"
+
+
+def test_download_names_an_extensionless_url_by_what_it_serves(monkeypatch, tmp_path):
+    monkeypatch.setattr(we, "TMP_DIR", tmp_path)
+    monkeypatch.setattr(we, "_too_big", lambda url: False)
+    monkeypatch.setattr(we._SESSION, "get", lambda url, **kw: _Resp("https://cdn/code_1.143.1_amd64.deb"))
+    path = we._download("https://x/latest/linux-deb-x64/stable")
+    assert path.suffix == ".deb" and path.read_bytes() == b"data"
+
+
+@pytest.mark.parametrize("served", ["https://x/download.html", "https://x/code-insiders_1.0_amd64.deb"])
+def test_download_rejects_what_isnt_a_stable_package(monkeypatch, tmp_path, served):
+    monkeypatch.setattr(we, "TMP_DIR", tmp_path)
+    monkeypatch.setattr(we, "_too_big", lambda url: False)
+    monkeypatch.setattr(we._SESSION, "get", lambda url, **kw: _Resp(served))
+    with pytest.raises(we.NotAnArtefact):
+        we._download("https://x/latest")
+    assert list(tmp_path.iterdir()) == []
+
+
+def test_process_retires_an_app_whose_only_link_is_a_web_page(monkeypatch):
+    def raise_(url):
+        raise we.NotAnArtefact("index.html")
+    monkeypatch.setattr(we, "_download", raise_)
+    out = we.process({"id": "x", "downloads": [{"url": "https://x/download"}]})
+    assert out == {"we_tried": we._signature({"id": "x", "downloads": [{"url": "https://x/download"}]})}

@@ -34,6 +34,7 @@ import tempfile
 import time
 import zipfile
 from typing import Any
+from urllib.parse import urlparse
 
 import requests
 
@@ -120,6 +121,10 @@ class _TooLarge(Exception):
     """Raised to abort a download that grew past the size cap mid-stream."""
 
 
+class NotAnArtefact(Exception):
+    """An extensionless URL that resolved to something which-electron can't read."""
+
+
 def _resolve_we_cmd() -> list[str]:
     """Build the argv prefix that runs which-electron.
 
@@ -172,6 +177,27 @@ def _ext_of(url: str) -> str:
     return pathlib.Path(path).suffix
 
 
+_NOT_A_PACKAGE = re.compile(r"^(?:licen[cs]e|copying|readme|sha\d*sums|releases|packages)\b", re.IGNORECASE)
+
+
+def _extensionless(url: str) -> bool:
+    """A vendor redirect like ``…/latest/linux-deb-x64/stable``: no dot in the last segment."""
+    host = urlparse(url).netloc.lower()
+    if host.endswith(("github.com", "githubusercontent.com")):
+        return False
+    last = url.split("?", 1)[0].rstrip("/").rsplit("/", 1)[-1]
+    return "." not in last and not _NOT_A_PACKAGE.search(last)
+
+
+_CD_FILENAME = re.compile(r"filename\*?=(?:UTF-8'')?\"?([^\";]+)", re.IGNORECASE)
+
+
+def _served_name(r: requests.Response) -> str:
+    """The filename a response really serves: Content-Disposition, else the final URL."""
+    m = _CD_FILENAME.search(r.headers.get("content-disposition", ""))
+    return m.group(1).strip() if m else r.url.split("?", 1)[0].rsplit("/", 1)[-1]
+
+
 # Source tiers, lowest = highest confidence. A binary fingerprint of the
 # vendor's own artefact beats a source/metadata guess, and among binaries a
 # homebrew cask or AUR `-bin` build is more authoritative than a generic
@@ -219,7 +245,7 @@ def _candidate_urls(entry: dict[str, Any]) -> list[tuple[int, str]]:
             return
         if _SKIP_NAME.search(url):
             return
-        if not _GOOD_EXT.search(url.split("?", 1)[0]):
+        if not _GOOD_EXT.search(url.split("?", 1)[0]) and not _extensionless(url):
             return
         seen.add(url)
         out.append((tier, url))
@@ -262,16 +288,26 @@ def _too_big(url: str) -> bool:
 def _download(url: str) -> pathlib.Path | None:
     """Download *url* to a fresh temp file and return its path, or None.
 
+    An extensionless URL is judged by the file it redirects to, and raises
+    NotAnArtefact before any body is read when that isn't a readable package.
     The caller is responsible for deleting the returned path.
     """
     if _too_big(url):
         return None
     TMP_DIR.mkdir(parents=True, exist_ok=True)
-    fd, name = tempfile.mkstemp(suffix=_ext_of(url) or ".bin", dir=TMP_DIR)
-    path = pathlib.Path(name)
+    path: pathlib.Path | None = None
     try:
         with _SESSION.get(url, stream=True, timeout=120, allow_redirects=True) as r:
             r.raise_for_status()
+            ext = _ext_of(url)
+            if _extensionless(url):
+                served = _served_name(r)
+                if _SKIP_NAME.search(served) or not _GOOD_EXT.search(served):
+                    log.info("skip %s: serves %r", url, served)
+                    raise NotAnArtefact(served)
+                ext = _ext_of(served)
+            fd, name = tempfile.mkstemp(suffix=ext or ".bin", dir=TMP_DIR)
+            path = pathlib.Path(name)
             written = 0
             with os.fdopen(fd, "wb") as f:
                 for chunk in r.iter_content(chunk_size=1 << 16):
@@ -283,7 +319,8 @@ def _download(url: str) -> pathlib.Path | None:
     except (requests.RequestException, _TooLarge) as exc:
         if not isinstance(exc, _TooLarge):
             log.warning("download failed %s: %s", url, exc)
-        path.unlink(missing_ok=True)
+        if path:
+            path.unlink(missing_ok=True)
         return None
     return path
 
@@ -484,7 +521,11 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
         candidates = [(tier, url) for tier, url in candidates if tier <= _TIER_AUR_BIN]
 
     for _tier, url in candidates:
-        path = _download(url)
+        try:
+            path = _download(url)
+        except NotAnArtefact:
+            inspected += 1
+            continue
         if path is None:
             unread += 1
             continue
