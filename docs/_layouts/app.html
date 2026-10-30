@@ -76,6 +76,15 @@ layout: default
     <span class="muted">of {{ f.cves_total }} recorded against Chromium and fixed in a build newer than {{ f.chromium }}</span>
   </td></tr>
   {% endif %}
+  {% if f.emudhra %}
+  <tr><th>eMudhra G3 certs</th><td>
+    {%- if f.emudhra == 'patched' %}<span class="st st-green">blocked</span>{% else %}<span class="st st-red">still trusted</span>{% endif %}
+    <span class="muted">—
+    {%- if f.emudhra_how == 'binary' %} {{ app.emudhra.found }}/{{ app.emudhra.of }} blocked keys found in the shipped binary ({{ app.emudhra.found_in }}, checked {{ app.emudhra.checked }})
+    {%- else %} from the Electron version; fixed in 42.11.16, 43.8.1, 44.9.1 and 45
+    {%- endif %}. <a href="https://emudhra.we-have-a-problem.com/">What is this?</a></span>
+  </td></tr>
+  {% endif %}
   {% if f.age_label %}<tr><th>That release</th><td>shipped {{ f.age_label }}</td></tr>{% endif %}
   {% if app.method %}<tr><th>Detected via</th><td><code>{{ app.method }}</code></td></tr>{% endif %}
 </table>

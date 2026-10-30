@@ -27,6 +27,7 @@ quantify that lag at scale.
     freshness               per-app Electron/Chromium staleness -> data/freshness.yml
     summary                 headline figures for the site -> data/summary.yml
     support                 Electron support table + how far the corpus sits behind
+    emudhra                 eMudhra G3 cert audit (--scan checks shipped binaries)
     stats                   summary counts
     report                  write REPORT.md
 

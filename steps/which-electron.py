@@ -36,6 +36,8 @@ from typing import Any
 
 import requests
 
+from commands.emudhra import native_block
+
 log = logging.getLogger(__name__)
 
 AUTO = False
@@ -483,6 +485,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
                     version = str(version).lstrip("v")
                     log.info("[%s] electron %s detected via which-electron/%s on %s", app_id, version, method, url)
                     signals = result.get("signals") or []
+                    block = native_block(result, url, {**entry, "electron": version})
                     return {
                         "electron": version,
                         "method": f"which-electron-{method}",
@@ -493,6 +496,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
                             "signal": f"which-electron {method} signal"
                                       + (f" ({len(signals)} signals agreed)" if len(signals) > 1 else ""),
                         },
+                        **({"emudhra": block} if block else {}),
                     }
                 log.info("[%s] no version in which-electron output for %s", app_id, url)
 

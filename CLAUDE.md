@@ -17,6 +17,7 @@ Always `uv run main.py <command>`; never bare Python. Python >= 3.14.
     freshness               staleness + CVEs -> data/freshness.yml
     summary                 site headline figures -> data/summary.yml
     support                 Electron support table + corpus distance
+    emudhra                 eMudhra G3 audit; --scan greps binaries for the block
     stats / report
 
 The last five are order-dependent: `freshness` reads `cves.yml`; `summary` and
@@ -105,7 +106,7 @@ to assert `_plugins/pretty_json.rb` ran. Listings live in
 
 - Don't run Python directly — always `uv run`.
 - Don't hand-edit processor-owned fields (`downloads`, `electron`, `method`,
-  `latest`, `src`, `last_commit`, `electron_src_commit`). Safe by hand:
+  `latest`, `src`, `last_commit`, `electron_src_commit`, `emudhra`). Safe by hand:
   `repository`, `website`, `name`, the liveness fields, the opt-outs (`aur:
   false`, `homebrew: false`) and `homepage_pin: true`.
 - Don't commit `zips/` or `src/`; don't compute site-wide aggregates in Liquid —

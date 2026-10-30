@@ -15,7 +15,7 @@ Output:
               – the endoflife.date support table plus how many tracked apps
                 sit on each still-supported major
     coverage: {apps, dead, unmaintained, tracked, detected, detected_pct}
-    featured: {apps, detected, green/orange/red, eol, median_*, ..., ids}
+    featured: {apps, detected, green/orange/red, eol, median_*, emudhra_*, ..., ids}
               – stats + ordered ids for apps flagged ``homepage: true``
     overall:  {same shape, ids}   – stats + ordered ids for every non-dead app
     stalest_majors: [{major, apps}]   – most common Electron majors among featured
@@ -55,6 +55,8 @@ def _bucket(ids: list[str], fresh: dict[str, dict]) -> dict[str, Any]:
     crit = [r["cves_critical"] for r in rows if r.get("cves_critical") is not None]
     high = [r["cves_high"] for r in rows if r.get("cves_high") is not None]
     stream = [r["stream_days_behind"] for r in rows if r.get("stream_days_behind") is not None]
+    emudhra = [r for r in rows if r.get("emudhra")]
+    emudhra_exposed = sum(1 for r in emudhra if r["emudhra"] == "exposed")
     return {
         "apps": len(ids),
         "detected": len(rows),
@@ -75,6 +77,9 @@ def _bucket(ids: list[str], fresh: dict[str, dict]) -> dict[str, Any]:
         # Apps shipping a build with at least one unpatched critical Chromium CVE.
         "with_critical_cve": sum(1 for c in crit if c > 0),
         "with_critical_cve_pct": _pct(sum(1 for c in crit if c > 0), len(rows)),
+        "emudhra_exposed": emudhra_exposed,
+        "emudhra_exposed_pct": _pct(emudhra_exposed, len(emudhra)),
+        "emudhra_binary_checked": sum(1 for r in emudhra if r.get("emudhra_how") == "binary"),
     }
 
 
