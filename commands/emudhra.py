@@ -93,7 +93,10 @@ def _load_step() -> Any:
 
 def _scan(step: Any, app: dict[str, Any]) -> dict[str, Any] | None:
     for _tier, url in step._candidate_urls(app):
-        path = step._download(url)
+        try:
+            path = step._download(url)
+        except step.NotAnArtefact:
+            continue
         if path is None:
             continue
         try:
