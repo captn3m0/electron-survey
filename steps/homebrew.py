@@ -9,8 +9,8 @@ Matching strategy (tried in order):
    ``homepage`` field in the cask index.  Generic hosting domains are
    skipped to avoid false positives.
 
-Sets ``homebrew: <token>`` and appends the cask download URL to
-``downloads`` when a match is found. Also carries the cask's own
+Sets ``homebrew: <token>`` when a match is found; which-electron reads the
+cask's current download URL from the index itself, so it never goes stale. Also carries the cask's own
 ``deprecated``/``disabled`` status forward as ``homebrew_deprecated`` /
 ``homebrew_disabled`` (plus a short machine reason, e.g. ``unmaintained``,
 ``fails_gatekeeper_check``), including backfilling it onto apps matched
@@ -28,7 +28,7 @@ from urllib.parse import urlparse
 log = logging.getLogger(__name__)
 
 AUTO = False
-# Adds macOS download URLs before source / which-electron consume them.
+# Sets `homebrew:` before which-electron looks its cask URL up.
 ORDER = 30
 
 META_FILE = pathlib.Path("meta/homebrew-casks.json")
@@ -207,15 +207,5 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
 
     result: dict[str, Any] = {"homebrew": token, **_status_fields(cask)}
 
-    if url:
-        name = url.rsplit("/", 1)[-1].split("?")[0] or f"{token}.dmg"
-        # Tag the cask binary so which-electron treats it as a tier-0 candidate
-        # (highest-confidence source) and fingerprints it before anything else.
-        dl: dict[str, Any] = {"url": url, "name": name, "source": "homebrew"}
-        if version:
-            dl["version"] = version
-        # Append to existing downloads rather than replacing
-        existing = list(entry.get("downloads") or [])
-        result["downloads"] = existing + [dl]
-
+    # which-electron reads the cask URL live from the index, so nothing is stored.
     return result

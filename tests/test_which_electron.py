@@ -34,16 +34,22 @@ def test_candidate_urls_dedupes():
     assert we._candidate_urls(entry) == [(we._TIER_OTHER, "https://x/App.AppImage")]
 
 
-def test_candidate_urls_ranks_cask_and_aur_bin_above_generic():
+def test_candidate_urls_ranks_cask_and_aur_bin_above_generic(monkeypatch):
+    monkeypatch.setattr(we, "_cask_urls", lambda: {"app": "https://x/App.dmg"})
     entry = {
-        "downloads": [
-            {"url": "https://x/App.dmg", "source": "homebrew"},
-            {"url": "https://x/Other.deb"},
-        ],
+        "homebrew": "app",
+        "downloads": [{"url": "https://x/Other.deb"}],
         "aur_downloads": [{"url": "https://x/App-bin.tar.gz"}],
     }
     tiers = [t for t, _ in we._candidate_urls(entry)]
     assert tiers == [we._TIER_HOMEBREW, we._TIER_AUR_BIN, we._TIER_OTHER]
+
+
+def test_candidate_urls_use_the_live_cask_not_a_stored_one(monkeypatch):
+    monkeypatch.setattr(we, "_cask_urls", lambda: {"app": "https://x/App-2.0.dmg"})
+    entry = {"homebrew": "app", "downloads": [{"url": "https://x/App-1.0.dmg", "source": "homebrew"}]}
+    assert we._candidate_urls(entry) == [(we._TIER_HOMEBREW, "https://x/App-2.0.dmg")]
+    assert we._candidate_urls({"homebrew": False}) == []
 
 
 def test_signature_includes_epoch_and_latest():

@@ -22,6 +22,7 @@ Opt-in (``AUTO = False``): pass the processor name explicitly, e.g.
 
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
 import logging
@@ -180,6 +181,18 @@ _TIER_HOMEBREW = 0
 _TIER_AUR_BIN = 1
 _TIER_OTHER = 2
 
+_CASKS = pathlib.Path("meta/homebrew-casks.json")
+
+
+@functools.cache
+def _cask_urls() -> dict[str, str]:
+    """Cask token -> its current download URL, refreshed daily by ``make all``."""
+    try:
+        casks = json.loads(_CASKS.read_text())
+    except (OSError, ValueError):
+        return {}
+    return {c["token"]: c["url"] for c in casks if c.get("token") and c.get("url")}
+
 
 def _tier_of(src: dict[str, Any], default: int) -> int:
     tag = src.get("source")
@@ -211,8 +224,14 @@ def _candidate_urls(entry: dict[str, Any]) -> list[tuple[int, str]]:
         seen.add(url)
         out.append((tier, url))
 
+    token = entry.get("homebrew")
+    if isinstance(token, str) and token in _cask_urls():
+        add(_cask_urls()[token], _TIER_HOMEBREW)
+
     for src in (entry.get("downloads") or []) + (entry.get("packages") or []):
         if isinstance(src, dict):
+            if src.get("source") == "homebrew":
+                continue
             add(src.get("url", ""), _tier_of(src, _TIER_OTHER))
         elif isinstance(src, str):
             add(src, _TIER_OTHER)
@@ -333,7 +352,8 @@ def _run_which_electron(file: pathlib.Path) -> dict[str, Any] | None:
 #      fallback (see _electron_from_asar_in_zip) — both were silently missing
 #      apps like chatgpt-desktop/codex-app whose binaries sit just over the
 #      old cap.
-_PROCESSOR_EPOCH = "1"
+#   2: cask URLs read live from meta/ instead of a stored download.
+_PROCESSOR_EPOCH = "2"
 
 
 def _fingerprint_epoch() -> str:
