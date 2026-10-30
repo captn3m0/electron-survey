@@ -132,6 +132,9 @@ def emudhra(scan: bool, app_ids: tuple[str, ...], featured: bool, limit: int, fo
         ]
         queue.sort(key=lambda a: max(a.get("brew_installs") or 0, a.get("aur_votes") or 0), reverse=True)
         for app in queue[:limit] if limit else queue:
+            if step._past_deadline():
+                click.echo("deadline reached; leaving the rest for the next run")
+                break
             block = _scan(step, app)
             if not block:
                 click.echo(f"{app['id']}: inconclusive")
