@@ -64,3 +64,13 @@ def test_scan_skips_inconclusive_artefacts(monkeypatch):
     monkeypatch.setattr(we, "_run_which_electron", lambda path: results[seen[-1]])
     block = emudhra._scan(we, entry)
     assert block["status"] == "missing" and block["found_in"] == "A.dmg"
+
+
+def test_scan_stops_at_the_deadline(monkeypatch):
+    from click.testing import CliRunner
+    from commands import cli
+    monkeypatch.setattr(emudhra, "load_apps", lambda: [{"id": "a", "electron": "40.0.0", "packages": [{"url": "https://x/A.deb"}]}])
+    monkeypatch.setattr(emudhra, "_load_step", lambda: we)
+    monkeypatch.setattr(we, "_past_deadline", lambda: True)
+    out = CliRunner().invoke(cli, ["emudhra", "--scan"]).output
+    assert "deadline reached" in out
