@@ -99,6 +99,20 @@ layout: default
   take without a single breaking upgrade.
 </p>
 
+<h2 id="emudhra">eMudhra G3 certificates</h2>
+
+<p>
+  Eight <a href="https://emudhra.we-have-a-problem.com/">eMudhra intermediate
+  CAs</a> had recoverable private keys. Chrome blocks them through CRLSets,
+  which Electron does not read, so the block only reaches an app compiled in:
+  Electron 42.11.16, 43.8.1, 44.9.1 and 45 carry it, older majors never will.
+  <strong>{{ s.overall.emudhra_exposed }}</strong> resolved apps
+  (<strong>{{ s.overall.emudhra_exposed_pct }}%</strong>) still trust them;
+  among featured apps, <strong>{{ featured.emudhra_exposed_pct }}%</strong>.
+  {{ s.overall.emudhra_binary_checked }} of these verdicts come from scanning
+  the shipped binary for the blocked keys; the rest from the Electron version.
+</p>
+
 <h2 id="featured">Featured apps</h2>
 
 <p>

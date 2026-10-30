@@ -31,6 +31,8 @@ Output row, consumed by the docs/ site (data/ is symlinked to docs/_data):
       cves_critical: 155            # Chromium CVEs of each severity fixed in a
       cves_high: 929                # build newer than this one, i.e. still open
       cves_total: 1882              # in what this app ships
+      emudhra: exposed              # eMudhra G3 block: patched | exposed
+      emudhra_how: version          # binary (native scan) | version
 
 ``chromium_days_behind`` is the headline number: from the day stable Electron
 first shipped Chromium *major + 1*, every security fix that landed only in that
@@ -47,6 +49,7 @@ import yaml
 
 from commands import DATA_DIR, cli, load_apps
 from commands import cves as cve_data
+from commands import emudhra
 from commands import electron_index, eol
 from commands.electron_index import parse_version as _parse_ver
 from commands.report import _load_version_dates, _relative_age
@@ -129,6 +132,7 @@ def freshness(app_ids: tuple[str, ...]) -> None:
         stream_days_behind = (
             max((latest_on - dt.date()).days, 0) if latest_on and dt else None
         )
+        emudhra_status, emudhra_how = emudhra.verdict(app) or (None, None)
         out[app["id"]] = {
             "electron": str(raw),
             "major": major,
@@ -152,6 +156,8 @@ def freshness(app_ids: tuple[str, ...]) -> None:
             "cves_critical": (cve_by_chromium.get(chromium) or {}).get("critical") if chromium else None,
             "cves_high": (cve_by_chromium.get(chromium) or {}).get("high") if chromium else None,
             "cves_total": (cve_by_chromium.get(chromium) or {}).get("total") if chromium else None,
+            "emudhra": emudhra_status,
+            "emudhra_how": emudhra_how,
         }
 
     path = DATA_DIR / "freshness.yml"
