@@ -18,6 +18,8 @@ and reused if present, so a run hits aur.archlinux.org at most once per package.
 
 from __future__ import annotations
 
+import functools
+import json
 import logging
 import pathlib
 import re
@@ -33,6 +35,7 @@ AUTO = False
 ORDER = 55
 
 CACHE_DIR = pathlib.Path("meta/aur-srcinfo")
+META_FILE = pathlib.Path("meta/packages-meta-ext-v1.json")
 _SRCINFO_URL = "https://aur.archlinux.org/cgit/aur.git/plain/.SRCINFO?h={pkg}"
 
 _SESSION = requests.Session()
@@ -69,21 +72,36 @@ def _bin_packages(entry: dict[str, Any]) -> list[str]:
     return out
 
 
+@functools.cache
+def _meta_versions() -> dict[str, str]:
+    """AUR package name -> current pkgver-pkgrel, from the daily meta dump."""
+    try:
+        return {p["Name"]: p["Version"] for p in json.loads(META_FILE.read_text()) if p.get("Name")}
+    except (OSError, ValueError):
+        return {}
+
+
+def _current_versions(entry: dict[str, Any]) -> dict[str, str]:
+    meta = _meta_versions()
+    return {pkg: meta[pkg] for pkg in _bin_packages(entry) if pkg in meta}
+
+
 def matches(entry: dict[str, Any]) -> bool:
     if entry.get("dead"):
         return False
     if not isinstance(entry.get("aur"), list):
         return False
-    if entry.get("aur_downloads"):
-        # Already resolved; don't re-fetch .SRCINFO every run.
-        return False
+    if entry.get("aur_downloads") or "aur_bin_versions" in entry:
+        # Resolved: only re-fetch once a -bin package has shipped a new pkgver.
+        current = _current_versions(entry)
+        return bool(current) and entry.get("aur_bin_versions") != current
     return bool(_bin_packages(entry))
 
 
-def _fetch_srcinfo(pkg: str) -> str | None:
-    """Return the raw .SRCINFO text for *pkg*, fetching + caching on first use."""
+def _fetch_srcinfo(pkg: str, version: str | None = None) -> str | None:
+    """Return the raw .SRCINFO text for *pkg*, fetching + caching per pkgver."""
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    cache = CACHE_DIR / f"{pkg}.SRCINFO"
+    cache = CACHE_DIR / (f"{pkg}-{version}.SRCINFO" if version else f"{pkg}.SRCINFO")
     if cache.exists():
         return cache.read_text(encoding="utf-8", errors="replace")
     url = _SRCINFO_URL.format(pkg=pkg)
@@ -142,8 +160,9 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     results: list[dict[str, Any]] = []
     seen: set[str] = set()
 
+    current = _current_versions(entry)
     for pkg in _bin_packages(entry):
-        text = _fetch_srcinfo(pkg)
+        text = _fetch_srcinfo(pkg, current.get(pkg))
         if not text:
             continue
         variables, sources = _parse_srcinfo(text, pkg)
@@ -170,7 +189,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
             })
 
     if not results:
-        return None
+        return {"aur_downloads": [], "aur_bin_versions": current} if current else None
     log.info("[%s] %d aur-bin download URL(s) from %s", app_id, len(results),
              ", ".join(_bin_packages(entry)))
-    return {"aur_downloads": results}
+    return {"aur_downloads": results, **({"aur_bin_versions": current} if current else {})}
