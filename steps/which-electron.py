@@ -38,6 +38,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from commands.electron_index import parse_version as _parse_ver
 from commands.emudhra import native_block
 
 log = logging.getLogger(__name__)
@@ -211,13 +212,13 @@ _CASKS = pathlib.Path("meta/homebrew-casks.json")
 
 
 @functools.cache
-def _cask_urls() -> dict[str, str]:
-    """Cask token -> its current download URL, refreshed daily by ``make all``."""
+def _casks() -> dict[str, tuple[str, str]]:
+    """Cask token -> (current download URL, version), refreshed daily by ``make all``."""
     try:
         casks = json.loads(_CASKS.read_text())
     except (OSError, ValueError):
         return {}
-    return {c["token"]: c["url"] for c in casks if c.get("token") and c.get("url")}
+    return {c["token"]: (c["url"], str(c.get("version") or "")) for c in casks if c.get("token") and c.get("url")}
 
 
 def _tier_of(src: dict[str, Any], default: int) -> int:
@@ -251,8 +252,8 @@ def _candidate_urls(entry: dict[str, Any]) -> list[tuple[int, str]]:
         out.append((tier, url))
 
     token = entry.get("homebrew")
-    if isinstance(token, str) and token in _cask_urls():
-        add(_cask_urls()[token], _TIER_HOMEBREW)
+    if isinstance(token, str) and token in _casks():
+        add(_casks()[token][0], _TIER_HOMEBREW)
 
     for src in (entry.get("downloads") or []) + (entry.get("packages") or []):
         if isinstance(src, dict):
@@ -430,6 +431,14 @@ def _signature(entry: dict[str, Any]) -> str:
     return f"{_EPOCH}:urls:" + hashlib.sha256(joined.encode()).hexdigest()[:12]
 
 
+def _release_signature(entry: dict[str, Any]) -> str:
+    """Changes whenever the app ships something new to fingerprint, whatever the tool epoch."""
+    token = entry.get("homebrew")
+    cask = _casks().get(token, ("", "")) if isinstance(token, str) else ("", "")
+    parts = [str(entry.get("latest") or ""), cask[1], *(url for _, url in _candidate_urls(entry))]
+    return hashlib.sha256("\n".join(parts).encode()).hexdigest()[:12]
+
+
 # Methods that only approximate the bundled version: aur-depends maps an
 # `electron<major>` dependency to the latest release in that series (and for
 # proprietary apps repackaged against the distro's Electron, that isn't even
@@ -481,6 +490,9 @@ def matches(entry: dict[str, Any]) -> bool:
         return False
 
     if electron:
+        # Re-read our own binary results once the app ships a new release.
+        if method.startswith("which-electron") and entry.get("we_checked") != _release_signature(entry):
+            return True
         # Already resolved by an exact/authoritative method (a binary
         # fingerprint, or a directly-set value). Opting in re-claims the ones
         # this processor resolved before it recorded which artefact answered, so
@@ -495,6 +507,11 @@ def matches(entry: dict[str, Any]) -> bool:
 
     # Unresolved: skip artefacts we already fingerprinted at their current release.
     return entry.get("we_tried") != _signature(entry)
+
+
+def _older(found: str, current: Any) -> bool:
+    """A re-read never moves a vendor's Electron backwards (a lagging mirror, not a downgrade)."""
+    return (_parse_ver(str(found)) or ()) < (_parse_ver(str(current).lstrip("v")) or ())
 
 
 def process(entry: dict[str, Any]) -> dict[str, Any] | None:
@@ -519,6 +536,8 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     )
     if override:
         candidates = [(tier, url) for tier, url in candidates if tier <= _TIER_AUR_BIN]
+    recheck = bool(electron) and method.startswith("which-electron")
+    checked = {"we_checked": _release_signature(entry)}
 
     for _tier, url in candidates:
         try:
@@ -544,6 +563,9 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
                 if version:
                     method = result.get("method") or "which-electron"
                     version = str(version).lstrip("v")
+                    if recheck and _older(version, electron):
+                        log.info("[%s] keeping %s over older %s from %s", app_id, electron, version, url)
+                        return checked
                     log.info("[%s] electron %s detected via which-electron/%s on %s", app_id, version, method, url)
                     signals = result.get("signals") or []
                     block = native_block(result, url, {**entry, "electron": version})
@@ -558,6 +580,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
                                       + (f" ({len(signals)} signals agreed)" if len(signals) > 1 else ""),
                         },
                         **({"emudhra": block} if block else {}),
+                        **checked,
                     }
                 log.info("[%s] no version in which-electron output for %s", app_id, url)
 
@@ -566,9 +589,12 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
             # app.asar, in case the build strips whatever strings the tool
             # looks for (see _electron_from_asar_in_zip).
             asar_version = _electron_from_asar_in_zip(path)
+            if asar_version and recheck and _older(asar_version, electron):
+                return checked
             if asar_version:
                 log.info("[%s] electron %s detected via asar-packed package.json in %s", app_id, asar_version, url)
                 return {
+                    **checked,
                     "electron": asar_version,
                     "method": "which-electron-asar-manifest",
                     "evidence": {
@@ -589,7 +615,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     # .dmg was enough to write the marker and drop the app for good.
     if inspected and not unread:
         log.info("[%s] no electron version from which-electron; marking checked", app_id)
-        return {"we_tried": _signature(entry)}
+        return checked if recheck else {"we_tried": _signature(entry)}
     if unread:
         log.info("[%s] %d/%d artefacts unreadable; leaving queued for a retry",
                  app_id, unread, inspected + unread)

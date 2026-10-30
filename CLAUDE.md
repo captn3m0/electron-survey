@@ -82,8 +82,8 @@ unmaintained, however old its Electron.
   found_in, signal}` (`kind`: `binary`/`lockfile`/`manifest`/`aur-depends`); the
   site renders it as "How we know", and a version without it looks unsupported.
   `evidence.reconstructed: true` marks records rebuilt by `evidence-backfill`.
-  Resolved apps are never re-fingerprinted, so old results keep their missing
-  provenance — `WHICH_ELECTRON_BACKFILL_EVIDENCE=1` re-claims them.
+  which-electron results are re-read when `we_checked` (latest + cask version +
+  artefact URLs) changes; a re-read never lowers `electron`.
 - `source` detection order: `package-lock.json` > `yarn.lock` > `pnpm-lock.yaml`
   > `package.json` (range resolved against `versions.txt`).
 - `electron` precedence, most confident first: which-electron on a Homebrew cask

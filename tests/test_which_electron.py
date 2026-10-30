@@ -52,7 +52,7 @@ def test_candidate_urls_dedupes():
 
 
 def test_candidate_urls_ranks_cask_and_aur_bin_above_generic(monkeypatch):
-    monkeypatch.setattr(we, "_cask_urls", lambda: {"app": "https://x/App.dmg"})
+    monkeypatch.setattr(we, "_casks", lambda: {"app": ("https://x/App.dmg", "1.0")})
     entry = {
         "homebrew": "app",
         "downloads": [{"url": "https://x/Other.deb"}],
@@ -63,7 +63,7 @@ def test_candidate_urls_ranks_cask_and_aur_bin_above_generic(monkeypatch):
 
 
 def test_candidate_urls_use_the_live_cask_not_a_stored_one(monkeypatch):
-    monkeypatch.setattr(we, "_cask_urls", lambda: {"app": "https://x/App-2.0.dmg"})
+    monkeypatch.setattr(we, "_casks", lambda: {"app": ("https://x/App-2.0.dmg", "2.0")})
     entry = {"homebrew": "app", "downloads": [{"url": "https://x/App-1.0.dmg", "source": "homebrew"}]}
     assert we._candidate_urls(entry) == [(we._TIER_HOMEBREW, "https://x/App-2.0.dmg")]
     assert we._candidate_urls({"homebrew": False}) == []
@@ -101,7 +101,8 @@ def test_matches_overrides_low_confidence_methods():
     assert we.matches({**base, "method": "src-range-guess"}) is True
     # exact / already-authoritative methods are left alone
     assert we.matches({**base, "method": "src-package-lock"}) is False
-    assert we.matches({**base, "method": "which-electron-rg"}) is False
+    assert we.matches({**base, "method": "which-electron-rg",
+                       "we_checked": we._release_signature(base)}) is False
     # but not re-checked once tried at this release
     assert we.matches({**base, "method": "aur-depends",
                        "we_tried": we._signature(base)}) is False
@@ -148,6 +149,7 @@ def test_process_returns_the_first_version_found(monkeypatch):
             "found_in": "App.deb",
             "signal": "which-electron rg signal",
         },
+        "we_checked": we._release_signature(entry),
     }
 
 
@@ -211,16 +213,52 @@ def test_process_treats_a_tool_crash_as_unread_not_as_a_clean_miss(monkeypatch):
     assert we.matches(entry) is True
 
 
-def test_resolved_apps_are_not_reclaimed_by_default():
-    entry = {"id": "x", "electron": "30.0.0", "method": "which-electron-rg",
+def test_resolved_apps_are_reclaimed_only_on_a_new_release():
+    entry = {"id": "x", "electron": "30.0.0", "method": "which-electron-rg", "latest": "v1",
              "packages": [{"url": "https://x/App.deb"}]}
+    assert we.matches(entry) is True
+    entry["we_checked"] = we._release_signature(entry)
     assert we.matches(entry) is False
+    assert we.matches({**entry, "latest": "v2"}) is True
+    assert we.matches({**entry, "packages": [{"url": "https://x/App-2.deb"}]}) is True
+
+
+def test_release_signature_tracks_the_cask_version(monkeypatch):
+    entry = {"id": "x", "homebrew": "app"}
+    monkeypatch.setattr(we, "_casks", lambda: {"app": ("https://x/latest/mac", "1.0")})
+    before = we._release_signature(entry)
+    monkeypatch.setattr(we, "_casks", lambda: {"app": ("https://x/latest/mac", "1.1")})
+    assert we._release_signature(entry) != before
+
+
+def test_recheck_updates_a_newer_version(monkeypatch):
+    entry = {"id": "x", "electron": "40.0.0", "method": "which-electron-rg",
+             "packages": [{"url": "https://x/App.deb"}]}
+    _FakeDownloads(monkeypatch, {"https://x/App.deb": {"version": "v43.8.3", "method": "rg"}})
+    out = we.process(entry)
+    assert out["electron"] == "43.8.3" and out["we_checked"] == we._release_signature(entry)
+
+
+def test_recheck_never_moves_backwards(monkeypatch):
+    entry = {"id": "x", "electron": "43.8.3", "method": "which-electron-rg",
+             "packages": [{"url": "https://x/App.deb"}]}
+    _FakeDownloads(monkeypatch, {"https://x/App.deb": {"version": "v40.0.0", "method": "rg"}})
+    assert we.process(entry) == {"we_checked": we._release_signature(entry)}
+
+
+def test_recheck_with_nothing_found_keeps_the_version_and_stops(monkeypatch):
+    entry = {"id": "x", "electron": "43.8.3", "method": "which-electron-rg",
+             "packages": [{"url": "https://x/App.deb"}]}
+    _FakeDownloads(monkeypatch, {"https://x/App.deb": {"signals": []}})
+    monkeypatch.setattr(we, "_electron_from_asar_in_zip", lambda path: None)
+    assert we.process(entry) == {"we_checked": we._release_signature(entry)}
 
 
 def test_backfill_flag_reclaims_only_binary_results_missing_evidence(monkeypatch):
     monkeypatch.setattr(we, "_BACKFILL_EVIDENCE", True)
     binary_no_evidence = {"id": "x", "electron": "30.0.0", "method": "which-electron-rg",
                           "packages": [{"url": "https://x/App.deb"}]}
+    binary_no_evidence["we_checked"] = we._release_signature(binary_no_evidence)
     binary_with_evidence = {**binary_no_evidence, "evidence": {"kind": "binary"}}
     lockfile_result = {"id": "y", "electron": "30.0.0", "method": "src-package-lock",
                        "packages": [{"url": "https://y/App.deb"}]}
