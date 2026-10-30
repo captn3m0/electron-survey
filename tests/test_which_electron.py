@@ -1,5 +1,7 @@
 """Tests for which-electron candidate selection and the we_tried marker."""
 
+import pytest
+
 from tests.steploader import load_step
 
 we = load_step("which-electron.py")
@@ -24,6 +26,21 @@ def test_candidate_urls_filters_and_orders():
     }
     urls = we._candidate_urls(entry)
     assert urls == [(we._TIER_OTHER, "https://x/App.deb"), (we._TIER_OTHER, "https://x/App.dmg")]
+
+
+@pytest.mark.parametrize("name,skipped", [
+    ("code-insiders_1.131.0_amd64.deb", True),
+    ("VSCodium-darwin-arm64-1.126.04518-insider.zip", True),
+    ("affine-2026.7.15-canary.937-linux-x64.deb", True),
+    ("ElectroCRUD-v3.1.0-develop.1-linux-x64.rpm", True),
+    ("App-2.0.0-rc1.AppImage", True),
+    ("kube-dev-dashboard-0.14.3-linux.zip", False),
+    ("Next-AI-Draw.io-0.5.0-arm64.dmg", False),
+    ("Canaryapp-1.0.dmg", False),
+])
+def test_candidate_urls_skip_prerelease_channels(name, skipped):
+    urls = we._candidate_urls({"downloads": [{"url": f"https://x/{name}"}]})
+    assert (urls == []) is skipped
 
 
 def test_candidate_urls_dedupes():
