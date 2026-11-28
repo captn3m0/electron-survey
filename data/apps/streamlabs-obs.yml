@@ -22,3 +22,5 @@ electron_src_commit: '2026-11-25'
 prefer: homebrew
 prefer_reason: cask streamlabs ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+pinned:
+- repository

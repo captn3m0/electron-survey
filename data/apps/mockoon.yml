@@ -78,3 +78,5 @@ we_checked: 53055a80f96b
 prefer: homebrew
 prefer_reason: cask mockoon ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+pinned:
+- repository

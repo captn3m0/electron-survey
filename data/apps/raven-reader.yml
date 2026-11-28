@@ -51,3 +51,5 @@ unmaintained_checked: '2026-11-28'
 prefer: homebrew
 prefer_reason: cask raven-reader ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+pinned:
+- website

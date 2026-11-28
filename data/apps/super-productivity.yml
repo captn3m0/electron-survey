@@ -70,3 +70,5 @@ electron_src: https://github.com/super-productivity/super-productivity/archive/r
 prefer: homebrew
 prefer_reason: cask super-productivity ships the vendor's own macOS build, so its
   binary shows the Electron actually released
+pinned:
+- repository

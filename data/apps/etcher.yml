@@ -17,3 +17,5 @@ aur_downloads:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (balena-etcher-bin) repackages
   the vendor binary
+pinned:
+- repository

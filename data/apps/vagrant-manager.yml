@@ -34,3 +34,5 @@ electron_src: https://github.com/lanayotech/vagrant-manager/archive/refs/tags/2.
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+pinned:
+- repository

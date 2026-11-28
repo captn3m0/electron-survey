@@ -25,3 +25,5 @@ evidence:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (lisk-desktop-bin) repackages
   the vendor binary
+pinned:
+- repository

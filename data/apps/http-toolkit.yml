@@ -58,3 +58,5 @@ we_checked: d6d8e643bcc7
 prefer: homebrew
 prefer_reason: cask http-toolkit ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+pinned:
+- repository

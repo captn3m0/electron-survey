@@ -72,3 +72,5 @@ electron_src: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.z
 prefer: homebrew
 prefer_reason: cask sqlectron ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+pinned:
+- repository

@@ -105,3 +105,5 @@ electron_src: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip
 prefer: homebrew
 prefer_reason: cask switchhosts ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+pinned:
+- website

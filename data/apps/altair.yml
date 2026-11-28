@@ -72,3 +72,5 @@ evidence:
 prefer: homebrew
 prefer_reason: cask altair-graphql-client ships the vendor's own macOS build, so its
   binary shows the Electron actually released
+pinned:
+- repository
