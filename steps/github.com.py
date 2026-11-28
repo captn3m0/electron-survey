@@ -10,7 +10,7 @@ import os
 import re
 import time
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -151,25 +151,52 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     if pushed_at := repo_meta.get("pushed_at"):
         result["last_commit"] = pushed_at[:10]
     default_branch: str = repo_meta.get("default_branch") or "main"
-
-    try:
-        resp = _get(f"https://api.github.com/repos/{owner}/{repo}/releases/latest")
-    except RateLimited as exc:
-        # Skip the release lookup for now rather than erroring the whole run;
-        # the next scheduled run picks it up once the limit resets. Still
-        # return what repo metadata we already have.
-        log.warning("[%s] %s — skipping release lookup this run", entry["id"], exc)
-        return result or None
-    if resp.status_code == 404:
-        # No stable release published: fall back to the default branch's
-        # current source so the source processor still has a lockfile to
-        # search (e.g. Cider, whose electron fork pin only lives on `main`,
-        # not in any tagged release — it has none).
-        result["src"] = f"https://github.com/{owner}/{repo}/archive/refs/heads/{default_branch}.zip"
-        return result
-    resp.raise_for_status()
-
-    release: dict[str, Any] = resp.json()
+    if subdir := entry.get("repository_path"):
+        # Monorepo: date the app by the last commit touching its own directory.
+        try:
+            cr = _get(f"https://api.github.com/repos/{owner}/{repo}/commits?path={quote(subdir)}&per_page=1")
+        except RateLimited as exc:
+            log.warning("[%s] %s — skipping this run", entry["id"], exc)
+            return result or None
+        if cr.ok and cr.json():
+            result["last_commit"] = cr.json()[0]["commit"]["committer"]["date"][:10]
+    release: dict[str, Any] | None = None
+    if subdir:
+        # Monorepo: /releases/latest may belong to another app, so scan recent
+        # releases for the newest stable tag naming this app's directory.
+        try:
+            lr = _get(f"https://api.github.com/repos/{owner}/{repo}/releases?per_page=50")
+        except RateLimited as exc:
+            log.warning("[%s] %s — skipping release lookup this run", entry["id"], exc)
+            return result or None
+        base = subdir.rsplit("/", 1)[-1]
+        if lr.ok:
+            release = next(
+                (r for r in lr.json() if not r["draft"] and not r["prerelease"] and base in r["tag_name"]),
+                None,
+            )
+        if release is None:
+            # No release of its own; track the branch.
+            result["src"] = f"https://github.com/{owner}/{repo}/archive/refs/heads/{default_branch}.zip"
+            return result
+    else:
+        try:
+            resp = _get(f"https://api.github.com/repos/{owner}/{repo}/releases/latest")
+        except RateLimited as exc:
+            # Skip the release lookup for now rather than erroring the whole run;
+            # the next scheduled run picks it up once the limit resets. Still
+            # return what repo metadata we already have.
+            log.warning("[%s] %s — skipping release lookup this run", entry["id"], exc)
+            return result or None
+        if resp.status_code == 404:
+            # No stable release published: fall back to the default branch's
+            # current source so the source processor still has a lockfile to
+            # search (e.g. Cider, whose electron fork pin only lives on `main`,
+            # not in any tagged release — it has none).
+            result["src"] = f"https://github.com/{owner}/{repo}/archive/refs/heads/{default_branch}.zip"
+            return result
+        resp.raise_for_status()
+        release = resp.json()
     tag: str = release["tag_name"]
 
     # Build the asset list before resolving checksums
