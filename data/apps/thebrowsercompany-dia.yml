@@ -12,3 +12,6 @@ downloads:
   version: 1.40.1,83624
 brew_installs: 1000
 homepage: true
+prefer: homebrew
+prefer_reason: cask thebrowsercompany-dia ships the vendor's own macOS build, so its
+  binary shows the Electron actually released

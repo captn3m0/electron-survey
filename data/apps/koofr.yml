@@ -10,3 +10,6 @@ aur_downloads:
   name: linux64
   arch: any
   source: aur-bin
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (koofr-desktop-bin) repackages
+  the vendor binary

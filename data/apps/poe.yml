@@ -20,3 +20,6 @@ evidence:
   found_in: 1.1.45.zip
   signal: which-electron rg signal
 brew_installs: 100
+prefer: homebrew
+prefer_reason: cask poe ships the vendor's own macOS build, so its binary shows the
+  Electron actually released

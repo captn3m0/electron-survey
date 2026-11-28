@@ -25,3 +25,6 @@ downloads:
   version: 3.6.5
 aur_bin_versions:
   zcode-bin: 3.3.6-2
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (zcode-bin) repackages the vendor
+  binary

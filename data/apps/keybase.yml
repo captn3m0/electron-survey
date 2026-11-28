@@ -47,3 +47,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 39.2.7@
 we_checked: 9f61543ded55
+prefer: homebrew
+prefer_reason: cask keybase ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

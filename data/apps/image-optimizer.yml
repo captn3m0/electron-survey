@@ -45,3 +45,6 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-15'
 homebrew: false
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

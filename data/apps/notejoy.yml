@@ -15,3 +15,5 @@ downloads:
   name: x64
 - url: https://notejoy.com/downloads/mac/arm64
   name: arm64
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

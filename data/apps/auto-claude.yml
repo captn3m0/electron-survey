@@ -58,3 +58,6 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/AndyMik90/Aperant/archive/refs/tags/v2.7.6.zip
 electron_src: https://github.com/AndyMik90/Aperant/archive/refs/tags/v2.7.6.zip
+prefer: homebrew
+prefer_reason: cask auto-claude ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

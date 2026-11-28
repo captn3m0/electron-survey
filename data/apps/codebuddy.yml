@@ -20,3 +20,6 @@ evidence:
   found_in: CodeBuddy-darwin-arm64-4.10.3.33593722-ed480cd7.zip
   signal: which-electron rg signal
 brew_installs: 100
+prefer: homebrew
+prefer_reason: cask codebuddy ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

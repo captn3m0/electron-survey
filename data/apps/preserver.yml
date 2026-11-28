@@ -13,3 +13,5 @@ unmaintained: true
 unmaintained_reason: No release since 2016, no commit since 2020
 unmaintained_source: https://github.com/hsbalar/Preserver
 unmaintained_checked: '2026-11-28'
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

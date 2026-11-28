@@ -50,3 +50,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 42.5.0@
 we_checked: ae5ca6cb9535
+prefer: homebrew
+prefer_reason: cask rocket-chat ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

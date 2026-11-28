@@ -42,3 +42,6 @@ homepage: true
 aur_votes: 10
 brew_installs: 10000
 last_commit: '2026-11-19'
+prefer: homebrew
+prefer_reason: cask signal ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

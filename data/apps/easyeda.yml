@@ -32,3 +32,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   easyeda-bin: 6.5.51-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (easyeda-bin) repackages the vendor
+  binary

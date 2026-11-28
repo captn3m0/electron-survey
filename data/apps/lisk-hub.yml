@@ -22,3 +22,6 @@ evidence:
   source: https://aur.archlinux.org/packages/lisk-desktop-bin
   found_in: lisk-desktop-bin
   signal: depends on electron29; reported as the newest 29.x release (29.4.6)
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (lisk-desktop-bin) repackages
+  the vendor binary

@@ -12,3 +12,6 @@ downloads:
   version: 1.7.0
 we_tried: we1.2.1+p1:urls:e86a61caed7c
 brew_installs: 10
+prefer: homebrew
+prefer_reason: cask tableflip ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

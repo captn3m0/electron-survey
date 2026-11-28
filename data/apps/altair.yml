@@ -69,3 +69,6 @@ evidence:
   source: https://github.com/imolorhe/altair/releases/download/v8.5.7/altair_8.5.7_arm64_mac.zip
   found_in: altair_8.5.7_arm64_mac.zip
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask altair-graphql-client ships the vendor's own macOS build, so its
+  binary shows the Electron actually released

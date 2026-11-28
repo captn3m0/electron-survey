@@ -6,3 +6,5 @@ name: Gitscout
 downloads:
 - url: https://gitscout.com/marshmallows
   name: marshmallows
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

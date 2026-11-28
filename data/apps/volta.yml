@@ -11,3 +11,5 @@ downloads:
 brew_installs: 10
 homebrew_disabled: true
 homebrew_disable_reason: no_longer_available
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

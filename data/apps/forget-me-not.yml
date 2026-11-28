@@ -9,3 +9,5 @@ downloads:
   name: ''
 - url: https://update.forget-me-not.app/download/dmg_arm64
   name: dmg_arm64
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

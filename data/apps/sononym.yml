@@ -17,3 +17,5 @@ evidence:
   source: https://www.sononym.net/download/Sononym-1.6.15-arm64.dmg
   found_in: Sononym-1.6.15-arm64.dmg
   signal: which-electron rg signal
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

@@ -9,3 +9,5 @@ downloads:
 name: WORKSHEETS Data Studio
 last_commit: '2024-04-24'
 we_tried: we1.2.1+p1:v3.2.2
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

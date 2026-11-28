@@ -69,3 +69,6 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
 electron_src: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
+prefer: homebrew
+prefer_reason: cask sqlectron ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

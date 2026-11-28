@@ -29,3 +29,5 @@ evidence:
   found_in: nudge
   signal: depends on electron31; reported as the newest 31.x release (31.7.7)
 last_commit: '2026-01-19'
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

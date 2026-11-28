@@ -17,3 +17,6 @@ evidence:
   signal: depends on electron43; reported as the newest 43.x release (43.1.1)
 aur_votes: 10
 brew_installs: 1000
+prefer: homebrew
+prefer_reason: cask qqmusic ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

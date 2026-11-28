@@ -86,3 +86,6 @@ emudhra:
   checked: '2026-11-27'
   checked_for: 37.10.3@
 we_checked: 6946b43751b3
+prefer: homebrew
+prefer_reason: cask postman ships the vendor's own macOS build; the AUR Electron dependency
+  was an older major

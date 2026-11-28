@@ -7,3 +7,5 @@ downloads:
   name: SenchaCmd-7.9.0.35-osx.app.zip
   version: 7.9.0.35
 name: Sencha Architect
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

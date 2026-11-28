@@ -27,3 +27,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lode-bin: 0.36.0-2
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (lode-bin) repackages the vendor
+  binary

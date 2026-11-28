@@ -38,3 +38,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 42.4.1@
 we_checked: b3f5a1f0f454
+prefer: homebrew
+prefer_reason: cask notion ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

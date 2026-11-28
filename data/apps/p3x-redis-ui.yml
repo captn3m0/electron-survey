@@ -71,3 +71,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   p3x-redis-ui-bin: 2026.4.3014-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (p3x-redis-ui-bin) repackages
+  the vendor binary

@@ -19,3 +19,6 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:5b0e94922b40
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (graviton-bin) repackages the
+  vendor binary

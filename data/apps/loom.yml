@@ -36,3 +36,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 39.2.6@
 we_checked: 344efa0f5522
+prefer: homebrew
+prefer_reason: cask loom ships the vendor's own macOS build, so its binary shows the
+  Electron actually released
