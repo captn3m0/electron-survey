@@ -210,6 +210,21 @@ _TIER_OTHER = 2
 
 _CASKS = pathlib.Path("meta/homebrew-casks.json")
 
+# Per-app `prefer: homebrew | aur | github | source` (with a `prefer_reason`)
+# picks which source is read first. `source` keeps a lockfile version and stops
+# a binary from overriding it.
+_PREFER_TIER = {"homebrew": _TIER_HOMEBREW, "aur": _TIER_AUR_BIN, "github": _TIER_OTHER}
+_PREFER_VALUES = {*_PREFER_TIER, "source"}
+
+
+def _prefer(entry: dict[str, Any]) -> str | None:
+    """The entry's `prefer` value, or None (with a warning) when it is unknown."""
+    pref = entry.get("prefer")
+    if pref and pref not in _PREFER_VALUES:
+        log.warning("[%s] ignoring unknown prefer: %r (want one of %s)", entry.get("id"), pref, sorted(_PREFER_VALUES))
+        return None
+    return pref
+
 
 @functools.cache
 def _casks() -> dict[str, tuple[str, str]]:
@@ -269,8 +284,17 @@ def _candidate_urls(entry: dict[str, Any]) -> list[tuple[int, str]]:
         elif isinstance(src, str):
             add(src, _TIER_AUR_BIN)
 
-    out.sort(key=lambda tu: (tu[0], _EXT_PRIORITY.get(_ext_of(tu[1]), 9)))
+    pref = _PREFER_TIER.get(_prefer(entry))
+    out.sort(key=lambda tu: (-1 if tu[0] == pref else tu[0], _EXT_PRIORITY.get(_ext_of(tu[1]), 9)))
     return out
+
+
+def _can_override(entry: dict[str, Any], tier: int) -> bool:
+    """May a tier-*tier* binary replace a version inferred from source?"""
+    pref = _prefer(entry)
+    if pref == "source":
+        return False
+    return tier <= _TIER_AUR_BIN or tier == _PREFER_TIER.get(pref)
 
 
 def _too_big(url: str) -> bool:
@@ -461,7 +485,7 @@ def _is_nonbinary_method(method: str) -> bool:
 
 def _has_binary_override_candidate(entry: dict[str, Any]) -> bool:
     """True when a tier-0/1 (homebrew or aur-bin) binary is available to fetch."""
-    return any(tier <= _TIER_AUR_BIN for tier, _ in _candidate_urls(entry))
+    return any(_can_override(entry, tier) for tier, _ in _candidate_urls(entry))
 
 
 def matches(entry: dict[str, Any]) -> bool:
@@ -532,10 +556,10 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     override = (
         bool(electron)
         and _is_nonbinary_method(method)
-        and any(tier <= _TIER_AUR_BIN for tier, _ in candidates)
+        and any(_can_override(entry, tier) for tier, _ in candidates)
     )
     if override:
-        candidates = [(tier, url) for tier, url in candidates if tier <= _TIER_AUR_BIN]
+        candidates = [(tier, url) for tier, url in candidates if _can_override(entry, tier)]
     recheck = bool(electron) and method.startswith("which-electron")
     checked = {"we_checked": _release_signature(entry)}
 

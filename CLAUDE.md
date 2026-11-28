@@ -90,6 +90,9 @@ unmaintained, however old its Electron.
   binary (tier 0) > on an AUR `-bin` binary (tier 1) > github `source`
   lockfile/manifest and other tier-2 assets > the `aur-depends` major guess.
   Tiers 0–1 override a version merely inferred, never another fingerprint.
+  Per-app `prefer: homebrew|aur|github|source` (+ `prefer_reason`) reorders that;
+  `source` stops binaries overriding a lockfile version (an app with no
+  version yet still reads binaries first).
 
 ## Site
 
@@ -107,7 +110,7 @@ to assert `_plugins/pretty_json.rb` ran. Listings live in
 - Don't run Python directly — always `uv run`.
 - Don't hand-edit processor-owned fields (`downloads`, `electron`, `method`,
   `latest`, `src`, `last_commit`, `electron_src_commit`, `emudhra`). Safe by hand:
-  `repository`, `website`, `name`, the liveness fields, the opt-outs (`aur:
+  `repository`, `repository_path`, `prefer` (+ `prefer_reason`), `website`, `name`, the liveness fields, the opt-outs (`aur:
   false`, `homebrew: false`) and `homepage_pin: true`.
 - Don't commit `zips/` or `src/`; don't compute site-wide aggregates in Liquid —
   add them to `summary.py`.
