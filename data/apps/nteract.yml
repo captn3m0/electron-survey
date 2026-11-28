@@ -194,11 +194,9 @@ aur_downloads:
   name: nteract_0.28.0_amd64.deb
   arch: any
   source: aur-bin
-electron: 45.0.0
-method: src-pnpm-lock
-evidence:
-  kind: lockfile
-  found_in: nteract-2.11.0-stable.202611261702/pnpm-lock.yaml
-  signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/nteract/nteract/archive/refs/tags/v2.11.0-stable.202611261702.zip
 electron_src: https://github.com/nteract/nteract/archive/refs/tags/v2.11.0-stable.202611261702.zip
+dead: true
+dead_kind: not-electron
+dead_reason: now built on Tauri, not Electron
+dead_source: https://github.com/nteract/desktop
+dead_checked: '2026-11-28'

@@ -1,3 +1,8 @@
 id: testrec
 website: https://testrec.com
 name: Testrec
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://testrec.com
+dead_checked: '2026-11-28'

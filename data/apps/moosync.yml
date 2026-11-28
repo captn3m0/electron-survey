@@ -55,4 +55,8 @@ aur:
 name: Moosync
 aur_votes: 1
 last_commit: '2026-11-27'
-we_tried: we1.2.1+p1:Moosync-v11.0.2
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/Moosync/Moosync
+dead_checked: '2026-11-28'

@@ -6,3 +6,8 @@ name: Gibu
 downloads:
 - url: https://buildserver.futureglobe.de/Gibu/GibuSetup.exe
   name: GibuSetup.exe
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://gibu.futureglobe.de/
+dead_checked: '2026-11-28'

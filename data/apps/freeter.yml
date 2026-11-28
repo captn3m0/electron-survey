@@ -4,3 +4,8 @@ aur:
 - freeter
 name: Freeter
 aur_votes: 1
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://freeter.io
+dead_checked: '2026-11-28'

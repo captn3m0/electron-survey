@@ -2,3 +2,8 @@ id: top-browser
 repository: https://bitbucket.org/speedydemon/electron_top_browser/
 website: https://bitbucket.org/speedydemon/electron_top_browser/
 name: Top Browser
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://bitbucket.org/speedydemon/electron_top_browser/
+dead_checked: '2026-11-28'

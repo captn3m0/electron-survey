@@ -10,4 +10,8 @@ downloads:
   url: https://github.com/mhmdkrmabd/md5-app/releases/download/v1.0.0/64bit.exe
 name: MD5 Application
 last_commit: '2021-10-05'
-we_tried: we1.2.1+p1:v1.0.0
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/mhmdkrmabd/md5-app
+dead_checked: '2026-11-28'

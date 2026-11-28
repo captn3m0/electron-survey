@@ -5,3 +5,8 @@ latest: 1.3.2
 src: https://github.com/seobrowse/serp/archive/refs/tags/1.3.2.zip
 name: SEOBrowse
 last_commit: '2021-09-16'
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/seobrowse/serp
+dead_checked: '2026-11-28'

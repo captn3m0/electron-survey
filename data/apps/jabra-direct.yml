@@ -6,5 +6,9 @@ downloads:
   name: JabraDirectSetup.dmg
   version: 6.27.03702
 name: Jabra Direct
-we_tried: we1.2.1+p1:urls:3977bd4f5525
 brew_installs: 1000
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://jabraxpressonlineprdstor.blob.core.windows.net/jdo/JabraDirectSetup.dmg
+dead_checked: '2026-11-28'
