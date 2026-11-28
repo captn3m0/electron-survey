@@ -40,3 +40,7 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2023-02-24'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+unmaintained: true
+unmaintained_reason: no commit or release in 24 months
+unmaintained_source: https://github.com/mjmlio/mjml-app/releases
+unmaintained_checked: '2026-11-28'

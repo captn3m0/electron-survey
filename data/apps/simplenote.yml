@@ -52,8 +52,7 @@ downloads:
   url: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.1/Simplenote-win-store-2.27.1-x64.appx
 electron: 34.1.1
 method: src-package-lock
-aur:
-- sncli
+aur: false
 homebrew: simplenote
 name: Simplenote
 electron_src: https://github.com/Automattic/simplenote-electron/archive/refs/tags/v2.27.1.zip
@@ -63,6 +62,5 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-aur_votes: 1
 brew_installs: 100
 last_commit: '2026-11-27'

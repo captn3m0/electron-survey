@@ -23,11 +23,6 @@ packages:
   os: linux
 aur:
 - bitwarden-bin
-- bitwarden-cli-bin
-- bitwarden-cli-git
-- bws-bin
-- goldwarden
-- goldwarden-gui
 homebrew: bitwarden
 downloads:
 - name: bitwarden-cli-2026.11.1-npm-build.zip
@@ -61,40 +56,26 @@ method: which-electron-rg
 latest: cli-v2026.11.1
 src: https://github.com/bitwarden/clients/archive/refs/tags/cli-v2026.11.1.zip
 homepage: true
-aur_votes: 10
 brew_installs: 10000
 last_commit: '2026-11-28'
-aur_downloads:
-- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.7.0/Bitwarden-2026.7.0-amd64.deb
-  name: Bitwarden-2026.7.0-amd64.deb
-  arch: x86_64
-  source: aur-bin
-- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.7.0/bitwarden_2026.7.0_arm64.tar.gz
-  name: bitwarden_2026.7.0_arm64.tar.gz
-  arch: aarch64
-  source: aur-bin
-- url: https://github.com/bitwarden/clients/releases/download/cli-v2026.7.0/bw-linux-2026.7.0.zip
-  name: bw-linux-2026.7.0.zip
-  arch: x86_64
-  source: aur-bin
-- url: https://github.com/bitwarden/clients/releases/download/cli-v2026.7.0/bw-linux-arm64-2026.7.0.zip
-  name: bw-linux-arm64-2026.7.0.zip
-  arch: aarch64
-  source: aur-bin
-- url: https://raw.githubusercontent.com/bitwarden/sdk-sm/refs/tags/bws-v2.1.0/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-- url: https://github.com/bitwarden/sdk-sm/releases/download/bws-v2.1.0/bws-aarch64-unknown-linux-gnu-2.1.0.zip
-  name: bws-aarch64-unknown-linux-gnu-2.1.0.zip
-  arch: aarch64
-  source: aur-bin
-- url: https://github.com/bitwarden/sdk-sm/releases/download/bws-v2.1.0/bws-x86_64-unknown-linux-gnu-2.1.0.zip
-  name: bws-x86_64-unknown-linux-gnu-2.1.0.zip
-  arch: x86_64
-  source: aur-bin
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.7.0/bitwarden_2026.7.0_arm64.tar.gz
   found_in: bitwarden_2026.7.0_arm64.tar.gz
   signal: which-electron rg signal
+aur_downloads:
+- url: https://raw.githubusercontent.com/bitwarden/clients/refs/tags/desktop-v2026.11.0/LICENSE_BITWARDEN.txt
+  name: LICENSE_BITWARDEN.txt
+  arch: any
+  source: aur-bin
+- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-amd64.deb
+  name: bit-Bitwarden-2026.11.0-amd64.deb
+  arch: x86_64
+  source: aur-bin
+- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-bitwarden_2026.11.0_arm64.tar.gz
+  name: bit-bitwarden_2026.11.0_arm64.tar.gz
+  arch: aarch64
+  source: aur-bin
+aur_bin_versions:
+  bitwarden-bin: 2026.6.1-1
+we_checked: f5de98404974

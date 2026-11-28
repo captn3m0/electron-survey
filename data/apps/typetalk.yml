@@ -1,6 +1,4 @@
 id: typetalk
 website: https://www.typetalk.in
-aur:
-- typetalk
+aur: false
 name: Typetalk
-aur_votes: 1

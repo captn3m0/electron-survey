@@ -77,6 +77,10 @@ downloads:
   url: https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_x64.app.tar.gz.sig
 latest: app-v3.2.1
 src: https://github.com/jely2002/youtube-dl-gui/archive/refs/tags/app-v3.2.1.zip
-we_tried: we1.2.1:app-v3.2.1
 brew_installs: 1000
 last_commit: '2026-10-31'
+dead: true
+dead_kind: not-electron
+dead_reason: Tauri app, not Electron
+dead_source: https://github.com/jely2002/youtube-dl-gui
+dead_checked: '2026-11-28'

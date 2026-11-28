@@ -3,14 +3,8 @@ website: https://discord.com/
 aur:
 - discord-development
 - discord-electron-openasar
-- discord-electron-openasar-git
-- discord-game-sdk
 - discord-latest-bin
-- discordmessenger-mingw
-- discordmessenger-msvc
 - discord_arch_electron
-- spacebar-client-git
-- spacebar-git
 homebrew: discord
 downloads:
 - url: https://dl.discordapp.net/apps/osx/0.0.382/Discord.dmg
@@ -39,14 +33,25 @@ additionalAUR:
 - discord-canary-electron-bin
 evidence:
   kind: binary
-  source: https://stable.dl2.discordapp.net/apps/linux/0.0.134/discord-0.0.134.deb
-  found_in: discord-0.0.134.deb
+  source: https://dl.discordapp.net/apps/osx/0.0.402/Discord.dmg
+  found_in: Discord.dmg
   signal: which-electron rg signal
 homepage: true
-aur_votes: 100
 brew_installs: 100000
 aur_downloads:
-- url: https://stable.dl2.discordapp.net/apps/linux/1.0.150/discord-1.0.150.deb
-  name: discord-1.0.150.deb
+- url: https://stable.dl2.discordapp.net/apps/linux/1.0.151/discord-1.0.151.deb
+  name: discord-1.0.151.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  discord-latest-bin: 1.0.150-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.6.0
+  source: https://dl.discordapp.net/apps/osx/0.0.402/Discord.dmg
+  found_in: Discord.dmg
+  checked: '2026-11-28'
+  checked_for: 37.6.0@
+we_checked: 1dadea62daea

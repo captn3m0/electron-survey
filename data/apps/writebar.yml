@@ -1,6 +1,8 @@
 id: writebar
-repository: https://github.com/alexander-shvets/writebar
+repository: https://github.com/oleksandr-shvets/writebar
 website: https://writebar.js.org
 name: WriteBar
-last_commit: '2021-11-07'
-src: https://github.com/alexander-shvets/writebar/archive/refs/heads/master.zip
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/oleksandr-shvets/writebar
+unmaintained_checked: '2026-11-28'

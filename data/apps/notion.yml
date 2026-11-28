@@ -1,12 +1,8 @@
 id: notion
 website: https://www.notion.so/
 aur:
-- lotion
 - notion-app-electron
-- notion-calendar-electron
-- notion-calendar-electron-fixed
-- notion-git
-electron: 39.6.0
+electron: 42.4.1
 method: which-electron-rg
 homebrew: notion
 downloads:
@@ -27,9 +23,18 @@ packages:
 name: Notion
 evidence:
   kind: binary
-  source: https://desktop-release.notion-static.com/Notion-7.9.0-arm64.dmg
-  found_in: Notion-7.9.0-arm64.dmg
+  source: https://desktop-release.notion-static.com/Notion-7.27.0-arm64.dmg
+  found_in: Notion-7.27.0-arm64.dmg
   signal: which-electron rg signal
 homepage: true
-aur_votes: 10
 brew_installs: 10000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.4.1
+  source: https://desktop-release.notion-static.com/Notion-7.27.0-arm64.dmg
+  found_in: Notion-7.27.0-arm64.dmg
+  checked: '2026-11-28'
+  checked_for: 42.4.1@
+we_checked: b3f5a1f0f454

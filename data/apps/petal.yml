@@ -25,6 +25,5 @@ evidence:
   signal: electron pinned in yarn.lock
   reconstructed: true
 last_commit: '2023-02-03'
-homebrew: petal
-brew_installs: 10
+homebrew: false
 we_tried: we1.2.1+p1:v2.25.0

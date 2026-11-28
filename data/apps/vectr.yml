@@ -1,7 +1,6 @@
 id: vectr
 website: https://vectr.com/
-aur:
-- vectr
+aur: false
 packages:
 - url: https://vectr.com/download/vectr-win32-x64.exe
   format: exe

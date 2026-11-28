@@ -14,3 +14,7 @@ evidence:
   found_in: ytdl-desktop
   signal: depends on electron25; reported as the newest 25.x release (25.9.8)
 last_commit: '2023-08-08'
+unmaintained: true
+unmaintained_reason: No release or commit since 2023-08
+unmaintained_source: https://github.com/kayy0812/ytdl-desktop
+unmaintained_checked: '2026-11-28'

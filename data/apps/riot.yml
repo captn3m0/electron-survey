@@ -1,24 +1,31 @@
 id: riot
-repository: https://github.com/vector-im/element-desktop
+repository: https://github.com/element-hq/element-web
 website: https://element.io/
-latest: v1.12.13
-src: https://github.com/vector-im/element-desktop/archive/refs/tags/v1.12.13.zip
-downloads:
-- name: v1.12.13.tar.gz.asc
-  url: https://github.com/element-hq/element-desktop/releases/download/v1.12.13/v1.12.13.tar.gz.asc
-electron: 40.6.1
-method: src-pnpm-lock
 aur:
 - element-desktop-nightly-bin
 homebrew: element
 name: Riot
-electron_src: https://github.com/vector-im/element-desktop/archive/refs/tags/v1.12.13.zip
-evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Avector-im%2Felement-desktop+path%3Apnpm-lock.yaml+electron&type=code
-  found_in: pnpm-lock.yaml
-  signal: electron pinned in pnpm-lock.yaml
-  reconstructed: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-03-25'
+repository_path: apps/desktop
+last_commit: '2026-11-24'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.0
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.24-universal-mac.zip
+  found_in: Element-1.12.24-universal-mac.zip
+  checked: '2026-11-28'
+  checked_for: 43.1.0@
+we_checked: f6dd97135d4f
+src: https://github.com/element-hq/element-web/archive/refs/heads/develop.zip
+electron: 43.1.0
+method: which-electron-rg
+electron_src: https://github.com/element-hq/element-web/archive/refs/heads/develop.zip
+electron_src_commit: '2026-11-24'
+evidence:
+  kind: binary
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.24-universal-mac.zip
+  found_in: Element-1.12.24-universal-mac.zip
+  signal: which-electron rg signal

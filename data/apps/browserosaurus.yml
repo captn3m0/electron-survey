@@ -30,3 +30,7 @@ homebrew_deprecation_reason: discontinued
 last_commit: '2025-08-02'
 homebrew_disabled: true
 homebrew_disable_reason: discontinued
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/will-stone/browserosaurus
+unmaintained_checked: '2026-11-28'

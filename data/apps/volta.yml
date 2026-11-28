@@ -2,14 +2,12 @@ id: volta
 name: Volta
 website: https://volta.net/
 packages: []
-aur:
-- volta
+aur: false
 homebrew: volta-app
 downloads:
 - url: https://volta-build.s3.fr-par.scw.cloud/Volta-1.18.1-arm64.dmg
   name: Volta-1.18.1-arm64.dmg
   version: 1.18.1
-aur_votes: 1
 brew_installs: 10
 homebrew_disabled: true
 homebrew_disable_reason: no_longer_available

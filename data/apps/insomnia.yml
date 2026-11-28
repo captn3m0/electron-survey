@@ -1,8 +1,63 @@
 id: insomnia
-repository: https://github.com/getinsomnia/insomnia
+repository: https://github.com/Kong/insomnia
 website: https://insomnia.rest/
+aur:
+- inso-bin
+- insomnia-bin
+- insomnia-designer-bin
+homebrew: insomnia
+packages:
+- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.exe
+  format: exe
+  os: windows
+- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.dmg
+  format: dmg
+  os: macos
+- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.AppImage
+  format: appimage
+  os: linux
+- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.deb
+  format: deb
+  os: linux
+- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.rpm
+  format: rpm
+  os: linux
+- url: https://github.com/Kong/insomnia/releases/download/core%4013.0.2/Insomnia.Core-13.0.2.dmg
+  format: dmg
+  os: macos
+name: Insomnia
+homepage: true
+aur_votes: 100
+brew_installs: 10000
+aur_downloads:
+- url: https://github.com/Kong/insomnia/releases/download/lib@3.16.0/inso-linux-3.16.0.tar.xz
+  name: inso-linux-3.16.0.tar.xz
+  arch: any
+  source: aur-bin
+- url: https://github.com/Kong/insomnia/raw/core@2023.2.2/LICENSE
+  name: LICENSE
+  arch: any
+  source: aur-bin
+- url: https://github.com/Kong/insomnia/releases/download/core@13.4.0/Insomnia.Core-13.4.0.deb
+  name: Insomnia.Core-13.4.0.deb
+  arch: any
+  source: aur-bin
+- url: https://github.com/Kong/insomnia/raw/core@13.4.0/LICENSE
+  name: LICENSE
+  arch: any
+  source: aur-bin
+- url: https://github.com/Kong/insomnia/releases/download/designer@2020.5.2/Insomnia.Designer-2020.5.2.deb
+  name: Insomnia.Designer-2020.5.2.deb
+  arch: any
+  source: aur-bin
+- url: https://github.com/Kong/insomnia/raw/designer@2020.5.2/LICENSE
+  name: LICENSE
+  arch: any
+  source: aur-bin
+we_tried: we1.2.1+p1:core@13.5.0
+last_commit: '2026-11-27'
 latest: core@13.5.0
-src: https://github.com/getinsomnia/insomnia/archive/refs/tags/core@13.5.0.zip
+src: https://github.com/Kong/insomnia/archive/refs/tags/core@13.5.0.zip
 downloads:
 - name: alpha.yml
   url: https://github.com/Kong/insomnia/releases/download/core%4013.5.0/alpha.yml
@@ -54,66 +109,25 @@ downloads:
   url: https://github.com/Kong/insomnia/releases/download/core%4013.5.0/sbom.cyclonedx.json
 - name: sbom.spdx.json
   url: https://github.com/Kong/insomnia/releases/download/core%4013.5.0/sbom.spdx.json
-electron: 43.2.0
-method: src-package-lock
-aur:
-- inso-bin
-- insomnia-bin
-- insomnia-designer-bin
-homebrew: insomnia
-packages:
-- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.exe
-  format: exe
-  os: windows
-- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.dmg
-  format: dmg
-  os: macos
-- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.AppImage
-  format: appimage
-  os: linux
-- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.deb
-  format: deb
-  os: linux
-- url: https://github.com/Kong/insomnia/releases/latest/download/Insomnia.Core-12.5.0.rpm
-  format: rpm
-  os: linux
-- url: https://github.com/Kong/insomnia/releases/download/core%4013.0.2/Insomnia.Core-13.0.2.dmg
-  format: dmg
-  os: macos
-name: Insomnia
-electron_src: https://github.com/getinsomnia/insomnia/archive/refs/tags/core@13.5.0.zip
+aur_bin_versions:
+  inso-bin: 3.16.0-1
+  insomnia-bin: 1:13.0.2-1
+  insomnia-designer-bin: 2020.5.2-2
+electron: 41.0.3
+method: which-electron-rg
 evidence:
-  kind: lockfile
-  found_in: insomnia-core-13.5.0/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/getinsomnia/insomnia/archive/refs/tags/core@13.5.0.zip
-homepage: true
-aur_votes: 100
-brew_installs: 10000
-last_commit: '2026-11-27'
-aur_downloads:
-- url: https://github.com/Kong/insomnia/releases/download/lib@3.16.0/inso-linux-3.16.0.tar.xz
-  name: inso-linux-3.16.0.tar.xz
-  arch: any
-  source: aur-bin
-- url: https://github.com/Kong/insomnia/raw/core@2023.2.2/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-- url: https://github.com/Kong/insomnia/releases/download/core@13.0.2/Insomnia.Core-13.0.2.deb
-  name: Insomnia.Core-13.0.2.deb
-  arch: any
-  source: aur-bin
-- url: https://github.com/Kong/insomnia/raw/core@13.0.2/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-- url: https://github.com/Kong/insomnia/releases/download/designer@2020.5.2/Insomnia.Designer-2020.5.2.deb
-  name: Insomnia.Designer-2020.5.2.deb
-  arch: any
-  source: aur-bin
-- url: https://github.com/Kong/insomnia/raw/designer@2020.5.2/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-we_tried: we1.2.1+p1:core@13.5.0
+  kind: binary
+  source: https://github.com/Kong/insomnia/releases/download/core%4013.0.2/Insomnia.Core-13.0.2.dmg
+  found_in: Insomnia.Core-13.0.2.dmg
+  signal: which-electron rg signal
+electron_src: https://github.com/Kong/insomnia/archive/refs/tags/core@13.5.0.zip
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.0.3
+  source: https://github.com/Kong/insomnia/releases/download/core%4013.0.2/Insomnia.Core-13.0.2.dmg
+  found_in: Insomnia.Core-13.0.2.dmg
+  checked: '2026-11-28'
+  checked_for: 41.0.3@core@13.5.0
+we_checked: 91de702b92b7

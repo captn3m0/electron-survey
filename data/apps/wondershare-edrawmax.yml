@@ -6,28 +6,18 @@ packages:
   format: zip
   os: macos
 aur:
-- edrawinfo-bin
 - edrawmax-bin
-- edrawmind-bin
-- edrawproject-en
 homebrew: wondershare-edrawmax
 downloads:
 - url: https://download.edrawsoft.com/cbs_down/edraw-max_full5380.zip
   name: edraw-max_full5380.zip
   version: 14.5.2
-aur_votes: 10
 brew_installs: 100
 we_tried: we1.2.1+p1:urls:6bdca6bc1aa7
 aur_downloads:
-- url: https://www.edrawsoft.com/archives/edrawinfo-64.run.gz
-  name: edrawinfo-64.run.gz
-  arch: any
-  source: aur-bin
 - url: https://download.wondershare.com/prd/edrawmax_full5371.rpm
   name: edrawmax_full5371.rpm
   arch: any
   source: aur-bin
-- url: https://download.edrawsoft.com/edrawmind-x86_64.deb
-  name: edrawmind-x86_64.deb
-  arch: x86_64
-  source: aur-bin
+aur_bin_versions:
+  edrawmax-bin: 14.0.0-0

@@ -60,7 +60,6 @@ electron: 42.5.1
 method: which-electron-rg
 aur:
 - p3x-onenote-bin
-- p3x-redis-ui-bin
 name: P3X OneNote
 electron_src: https://github.com/patrikx3/onenote/archive/refs/tags/v2026.4.132.zip
 evidence:
@@ -68,7 +67,6 @@ evidence:
   source: https://github.com/patrikx3/redis-ui/releases/download/v2026.4.3014/p3x-redis-ui-2026.4.3014.aarch64.rpm
   found_in: p3x-redis-ui-2026.4.3014.aarch64.rpm
   signal: which-electron rg signal
-aur_votes: 1
 last_commit: '2026-06-06'
 aur_downloads:
 - url: https://raw.githubusercontent.com/patrikx3/onenote/v2026.4.132/LICENSE
@@ -83,15 +81,5 @@ aur_downloads:
   name: p3x-onenote-2026.4.132.x86_64.rpm
   arch: x86_64
   source: aur-bin
-- url: https://raw.githubusercontent.com/patrikx3/redis-ui/v2026.4.3014/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-- url: https://github.com/patrikx3/redis-ui/releases/download/v2026.4.3014/p3x-redis-ui-2026.4.3014.aarch64.rpm
-  name: p3x-redis-ui-2026.4.3014.aarch64.rpm
-  arch: aarch64
-  source: aur-bin
-- url: https://github.com/patrikx3/redis-ui/releases/download/v2026.4.3014/p3x-redis-ui-2026.4.3014.x86_64.rpm
-  name: p3x-redis-ui-2026.4.3014.x86_64.rpm
-  arch: x86_64
-  source: aur-bin
+aur_bin_versions:
+  p3x-onenote-bin: 2026.4.132-1

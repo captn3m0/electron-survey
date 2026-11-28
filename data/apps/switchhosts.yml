@@ -1,6 +1,6 @@
 id: switchhosts
 repository: https://github.com/oldj/SwitchHosts
-website: https://swh.app
+website: https://switchhosts.app/
 latest: v5.0.3
 src: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip
 downloads:
@@ -83,20 +83,22 @@ packages:
   arch: arm64
 evidence:
   kind: lockfile
-  source: https://github.com/search?q=repo%3Aoldj%2FSwitchHosts+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
+  found_in: SwitchHosts-4.2.0/package-lock.json
   signal: electron pinned in package-lock.json
-  reconstructed: true
+  source: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip
 aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-11-15'
 aur_downloads:
-- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.1/SwitchHosts-5.0.1-linux-aarch64.rpm
-  name: SwitchHosts-5.0.1-linux-aarch64.rpm
+- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-linux-aarch64.rpm
+  name: SwitchHosts-5.0.3-linux-aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.1/SwitchHosts-5.0.1-linux-x86_64.rpm
-  name: SwitchHosts-5.0.1-linux-x86_64.rpm
+- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-linux-x86_64.rpm
+  name: SwitchHosts-5.0.3-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:v5.0.3
+aur_bin_versions:
+  switchhosts-bin: 5.0.1-1
+electron_src: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip

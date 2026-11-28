@@ -1,26 +1,6 @@
 id: companion
-repository: https://github.com/brunurd/companion
+repository: https://github.com/leonaaraujo/companion
 website: https://github.com/brunurd/companion
-latest: v1.5.9
-src: https://github.com/brunurd/companion/archive/refs/tags/v1.5.9.zip
-downloads:
-- name: Companion-1.5.9.AppImage
-  url: https://github.com/leonaaraujo/companion/releases/download/v1.5.9/Companion-1.5.9.AppImage
-- name: Companion.1.5.9.exe
-  url: https://github.com/leonaaraujo/companion/releases/download/v1.5.9/Companion.1.5.9.exe
-electron: 11.5.0
-method: src-package-lock
-aur:
-- companion
-homebrew: companion
+aur: false
+homebrew: false
 name: Companion
-electron_src: https://github.com/brunurd/companion/archive/refs/tags/v1.5.9.zip
-evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Abrunurd%2Fcompanion+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
-aur_votes: 1
-brew_installs: 1000
-last_commit: '2026-09-12'

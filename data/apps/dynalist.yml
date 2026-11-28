@@ -7,14 +7,9 @@ packages:
   os: macos
 aur:
 - dynalist-desktop
-homebrew: dynalist
+homebrew: false
 downloads:
 - url: https://dynalist.io/standalone/download?file=Dynalist.dmg
   name: download
   version: 1.0.6
 aur_votes: 1
-brew_installs: 10
-homebrew_deprecated: true
-homebrew_deprecation_reason: unmaintained
-homebrew_disabled: true
-homebrew_disable_reason: unmaintained

@@ -1,6 +1,6 @@
 id: deepnest
 website: https://deepnest.io/
-homebrew: deepnest
+homebrew: false
 downloads:
 - name: deepnest-v1.5.6-darwin-arm64.zip
   url: https://github.com/deepnest-next/deepnest/releases/download/v1.5.6/deepnest-v1.5.6-darwin-arm64.zip
@@ -50,4 +50,3 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-brew_installs: 100

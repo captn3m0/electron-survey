@@ -20,8 +20,6 @@ packages:
   os: linux
   arch: x64
 aur:
-- grasscutter-git
-- grasscutter-resources-git
 - rz-cutter-git
 homebrew: cutter
 downloads:
@@ -39,6 +37,10 @@ downloads:
   url: https://github.com/rizinorg/cutter/releases/download/v2.5.0/Cutter-v2.5.0-Windows-x86_64.zip
 latest: v2.5.0
 src: https://github.com/rizinorg/cutter/archive/refs/tags/v2.5.0.zip
-aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-11-27'
+dead: true
+dead_kind: not-electron
+dead_reason: Qt/C++ GUI
+dead_source: https://github.com/rizinorg/cutter
+dead_checked: '2026-11-28'

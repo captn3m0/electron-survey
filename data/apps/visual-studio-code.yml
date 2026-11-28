@@ -3,7 +3,6 @@ website: https://code.visualstudio.com
 aur:
 - code-insiders-bin
 - visual-studio-code-bin
-- visual-studio-code-cli-bin
 - visual-studio-code-electron-bin
 - visual-studio-code-insiders-bin
 - visual-studio-code-live-bin
@@ -94,34 +93,18 @@ packages:
 name: Visual Studio Code
 evidence:
   kind: binary
-  source: https://vscode.download.prss.microsoft.com/dbazure/download/insider/5e212606d57c0a17f73bc8b7ae0cc9e14bcfd345/VSCode-darwin-arm64.zip
-  found_in: VSCode-darwin-arm64.zip
+  source: https://update.code.visualstudio.com/1.129.1/darwin-arm64/stable
+  found_in: stable
   signal: which-electron rg signal
 homepage: true
-aur_votes: 1000
 brew_installs: 100000
-aur_downloads:
-- url: https://update.code.visualstudio.com/1.130.0/cli-linux-x64/stable
-  name: stable
-  arch: x86_64
-  source: aur-bin
-- url: https://update.code.visualstudio.com/1.130.0/cli-linux-arm64/stable
-  name: stable
-  arch: aarch64
-  source: aur-bin
-- url: https://update.code.visualstudio.com/1.130.0/cli-linux-armhf/stable
-  name: stable
-  arch: armv7h
-  source: aur-bin
-- url: https://vscode.download.prss.microsoft.com/dbazure/download/insider/b9ebf999d312fa4a308b624eef68731c6057459a/code-insiders_1.131.0-1784913417_amd64.deb
-  name: code-insiders_1.131.0-1784913417_amd64.deb
-  arch: x86_64
-  source: aur-bin
-- url: https://vscode.download.prss.microsoft.com/dbazure/download/insider/b9ebf999d312fa4a308b624eef68731c6057459a/code-insiders_1.131.0-1784913411_arm64.deb
-  name: code-insiders_1.131.0-1784913411_arm64.deb
-  arch: aarch64
-  source: aur-bin
-- url: https://vscode.download.prss.microsoft.com/dbazure/download/insider/b9ebf999d312fa4a308b624eef68731c6057459a/code-insiders_1.131.0-1784913277_armhf.deb
-  name: code-insiders_1.131.0-1784913277_armhf.deb
-  arch: armv7h
-  source: aur-bin
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.6.0
+  source: https://update.code.visualstudio.com/1.129.1/darwin-arm64/stable
+  found_in: stable
+  checked: '2026-11-28'
+  checked_for: 42.6.0@
+we_checked: dd5bddc72e28

@@ -9,3 +9,7 @@ downloads:
 name: Preserver
 last_commit: '2020-10-16'
 we_tried: we1.2.1+p1:v3.0.0
+unmaintained: true
+unmaintained_reason: No release since 2016, no commit since 2020
+unmaintained_source: https://github.com/hsbalar/Preserver
+unmaintained_checked: '2026-11-28'

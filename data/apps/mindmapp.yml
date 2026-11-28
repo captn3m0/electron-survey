@@ -1,7 +1,10 @@
 id: mindmapp
-repository: https://github.com/Mindmapp/mindmapp
 website: https://mindmapp.cedoor.dev/
 latest: v0.10.0
 src: https://github.com/Mindmapp/mindmapp/archive/refs/tags/v0.10.0.zip
 name: Mindmapp
 last_commit: '2026-11-02'
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/cedoor/mindmapp
+unmaintained_checked: '2026-11-28'

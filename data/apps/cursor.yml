@@ -41,13 +41,9 @@ packages:
 aur:
 - cursor-appimage
 - cursor-bin
-- cursor-cli
-- cursor-companion
 - cursor-early-access-bin
 - cursor-nightly-bin
-- xcursor-arch-cursor-complete
-- xcursor-comix-opaque
-electron: 40.10.3
+electron: 43.8.9
 method: which-electron-rg
 homebrew: cursor
 downloads:
@@ -57,14 +53,38 @@ downloads:
 we_tried: we1.2.1:urls:df767f3ea373
 evidence:
   kind: binary
-  source: https://downloads.cursor.com/production/bc650f5a0eb6f156b3e375cb0932e7741ebc5130/linux/x64/deb/amd64/deb/cursor_3.13.13_amd64.deb
-  found_in: cursor_3.13.13_amd64.deb
+  source: https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/x64/deb/amd64/deb/cursor_3.32.10_amd64.deb
+  found_in: cursor_3.32.10_amd64.deb
   signal: which-electron rg signal
 homepage: true
-aur_votes: 100
 brew_installs: 100000
 aur_downloads:
-- url: https://downloads.cursor.com/production/bc650f5a0eb6f156b3e375cb0932e7741ebc5130/linux/x64/deb/amd64/deb/cursor_3.13.13_amd64.deb
-  name: cursor_3.13.13_amd64.deb
+- url: https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/x64/deb/amd64/deb/cursor_3.32.10_amd64.deb
+  name: cursor_3.32.10_amd64.deb
   arch: any
   source: aur-bin
+- url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.sh
+  name: code.sh
+  arch: any
+  source: aur-bin
+- url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.mjs
+  name: code.mjs
+  arch: any
+  source: aur-bin
+- url: https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/arm64/deb/arm64/deb/cursor_3.32.10_arm64.deb
+  name: cursor_3.32.10_arm64.deb
+  arch: aarch64
+  source: aur-bin
+aur_bin_versions:
+  cursor-bin: 3.12.30-1
+  cursor-early-access-bin: 3.12.30-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.9
+  source: https://downloads.cursor.com/production/0d3b96e46ce65af82ed74bc6f14883b33e1a0597/linux/x64/deb/amd64/deb/cursor_3.32.10_amd64.deb
+  found_in: cursor_3.32.10_amd64.deb
+  checked: '2026-11-28'
+  checked_for: 43.8.9@
+we_checked: 0635145f8ada

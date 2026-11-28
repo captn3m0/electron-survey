@@ -4,3 +4,8 @@ website: https://github.com/britors/Lyra-Tour
 repository: https://github.com/britors/Lyra-Tour
 aur:
 - lyra-tour
+dead: true
+dead_kind: discontinued
+dead_reason: upstream repo returns 404
+dead_source: https://github.com/britors/Lyra-Tour
+dead_checked: '2026-11-28'

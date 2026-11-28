@@ -21,7 +21,6 @@ method: src-package-lock
 aur:
 - colorpicker-app-bin
 - colorpicker-fr
-- python-vcolorpicker
 homebrew: toinane-colorpicker
 name: Colorpicker
 packages:
@@ -36,15 +35,16 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-aur_votes: 1
 brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-08-20'
+homebrew_disabled: true
+homebrew_disable_reason: fails_gatekeeper_check
 aur_downloads:
 - url: https://github.com/Toinane/colorpicker/releases/download/2.3.0/Colorpicker-2.3.0.AppImage
   name: Colorpicker-2.3.0.AppImage
   arch: any
   source: aur-bin
-homebrew_disabled: true
-homebrew_disable_reason: fails_gatekeeper_check
+aur_bin_versions:
+  colorpicker-app-bin: 2.3.0-1

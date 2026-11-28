@@ -10,7 +10,7 @@ packages:
   os: macos
 latest: 0.5.0
 src: https://github.com/kenvandine/gemini-desktop/archive/refs/tags/0.5.0.zip
-homebrew: gemini
+homebrew: false
 downloads:
 - url: https://dl.devmate.com/com.macpaw.site.Gemini2/406/1781745541/Gemini2-406.zip
   name: Gemini2-406.zip
@@ -18,7 +18,7 @@ downloads:
 electron: 37.10.3
 method: src-range-guess
 electron_src: https://github.com/kenvandine/gemini-desktop/archive/refs/tags/0.5.0.zip
-we_tried: we1.2.1+p1:0.5.0
+we_tried: we1.2.1+p2:0.5.0
 evidence:
   kind: manifest
   source: https://github.com/search?q=repo%3Akenvandine%2Fgemini-desktop+path%3Apackage.json+electron&type=code
@@ -26,5 +26,4 @@ evidence:
   signal: no lockfile; a package.json range was resolved to its highest known match
   reconstructed: true
 homepage: true
-brew_installs: 10000
 last_commit: '2026-11-01'

@@ -1,8 +1,17 @@
 id: trilium-notes
-repository: https://github.com/zadam/trilium
+repository: https://github.com/TriliumNext/Trilium
 website: https://github.com/zadam/trilium
+homebrew: trilium-notes
+name: Trilium Notes
+packages:
+- url: https://github.com/TriliumNext/Trilium/releases/download/v0.104.0/TriliumNotes-v0.104.0-macos-arm64.dmg
+  format: dmg
+  os: macos
+  arch: arm64
+brew_installs: 1000
+last_commit: '2026-11-28'
 latest: v0.107.0
-src: https://github.com/zadam/trilium/archive/refs/tags/v0.107.0.zip
+src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip
 downloads:
 - name: TriliumNotes-Server-v0.107.0-linux-arm64.tar.xz
   url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-Server-v0.107.0-linux-arm64.tar.xz
@@ -44,20 +53,11 @@ downloads:
   url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.exe
 - name: TriliumNotes-v0.107.0-windows-x64.zip
   url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.zip
-electron: 45.2.3
+electron: 40.6.1
 method: src-pnpm-lock
-homebrew: trilium-notes
-name: Trilium Notes
-packages:
-- url: https://github.com/TriliumNext/Trilium/releases/download/v0.104.0/TriliumNotes-v0.104.0-macos-arm64.dmg
-  format: dmg
-  os: macos
-  arch: arm64
-electron_src: https://github.com/zadam/trilium/archive/refs/tags/v0.107.0.zip
 evidence:
   kind: lockfile
-  found_in: Trilium-0.107.0/pnpm-lock.yaml
+  found_in: Trilium-0.102.1/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/zadam/trilium/archive/refs/tags/v0.107.0.zip
-brew_installs: 1000
-last_commit: '2026-11-29'
+  source: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip
+electron_src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip

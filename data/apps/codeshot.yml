@@ -3,3 +3,8 @@ name: CodeShot
 website: https://github.com/acheronfail/codeshot
 repository: https://github.com/acheronfail/codeshot
 packages: []
+dead: true
+dead_kind: discontinued
+dead_reason: repository 404
+dead_source: https://github.com/acheronfail/codeshot
+dead_checked: '2026-11-28'

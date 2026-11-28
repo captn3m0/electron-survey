@@ -10,8 +10,11 @@ downloads:
   url: https://github.com/sachinchoolur/lightgallery-desktop/releases/download/0.1.1/lightgallery_0.1.1.dmg-mac.zip
 - name: lightgallery_0.1.1_amd64-linux.deb
   url: https://github.com/sachinchoolur/lightgallery-desktop/releases/download/0.1.1/lightgallery_0.1.1_amd64-linux.deb
-homebrew: lightgallery
+homebrew: false
 name: lightgallery
-brew_installs: 1
 last_commit: '2020-04-26'
 we_tried: we1.2.1+p1:0.1.1
+unmaintained: true
+unmaintained_reason: no commit or release in 24 months
+unmaintained_source: https://github.com/sachinchoolur/lightgallery-desktop
+unmaintained_checked: '2026-11-28'

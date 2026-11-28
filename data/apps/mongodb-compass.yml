@@ -1,133 +1,6 @@
 id: mongodb-compass
 website: https://mongodb.com/compass
 homebrew: mongodb-compass
-downloads:
-- name: manifest.json
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/manifest.json
-- name: mongodb-compass-1.49.4-darwin-arm64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-arm64.dmg
-- name: mongodb-compass-1.49.4-darwin-arm64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-arm64.zip
-- name: mongodb-compass-1.49.4-darwin-arm64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-arm64.zip.sig
-- name: mongodb-compass-1.49.4-darwin-x64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-x64.dmg
-- name: mongodb-compass-1.49.4-darwin-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-x64.zip
-- name: mongodb-compass-1.49.4-darwin-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-darwin-x64.zip.sig
-- name: mongodb-compass-1.49.4-linux-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-linux-x64.tar.gz
-- name: mongodb-compass-1.49.4-linux-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-linux-x64.tar.gz.sig
-- name: mongodb-compass-1.49.4-rhel-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-rhel-x64.tar.gz
-- name: mongodb-compass-1.49.4-rhel-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-rhel-x64.tar.gz.sig
-- name: mongodb-compass-1.49.4-win32-x64.exe
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-win32-x64.exe
-- name: mongodb-compass-1.49.4-win32-x64.msi
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-win32-x64.msi
-- name: mongodb-compass-1.49.4-win32-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-win32-x64.zip
-- name: mongodb-compass-1.49.4-win32-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4-win32-x64.zip.sig
-- name: mongodb-compass-1.49.4.x86_64.rpm
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-1.49.4.x86_64.rpm
-- name: mongodb-compass-isolated-1.49.4-darwin-arm64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-arm64.dmg
-- name: mongodb-compass-isolated-1.49.4-darwin-arm64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-arm64.zip
-- name: mongodb-compass-isolated-1.49.4-darwin-arm64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-arm64.zip.sig
-- name: mongodb-compass-isolated-1.49.4-darwin-x64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-x64.dmg
-- name: mongodb-compass-isolated-1.49.4-darwin-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-x64.zip
-- name: mongodb-compass-isolated-1.49.4-darwin-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-darwin-x64.zip.sig
-- name: mongodb-compass-isolated-1.49.4-linux-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-linux-x64.tar.gz
-- name: mongodb-compass-isolated-1.49.4-linux-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-linux-x64.tar.gz.sig
-- name: mongodb-compass-isolated-1.49.4-rhel-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-rhel-x64.tar.gz
-- name: mongodb-compass-isolated-1.49.4-rhel-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-rhel-x64.tar.gz.sig
-- name: mongodb-compass-isolated-1.49.4-win32-x64.exe
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-win32-x64.exe
-- name: mongodb-compass-isolated-1.49.4-win32-x64.msi
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-win32-x64.msi
-- name: mongodb-compass-isolated-1.49.4-win32-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-win32-x64.zip
-- name: mongodb-compass-isolated-1.49.4-win32-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4-win32-x64.zip.sig
-- name: mongodb-compass-isolated-1.49.4.x86_64.rpm
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-1.49.4.x86_64.rpm
-- name: mongodb-compass-isolated-RELEASES
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated-RELEASES
-- name: mongodb-compass-isolated_1.49.4_amd64.deb
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated_1.49.4_amd64.deb
-- name: mongodb-compass-isolated_1.49.4_amd64.deb.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-isolated_1.49.4_amd64.deb.sig
-- name: mongodb-compass-readonly-1.49.4-darwin-arm64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-arm64.dmg
-- name: mongodb-compass-readonly-1.49.4-darwin-arm64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-arm64.zip
-- name: mongodb-compass-readonly-1.49.4-darwin-arm64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-arm64.zip.sig
-- name: mongodb-compass-readonly-1.49.4-darwin-x64.dmg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-x64.dmg
-- name: mongodb-compass-readonly-1.49.4-darwin-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-x64.zip
-- name: mongodb-compass-readonly-1.49.4-darwin-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-darwin-x64.zip.sig
-- name: mongodb-compass-readonly-1.49.4-linux-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-linux-x64.tar.gz
-- name: mongodb-compass-readonly-1.49.4-linux-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-linux-x64.tar.gz.sig
-- name: mongodb-compass-readonly-1.49.4-rhel-x64.tar.gz
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-rhel-x64.tar.gz
-- name: mongodb-compass-readonly-1.49.4-rhel-x64.tar.gz.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-rhel-x64.tar.gz.sig
-- name: mongodb-compass-readonly-1.49.4-win32-x64.exe
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-win32-x64.exe
-- name: mongodb-compass-readonly-1.49.4-win32-x64.msi
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-win32-x64.msi
-- name: mongodb-compass-readonly-1.49.4-win32-x64.zip
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-win32-x64.zip
-- name: mongodb-compass-readonly-1.49.4-win32-x64.zip.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4-win32-x64.zip.sig
-- name: mongodb-compass-readonly-1.49.4.x86_64.rpm
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-1.49.4.x86_64.rpm
-- name: mongodb-compass-readonly-RELEASES
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly-RELEASES
-- name: mongodb-compass-readonly_1.49.4_amd64.deb
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly_1.49.4_amd64.deb
-- name: mongodb-compass-readonly_1.49.4_amd64.deb.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-readonly_1.49.4_amd64.deb.sig
-- name: mongodb-compass-RELEASES
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass-RELEASES
-- name: mongodb-compass_1.49.4_amd64.deb
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass_1.49.4_amd64.deb
-- name: mongodb-compass_1.49.4_amd64.deb.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/mongodb-compass_1.49.4_amd64.deb.sig
-- name: MongoDBCompass-1.49.4-full.nupkg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompass-1.49.4-full.nupkg
-- name: MongoDBCompass-1.49.4-full.nupkg.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompass-1.49.4-full.nupkg.sig
-- name: MongoDBCompassIsolatedEdition-1.49.4-full.nupkg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompassIsolatedEdition-1.49.4-full.nupkg
-- name: MongoDBCompassIsolatedEdition-1.49.4-full.nupkg.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompassIsolatedEdition-1.49.4-full.nupkg.sig
-- name: MongoDBCompassReadonly-1.49.4-full.nupkg
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompassReadonly-1.49.4-full.nupkg
-- name: MongoDBCompassReadonly-1.49.4-full.nupkg.sig
-  url: https://github.com/mongodb-js/compass/releases/download/v1.49.4/MongoDBCompassReadonly-1.49.4-full.nupkg.sig
-latest: v1.49.4
-src: https://github.com/mongodb-js/compass/archive/refs/tags/v1.49.4.zip
-electron: 37.10.3
-method: src-package-lock
 name: MongoDB Compass
 packages:
 - url: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
@@ -138,15 +11,154 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron_src: https://github.com/mongodb-js/compass/archive/refs/tags/v1.49.4.zip
-evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Amongodb-js%2Fcompass+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
 homepage: true
 brew_installs: 10000
 aur:
 - mongodb-compass
 aur_votes: 10
+repository: https://github.com/mongodb-js/compass
+last_commit: '2026-11-20'
+downloads:
+- name: manifest.json
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/manifest.json
+- name: mongodb-compass-1.53.3-darwin-arm64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-arm64.dmg
+- name: mongodb-compass-1.53.3-darwin-arm64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-arm64.zip
+- name: mongodb-compass-1.53.3-darwin-arm64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-arm64.zip.sig
+- name: mongodb-compass-1.53.3-darwin-x64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-x64.dmg
+- name: mongodb-compass-1.53.3-darwin-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-x64.zip
+- name: mongodb-compass-1.53.3-darwin-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-darwin-x64.zip.sig
+- name: mongodb-compass-1.53.3-linux-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-linux-x64.tar.gz
+- name: mongodb-compass-1.53.3-linux-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-linux-x64.tar.gz.sig
+- name: mongodb-compass-1.53.3-rhel-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-rhel-x64.tar.gz
+- name: mongodb-compass-1.53.3-rhel-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-rhel-x64.tar.gz.sig
+- name: mongodb-compass-1.53.3-win32-x64.exe
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-win32-x64.exe
+- name: mongodb-compass-1.53.3-win32-x64.msi
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-win32-x64.msi
+- name: mongodb-compass-1.53.3-win32-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-win32-x64.zip
+- name: mongodb-compass-1.53.3-win32-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3-win32-x64.zip.sig
+- name: mongodb-compass-1.53.3.x86_64.rpm
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-1.53.3.x86_64.rpm
+- name: mongodb-compass-isolated-1.53.3-darwin-arm64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-arm64.dmg
+- name: mongodb-compass-isolated-1.53.3-darwin-arm64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-arm64.zip
+- name: mongodb-compass-isolated-1.53.3-darwin-arm64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-arm64.zip.sig
+- name: mongodb-compass-isolated-1.53.3-darwin-x64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-x64.dmg
+- name: mongodb-compass-isolated-1.53.3-darwin-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-x64.zip
+- name: mongodb-compass-isolated-1.53.3-darwin-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-darwin-x64.zip.sig
+- name: mongodb-compass-isolated-1.53.3-linux-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-linux-x64.tar.gz
+- name: mongodb-compass-isolated-1.53.3-linux-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-linux-x64.tar.gz.sig
+- name: mongodb-compass-isolated-1.53.3-rhel-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-rhel-x64.tar.gz
+- name: mongodb-compass-isolated-1.53.3-rhel-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-rhel-x64.tar.gz.sig
+- name: mongodb-compass-isolated-1.53.3-win32-x64.exe
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-win32-x64.exe
+- name: mongodb-compass-isolated-1.53.3-win32-x64.msi
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-win32-x64.msi
+- name: mongodb-compass-isolated-1.53.3-win32-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-win32-x64.zip
+- name: mongodb-compass-isolated-1.53.3-win32-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3-win32-x64.zip.sig
+- name: mongodb-compass-isolated-1.53.3.x86_64.rpm
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-1.53.3.x86_64.rpm
+- name: mongodb-compass-isolated-RELEASES
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated-RELEASES
+- name: mongodb-compass-isolated_1.53.3_amd64.deb
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated_1.53.3_amd64.deb
+- name: mongodb-compass-isolated_1.53.3_amd64.deb.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-isolated_1.53.3_amd64.deb.sig
+- name: mongodb-compass-readonly-1.53.3-darwin-arm64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-arm64.dmg
+- name: mongodb-compass-readonly-1.53.3-darwin-arm64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-arm64.zip
+- name: mongodb-compass-readonly-1.53.3-darwin-arm64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-arm64.zip.sig
+- name: mongodb-compass-readonly-1.53.3-darwin-x64.dmg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-x64.dmg
+- name: mongodb-compass-readonly-1.53.3-darwin-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-x64.zip
+- name: mongodb-compass-readonly-1.53.3-darwin-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-darwin-x64.zip.sig
+- name: mongodb-compass-readonly-1.53.3-linux-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-linux-x64.tar.gz
+- name: mongodb-compass-readonly-1.53.3-linux-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-linux-x64.tar.gz.sig
+- name: mongodb-compass-readonly-1.53.3-rhel-x64.tar.gz
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-rhel-x64.tar.gz
+- name: mongodb-compass-readonly-1.53.3-rhel-x64.tar.gz.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-rhel-x64.tar.gz.sig
+- name: mongodb-compass-readonly-1.53.3-win32-x64.exe
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-win32-x64.exe
+- name: mongodb-compass-readonly-1.53.3-win32-x64.msi
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-win32-x64.msi
+- name: mongodb-compass-readonly-1.53.3-win32-x64.zip
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-win32-x64.zip
+- name: mongodb-compass-readonly-1.53.3-win32-x64.zip.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3-win32-x64.zip.sig
+- name: mongodb-compass-readonly-1.53.3.x86_64.rpm
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-1.53.3.x86_64.rpm
+- name: mongodb-compass-readonly-RELEASES
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly-RELEASES
+- name: mongodb-compass-readonly_1.53.3_amd64.deb
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly_1.53.3_amd64.deb
+- name: mongodb-compass-readonly_1.53.3_amd64.deb.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-readonly_1.53.3_amd64.deb.sig
+- name: mongodb-compass-RELEASES
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass-RELEASES
+- name: mongodb-compass_1.53.3_amd64.deb
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass_1.53.3_amd64.deb
+- name: mongodb-compass_1.53.3_amd64.deb.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/mongodb-compass_1.53.3_amd64.deb.sig
+- name: MongoDBCompass-1.53.3-full.nupkg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompass-1.53.3-full.nupkg
+- name: MongoDBCompass-1.53.3-full.nupkg.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompass-1.53.3-full.nupkg.sig
+- name: MongoDBCompassIsolatedEdition-1.53.3-full.nupkg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompassIsolatedEdition-1.53.3-full.nupkg
+- name: MongoDBCompassIsolatedEdition-1.53.3-full.nupkg.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompassIsolatedEdition-1.53.3-full.nupkg.sig
+- name: MongoDBCompassReadonly-1.53.3-full.nupkg
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompassReadonly-1.53.3-full.nupkg
+- name: MongoDBCompassReadonly-1.53.3-full.nupkg.sig
+  url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompassReadonly-1.53.3-full.nupkg.sig
+repository_path: packages/compass
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.1.1
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
+  found_in: mongodb-compass-1.49.12-darwin-arm64.dmg
+  checked: '2026-11-28'
+  checked_for: 41.1.1@
+we_checked: 2388067110bf
+src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
+electron: 41.1.1
+method: which-electron-rg
+electron_src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
+electron_src_commit: '2026-11-20'
+evidence:
+  kind: binary
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
+  found_in: mongodb-compass-1.49.12-darwin-arm64.dmg
+  signal: which-electron rg signal

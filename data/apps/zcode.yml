@@ -12,15 +12,16 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://cdn-zcode.z.ai/zcode/electron/releases/3.4.2/linux-x64/ZCode-3.4.2-linux-x64.deb
-  name: ZCode-3.4.2-linux-x64.deb
+- url: https://cdn-zcode.z.ai/zcode/electron/releases/4.0.0/linux-x64/ZCode-4.0.0-linux-x64.deb
+  name: ZCode-4.0.0-linux-x64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:7886b9bc78dd
-homebrew: zcode
+homebrew: false
 downloads:
 - url: https://cdn-zcode.z.ai/zcode/electron/releases/3.6.5/macos-arm64/ZCode-3.6.5-mac-arm64.dmg
   name: ZCode-3.6.5-mac-arm64.dmg
   source: homebrew
   version: 3.6.5
-brew_installs: 1000
+aur_bin_versions:
+  zcode-bin: 3.3.6-2
