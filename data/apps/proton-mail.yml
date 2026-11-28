@@ -1,57 +1,41 @@
 id: proton-mail
 name: Proton Mail
-website: https://proton.me/mail/desktop
-repository: https://github.com/ProtonMail/inbox-desktop
+website: https://proton.me/mail
+repository: https://github.com/ProtonMail/WebClients
+repository_path: applications/inbox-desktop
 packages:
 - url: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
   format: dmg
   os: macos
-latest: 1.0.6
-src: https://github.com/ProtonMail/inbox-desktop/archive/refs/tags/1.0.6.zip
-downloads:
-- name: inbox-desktop-1.0.6-source.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/inbox-desktop-1.0.6-source.zip
-- name: proton-mail-1.0.6-1.x86_64.rpm
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/proton-mail-1.0.6-1.x86_64.rpm
-- name: proton-mail_1.0.6_amd64.deb
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/proton-mail_1.0.6_amd64.deb
-- name: Proton.Mail-1.0.6-arm64.dmg
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-1.0.6-arm64.dmg
-- name: Proton.Mail-1.0.6-universal.dmg
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-1.0.6-universal.dmg
-- name: Proton.Mail-1.0.6-x64.dmg
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-1.0.6-x64.dmg
-- name: Proton.Mail-1.0.6.Setup.exe
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-1.0.6.Setup.exe
-- name: Proton.Mail-darwin-arm64-1.0.6.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-darwin-arm64-1.0.6.zip
-- name: Proton.Mail-darwin-universal-1.0.6.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-darwin-universal-1.0.6.zip
-- name: Proton.Mail-darwin-x64-1.0.6.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-darwin-x64-1.0.6.zip
-- name: Proton.Mail-win32-x64-1.0.6.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail-win32-x64-1.0.6.zip
-- name: Proton.Mail.Beta-linux-x64-1.0.6.zip
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/Proton.Mail.Beta-linux-x64-1.0.6.zip
-- name: proton_mail-1.0.6-full.nupkg
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/proton_mail-1.0.6-full.nupkg
-- name: RELEASES
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/RELEASES
-- name: RELEASES.json
-  url: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/RELEASES.json
 homebrew: proton-mail
-electron: 29.0.1
-method: which-electron-rg
-evidence:
-  kind: binary
-  source: https://github.com/ProtonMail/inbox-desktop/releases/download/1.0.6/proton-mail-1.0.6-1.x86_64.rpm
-  found_in: proton-mail-1.0.6-1.x86_64.rpm
-  signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2025-03-05'
+last_commit: '2026-11-27'
 aur:
 - proton-mail
 - proton-mail-bin
 - proton-mail-git
 homepage: true
 aur_votes: 10
+aur_downloads: []
+aur_bin_versions:
+  proton-mail-bin: 1.13.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.10.1
+  source: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
+  found_in: ProtonMail-desktop.dmg
+  checked: '2026-11-28'
+  checked_for: 40.10.1@
+we_checked: '480842603423'
+src: https://github.com/ProtonMail/WebClients/archive/refs/heads/main.zip
+electron: 40.10.1
+method: which-electron-rg
+electron_src: https://github.com/ProtonMail/WebClients/archive/refs/heads/main.zip
+electron_src_commit: '2026-11-27'
+evidence:
+  kind: binary
+  source: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
+  found_in: ProtonMail-desktop.dmg
+  signal: which-electron rg signal

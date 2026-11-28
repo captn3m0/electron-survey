@@ -6,8 +6,8 @@ aur:
 - postman-electron-bin
 - postman-live-bin
 - postman9-bin
-electron: 28.3.3
-method: aur-depends
+electron: 37.10.3
+method: which-electron-rg
 homebrew: postman
 downloads:
 - url: https://dl.pstmn.io/download/version/12.3.2/osx_arm64
@@ -40,10 +40,10 @@ packages:
   arch: x86
 name: Postman
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/postman-electron-bin
-  found_in: postman-electron-bin
-  signal: depends on electron28; reported as the newest 28.x release (28.3.3)
+  kind: binary
+  source: https://dl.pstmn.io/download/version/12.20.2/osx_arm64
+  found_in: osx_arm64
+  signal: which-electron rg signal
 homepage: true
 aur_votes: 100
 brew_installs: 100000
@@ -76,3 +76,13 @@ aur_downloads:
   name: linux64
   arch: any
   source: aur-bin
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://dl.pstmn.io/download/version/12.20.2/osx_arm64
+  found_in: osx_arm64
+  checked: '2026-11-27'
+  checked_for: 37.10.3@
+we_checked: 6946b43751b3
