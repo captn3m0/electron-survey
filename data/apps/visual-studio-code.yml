@@ -108,3 +108,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 42.6.0@
 we_checked: dd5bddc72e28
+prefer: homebrew
+prefer_reason: cask visual-studio-code ships the vendor's own macOS build, so its
+  binary shows the Electron actually released

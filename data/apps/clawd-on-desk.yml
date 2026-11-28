@@ -50,3 +50,6 @@ we_tried: we1.2.1+p1:v1.7.0
 homebrew: false
 aur_bin_versions:
   clawd-on-desk-bin: 0.13.0-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (clawd-on-desk-bin) repackages
+  the vendor binary

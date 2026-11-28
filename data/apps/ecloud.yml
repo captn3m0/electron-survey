@@ -22,3 +22,6 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:8f0cd3ed11e1
+prefer: homebrew
+prefer_reason: cask cloud189 ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

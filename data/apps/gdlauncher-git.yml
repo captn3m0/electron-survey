@@ -39,3 +39,6 @@ unmaintained_checked: '2026-11-28'
 repository: https://github.com/gorilla-devs/GDLauncher
 aur_bin_versions:
   gdlauncher-bin: 2.0.24-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (gdlauncher-bin) repackages the
+  vendor binary

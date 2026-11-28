@@ -36,3 +36,6 @@ unmaintained: true
 unmaintained_reason: Upstream repo archived
 unmaintained_source: https://github.com/ahkohd/switch-desktop
 unmaintained_checked: '2026-11-28'
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

@@ -31,3 +31,6 @@ unmaintained: true
 unmaintained_reason: no commit since 2022-12 and last release 2018-07
 unmaintained_source: https://github.com/blahsd/snwe
 unmaintained_checked: '2026-11-28'
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

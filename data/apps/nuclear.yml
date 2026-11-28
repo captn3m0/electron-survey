@@ -65,3 +65,6 @@ aur_votes: 10
 brew_installs: 100
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (nuclear-player-bin) repackages
+  the vendor binary

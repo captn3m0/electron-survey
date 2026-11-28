@@ -75,3 +75,6 @@ evidence:
 aur_votes: 1
 brew_installs: 100
 last_commit: '2026-11-28'
+prefer: homebrew
+prefer_reason: cask opencomic ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

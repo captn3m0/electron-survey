@@ -90,3 +90,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 40.8.3@v3.7.24
 we_checked: 1050384213b9
+prefer: homebrew
+prefer_reason: cask joplin ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

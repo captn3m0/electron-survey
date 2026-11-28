@@ -74,3 +74,6 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v5.2.3
+prefer: homebrew
+prefer_reason: cask blockbench ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

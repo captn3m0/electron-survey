@@ -39,3 +39,6 @@ evidence:
   source: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
   found_in: ProtonMail-desktop.dmg
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask proton-mail ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

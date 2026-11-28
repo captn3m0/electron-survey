@@ -83,3 +83,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   p3x-onenote-bin: 2026.4.132-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (p3x-onenote-bin) repackages the
+  vendor binary

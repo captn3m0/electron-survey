@@ -65,3 +65,6 @@ aur_downloads:
   name: Monokle-linux-2.4.8-amd64.deb
   arch: x86_64
   source: aur-bin
+prefer: homebrew
+prefer_reason: cask monokle ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

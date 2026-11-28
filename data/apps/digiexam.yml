@@ -8,3 +8,6 @@ downloads:
 name: DigiExam
 brew_installs: 10
 we_tried: we1.2.1+p1:urls:730513189dc7
+prefer: homebrew
+prefer_reason: cask digiexam ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

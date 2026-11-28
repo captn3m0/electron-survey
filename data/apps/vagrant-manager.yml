@@ -31,3 +31,6 @@ evidence:
   signal: electron pinned in yarn.lock
   source: https://github.com/lanayotech/vagrant-manager/archive/refs/tags/2.7.1.zip
 electron_src: https://github.com/lanayotech/vagrant-manager/archive/refs/tags/2.7.1.zip
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

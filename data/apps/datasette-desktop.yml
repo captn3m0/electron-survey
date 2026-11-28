@@ -27,3 +27,6 @@ unmaintained_reason: No commits since 2024-08-27 and no release since 2023-02-27
   exceeding 24-month threshold.
 unmaintained_source: https://github.com/simonw/datasette-app
 unmaintained_checked: '2026-08-28'
+prefer: homebrew
+prefer_reason: cask datasette-desktop ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

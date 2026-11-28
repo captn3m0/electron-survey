@@ -63,3 +63,6 @@ aur_downloads:
   name: bsky-electron_v0.6.0_linux_x86_64.rpm
   arch: x86_64
   source: aur-bin
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (bsky-electron-bin) repackages
+  the vendor binary

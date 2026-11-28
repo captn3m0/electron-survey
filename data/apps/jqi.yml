@@ -6,3 +6,5 @@ name: jqi
 downloads:
 - url: https://www.dropbox.com/s/cjcujamk1nzwmsa/jqi.dmg?dl=1
   name: jqi.dmg?dl=1
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

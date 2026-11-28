@@ -54,3 +54,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 42.1.0@v5.54.0
 we_checked: 13b7806ac2db
+prefer: homebrew
+prefer_reason: cask camunda-modeler ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

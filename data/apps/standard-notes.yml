@@ -114,3 +114,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 35.2.0@@standardnotes/desktop@3.203.0
 we_checked: 223e03c7415f
+prefer: homebrew
+prefer_reason: cask standard-notes ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

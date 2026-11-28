@@ -34,3 +34,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 27.1.0@
 we_checked: 2a56fe7e7fe4
+prefer: homebrew
+prefer_reason: cask saleae-logic ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

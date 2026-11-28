@@ -22,3 +22,6 @@ repository: https://github.com/iOfficeAI/AionUi
 last_commit: '2026-11-05'
 latest: v2.2.2
 src: https://github.com/iOfficeAI/AionUi/archive/refs/tags/v2.2.2.zip
+prefer: homebrew
+prefer_reason: cask aionui ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

@@ -9,3 +9,5 @@ downloads:
   name: ytbzp
 - url: https://gopher.gumroad.com/l/bkrdw
   name: bkrdw
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

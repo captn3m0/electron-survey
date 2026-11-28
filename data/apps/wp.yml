@@ -61,3 +61,6 @@ downloads:
   url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-win32-setup-8.2.6.exe.blockmap
 aur_bin_versions:
   wp-desktop-bin: 8.2.3-1
+prefer: homebrew
+prefer_reason: cask wordpresscom ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

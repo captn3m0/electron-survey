@@ -162,3 +162,6 @@ evidence:
   source: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
   found_in: mongodb-compass-1.49.12-darwin-arm64.dmg
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask mongodb-compass ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

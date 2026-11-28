@@ -30,3 +30,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 39.2.7@
 we_checked: 3a5aebdc38a7
+prefer: homebrew
+prefer_reason: cask screen-studio ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

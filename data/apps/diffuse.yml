@@ -37,3 +37,6 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:3.5.0
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (diffuse-player-bin) repackages
+  the vendor binary

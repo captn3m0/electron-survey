@@ -61,3 +61,6 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/1zilc/fishing-funds
 unmaintained_checked: '2026-11-28'
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (fishing-funds-bin) repackages
+  the vendor binary

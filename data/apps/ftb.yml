@@ -16,3 +16,6 @@ evidence:
   source: https://piston.feed-the-beast.com/app/ftb-app-macos-1.30.0-arm64.dmg
   found_in: ftb-app-macos-1.30.0-arm64.dmg
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask feed-the-beast ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

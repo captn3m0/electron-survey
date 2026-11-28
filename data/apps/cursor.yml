@@ -88,3 +88,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 43.8.9@
 we_checked: 0635145f8ada
+prefer: homebrew
+prefer_reason: cask cursor ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

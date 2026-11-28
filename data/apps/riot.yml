@@ -29,3 +29,6 @@ evidence:
   source: https://packages.element.io/desktop/update/macos/Element-1.12.24-universal-mac.zip
   found_in: Element-1.12.24-universal-mac.zip
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask element ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

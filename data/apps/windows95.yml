@@ -58,3 +58,6 @@ evidence:
   reconstructed: true
 brew_installs: 100
 last_commit: '2026-09-11'
+prefer: homebrew
+prefer_reason: cask windows95 ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

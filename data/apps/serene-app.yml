@@ -11,3 +11,5 @@ homebrew_deprecated: true
 homebrew_deprecation_reason: unmaintained
 homebrew_disabled: true
 homebrew_disable_reason: unmaintained
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

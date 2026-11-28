@@ -98,3 +98,6 @@ unmaintained: true
 unmaintained_reason: repository archived
 unmaintained_source: https://github.com/vercel/hyper
 unmaintained_checked: '2026-11-28'
+prefer: homebrew
+prefer_reason: cask hyper ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

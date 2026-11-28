@@ -17,3 +17,5 @@ evidence:
   found_in: tenvideo
   signal: depends on electron7; reported as the newest 7.x release (7.3.3)
 aur_votes: 1
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

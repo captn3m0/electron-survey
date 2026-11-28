@@ -48,3 +48,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   colorpicker-app-bin: 2.3.0-1
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (colorpicker-app-bin) repackages
+  the vendor binary

@@ -32,3 +32,6 @@ evidence:
 last_commit: '2026-11-18'
 we_tried: we1.2.1+p1:v12.7.1
 electron_src: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

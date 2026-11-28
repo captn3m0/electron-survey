@@ -35,3 +35,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 42.7.0@
 we_checked: b8d3e45d81d9
+prefer: homebrew
+prefer_reason: cask claude ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

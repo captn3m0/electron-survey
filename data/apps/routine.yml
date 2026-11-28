@@ -20,3 +20,6 @@ evidence:
   source: https://releases.routine.co/routine/osx-arm64/Routine-1.1.2.zip
   found_in: Routine-1.1.2.zip
   signal: which-electron rg signal
+prefer: homebrew
+prefer_reason: cask routine ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

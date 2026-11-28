@@ -41,3 +41,6 @@ unmaintained: true
 unmaintained_reason: no commit since 2024-05 and no release since 2019
 unmaintained_source: https://github.com/pixel-point/kube-forwarder
 unmaintained_checked: '2026-11-28'
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

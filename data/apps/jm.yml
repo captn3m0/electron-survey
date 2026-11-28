@@ -24,3 +24,6 @@ aur_downloads:
   name: jm-desktop-Linux-x64-2.2.1.zip
   arch: any
   source: aur-bin
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (jm-desktop-bin) repackages the
+  vendor binary

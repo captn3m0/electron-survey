@@ -54,3 +54,6 @@ evidence:
   source: https://github.com/drata/drata-agent/archive/refs/tags/3.9.1.zip
 brew_installs: 100
 last_commit: '2026-11-02'
+prefer: homebrew
+prefer_reason: cask drata-agent ships the vendor's own macOS build, so its binary
+  shows the Electron actually released

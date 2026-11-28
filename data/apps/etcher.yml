@@ -14,3 +14,6 @@ aur_downloads:
   name: icon.png
   arch: any
   source: aur-bin
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (balena-etcher-bin) repackages
+  the vendor binary

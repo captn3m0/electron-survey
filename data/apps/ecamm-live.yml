@@ -11,3 +11,6 @@ downloads:
   name: EcammLive.zip
   version: 4.5.9
 brew_installs: 10
+prefer: homebrew
+prefer_reason: cask ecamm-live ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

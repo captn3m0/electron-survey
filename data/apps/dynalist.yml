@@ -13,3 +13,5 @@ downloads:
   name: download
   version: 1.0.6
 aur_votes: 1
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

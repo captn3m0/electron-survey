@@ -51,3 +51,6 @@ aur_downloads:
   name: brs-desktop-2.2.0-linux-amd64.deb
   arch: x86_64
   source: aur-bin
+prefer: aur
+prefer_reason: no usable cask; the AUR -bin package (brs-desktop-bin) repackages the
+  vendor binary

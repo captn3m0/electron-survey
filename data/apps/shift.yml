@@ -9,3 +9,6 @@ downloads:
 name: Shift
 we_tried: we1.2.1+p1:urls:b087630e6c5d
 brew_installs: 100
+prefer: homebrew
+prefer_reason: cask shift ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

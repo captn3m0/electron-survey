@@ -6,3 +6,5 @@ downloads:
   name: SteelSeriesGG107.0.0.pkg
   version: 107.0.0
 name: SteelSeries Engine 3
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

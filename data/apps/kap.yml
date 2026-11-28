@@ -39,3 +39,6 @@ unmaintained: true
 unmaintained_reason: no commit or release in 24 months
 unmaintained_source: https://github.com/wulkano/Kap
 unmaintained_checked: '2026-11-28'
+prefer: homebrew
+prefer_reason: cask kap ships the vendor's own macOS build, so its binary shows the
+  Electron actually released

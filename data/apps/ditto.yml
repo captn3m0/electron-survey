@@ -21,3 +21,6 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2023-03-06'
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

@@ -12,3 +12,5 @@ downloads:
   name: darwin-arm64
 - url: https://carrots.browser.horse/download/appimage-x64
   name: appimage-x64
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

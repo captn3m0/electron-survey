@@ -8,3 +8,5 @@ downloads:
   url: https://github.com/afractal/twittertron-app/releases/download/1.0.2/twittertron-setup-win-v1.0.2.exe
 name: TwitterTron
 last_commit: '2021-10-08'
+prefer: github
+prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

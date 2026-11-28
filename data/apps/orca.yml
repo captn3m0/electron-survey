@@ -25,3 +25,6 @@ evidence:
   source: https://github.com/hundredrabbits/Orca/archive/refs/heads/main.zip
 electron_src: https://github.com/hundredrabbits/Orca/archive/refs/heads/main.zip
 electron_src_commit: '2025-11-16'
+prefer: source
+prefer_reason: no cask or -bin package; the lockfile in the repository is the best
+  remaining evidence

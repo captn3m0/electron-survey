@@ -55,3 +55,6 @@ emudhra:
   checked: '2026-11-28'
   checked_for: 43.0.0@v26.22.0
 we_checked: 0416a1484ca1
+prefer: homebrew
+prefer_reason: cask itch ships the vendor's own macOS build, so its binary shows the
+  Electron actually released

@@ -29,3 +29,6 @@ evidence:
   source: https://github.com/sprout2000/elephicon/archive/refs/tags/v4.3.1.zip
 brew_installs: 10
 last_commit: '2026-11-28'
+prefer: homebrew
+prefer_reason: cask elephicon ships the vendor's own macOS build, so its binary shows
+  the Electron actually released

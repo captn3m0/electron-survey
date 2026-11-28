@@ -15,3 +15,6 @@ packages:
   format: rpm
   os: linux
 homebrew: mullvad-vpn
+prefer: homebrew
+prefer_reason: cask mullvad-vpn ships the vendor's own macOS build, so its binary
+  shows the Electron actually released
