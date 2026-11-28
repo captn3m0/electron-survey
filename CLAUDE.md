@@ -110,7 +110,7 @@ to assert `_plugins/pretty_json.rb` ran. Listings live in
 - Don't run Python directly — always `uv run`.
 - Don't hand-edit processor-owned fields (`downloads`, `electron`, `method`,
   `latest`, `src`, `last_commit`, `electron_src_commit`, `emudhra`). Safe by hand:
-  `repository`, `repository_path`, `prefer` (+ `prefer_reason`), `website`, `name`, the liveness fields, the opt-outs (`aur:
+  `repository`, `repository_path`, `pinned` (keys `extract-apps` must not overwrite), `prefer` (+ `prefer_reason`), `website`, `name`, the liveness fields, the opt-outs (`aur:
   false`, `homebrew: false`) and `homepage_pin: true`.
 - Don't commit `zips/` or `src/`; don't compute site-wide aggregates in Liquid —
   add them to `summary.py`.

@@ -11,7 +11,8 @@ def extract_apps() -> None:
     """Parse repos/electron-apps/apps/ and upsert data/apps/<id>.yml.
 
     Reads any existing per-app files and updates only the name, repository,
-    and website keys for each app, keyed by id.
+    and website keys for each app, keyed by id. Keys listed in an app's
+    ``pinned`` field are left alone.
     """
     APPS_DATA_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -27,7 +28,10 @@ def extract_apps() -> None:
             data = yaml.safe_load(f) or {}
 
         entry = existing.setdefault(app_dir.name, {"id": app_dir.name})
+        pinned = entry.get("pinned") or []
         for key in ("name", "repository", "website"):
+            if key in pinned:
+                continue  # hand-corrected; the electron-apps value is stale
             if key in data:
                 entry[key] = data[key]
             else:
