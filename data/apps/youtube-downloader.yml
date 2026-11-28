@@ -9,7 +9,7 @@ packages:
   os: macos
 electron: 31.7.7
 method: aur-depends
-homebrew: youtube-downloader
+homebrew: false
 downloads:
 - url: https://github.com/DenBeke/YouTube-Downloader-for-macOS/releases/download/v0.23/Youtube.Downloader.zip
   name: Youtube.Downloader.zip
@@ -20,8 +20,3 @@ evidence:
   source: https://aur.archlinux.org/packages/youtube-downloader-git
   found_in: youtube-downloader-git
   signal: depends on electron31; reported as the newest 31.x release (31.7.7)
-brew_installs: 1000
-homebrew_deprecated: true
-homebrew_deprecation_reason: fails_gatekeeper_check
-homebrew_disabled: true
-homebrew_disable_reason: fails_gatekeeper_check

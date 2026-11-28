@@ -11,7 +11,7 @@ downloads:
   url: https://github.com/MagicCap/MagicCap/releases/download/v2.1.2/magiccap-mac.zip
 electron: 5.0.11
 method: src-package-lock
-homebrew: magiccap
+homebrew: false
 name: MagicCap
 electron_src: https://github.com/MagicCap/MagicCap/archive/refs/tags/v2.1.2.zip
 evidence:
@@ -20,9 +20,8 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-brew_installs: 100
-homebrew_deprecated: true
-homebrew_deprecation_reason: unmaintained
-homebrew_disabled: true
-homebrew_disable_reason: unmaintained
 last_commit: '2022-11-10'
+unmaintained: true
+unmaintained_reason: no commit or release in 24 months
+unmaintained_source: https://github.com/MagicCap/MagicCap
+unmaintained_checked: '2026-11-28'

@@ -2,13 +2,16 @@ id: cyberchef
 name: Cyberchef
 website: https://github.com/gchq/CyberChef
 repository: https://github.com/gchq/CyberChef
-aur:
-- cyberchef-electron
+aur: false
 latest: v11.6.0
 src: https://github.com/gchq/CyberChef/archive/refs/tags/v11.6.0.zip
 downloads:
 - name: CyberChef_f464d62c7c943cda9749a765932a7548ba9bfb16.zip
   url: https://github.com/gchq/CyberChef/releases/download/v11.6.0/CyberChef_f464d62c7c943cda9749a765932a7548ba9bfb16.zip
-aur_votes: 1
 last_commit: '2026-11-27'
-we_tried: we1.2.1+p1:v11.6.0
+dead: true
+dead_kind: not-electron
+dead_reason: CyberChef is a web app; the only Electron build is the third-party aur
+  cyberchef-electron wrapper (D3vil0p3r), not this app
+dead_source: https://github.com/gchq/CyberChef
+dead_checked: '2026-11-28'

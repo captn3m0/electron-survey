@@ -1,8 +1,31 @@
 id: sqlectron
-repository: https://github.com/sqlectron/sqlectron-gui
+repository: https://github.com/sqlectron/sqlectron
 website: https://sqlectron.github.io
+aur:
+- sqlectron-gui
+- sqlectron-gui-bin
+- sqlectron-gui-git
+homebrew: sqlectron
+name: Sqlectron
+packages:
+- url: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0-arm64.dmg
+  format: dmg
+  os: macos
+  arch: arm64
+aur_votes: 10
+brew_installs: 100
+aur_downloads:
+- url: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0.pacman
+  name: sqlectron-1.39.0.pacman
+  arch: any
+  source: aur-bin
+- url: https://raw.githubusercontent.com/sqlectron/sqlectron-gui/v1.39.0/LICENSE
+  name: LICENSE
+  arch: any
+  source: aur-bin
+last_commit: '2026-06-22'
 latest: v1.39.0
-src: https://github.com/sqlectron/sqlectron-gui/archive/refs/tags/v1.39.0.zip
+src: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
 downloads:
 - name: latest-linux.yml
   url: https://github.com/sqlectron/sqlectron/releases/download/v1.39.0/latest-linux.yml
@@ -36,35 +59,13 @@ downloads:
   url: https://github.com/sqlectron/sqlectron/releases/download/v1.39.0/sqlectron-Setup-1.39.0.exe.blockmap
 - name: sqlectron_1.39.0_amd64.deb
   url: https://github.com/sqlectron/sqlectron/releases/download/v1.39.0/sqlectron_1.39.0_amd64.deb
+aur_bin_versions:
+  sqlectron-gui-bin: 1.39.0-1
 electron: 24.8.8
 method: src-package-lock
-aur:
-- sqlectron-gui
-- sqlectron-gui-bin
-- sqlectron-gui-git
-homebrew: sqlectron
-name: Sqlectron
-packages:
-- url: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0-arm64.dmg
-  format: dmg
-  os: macos
-  arch: arm64
-electron_src: https://github.com/sqlectron/sqlectron-gui/archive/refs/tags/v1.39.0.zip
 evidence:
   kind: lockfile
-  source: https://github.com/search?q=repo%3Asqlectron%2Fsqlectron-gui+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
+  found_in: sqlectron-1.39.0/package-lock.json
   signal: electron pinned in package-lock.json
-  reconstructed: true
-aur_votes: 10
-brew_installs: 100
-last_commit: '2026-06-22'
-aur_downloads:
-- url: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0.pacman
-  name: sqlectron-1.39.0.pacman
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/sqlectron/sqlectron-gui/v1.39.0/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
+  source: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
+electron_src: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip

@@ -38,8 +38,7 @@ downloads:
   url: https://github.com/buttercup/buttercup-desktop/releases/download/v2.28.1/latest.yml
 electron: 22.3.27
 method: src-package-lock
-aur:
-- buttercup
+aur: false
 homebrew: buttercup
 name: Buttercup
 electron_src: https://github.com/buttercup/buttercup-desktop/archive/refs/tags/v2.28.1.zip
@@ -55,3 +54,7 @@ homebrew_deprecation_reason: discontinued
 last_commit: '2025-03-04'
 homebrew_disabled: true
 homebrew_disable_reason: discontinued
+unmaintained: true
+unmaintained_reason: repo archived
+unmaintained_source: https://github.com/buttercup/buttercup-desktop
+unmaintained_checked: '2026-11-28'

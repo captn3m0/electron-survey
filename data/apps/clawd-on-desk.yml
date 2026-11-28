@@ -42,10 +42,11 @@ evidence:
   signal: depends on electron41; reported as the newest 41.x release (41.10.2)
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v0.13.0/Clawd-on-Desk-0.13.0-amd64.deb
-  name: Clawd-on-Desk-0.13.0-amd64.deb
+- url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.7.0/Clawd-on-Desk-1.7.0-amd64.deb
+  name: Clawd-on-Desk-1.7.0-amd64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.7.0
-homebrew: clawd-on-desk
-brew_installs: 100
+homebrew: false
+aur_bin_versions:
+  clawd-on-desk-bin: 0.13.0-1

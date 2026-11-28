@@ -6,3 +6,7 @@ aur:
 - claude-desktop-native
 last_commit: '2025-11-25'
 src: https://github.com/jkoelker/claude-desktop-native/archive/refs/heads/main.zip
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/jkoelker/claude-desktop-native
+unmaintained_checked: '2026-11-28'

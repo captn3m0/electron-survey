@@ -1,11 +1,7 @@
 id: streamlabs-obs
-repository: https://github.com/stream-labs/streamlabs-obs
+repository: https://github.com/streamlabs/desktop
 website: https://streamlabs.com/streamlabs-obs
 homebrew: streamlabs
-downloads:
-- url: https://slobs-cdn.streamlabs.com/Streamlabs+Desktop-1.20.7-arm64.dmg
-  name: Streamlabs+Desktop-1.20.7-arm64.dmg
-  version: 1.20.7
 name: Streamlabs OBS
 packages:
 - url: https://streamlabs.com/streamlabs-desktop/download?sdb=1
@@ -13,13 +9,13 @@ packages:
   os: windows
 brew_installs: 100
 last_commit: '2026-11-25'
-src: https://github.com/stream-labs/streamlabs-obs/archive/refs/heads/master.zip
-electron: 29.3.1
+src: https://github.com/streamlabs/desktop/archive/refs/heads/master.zip
+electron: 43.8.3
 method: src-yarn-lock
 evidence:
   kind: lockfile
   found_in: desktop-master/yarn.lock
   signal: electron pinned in yarn.lock
-  source: https://github.com/stream-labs/streamlabs-obs/archive/refs/heads/master.zip
-electron_src: https://github.com/stream-labs/streamlabs-obs/archive/refs/heads/master.zip
+  source: https://github.com/streamlabs/desktop/archive/refs/heads/master.zip
+electron_src: https://github.com/streamlabs/desktop/archive/refs/heads/master.zip
 electron_src_commit: '2026-11-25'

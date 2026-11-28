@@ -31,3 +31,9 @@ downloads:
 - name: Sigma-File-Manager-2.3.0-windows-setup.exe
   url: https://github.com/aleksey-hoffman/sigma-file-manager/releases/download/v2.3.0/Sigma-File-Manager-2.3.0-windows-setup.exe
 last_commit: '2026-11-26'
+dead: true
+dead_kind: not-electron
+dead_reason: Built on Tauri (src-tauri present, @tauri-apps/api in package.json),
+  not Electron
+dead_source: https://github.com/aleksey-hoffman/sigma-file-manager
+dead_checked: '2026-11-28'

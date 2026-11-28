@@ -14,9 +14,6 @@ packages:
   os: linux
   arch: x64
 aur:
-- keybase
-- kbfs
-- keybase-gui
 - keybase-bin
 - keybase-git
 electron: 39.2.7
@@ -28,14 +25,25 @@ downloads:
   version: 6.6.3,20260603142618,f60f2ff97e
 evidence:
   kind: binary
-  source: https://prerelease.keybase.io/keybase_amd64.deb
-  found_in: keybase_amd64.deb
+  source: https://prerelease.keybase.io/Keybase-arm64.dmg
+  found_in: Keybase-arm64.dmg
   signal: which-electron rg signal
 homepage: true
-aur_votes: 100
 brew_installs: 1000
 aur_downloads:
 - url: https://prerelease.keybase.io/linux_binaries/deb/keybase_6.6.3-20260603142455.f60f2ff97e_amd64.deb
   name: keybase_6.6.3-20260603142455.f60f2ff97e_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  keybase-bin: 6.6.3_20260603142455+f60f2ff97e-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://prerelease.keybase.io/Keybase-arm64.dmg
+  found_in: Keybase-arm64.dmg
+  checked: '2026-11-28'
+  checked_for: 39.2.7@
+we_checked: 9f61543ded55

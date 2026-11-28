@@ -11,14 +11,14 @@ packages:
 electron: 37.10.3
 method: aur-depends
 homebrew: aionui
-downloads:
-- url: https://github.com/iOfficeAI/AionUi/releases/download/v2.1.37/AionUi-2.1.37-mac-arm64.dmg
-  name: AionUi-2.1.37-mac-arm64.dmg
-  version: 2.1.37
-we_tried: we1.2.1+p1:urls:813af72605aa
+we_tried: we1.2.1+p2:v2.2.2
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/aionui
   found_in: aionui
   signal: depends on electron37; reported as the newest 37.x release (37.10.3)
 brew_installs: 1000
+repository: https://github.com/iOfficeAI/AionUi
+last_commit: '2026-11-05'
+latest: v2.2.2
+src: https://github.com/iOfficeAI/AionUi/archive/refs/tags/v2.2.2.zip

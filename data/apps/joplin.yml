@@ -44,10 +44,9 @@ downloads:
   url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest-mac.yml
 - name: latest.yml
   url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest.yml
-electron: 42.11.18
-method: src-yarn-lock
+electron: 40.8.3
+method: which-electron-rg
 aur:
-- joplin
 - joplin-desktop
 - joplin-beta
 homebrew: joplin
@@ -74,11 +73,20 @@ packages:
 name: Joplin
 electron_src: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.zip
 evidence:
-  kind: lockfile
-  found_in: joplin-3.7.24/yarn.lock
-  signal: electron pinned in yarn.lock
-  source: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.zip
+  kind: binary
+  source: https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG
+  found_in: Joplin-3.6.15-arm64.DMG
+  signal: which-electron rg signal
 homepage: true
-aur_votes: 100
 brew_installs: 1000
-last_commit: '2026-11-29'
+last_commit: '2026-11-28'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.3
+  source: https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG
+  found_in: Joplin-3.6.15-arm64.DMG
+  checked: '2026-11-28'
+  checked_for: 40.8.3@v3.7.24
+we_checked: 1050384213b9

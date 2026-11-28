@@ -28,10 +28,9 @@ downloads:
   url: https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg
 - name: WebTorrentSetup-v0.24.0.exe
   url: https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrentSetup-v0.24.0.exe
-electron: 10.1.0
-method: src-package-lock
+electron: 10.1.2
+method: which-electron-fingerprint
 aur:
-- webtorrent-cli
 - webtorrent-desktop
 - webtorrent-desktop-bin
 - webtorrent-desktop-git
@@ -50,13 +49,11 @@ packages:
 name: WebTorrent
 electron_src: https://github.com/webtorrent/webtorrent-desktop/archive/refs/tags/v0.24.0.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Awebtorrent%2Fwebtorrent-desktop+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg
+  found_in: WebTorrent-v0.24.0.dmg
+  signal: which-electron fingerprint signal
 homepage: true
-aur_votes: 10
 brew_installs: 1000
 last_commit: '2026-11-29'
 aur_downloads:
@@ -76,3 +73,15 @@ aur_downloads:
   name: webtorrent-desktop.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  webtorrent-desktop-bin: 0.24.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.1.2
+  source: https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg
+  found_in: WebTorrent-v0.24.0.dmg
+  checked: '2026-11-28'
+  checked_for: 10.1.2@v0.24.0
+we_checked: 5b829da23e75

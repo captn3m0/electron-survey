@@ -5,3 +5,4 @@ aur:
 - winboat-git
 additionalAUR:
 - winboat-electron
+repository: https://github.com/winboat-org/winboat

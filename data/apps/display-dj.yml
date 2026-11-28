@@ -1,6 +1,6 @@
 id: display-dj
 repository: https://github.com/synle/display-dj
-website: https://synle.github.io/display-dj/
+website: https://github.com/synle/display-dj
 latest: v12.7.1
 src: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
 downloads:
@@ -22,24 +22,13 @@ downloads:
   url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_x64.dmg
 electron: 19.1.9
 method: src-range-guess
-aur:
-- sqlui-native-bin
+aur: false
 name: display-dj
 evidence:
   kind: manifest
-  source: https://github.com/search?q=repo%3Asynle%2Fdisplay-dj+path%3Apackage.json+electron&type=code
-  found_in: package.json
-  signal: no lockfile; a package.json range was resolved to its highest known match
-  reconstructed: true
-aur_votes: 1
+  found_in: display-dj-1.11.8/package.json
+  signal: no lockfile; range "^19.0.2" resolved to its highest known match
+  source: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
 last_commit: '2026-11-18'
-aur_downloads:
-- url: https://github.com/synle/sqlui-native/releases/download/v3.1.9/sqlui-native_3.1.9_amd64.deb
-  name: sqlui-native_3.1.9_amd64.deb
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/synle/sqlui-native/v3.1.9/LICENSE.md
-  name: LICENSE.md
-  arch: any
-  source: aur-bin
 we_tried: we1.2.1+p1:v12.7.1
+electron_src: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip

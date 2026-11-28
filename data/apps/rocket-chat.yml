@@ -1,14 +1,9 @@
 id: rocket-chat
 website: https://rocket.chat
 aur:
-- rocketchat-client-bin
 - rocketchat-desktop
 - rocketchat-desktop-git
-- rocketchat-server
-- rocketchat-server-standalone
-- ruqola
-- ruqola-git
-- tailchat-desktop
+- rocketchat-client-bin
 homebrew: rocket-chat
 downloads:
 - url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.13.0/rocketchat-4.13.0-mac.dmg
@@ -29,18 +24,29 @@ packages:
   format: dmg
   os: macos
 name: Rocket.Chat
-electron: 40.0.0
+electron: 42.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.13.0/rocketchat-4.13.0-mac.dmg
-  found_in: rocketchat-4.13.0-mac.dmg
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.15.6/rocketchat-4.15.6-mac.dmg
+  found_in: rocketchat-4.15.6-mac.dmg
   signal: which-electron rg signal
 homepage: true
-aur_votes: 10
 brew_installs: 1000
 aur_downloads:
-- url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.15.5/rocketchat-4.15.5-linux-amd64.deb
-  name: rocketchat-4.15.5-linux-amd64.deb
+- url: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.4/rocketchat-4.19.4-linux-amd64.deb
+  name: rocketchat-4.19.4-linux-amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  rocketchat-client-bin: 4.15.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.5.0
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.15.6/rocketchat-4.15.6-mac.dmg
+  found_in: rocketchat-4.15.6-mac.dmg
+  checked: '2026-11-28'
+  checked_for: 42.5.0@
+we_checked: ae5ca6cb9535

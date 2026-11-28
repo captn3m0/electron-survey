@@ -22,7 +22,7 @@ downloads:
   url: https://github.com/ahkohd/switch-desktop/releases/download/v1.0.23/Switch-Setup-1.0.23.exe.blockmap
 electron: 6.0.0
 method: src-package-lock
-homebrew: switch
+homebrew: false
 name: Switch
 electron_src: https://github.com/ahkohd/switch-desktop/archive/refs/tags/v1.0.23.zip
 evidence:
@@ -31,5 +31,8 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-brew_installs: 100
 last_commit: '2025-01-23'
+unmaintained: true
+unmaintained_reason: Upstream repo archived
+unmaintained_source: https://github.com/ahkohd/switch-desktop
+unmaintained_checked: '2026-11-28'

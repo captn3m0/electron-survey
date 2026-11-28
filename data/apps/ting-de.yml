@@ -9,7 +9,7 @@ additionalAUR:
 - ting-fr
 electron: 11.5.0
 method: aur-depends
-homebrew: dehelper
+homebrew: false
 downloads:
 - url: https://static.eudic.net/pkg/dhmac.dmg
   name: dhmac.dmg
@@ -19,5 +19,4 @@ evidence:
   source: https://aur.archlinux.org/packages/ting-de
   found_in: ting-de
   signal: depends on electron11; reported as the newest 11.x release (11.5.0)
-brew_installs: 10
 we_tried: we1.2.1+p1:urls:9c6d1dab15b7

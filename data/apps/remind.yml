@@ -1,6 +1,4 @@
 id: remind
 website: https://www.remind.com/
-aur:
-- ical2rem
+aur: false
 name: Remind
-aur_votes: 1

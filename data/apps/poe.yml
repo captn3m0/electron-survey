@@ -6,13 +6,7 @@ packages:
   format: zip
   os: macos
   arch: arm64
-aur:
-- perl-poe-component-curl-multi
-- perl-poe-component-generic
-- perl-poe-component-irc
-- perl-poe-component-jabber
-- perl-poe-component-pluggable
-- perl-poe-component-syndicator
+aur: false
 homebrew: poe
 downloads:
 - url: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.45.zip
@@ -25,5 +19,4 @@ evidence:
   source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.45.zip
   found_in: 1.1.45.zip
   signal: which-electron rg signal
-aur_votes: 1
 brew_installs: 100

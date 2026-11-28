@@ -1,14 +1,4 @@
 id: turbo-download-manager
 website: https://add0n.com/turbo-download-manager.html
-aur:
-- browser-open-in
-- firefox-extension-styl-us-bin
-- firefox-stylus
-- open-in-native-client
+aur: false
 name: Turbo Download Manager
-aur_votes: 1
-aur_downloads:
-- url: https://addons.mozilla.org/firefox/downloads/file/4907275/styl_us-2.4.8.xpi
-  name: styl_us-2.4.8.xpi
-  arch: any
-  source: aur-bin

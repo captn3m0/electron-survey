@@ -10,7 +10,6 @@ aur:
 - saleae-logic
 - saleae-logic-beta
 - saleae-logic2
-- sigrok-firmware-saleae-logic
 homebrew: saleae-logic
 downloads:
 - url: https://downloads2.saleae.com/logic2/Logic-2.4.44-macos-arm64.zip
@@ -24,5 +23,14 @@ evidence:
   found_in: Logic-2.4.44-macos-arm64.zip
   signal: which-electron rg signal
 homepage: true
-aur_votes: 10
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.1.0
+  source: https://downloads2.saleae.com/logic2/Logic-2.4.44-macos-arm64.zip
+  found_in: Logic-2.4.44-macos-arm64.zip
+  checked: '2026-11-28'
+  checked_for: 27.1.0@
+we_checked: 2a56fe7e7fe4

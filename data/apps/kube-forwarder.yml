@@ -26,7 +26,7 @@ electron: 5.0.6
 method: src-package-lock
 aur:
 - kube-forwarder
-homebrew: kube-forwarder
+homebrew: false
 name: Kube Forwarder
 electron_src: https://github.com/pixel-point/kube-forwarder/archive/refs/tags/v1.5.1.zip
 evidence:
@@ -36,5 +36,8 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 aur_votes: 1
-brew_installs: 10
 last_commit: '2024-05-11'
+unmaintained: true
+unmaintained_reason: no commit since 2024-05 and no release since 2019
+unmaintained_source: https://github.com/pixel-point/kube-forwarder
+unmaintained_checked: '2026-11-28'

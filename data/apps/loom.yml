@@ -1,7 +1,6 @@
 id: loom
 website: https://www.loom.com
-aur:
-- decker
+aur: false
 homebrew: loom
 downloads:
 - url: https://packages.loom.com/desktop-packages/Loom-0.338.4-arm64.dmg
@@ -23,8 +22,17 @@ electron: 39.2.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://packages.loom.com/desktop-packages/Loom-0.338.4-arm64.dmg
-  found_in: Loom-0.338.4-arm64.dmg
+  source: https://packages.loom.com/desktop-packages/Loom-0.362.1-arm64.dmg
+  found_in: Loom-0.362.1-arm64.dmg
   signal: which-electron rg signal
-aur_votes: 1
 brew_installs: 1000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.6
+  source: https://packages.loom.com/desktop-packages/Loom-0.362.1-arm64.dmg
+  found_in: Loom-0.362.1-arm64.dmg
+  checked: '2026-11-28'
+  checked_for: 39.2.6@
+we_checked: 344efa0f5522

@@ -6,10 +6,6 @@ aur:
 electron: 39.8.5
 method: which-electron-rg
 homebrew: wordpresscom
-downloads:
-- url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.3/wordpress.com-macOS-dmg-8.2.3-arm64.dmg
-  name: wordpress.com-macOS-dmg-8.2.3-arm64.dmg
-  version: 8.2.3
 evidence:
   kind: binary
   source: https://github.com/Automattic/wp-desktop/releases/download/v8.2.3/wordpress.com-macOS-dmg-8.2.3-arm64.dmg
@@ -18,7 +14,50 @@ evidence:
 aur_votes: 10
 brew_installs: 100
 aur_downloads:
-- url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.3/wordpress.com-linux-deb-8.2.3.deb
-  name: wordpress.com-linux-deb-8.2.3.deb
+- url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-linux-deb-8.2.6.deb
+  name: wordpress.com-linux-deb-8.2.6.deb
   arch: any
   source: aur-bin
+repository: https://github.com/Automattic/wp-desktop
+last_commit: '2026-11-23'
+latest: v8.2.6
+src: https://github.com/Automattic/wp-desktop/archive/refs/tags/v8.2.6.zip
+downloads:
+- name: builder-effective-config.yaml
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/builder-effective-config.yaml
+- name: latest-linux.yml
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/latest-linux.yml
+- name: latest-mac.yml
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/latest-mac.yml
+- name: latest.yml
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/latest.yml
+- name: wordpress.com-linux-deb-8.2.6.deb
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-linux-deb-8.2.6.deb
+- name: wordpress.com-linux-x64-8.2.6.tar.gz
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-linux-x64-8.2.6.tar.gz
+- name: wordpress.com-macOS-app-8.2.6-arm64.zip
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-app-8.2.6-arm64.zip
+- name: wordpress.com-macOS-app-8.2.6-arm64.zip.blockmap
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-app-8.2.6-arm64.zip.blockmap
+- name: wordpress.com-macOS-app-8.2.6-x64.zip
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-app-8.2.6-x64.zip
+- name: wordpress.com-macOS-app-8.2.6-x64.zip.blockmap
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-app-8.2.6-x64.zip.blockmap
+- name: wordpress.com-macOS-dmg-8.2.6-arm64.dmg
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-dmg-8.2.6-arm64.dmg
+- name: wordpress.com-macOS-dmg-8.2.6-arm64.dmg.blockmap
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-dmg-8.2.6-arm64.dmg.blockmap
+- name: wordpress.com-macOS-dmg-8.2.6-x64.dmg
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-dmg-8.2.6-x64.dmg
+- name: wordpress.com-macOS-dmg-8.2.6-x64.dmg.blockmap
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-macOS-dmg-8.2.6-x64.dmg.blockmap
+- name: wordpress.com-win-store-8.2.6-ia32.appx
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-win-store-8.2.6-ia32.appx
+- name: wordpress.com-win-store-8.2.6-x64.appx
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-win-store-8.2.6-x64.appx
+- name: wordpress.com-win32-setup-8.2.6.exe
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-win32-setup-8.2.6.exe
+- name: wordpress.com-win32-setup-8.2.6.exe.blockmap
+  url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.6/wordpress.com-win32-setup-8.2.6.exe.blockmap
+aur_bin_versions:
+  wp-desktop-bin: 8.2.3-1

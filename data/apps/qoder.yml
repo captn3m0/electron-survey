@@ -13,14 +13,19 @@ evidence:
   found_in: qoder_x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://download.qoder.com/release/latest/qoder_x86_64.rpm
-  name: qoder_x86_64.rpm
-  arch: any
+- url: https://download.qoder.com/qoder-app/releases/latest/Qoder-linux-arm64.deb
+  name: Qoder-linux-arm64.deb
+  arch: aarch64
   source: aur-bin
-homebrew: qoder
+- url: https://download.qoder.com/qoder-app/releases/latest/Qoder-linux-amd64.deb
+  name: Qoder-linux-amd64.deb
+  arch: x86_64
+  source: aur-bin
+homebrew: false
 downloads:
 - url: https://download.qoder.com/qoder-app/releases/0.4.11/Qoder-mac-arm64.zip
   name: Qoder-mac-arm64.zip
   source: homebrew
   version: 0.4.11
-brew_installs: 100
+aur_bin_versions:
+  qoder-bin: 1.17.3-1

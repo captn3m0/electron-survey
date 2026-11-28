@@ -1,60 +1,24 @@
 id: lisk-hub
-repository: https://github.com/LiskHQ/lisk-hub
+repository: https://github.com/LiskHQ/lisk-desktop
 website: https://lisk.com
-latest: v4.0.0
-src: https://github.com/LiskHQ/lisk-hub/archive/refs/tags/v4.0.0.zip
-downloads:
-- name: latest-linux.yml
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/latest-linux.yml
-- name: latest-mac.yml
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/latest-mac.yml
-- name: latest.yml
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/latest.yml
-- name: lisk-linux-x86_64-4.0.0.AppImage
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-linux-x86_64-4.0.0.AppImage
-- name: lisk-mac-arm64-4.0.0.dmg
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-arm64-4.0.0.dmg
-- name: lisk-mac-arm64-4.0.0.dmg.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-arm64-4.0.0.dmg.blockmap
-- name: lisk-mac-arm64-4.0.0.zip
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-arm64-4.0.0.zip
-- name: lisk-mac-arm64-4.0.0.zip.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-arm64-4.0.0.zip.blockmap
-- name: lisk-mac-x64-4.0.0.dmg
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-x64-4.0.0.dmg
-- name: lisk-mac-x64-4.0.0.dmg.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-x64-4.0.0.dmg.blockmap
-- name: lisk-mac-x64-4.0.0.zip
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-x64-4.0.0.zip
-- name: lisk-mac-x64-4.0.0.zip.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-mac-x64-4.0.0.zip.blockmap
-- name: lisk-win-4.0.0.exe
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-4.0.0.exe
-- name: lisk-win-4.0.0.exe.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-4.0.0.exe.blockmap
-- name: lisk-win-ia32-4.0.0.exe
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-ia32-4.0.0.exe
-- name: lisk-win-ia32-4.0.0.exe.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-ia32-4.0.0.exe.blockmap
-- name: lisk-win-x64-4.0.0.exe
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-x64-4.0.0.exe
-- name: lisk-win-x64-4.0.0.exe.blockmap
-  url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-x64-4.0.0.exe.blockmap
-electron: 29.3.0
-method: src-yarn-lock
 aur:
 - lisk-desktop-bin
 name: Lisk Hub
-electron_src: https://github.com/LiskHQ/lisk-hub/archive/refs/tags/v4.0.0.zip
-evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3ALiskHQ%2Flisk-hub+path%3Ayarn.lock+electron&type=code
-  found_in: yarn.lock
-  signal: electron pinned in yarn.lock
-  reconstructed: true
-last_commit: '2024-08-23'
 aur_downloads:
 - url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-linux-x86_64-4.0.0.AppImage
   name: lisk-linux-x86_64-4.0.0.AppImage
   arch: any
   source: aur-bin
+unmaintained: true
+unmaintained_reason: no commit or release since 2024-08
+unmaintained_source: https://github.com/LiskHQ/lisk-desktop
+unmaintained_checked: '2026-11-28'
+aur_bin_versions:
+  lisk-desktop-bin: 4.0.0-2
+electron: 29.4.6
+method: aur-depends
+evidence:
+  kind: aur-depends
+  source: https://aur.archlinux.org/packages/lisk-desktop-bin
+  found_in: lisk-desktop-bin
+  signal: depends on electron29; reported as the newest 29.x release (29.4.6)

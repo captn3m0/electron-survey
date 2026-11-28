@@ -5,3 +5,7 @@ latest: v1.0.2
 src: https://github.com/arafatamim/waqt/archive/refs/tags/v1.0.2.zip
 name: Waqt
 last_commit: '2019-04-21'
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/arafatamim/waqt
+unmaintained_checked: '2026-11-28'

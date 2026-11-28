@@ -1,8 +1,18 @@
 id: altair
-repository: https://github.com/imolorhe/altair
+repository: https://github.com/altair-graphql/altair
 website: https://altair.sirmuel.design/
-latest: v8.5.11
-src: https://github.com/imolorhe/altair/archive/refs/tags/v8.5.11.zip
+aur:
+- altair
+name: Altair GraphQL Client
+packages:
+- url: https://github.com/imolorhe/altair/releases/download/v8.5.0/altair_8.5.0_arm64_mac.zip
+  format: zip
+  os: macos
+  arch: arm64
+homebrew: altair-graphql-client
+aur_votes: 1
+brew_installs: 1000
+last_commit: '2026-10-20'
 downloads:
 - name: altair_8.5.11_amd64_linux.deb
   url: https://github.com/altair-graphql/altair/releases/download/v8.5.11/altair_8.5.11_amd64_linux.deb
@@ -38,23 +48,24 @@ downloads:
   url: https://github.com/altair-graphql/altair/releases/download/v8.5.11/latest-mac.yml
 - name: latest.yml
   url: https://github.com/altair-graphql/altair/releases/download/v8.5.11/latest.yml
-electron: 38.3.0
-method: src-pnpm-lock
-aur:
-- altair
-name: Altair GraphQL Client
-packages:
-- url: https://github.com/imolorhe/altair/releases/download/v8.5.0/altair_8.5.0_arm64_mac.zip
-  format: zip
-  os: macos
-  arch: arm64
-homebrew: altair-graphql-client
-electron_src: https://github.com/imolorhe/altair/archive/refs/tags/v8.5.11.zip
+repository_path: packages/altair-electron
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.7/altair_8.5.7_arm64_mac.zip
+  found_in: altair_8.5.7_arm64_mac.zip
+  checked: '2026-11-28'
+  checked_for: 33.2.1@
+we_checked: f9c71d3b5b74
+src: https://github.com/altair-graphql/altair/archive/refs/heads/master.zip
+electron: 33.2.1
+method: which-electron-rg
+electron_src: https://github.com/altair-graphql/altair/archive/refs/heads/master.zip
+electron_src_commit: '2026-10-20'
 evidence:
-  kind: lockfile
-  found_in: altair-8.5.11/pnpm-lock.yaml
-  signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/imolorhe/altair/archive/refs/tags/v8.5.11.zip
-aur_votes: 1
-brew_installs: 1000
-last_commit: '2026-10-23'
+  kind: binary
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.7/altair_8.5.7_arm64_mac.zip
+  found_in: altair_8.5.7_arm64_mac.zip
+  signal: which-electron rg signal

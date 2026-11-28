@@ -28,7 +28,7 @@ downloads:
   url: https://github.com/graphql/graphql-playground/releases/download/v1.8.10/latest.yml
 electron: 2.0.11
 method: src-yarn-lock
-homebrew: graphql-playground
+homebrew: false
 name: GraphQL Playground
 electron_src: https://github.com/graphql/graphql-playground/archive/refs/tags/v1.8.10.zip
 evidence:
@@ -37,5 +37,8 @@ evidence:
   found_in: yarn.lock
   signal: electron pinned in yarn.lock
   reconstructed: true
-brew_installs: 100
 last_commit: '2026-05-04'
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/graphql/graphql-playground
+unmaintained_checked: '2026-11-28'

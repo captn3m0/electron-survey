@@ -94,3 +94,7 @@ aur_downloads:
 we_tried: we1.2.1+p1:v3.4.1
 homebrew_deprecated: true
 homebrew_deprecation_reason: discontinued
+unmaintained: true
+unmaintained_reason: repository archived
+unmaintained_source: https://github.com/vercel/hyper
+unmaintained_checked: '2026-11-28'

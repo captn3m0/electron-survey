@@ -63,7 +63,6 @@ downloads:
 electron: 39.2.7
 method: src-package-lock
 aur:
-- python-astropy-doc
 - tropy
 - tropy-bin
 homebrew: tropy
@@ -75,7 +74,6 @@ evidence:
   found_in: package-lock.json
   signal: electron pinned in package-lock.json
   reconstructed: true
-aur_votes: 1
 brew_installs: 10
 last_commit: '2026-11-28'
 aur_downloads:
@@ -83,3 +81,5 @@ aur_downloads:
   name: tropy-1.17.3-x64-shared.tar.bz2
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tropy-bin: 1.17.3-1
