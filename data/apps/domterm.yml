@@ -8,4 +8,8 @@ downloads:
   url: https://github.com/PerBothner/DomTerm/releases/download/3.2.0/DomTerm.AppImage
 name: DomTerm
 last_commit: '2026-11-23'
-we_tried: we1.2.1+p1:3.2.0
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/PerBothner/DomTerm
+dead_checked: '2026-11-28'

@@ -1,3 +1,8 @@
 id: wakefy
 website: https://wakefy.com/
 name: Wakefy
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://wakefy.com/
+dead_checked: '2026-11-28'

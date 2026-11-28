@@ -1,3 +1,8 @@
 id: gram-tools
 website: https://ritoyantools.github.io/
 name: GramTools
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://ritoyantools.github.io/
+dead_checked: '2026-11-28'

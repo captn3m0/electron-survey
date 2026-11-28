@@ -4,3 +4,8 @@ website: https://getcommandeer.com
 name: Commandeer
 last_commit: '2023-03-06'
 src: https://github.com/commandeer/open/archive/refs/heads/development.zip
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/commandeer/open
+dead_checked: '2026-11-28'

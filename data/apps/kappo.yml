@@ -8,3 +8,8 @@ downloads:
   url: https://github.com/monsterkodi/kappo/releases/download/v1.31.0/kappo-1.31.0-setup.exe
 name: kappo
 last_commit: '2021-12-24'
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/monsterkodi/kappo
+dead_checked: '2026-11-28'

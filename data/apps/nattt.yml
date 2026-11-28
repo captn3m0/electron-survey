@@ -6,3 +6,8 @@ name: NATTT
 downloads:
 - url: https://nattt2-643fe.web.app/windows/2.0/NATTT_2.0.0_x64_en-US.msi
   name: NATTT_2.0.0_x64_en-US.msi
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: http://nattt.net/
+dead_checked: '2026-11-28'

@@ -6,3 +6,8 @@ aur:
 name: Recollectr
 last_commit: '2019-07-11'
 src: https://github.com/Recollectr/releases/archive/refs/heads/master.zip
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/Recollectr/releases
+dead_checked: '2026-11-28'

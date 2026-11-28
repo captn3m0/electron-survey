@@ -1,3 +1,8 @@
 id: rmclient
 website: https://rmclient.org
 name: rmclient
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://rmclient.org
+dead_checked: '2026-11-28'

@@ -14,7 +14,6 @@ downloads:
   url: https://github.com/snaildos/StreamBop/releases/download/v1.6.1/StreamBop-Setup-1.6.1.exe
 - name: StreamBop-Setup-1.6.1.exe.blockmap
   url: https://github.com/snaildos/StreamBop/releases/download/v1.6.1/StreamBop-Setup-1.6.1.exe.blockmap
-electron: 25.2.0
 aur:
 - fifo-bin
 - fifo-browser-bin
@@ -39,3 +38,8 @@ aur_downloads:
   name: fifo.desktop
   arch: any
   source: aur-bin
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/snaildos/StreamBop
+dead_checked: '2026-11-28'

@@ -11,6 +11,10 @@ downloads:
   name: jamovi-2.7.24.0-macos-arm64.dmg
   version: 2.7.24.0
 name: jamovi
-we_tried: we1.2.1:v2.7.30
 brew_installs: 100
 last_commit: '2026-11-28'
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/jamovi/jamovi
+dead_checked: '2026-11-28'

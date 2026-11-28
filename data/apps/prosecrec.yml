@@ -4,3 +4,8 @@ website: https://prosecrec.com
 name: ProSecrec
 last_commit: '2018-04-23'
 src: https://github.com/HydroCarbons/ProSecrec/archive/refs/heads/master.zip
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://github.com/HydroCarbons/ProSecrec
+dead_checked: '2026-11-28'

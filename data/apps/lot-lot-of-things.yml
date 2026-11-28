@@ -10,24 +10,12 @@ downloads:
   url: https://github.com/Jisco/LotOfThings/releases/download/v1.1.0/LoT.1.1.0.exe
 - name: LoT.1.1.0.portable.exe
   url: https://github.com/Jisco/LotOfThings/releases/download/v1.1.0/LoT.1.1.0.portable.exe
-aur:
-- visualfamilytree-bin
-electron: 4.2.12
-method: aur-depends
+aur: false
 name: LoT - Lot of Things
-evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/visualfamilytree-bin
-  found_in: visualfamilytree-bin
-  signal: depends on electron4; reported as the newest 4.x release (4.2.12)
 last_commit: '2021-12-31'
-aur_downloads:
-- url: https://github.com/Jisco/VisualFamilyTree/releases/download/v1.4.0/VisualFamilyTree.1.4.0.deb
-  name: VisualFamilyTree.1.4.0.deb
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/Jisco/VisualFamilyTree/v1.4.0/README.md
-  name: README.md
-  arch: any
-  source: aur-bin
 we_tried: we1.2.1+p1:v1.1.0
+dead: true
+dead_kind: discontinued
+dead_reason: no commit or release since 2021-12
+dead_source: https://github.com/Jisco/LotOfThings
+dead_checked: '2026-11-28'

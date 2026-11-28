@@ -1,3 +1,8 @@
 id: sftpclient
 website: https://purpleio.uk/client/download
 name: sFTP Client
+dead: true
+dead_kind: not-electron
+dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'
+dead_source: https://purpleio.uk/client/download
+dead_checked: '2026-11-28'
