@@ -64,3 +64,5 @@ electron_src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.
 prefer: homebrew
 prefer_reason: cask trilium-notes ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+pinned:
+- repository

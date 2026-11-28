@@ -5,3 +5,5 @@ electron: 17.3.1
 aur: false
 name: Knowte
 last_commit: '2026-11-27'
+pinned:
+- repository

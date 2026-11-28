@@ -3,3 +3,5 @@ repository: https://github.com/bryht/dian
 website: https://goo.gl/tVdhAB
 aur: false
 name: Dict
+pinned:
+- repository

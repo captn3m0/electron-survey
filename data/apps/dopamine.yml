@@ -44,3 +44,5 @@ last_commit: '2026-11-25'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+pinned:
+- website

@@ -4,3 +4,5 @@ website: https://github.com/brunurd/companion
 aur: false
 homebrew: false
 name: Companion
+pinned:
+- repository

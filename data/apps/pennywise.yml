@@ -3,3 +3,5 @@ website: https://github.com/kamranahmedse/pennywise
 homebrew: false
 name: Pennywise
 repository: https://github.com/nilbuild/pennywise
+pinned:
+- repository

@@ -32,3 +32,5 @@ evidence:
 prefer: homebrew
 prefer_reason: cask element ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+pinned:
+- repository

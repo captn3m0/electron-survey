@@ -8,3 +8,6 @@ unmaintained: true
 unmaintained_reason: repository archived
 unmaintained_source: https://github.com/cedoor/mindmapp
 unmaintained_checked: '2026-11-28'
+repository: https://github.com/cedoor/mindmapp
+pinned:
+- repository

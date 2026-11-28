@@ -2,3 +2,5 @@ id: upcount
 repository: https://github.com/namespace-ee/upcount
 website: https://www.upcount.app
 name: Upcount
+pinned:
+- repository

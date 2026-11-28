@@ -134,3 +134,5 @@ we_checked: 91de702b92b7
 prefer: homebrew
 prefer_reason: cask insomnia ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+pinned:
+- repository
