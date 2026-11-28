@@ -257,9 +257,106 @@ def _resolve_range(rng: str) -> str | None:
 # Main processor entry point
 # ---------------------------------------------------------------------------
 
+def _raw(repo: str, ref: str, path: str) -> str | None:
+    """Fetch one file from a repository without downloading its archive."""
+    try:
+        resp = _SESSION.get(f"https://raw.githubusercontent.com/{repo}/{ref}/{path}", timeout=60)
+    except requests.RequestException as exc:
+        log.warning("could not fetch %s/%s/%s: %s", repo, ref, path, exc)
+        return None
+    return resp.text if resp.ok else None
+
+
+def _mono_hit(entry: dict[str, Any], method: str, version: str, source: str, found_in: str, signal: str) -> dict[str, Any]:
+    kind = "lockfile" if method != "src-package-json" and method != "src-range-guess" else "manifest"
+    return {
+        "electron": version,
+        "method": method,
+        "electron_src": entry["src"],
+        "electron_src_commit": entry.get("last_commit"),
+        "evidence": {"kind": kind, "source": source, "found_in": found_in, "signal": signal},
+    }
+
+
+def _yarn_lock_version(text: str, spec: str) -> str | None:
+    """Version of the lock entry that satisfies exactly ``electron@<spec>`` (yarn v1 or berry)."""
+    wanted = {f"electron@{spec}", f"electron@npm:{spec}"}
+    in_block = False
+    for line in text.splitlines():
+        if line and not line[0].isspace() and line.rstrip().endswith(":"):
+            heads = {h.strip().strip('"') for h in line.rstrip()[:-1].split(",")}
+            in_block = bool(heads & wanted)
+        elif in_block and (m := re.match(r'\s+version:?\s+"?(\d+\.\d+\.\d+)', line)):
+            return m.group(1)
+    return None
+
+
+def _from_monorepo(entry: dict[str, Any]) -> dict[str, Any] | None:
+    """Read one app's pinned electron out of a monorepo without its full archive.
+
+    Every workspace has its own electron, so fetch only the lockfiles and the
+    app's own package.json, and select what belongs to ``repository_path``.
+    """
+    m = re.match(r"https://github\.com/([^/]+/[^/]+?)/archive/refs/(?:heads|tags)/(.+)\.zip$", entry["src"])
+    if not m:
+        return None
+    repo, ref = m.groups()
+    sub = entry["repository_path"]
+    base = f"https://raw.githubusercontent.com/{repo}/{ref}"
+
+    # The app's own package-lock.json, if it keeps one
+    if text := _raw(repo, ref, f"{sub}/package-lock.json"):
+        try:
+            lock = json.loads(text)
+            node = (lock.get("packages") or {}).get("node_modules/electron") or (lock.get("dependencies") or {}).get("electron") or {}
+            if v := re.search(r"(\d+\.\d+\.\d+)", str(node.get("version", ""))):
+                return _mono_hit(entry, "src-package-lock", v.group(1), f"{base}/{sub}/package-lock.json",
+                                 f"{sub}/package-lock.json", "electron pinned in package-lock.json")
+        except ValueError:
+            pass
+
+    # pnpm 10+ can prepend an env-lockfile document; the project one has importers
+    if text := _raw(repo, ref, "pnpm-lock.yaml"):
+        project: dict[str, Any] = {}
+        for doc in _yaml.safe_load_all(text):
+            if isinstance(doc, dict) and sub in (doc.get("importers") or {}):
+                project = doc["importers"][sub]
+        for kind in ("dependencies", "devDependencies"):
+            dep = (project.get(kind) or {}).get("electron")
+            if isinstance(dep, dict) and (v := re.search(r"(\d+\.\d+\.\d+)", str(dep.get("version")))):
+                return _mono_hit(entry, "src-pnpm-lock", v.group(1), f"{base}/pnpm-lock.yaml",
+                                 f"pnpm-lock.yaml (importer {sub})",
+                                 f"electron pinned in pnpm-lock.yaml ({dep.get('specifier')})")
+
+    # The app's package.json names the range; resolve it through the root yarn.lock
+    spec = None
+    if text := _raw(repo, ref, f"{sub}/package.json"):
+        try:
+            pkg = json.loads(text)
+            spec = (pkg.get("dependencies") or {}).get("electron") or (pkg.get("devDependencies") or {}).get("electron")
+        except ValueError:
+            pass
+    if not spec:
+        return None
+    if text := _raw(repo, ref, "yarn.lock"):
+        if v := _yarn_lock_version(text, spec):
+            return _mono_hit(entry, "src-yarn-lock", v, f"{base}/yarn.lock", "yarn.lock",
+                             f"electron@{spec} pinned in yarn.lock")
+    if exact := re.fullmatch(r"v?(\d+\.\d+\.\d+)", spec.strip()):
+        return _mono_hit(entry, "src-package-json", exact.group(1), f"{base}/{sub}/package.json",
+                         f"{sub}/package.json", f"electron pinned to exactly {spec}")
+    if resolved := _resolve_range(spec):
+        return _mono_hit(entry, "src-range-guess", resolved, f"{base}/{sub}/package.json",
+                         f"{sub}/package.json", f"no lockfile entry; range \"{spec}\" resolved to its highest known match")
+    return None
+
+
 def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     app_id: str = entry["id"]
     src_url: str = entry["src"]
+
+    if entry.get("repository_path"):
+        return _from_monorepo(entry)
 
     zip_path = _download_zip(src_url)
     if zip_path is None:
