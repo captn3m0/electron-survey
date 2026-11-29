@@ -1,25 +1,27 @@
 id: knowte
 repository: https://github.com/digimezzo/knowte-electron
 website: https://www.digimezzo.com
-latest: v3.0.1
-src: https://github.com/digimezzo/knowte-electron/archive/refs/tags/v3.0.1.zip
+latest: v3.1.0
+src: https://github.com/digimezzo/knowte-electron/archive/refs/tags/v3.1.0.zip
 downloads:
-- name: Knowte-3.0.1.AppImage
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.AppImage
-- name: Knowte-3.0.1.deb
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.deb
-- name: Knowte-3.0.1.dmg
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.dmg
-- name: Knowte-3.0.1.exe
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.exe
-- name: Knowte-3.0.1.pacman
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.pacman
-- name: Knowte-3.0.1.rpm
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.rpm
-- name: Knowte-3.0.1.snap
-  url: https://github.com/digimezzo/knowte/releases/download/v3.0.1/Knowte-3.0.1.snap
+- name: Knowte-3.1.0-arm.dmg
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0-arm.dmg
+- name: Knowte-3.1.0-intel.dmg
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0-intel.dmg
+- name: Knowte-3.1.0.AppImage
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.AppImage
+- name: Knowte-3.1.0.deb
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.deb
+- name: Knowte-3.1.0.exe
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.exe
+- name: Knowte-3.1.0.pacman
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.pacman
+- name: Knowte-3.1.0.rpm
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.rpm
+- name: Knowte-3.1.0.snap
+  url: https://github.com/digimezzo/knowte/releases/download/v3.1.0/Knowte-3.1.0.snap
 electron: 17.3.1
 aur:
 - vitomu
 name: Knowte
-last_commit: '2026-11-27'
+last_commit: '2026-11-28'
