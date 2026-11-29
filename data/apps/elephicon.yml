@@ -1,19 +1,15 @@
 id: elephicon
 repository: https://github.com/sprout2000/elephicon
 website: https://github.com/sprout2000/elephicon
-latest: v5.0.0
-src: https://github.com/sprout2000/elephicon/archive/refs/tags/v5.0.0.zip
+latest: v5.0.1
+src: https://github.com/sprout2000/elephicon/archive/refs/tags/v5.0.1.zip
 downloads:
-- name: Elephicon_5.0.0_aarch64.dmg
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.0/Elephicon_5.0.0_aarch64.dmg
-- name: Elephicon_5.0.0_macos_aarch64.zip
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.0/Elephicon_5.0.0_macos_aarch64.zip
-- name: Elephicon_5.0.0_windows_x64.zip
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.0/Elephicon_5.0.0_windows_x64.zip
-- name: Elephicon_5.0.0_x64-setup.exe
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.0/Elephicon_5.0.0_x64-setup.exe
-- name: Elephicon_5.0.0_x64_en-US.msi
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.0/Elephicon_5.0.0_x64_en-US.msi
+- name: Elephicon-5.0.1-1.x86_64.rpm
+  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.1/Elephicon-5.0.1-1.x86_64.rpm
+- name: Elephicon_5.0.1_amd64.AppImage
+  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.1/Elephicon_5.0.1_amd64.AppImage
+- name: Elephicon_5.0.1_amd64.deb
+  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.1/Elephicon_5.0.1_amd64.deb
 electron: 45.1.0
 method: src-package-lock
 aur:
@@ -32,4 +28,4 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/sprout2000/elephicon/archive/refs/tags/v4.3.1.zip
 brew_installs: 10
-last_commit: '2026-11-26'
+last_commit: '2026-11-28'
