@@ -23,3 +23,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v0.2.6
+aur_bin_versions:
+  rem-player-bin: 0.2.4-2

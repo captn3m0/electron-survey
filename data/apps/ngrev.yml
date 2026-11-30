@@ -42,3 +42,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ngrev-bin: 0.0.35-11

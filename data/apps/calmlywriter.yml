@@ -23,11 +23,13 @@ aur_downloads:
   name: eula.htm
   arch: any
   source: aur-bin
-- url: https://www.calmlywriter.com/pro/releases/calmly-writer-3-3.0.4.aarch64.rpm
-  name: calmly-writer-3-3.0.4.aarch64.rpm
+- url: https://www.calmlywriter.com/pro/releases/calmly-writer-3-3.0.9.aarch64.rpm
+  name: calmly-writer-3-3.0.9.aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://www.calmlywriter.com/pro/releases/calmly-writer-3-3.0.4.x86_64.rpm
-  name: calmly-writer-3-3.0.4.x86_64.rpm
+- url: https://www.calmlywriter.com/pro/releases/calmly-writer-3-3.0.9.x86_64.rpm
+  name: calmly-writer-3-3.0.9.x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  calmly-writer-bin: 3.0.9-1

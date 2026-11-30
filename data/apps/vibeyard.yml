@@ -48,11 +48,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-26'
 aur_downloads:
-- url: https://github.com/elirantutia/vibeyard/releases/download/v0.3.4/vibeyard_0.3.4_amd64.deb
-  name: vibeyard_0.3.4_amd64.deb
+- url: https://github.com/elirantutia/vibeyard/releases/download/v0.3.11/vibeyard_0.3.11_amd64.deb
+  name: vibeyard_0.3.11_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/elirantutia/vibeyard/v0.3.4/LICENSE
+- url: https://raw.githubusercontent.com/elirantutia/vibeyard/v0.3.11/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  vibeyard-bin: 0.3.11-1

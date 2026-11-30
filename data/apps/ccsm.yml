@@ -52,3 +52,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ccsm-bin: 0.2.20-1

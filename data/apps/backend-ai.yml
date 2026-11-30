@@ -11,15 +11,13 @@ evidence:
   found_in: backend.ai-desktop-26.7.3-linux-arm64.zip
   signal: which-electron version_file signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/lablup/backend.ai-webui/v26.7.3/manifest/backend-ai.iconset/icon_512x512%401x.png
-  name: icon_512x512%401x.png
-  arch: any
-  source: aur-bin
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.7.3/backend.ai-desktop-26.7.3-linux-arm64.zip
-  name: backend.ai-desktop-26.7.3-linux-arm64.zip
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
+  name: backend.ai-desktop-26.9.9-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.7.3/backend.ai-desktop-26.7.3-linux-x64.zip
-  name: backend.ai-desktop-26.7.3-linux-x64.zip
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-x64.deb
+  name: backend.ai-desktop-26.9.9-linux-x64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  backend-ai-desktop-bin: 26.9.9-1

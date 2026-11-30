@@ -40,3 +40,5 @@ aur_downloads:
   name: Codex-2.0.5-amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  codex-bin: 2.0.5-1

@@ -33,3 +33,5 @@ aur_downloads:
   name: d0phamine-music-player_1.2.0_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  d0phamine-music-player-bin: 1.2.0-3

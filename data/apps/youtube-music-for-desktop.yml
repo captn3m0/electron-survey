@@ -56,15 +56,17 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://raw.githubusercontent.com/Venipa/ytmdesktop2/v0.18.9/LICENSE
+- url: https://raw.githubusercontent.com/Venipa/ytmdesktop2/v1.9.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Venipa/ytmdesktop2/releases/download/v0.18.9/YouTube-Music-for-Desktop-0.18.9-arm64.AppImage
-  name: YouTube-Music-for-Desktop-0.18.9-arm64.AppImage
+- url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.9.1/YouTube-Music-for-Desktop-1.9.1-arm64.AppImage
+  name: YouTube-Music-for-Desktop-1.9.1-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Venipa/ytmdesktop2/releases/download/v0.18.9/YouTube-Music-for-Desktop-0.18.9.AppImage
-  name: YouTube-Music-for-Desktop-0.18.9.AppImage
+- url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.9.1/YouTube-Music-for-Desktop-1.9.1.AppImage
+  name: YouTube-Music-for-Desktop-1.9.1.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  youtube-music-for-desktop-bin: 1.9.1-1

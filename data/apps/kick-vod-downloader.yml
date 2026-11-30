@@ -36,3 +36,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  kick-vod-downloader-bin: 1.0.6-2

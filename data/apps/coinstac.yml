@@ -40,3 +40,5 @@ aur_downloads:
   name: COINSTAC-6.9.8-linux.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  coinstac-desktop-app-bin: 6.9.8-1

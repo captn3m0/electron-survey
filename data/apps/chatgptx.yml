@@ -35,3 +35,5 @@ aur_downloads:
   name: license
   arch: any
   source: aur-bin
+aur_bin_versions:
+  chatgptx-bin: 1.0.1-13

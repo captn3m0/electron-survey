@@ -30,3 +30,5 @@ aur_downloads:
   name: silex-desktop-2.7.30.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  silex-desktop-bin: 2.7.30-3

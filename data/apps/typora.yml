@@ -53,3 +53,5 @@ evidence:
   source: https://downloads.typoraio.cn/linux/typora_1.9.3_arm64.deb
   found_in: typora_1.9.3_arm64.deb
   signal: which-electron rg signal
+aur_bin_versions:
+  typora-free-bin: 1.9.3-2

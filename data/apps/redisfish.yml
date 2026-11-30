@@ -37,3 +37,5 @@ aur_downloads:
   name: RedisFish-1.0.2.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  redisfish-bin: 1.0.2-9

@@ -61,3 +61,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mdview-bin: 4.0.1-1

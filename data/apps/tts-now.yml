@@ -15,3 +15,5 @@ aur_downloads:
   name: tts-now-ubuntu-latest-1.0.6-33ac5a4.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tts-now-bin: 1.0.6-9

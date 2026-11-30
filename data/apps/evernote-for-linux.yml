@@ -26,3 +26,5 @@ aur_downloads:
   name: evernote-client_10.60.4-stable_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  evernote-for-linux-bin: 10.60.4-2

@@ -19,3 +19,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:a153e0120df7
+aur_bin_versions:
+  local-llama-bin: 1.0.2-2

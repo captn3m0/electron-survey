@@ -32,3 +32,5 @@ aur_downloads:
   name: Kurisu-1.2.0-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  kurisu-bin: 1.2.0-1

@@ -31,3 +31,5 @@ unmaintained_reason: Repo archived, no commits since 2022-12-26; upstream WeChat
   third-party clients like this.
 unmaintained_source: https://github.com/Riceneeder/electronic-wechat
 unmaintained_checked: '2026-08-28'
+aur_bin_versions:
+  electronic-wechat-uos-bin: 2.3.2-11

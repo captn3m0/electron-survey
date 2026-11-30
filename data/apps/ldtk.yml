@@ -49,3 +49,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.5.3
+aur_bin_versions:
+  ldtk-bin: 1.5.3-5

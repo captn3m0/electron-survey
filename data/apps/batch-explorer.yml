@@ -19,3 +19,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  batch-explorer-bin: 2.23.0_stable.1210-1

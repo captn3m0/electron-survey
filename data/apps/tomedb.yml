@@ -15,3 +15,5 @@ aur_downloads:
   name: tome-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tomedb-bin: 0.6.0-1

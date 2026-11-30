@@ -26,8 +26,8 @@ downloads:
 aur_votes: 10
 last_commit: '2026-11-20'
 aur_downloads:
-- url: https://github.com/piec/elecwhat/releases/download/v1.14.0/elecwhat-1.14.0.pacman
-  name: elecwhat-1.14.0.pacman
+- url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.pacman
+  name: elecwhat-1.16.2.pacman
   arch: any
   source: aur-bin
 evidence:
@@ -35,3 +35,5 @@ evidence:
   source: https://github.com/piec/elecwhat/releases/download/v1.14.0/elecwhat-1.14.0.x86_64.rpm
   found_in: elecwhat-1.14.0.x86_64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  elecwhat-bin: 1.16.2-1

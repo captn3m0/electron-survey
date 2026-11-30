@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:78bf75e48f4c
+aur_bin_versions:
+  aniflix-bin: 0.0.1-13

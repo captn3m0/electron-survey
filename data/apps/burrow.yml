@@ -11,7 +11,9 @@ evidence:
   found_in: burrow-1.9.0.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/BrandonXLF/burrow/releases/download/v1.9.0/burrow-1.9.0.x86_64.rpm
-  name: burrow-1.9.0.x86_64.rpm
+- url: https://github.com/BrandonXLF/burrow/releases/download/v1.11.0/burrow-1.11.0.x86_64.rpm
+  name: burrow-1.11.0.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  burrow-bin: 1.11.0-1

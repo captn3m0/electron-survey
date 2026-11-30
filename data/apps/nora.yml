@@ -22,3 +22,5 @@ aur_downloads:
   name: LICENSE.txt
   arch: any
   source: aur-bin
+aur_bin_versions:
+  nora-bin: 3.1.0_stable-2

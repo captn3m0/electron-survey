@@ -146,3 +146,5 @@ evidence:
   source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_x86_64.AppImage
   found_in: padloc_4.3.0_linux_electron_x86_64.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  padloc-bin: 4.3.0-8

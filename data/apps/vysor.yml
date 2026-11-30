@@ -45,3 +45,5 @@ aur_downloads:
   name: Vysor-linux-5.0.7.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  vysor-bin: 5.0.7-1

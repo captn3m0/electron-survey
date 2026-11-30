@@ -38,3 +38,5 @@ aur_downloads:
   name: LICENSE.txt
   arch: any
   source: aur-bin
+aur_bin_versions:
+  cubytext-bin: 0.0.4-5

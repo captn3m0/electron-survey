@@ -22,3 +22,5 @@ aur_downloads:
   name: Knowledge-0.8.5.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  knowledge-canvas-bin: 0.8.5-6

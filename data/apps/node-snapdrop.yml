@@ -36,3 +36,5 @@ aur_downloads:
   name: snapdrop_1.0.4_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  node-snapdrop-electron-bin: 1.0.4-8

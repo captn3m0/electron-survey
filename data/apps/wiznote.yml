@@ -35,3 +35,5 @@ aur_downloads:
   name: wiznote-desktop-0.1.107-linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  wiznote-desktop-bin: 0.1.107-2

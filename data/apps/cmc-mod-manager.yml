@@ -16,3 +16,5 @@ aur_downloads:
   name: cmc-mod-manager-linux.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  cmc-mod-manager-bin: 3.3.0-1

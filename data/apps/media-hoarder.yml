@@ -77,11 +77,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-19'
 aur_downloads:
-- url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.4/media-hoarder-1.5.4-linux-x64.rpm
-  name: media-hoarder-1.5.4-linux-x64.rpm
+- url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.pacman
+  name: media-hoarder-1.5.5-linux-x64.pacman
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/theMK2k/Media-Hoarder/v1.5.4/LICENSE.md
+- url: https://raw.githubusercontent.com/theMK2k/Media-Hoarder/v1.5.5/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  media-hoarder-bin: 1.5.5-1

@@ -34,3 +34,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  quasar-todo-bin: 0.1.4-7

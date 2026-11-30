@@ -13,7 +13,10 @@ evidence:
   found_in: Tangent-0.12.2.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.2.AppImage
-  name: Tangent-0.12.2.AppImage
+- url: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.10.AppImage
+  name: Tangent-0.12.10.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tangent-bin: 0.12.10-1
+  tangent-dev-bin: 0.12.2beta.3-1

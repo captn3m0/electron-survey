@@ -36,3 +36,5 @@ aur_downloads:
   name: salesforce2sql-0.12.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  salesforce2sql-bin: 0.12.0-1

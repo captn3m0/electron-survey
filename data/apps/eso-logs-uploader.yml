@@ -40,3 +40,5 @@ evidence:
   source: https://github.com/RPGLogs/Uploaders-esologs/releases/download/v6.0.2/ESO-Logs-Uploader-6.0.2.AppImage
   found_in: ESO-Logs-Uploader-6.0.2.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  eso-logs-uploader-bin: 6.0.2-1

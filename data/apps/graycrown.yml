@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:ab7f1ffd5317
+aur_bin_versions:
+  graycrown-bin: 1.2.2-5

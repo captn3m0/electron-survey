@@ -40,20 +40,16 @@ downloads:
 aur_votes: 10
 last_commit: '2026-11-23'
 aur_downloads:
-- url: https://raw.githubusercontent.com/Milkshiift/GoofCord/v2.3.0/LICENSE
+- url: https://raw.githubusercontent.com/Milkshiift/GoofCord/v2.3.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.0/GoofCord-2.3.0-linux-aarch64.rpm
-  name: GoofCord-2.3.0-linux-aarch64.rpm
+- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
+  name: GoofCord-2.3.1-linux-aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.0/GoofCord-2.3.0-linux-armv7l.rpm
-  name: GoofCord-2.3.0-linux-armv7l.rpm
-  arch: armv7h
-  source: aur-bin
-- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.0/GoofCord-2.3.0-linux-x86_64.rpm
-  name: GoofCord-2.3.0-linux-x86_64.rpm
+- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-x86_64.rpm
+  name: GoofCord-2.3.1-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
 evidence:
@@ -61,3 +57,5 @@ evidence:
   source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.0/GoofCord-2.3.0-linux-aarch64.rpm
   found_in: GoofCord-2.3.0-linux-aarch64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  goofcord-bin: 2.3.1-1

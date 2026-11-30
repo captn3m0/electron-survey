@@ -26,3 +26,5 @@ aur_downloads:
   name: elemntary-linux-x64-0.5.6.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  elemntary-bin: 0.5.6-13

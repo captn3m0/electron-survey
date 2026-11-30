@@ -17,3 +17,5 @@ aur_downloads:
   name: own3d-desktop-2.6.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  own3d-desktop-bin: 2.6.0-1

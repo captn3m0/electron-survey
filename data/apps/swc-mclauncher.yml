@@ -21,3 +21,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  swc-mclauncher-bin: 1.1.12-5

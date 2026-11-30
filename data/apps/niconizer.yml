@@ -30,3 +30,5 @@ aur_downloads:
   name: icon_512x512.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  niconizer-bin: 2.0.155-1

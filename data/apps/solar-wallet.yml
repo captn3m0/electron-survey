@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:cf64c0cbd76b
+aur_bin_versions:
+  solar-wallet-bin: 0.28.1-8

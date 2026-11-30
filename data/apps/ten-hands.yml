@@ -42,3 +42,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ten-hands-bin: 2.10.3-12

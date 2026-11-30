@@ -32,3 +32,5 @@ aur_downloads:
   name: Firetail-linux-x64-1.0.1.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  firetail-bin: 1.0.1-2

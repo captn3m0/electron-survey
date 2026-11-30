@@ -79,7 +79,7 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
-last_commit: '2026-11-28'
+last_commit: '2026-11-30'
 emudhra:
   status: missing
   found: 0
@@ -93,3 +93,4 @@ we_checked: 1050384213b9
 prefer: homebrew
 prefer_reason: cask joplin ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_votes: 100

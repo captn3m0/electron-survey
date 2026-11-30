@@ -23,3 +23,5 @@ aur_downloads:
   name: tiddlywiki-app-4.9.16-x64.pacman
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  tiddlywiki-app-bin: 4.9.16-1

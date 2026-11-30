@@ -36,16 +36,16 @@ downloads:
 aur_votes: 10
 last_commit: '2026-11-24'
 aur_downloads:
-- url: https://raw.githubusercontent.com/REVENGE977/stremio-enhanced/v1.2.0/LICENSE.md
+- url: https://raw.githubusercontent.com/REVENGE977/stremio-enhanced/v1.2.1/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
-- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.0/Stremio.Enhanced-1.2.0-arm64.AppImage
-  name: Stremio.Enhanced-1.2.0-arm64.AppImage
+- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.1/Stremio.Enhanced-1.2.1-arm64.AppImage
+  name: Stremio.Enhanced-1.2.1-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.0/Stremio.Enhanced-1.2.0.AppImage
-  name: Stremio.Enhanced-1.2.0.AppImage
+- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.1/Stremio.Enhanced-1.2.1.AppImage
+  name: Stremio.Enhanced-1.2.1.AppImage
   arch: x86_64
   source: aur-bin
 evidence:
@@ -53,3 +53,5 @@ evidence:
   source: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.2.0/Stremio.Enhanced-1.2.0-arm64.AppImage
   found_in: Stremio.Enhanced-1.2.0-arm64.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  stremio-enhanced-bin: 1.2.1-1

@@ -42,3 +42,5 @@ aur_downloads:
   name: DistributionZ-1.1.4.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  distributionz-bin: 1.1.4-12

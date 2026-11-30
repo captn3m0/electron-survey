@@ -11,12 +11,14 @@ evidence:
   found_in: aesir-wallet-bin
   signal: depends on electron30; reported as the newest 30.x release (30.5.1)
 aur_downloads:
-- url: https://github.com/kryptokrona/aesir-wallet/releases/download/1.0.8/Aesir_1.0.8_amd64.deb
-  name: Aesir_1.0.8_amd64.deb
+- url: https://github.com/kryptokrona/aesir-wallet/releases/download/1.0.11/Aesir_1.0.11_amd64.deb
+  name: Aesir_1.0.11_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/kryptokrona/aesir-wallet/1.0.8/LICENSE
+- url: https://raw.githubusercontent.com/kryptokrona/aesir-wallet/1.0.11/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:83a519421001
+aur_bin_versions:
+  aesir-wallet-bin: 1.0.11-1

@@ -15,3 +15,5 @@ aur_downloads:
   name: Casterr-2.0.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  casterr-bin: 2.0.0-6

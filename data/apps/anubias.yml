@@ -15,3 +15,5 @@ aur_downloads:
   name: Anubias-1.0.0-beta1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  anubias-bin: 1.0.0_beta1-11

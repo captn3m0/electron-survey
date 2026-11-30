@@ -39,8 +39,8 @@ electron_src: https://github.com/lacymorrow/crossover/archive/refs/tags/v3.4.1.z
 aur_votes: 1
 last_commit: '2026-11-25'
 aur_downloads:
-- url: https://github.com/lacymorrow/crossover/releases/download/v3.4.1/CrossOver-3.4.1-amd64.deb
-  name: CrossOver-3.4.1-amd64.deb
+- url: https://github.com/lacymorrow/crossover/releases/download/v3.4.5/CrossOver-3.4.5-amd64.deb
+  name: CrossOver-3.4.5-amd64.deb
   arch: x86_64
   source: aur-bin
 evidence:
@@ -48,3 +48,5 @@ evidence:
   source: https://github.com/lacymorrow/crossover/releases/download/v3.4.1/CrossOver-3.4.1-amd64.deb
   found_in: CrossOver-3.4.1-amd64.deb
   signal: which-electron rg signal
+aur_bin_versions:
+  crossover-overlay-bin: 3.4.5-1

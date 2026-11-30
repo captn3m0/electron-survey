@@ -44,3 +44,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ooniprobe-desktop-bin: 3.10.1-1

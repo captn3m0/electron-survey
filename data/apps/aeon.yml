@@ -48,3 +48,5 @@ aur_downloads:
   name: aeon-0.2.22-1.x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  aeon-bin: 0.2.22-13

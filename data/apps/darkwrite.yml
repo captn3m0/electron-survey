@@ -24,7 +24,9 @@ evidence:
   signal: depends on electron42; reported as the newest 42.x release (42.7.0)
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/astudentinearth/darkwrite/releases/download/v1.2.3-beta.1/Darkwrite.AppImage
-  name: Darkwrite.AppImage
+- url: https://github.com/astudentinearth/darkwrite/releases/download/v1.3.2-beta.1/Darkwrite.deb
+  name: Darkwrite.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  darkwrite-bin: 1.3.2beta.1-1

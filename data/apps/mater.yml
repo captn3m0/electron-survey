@@ -29,3 +29,5 @@ aur_downloads:
   name: Mater-linux-x64-2.0.3.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mater-bin: 2.0.3-1

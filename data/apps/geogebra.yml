@@ -35,3 +35,5 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+aur_bin_versions:
+  geogebra-6-bin: 6.0.804.0-1

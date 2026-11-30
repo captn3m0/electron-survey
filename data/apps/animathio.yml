@@ -11,11 +11,13 @@ evidence:
   found_in: AniMathIO-1.6.3.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/AniMathIO/AniMathIO/releases/download/animathio-v1.6.3/AniMathIO-1.6.3.AppImage
-  name: AniMathIO-1.6.3.AppImage
+- url: https://github.com/AniMathIO/AniMathIO/releases/download/v2.3.1/AniMathIO_2.3.1_amd64.deb
+  name: AniMathIO_2.3.1_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/AniMathIO/AniMathIO/animathio-v1.6.3/LICENSE
+- url: https://raw.githubusercontent.com/AniMathIO/AniMathIO/v2.3.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  animathio-bin: 2.3.1-1

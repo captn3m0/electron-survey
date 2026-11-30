@@ -44,3 +44,5 @@ aur_downloads:
   name: venom86-1.0.3.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  venom86-bin: 1.0.3-1

@@ -11,11 +11,13 @@ evidence:
   found_in: sqlark-bin
   signal: depends on electron32; reported as the newest 32.x release (32.3.3)
 aur_downloads:
-- url: https://download.sqlark.com/fullPackage/Linux/408830/SQLark_V3.10_linux_arm64.rpm
-  name: SQLark_V3.10_linux_arm64.rpm
+- url: https://download.sqlark.com/fullPackage/Linux/324439/SQLark_V4.4_linux_arm64.deb
+  name: SQLark_V4.4_linux_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://download.sqlark.com/fullPackage/Linux/408830/SQLark_V3.10_linux_x86_64.rpm
-  name: SQLark_V3.10_linux_x86_64.rpm
+- url: https://download.sqlark.com/fullPackage/Linux/324439/SQLark_V4.4_linux_x86_64.deb
+  name: SQLark_V4.4_linux_x86_64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  sqlark-bin: 4.4-1

@@ -15,3 +15,5 @@ aur_downloads:
   name: feidao_latest.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  feidao-bin: 1.0.0-11

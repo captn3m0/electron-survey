@@ -65,11 +65,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-23'
 aur_downloads:
-- url: https://github.com/author-more/penpot-desktop/releases/download/v0.23.2/penpot-desktop-aarch64.rpm
-  name: penpot-desktop-aarch64.rpm
+- url: https://github.com/author-more/penpot-desktop/releases/download/v1.0.1/penpot-desktop-arm64.deb
+  name: penpot-desktop-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/author-more/penpot-desktop/releases/download/v0.23.2/penpot-desktop-x86_64.rpm
-  name: penpot-desktop-x86_64.rpm
+- url: https://github.com/author-more/penpot-desktop/releases/download/v1.0.1/penpot-desktop-amd64.deb
+  name: penpot-desktop-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  penpot-desktop-bin: 1.0.1-1

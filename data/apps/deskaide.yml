@@ -18,3 +18,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  deskaide-bin: 1.0.0_alpha.16-10

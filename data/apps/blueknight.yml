@@ -27,3 +27,5 @@ aur_downloads:
   name: blueknight-launcher-deb-1.2.4.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  blueknight-bin: 1.2.4-2

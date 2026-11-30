@@ -18,3 +18,5 @@ aur_downloads:
   name: mailcowclient-0.0.10.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mailcowclient-bin: 0.0.10-1

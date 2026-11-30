@@ -52,3 +52,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  memocast-bin: 2.2.3-2

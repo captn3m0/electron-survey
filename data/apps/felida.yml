@@ -24,3 +24,5 @@ aur_downloads:
   name: Felida.Browser-0.2.4.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  felida-bin: 0.2.4-10

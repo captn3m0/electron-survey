@@ -39,3 +39,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  arctis-monitor-bin: 0.0.14-2

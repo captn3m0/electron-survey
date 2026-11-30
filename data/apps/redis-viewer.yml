@@ -41,8 +41,14 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-21'
 aur_downloads:
-- url: https://github.com/redisviewer/RedisViewer/releases/download/v2.4.9/Redis.Viewer-2.4.9-linux.pacman
-  name: Redis.Viewer-2.4.9-linux.pacman
-  arch: any
+- url: https://github.com/redisviewer/RedisViewer/releases/download/v3.4.1/RedisViewer_3.4.1_linux_arm64_bin.tar.gz
+  name: RedisViewer_3.4.1_linux_arm64_bin.tar.gz
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/redisviewer/RedisViewer/releases/download/v3.4.1/RedisViewer_3.4.1_linux_amd64_bin.tar.gz
+  name: RedisViewer_3.4.1_linux_amd64_bin.tar.gz
+  arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:v3.4.1
+aur_bin_versions:
+  redis-viewer-bin: 3.4.1-1

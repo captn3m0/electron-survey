@@ -39,11 +39,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-24'
 aur_downloads:
-- url: https://github.com/jooy2/flaru/releases/download/1.15.0/Flare.Player.1.15.0_x86_64.rpm
-  name: Flare.Player.1.15.0_x86_64.rpm
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/jooy2/flaru/1.15.0/LICENSE
+- url: https://raw.githubusercontent.com/jooy2/flaru/1.16.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+- url: https://github.com/jooy2/flare/releases/download/1.16.0/flare-player_1.16.0_amd64.deb
+  name: flare-player_1.16.0_amd64.deb
+  arch: x86_64
+  source: aur-bin
+aur_bin_versions:
+  flare-player-bin: 1.16.0-1

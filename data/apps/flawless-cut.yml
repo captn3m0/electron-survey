@@ -31,3 +31,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:1.2.2
+aur_bin_versions:
+  flawless-cut-bin: 1.2.2-1

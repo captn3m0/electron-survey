@@ -23,11 +23,13 @@ evidence:
 aur_votes: 1
 brew_installs: 100
 aur_downloads:
-- url: https://open.u-tools.cn/download/utools_7.8.0_amd64.deb
-  name: utools_7.8.0_amd64.deb
+- url: https://open.u-tools.cn/download/utools_8.0.2_amd64.deb
+  name: utools_8.0.2_amd64.deb
   arch: any
   source: aur-bin
-- url: https://u.tools/agreement.html
+- url: https://www.u-tools.cn/docs/agreement.html
   name: agreement.html
   arch: any
   source: aur-bin
+aur_bin_versions:
+  utools-bin: 8.0.2-3

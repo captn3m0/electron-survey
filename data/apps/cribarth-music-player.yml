@@ -31,3 +31,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.2.1
+aur_bin_versions:
+  cribarth-music-player-bin: 1.2.1-1

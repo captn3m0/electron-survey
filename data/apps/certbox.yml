@@ -23,3 +23,5 @@ aur_downloads:
   name: certbox-1.9.3-1.x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  certbox-bin: 1.9.3-1

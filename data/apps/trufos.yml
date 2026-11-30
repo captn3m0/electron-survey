@@ -18,3 +18,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:ca28c877521e
+aur_bin_versions:
+  trufos-bin: 0.8.0-1

@@ -15,3 +15,5 @@ aur_downloads:
   name: setup-0.0.4-2.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  aniship-bin: 0.0.4.2-10

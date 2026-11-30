@@ -16,3 +16,5 @@ aur_downloads:
   name: ubuntu-latest-app.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  reor-bin: 0.2.32-1

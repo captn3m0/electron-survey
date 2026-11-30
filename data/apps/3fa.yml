@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:56c470185fb9
+aur_bin_versions:
+  3fa-bin: 1.0.1-6

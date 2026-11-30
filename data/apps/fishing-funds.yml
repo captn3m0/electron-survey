@@ -64,3 +64,5 @@ unmaintained_checked: '2026-11-28'
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (fishing-funds-bin) repackages
   the vendor binary
+aur_bin_versions:
+  fishing-funds-bin: 8.8.0-1

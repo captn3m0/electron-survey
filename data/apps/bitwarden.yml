@@ -57,7 +57,7 @@ latest: cli-v2026.11.1
 src: https://github.com/bitwarden/clients/archive/refs/tags/cli-v2026.11.1.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-11-28'
+last_commit: '2026-11-29'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.7.0/bitwarden_2026.7.0_arm64.tar.gz
@@ -77,8 +77,9 @@ aur_downloads:
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  bitwarden-bin: 2026.6.1-1
+  bitwarden-bin: 2026.11.0-2
 we_checked: f5de98404974
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_votes: 10

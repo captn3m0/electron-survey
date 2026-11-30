@@ -23,11 +23,13 @@ evidence:
   found_in: wolai-1.2.12-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
-- url: https://cdn.wostatic.cn/dist/installers/wolai_1.2.12_arm64.deb
-  name: wolai_1.2.12_arm64.deb
+- url: https://cdn.wostatic.cn/dist/installers/wolai_1.3.5_arm64.deb
+  name: wolai_1.3.5_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://cdn.wostatic.cn/dist/installers/wolai_1.2.12_amd64.deb
-  name: wolai_1.2.12_amd64.deb
+- url: https://cdn.wostatic.cn/dist/installers/wolai_1.3.5_amd64.deb
+  name: wolai_1.3.5_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  wolai-bin: 1.3.5-1

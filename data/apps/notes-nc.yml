@@ -34,3 +34,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  notes-nc-bin: 0.8.0-8

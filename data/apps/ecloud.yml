@@ -25,3 +25,5 @@ we_tried: we1.2.1+p1:urls:8f0cd3ed11e1
 prefer: homebrew
 prefer_reason: cask cloud189 ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_bin_versions:
+  ecloud-bin: 1.1.0_1_plus_a1-5

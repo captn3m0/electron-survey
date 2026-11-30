@@ -6,16 +6,16 @@ aur:
 electron: 43.1.1
 method: which-electron-rg
 aur_downloads:
-- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.8.6/Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
-  name: Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
+- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
+  name: Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.8.6/Kiwix-JS-Electron-3.8.6-E-i386.AppImage
-  name: Kiwix-JS-Electron-3.8.6-E-i386.AppImage
+- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E-i386.AppImage
+  name: Kiwix-JS-Electron-3.9.3-E-i386.AppImage
   arch: i686
   source: aur-bin
-- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.8.6/Kiwix-JS-Electron-3.8.6-E.AppImage
-  name: Kiwix-JS-Electron-3.8.6-E.AppImage
+- url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E.AppImage
+  name: Kiwix-JS-Electron-3.9.3-E.AppImage
   arch: x86_64
   source: aur-bin
 evidence:
@@ -23,3 +23,5 @@ evidence:
   source: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.8.6/Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
   found_in: Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  kiwix-js-electron-bin: 3.9.3-1

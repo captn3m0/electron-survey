@@ -30,3 +30,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  envkey-desktop-bin: 2.4.18-4

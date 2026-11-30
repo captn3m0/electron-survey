@@ -15,3 +15,5 @@ aur_downloads:
   name: serina-0-4-0-linux-x64.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  serina-bin: 0.4.0-6

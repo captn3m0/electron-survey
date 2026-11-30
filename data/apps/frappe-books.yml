@@ -100,3 +100,5 @@ aur_downloads:
   source: aur-bin
 homebrew_deprecated: true
 homebrew_deprecation_reason: discontinued
+aur_bin_versions:
+  frappe-books-bin: 0.36.0-1

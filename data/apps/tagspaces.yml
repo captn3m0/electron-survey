@@ -77,7 +77,9 @@ aur_votes: 10
 brew_installs: 100
 last_commit: '2026-11-23'
 aur_downloads:
-- url: https://github.com/tagspaces/tagspaces/releases/download/v6.13.12/tagspaces-linux-amd64-6.13.12.deb
-  name: tagspaces-linux-amd64-6.13.12.deb
+- url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-amd64-6.15.1.deb
+  name: tagspaces-linux-amd64-6.15.1.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tagspaces-bin: 6.15.1-1

@@ -63,3 +63,5 @@ aur_downloads:
   name: sabaki-v0.60.0-linux-x64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  sabaki-bin: 0.60.0-1

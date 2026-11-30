@@ -15,11 +15,13 @@ aur_downloads:
   name: about-service.html
   arch: any
   source: aur-bin
-- url: https://dlydbg.cmzq-office.com/pc/uos_1.0.6_arm64.deb
-  name: uos_1.0.6_arm64.deb
+- url: https://dlydbg.cmzq-office.com/pc/uos_1.0.8_arm64.deb
+  name: uos_1.0.8_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://dlydbg.cmzq-office.com/pc/uos_1.0.6_amd64.deb
-  name: uos_1.0.6_amd64.deb
+- url: https://dlydbg.cmzq-office.com/pc/uos_1.0.8_amd64.deb
+  name: uos_1.0.8_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  yidongbangong-bin: 1.0.8-1

@@ -72,3 +72,5 @@ aur_downloads:
   name: khiops-visualization-11.5.0.x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  khiops-visualization-bin: 11.5.0-1

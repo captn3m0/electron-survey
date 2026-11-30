@@ -24,3 +24,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.9.4
+aur_bin_versions:
+  nft-viewer-bin: 1.9.2-9

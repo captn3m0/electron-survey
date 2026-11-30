@@ -37,7 +37,9 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-17'
 aur_downloads:
-- url: https://github.com/BERNARDO31P/FastDownloader/releases/download/v0.8.5/fastdownloader-0.8.5.pacman
-  name: fastdownloader-0.8.5.pacman
+- url: https://github.com/BERNARDO31P/FastDownloader/releases/download/v0.9.1/fastdownloader-0.9.1.pacman
+  name: fastdownloader-0.9.1.pacman
   arch: any
   source: aur-bin
+aur_bin_versions:
+  fastdownloader-bin: 0.9.1-1

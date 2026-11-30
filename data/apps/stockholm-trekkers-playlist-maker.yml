@@ -30,8 +30,10 @@ evidence:
   signal: depends on electron37; reported as the newest 37.x release (37.10.3)
 last_commit: '2026-10-26'
 aur_downloads:
-- url: https://github.com/viggoStrom/Stockholm-Trekkers-Playlist-Maker/releases/download/v3.0.9/stockholm-trekkers-playlist-maker_3.0.9_amd64.deb
-  name: stockholm-trekkers-playlist-maker_3.0.9_amd64.deb
+- url: https://github.com/VenaStrom/Stockholm-Trekkers-Playlist-Maker/releases/download/v4.3.3/Stockholm.Trekkers.Playlist.Maker_4.3.3_amd64.deb
+  name: Stockholm.Trekkers.Playlist.Maker_4.3.3_amd64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v4.3.3
+aur_bin_versions:
+  stockholm-trekkers-playlist-maker-bin: 4.3.3-1

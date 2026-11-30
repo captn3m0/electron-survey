@@ -19,3 +19,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  monit-bin: 0.8.1-10

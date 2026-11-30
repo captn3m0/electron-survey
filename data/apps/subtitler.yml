@@ -50,3 +50,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  subtitler-bin: 1.5.5-11

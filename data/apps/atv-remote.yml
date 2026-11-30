@@ -40,3 +40,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  atv-remote-bin: 1.4.5-1

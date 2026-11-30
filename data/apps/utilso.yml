@@ -15,3 +15,5 @@ aur_downloads:
   name: Utilso-4.4.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  utilso-bin: 4.4.0-8

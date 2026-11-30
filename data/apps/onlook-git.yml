@@ -68,3 +68,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:v2.0.2
+aur_bin_versions:
+  onlook-bin: 0.2.32-1

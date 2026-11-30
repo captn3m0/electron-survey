@@ -11,16 +11,18 @@ evidence:
   found_in: apiflow-bin
   signal: depends on electron32; reported as the newest 32.x release (32.3.3)
 aur_downloads:
-- url: https://raw.githubusercontent.com/trueleaf/apiflow/v0.9.73/LICENSE
+- url: https://raw.githubusercontent.com/trueleaf/apiflow/v0.9.84/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/trueleaf/apiflow/releases/download/v0.9.73/Apiflow-0.9.73-arm64.deb
-  name: Apiflow-0.9.73-arm64.deb
+- url: https://github.com/trueleaf/apiflow/releases/download/v0.9.84/ApiFlow_0.9.84_arm64.deb
+  name: ApiFlow_0.9.84_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/trueleaf/apiflow/releases/download/v0.9.73/Apiflow-0.9.73-amd64.deb
-  name: Apiflow-0.9.73-amd64.deb
+- url: https://github.com/trueleaf/apiflow/releases/download/v0.9.84/ApiFlow_0.9.84_amd64.deb
+  name: ApiFlow_0.9.84_amd64.deb
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:fa0f664ff7e3
+aur_bin_versions:
+  apiflow-bin: 0.9.84-1

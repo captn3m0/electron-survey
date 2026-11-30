@@ -34,3 +34,5 @@ aur_downloads:
   name: icon_512x512.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  jasperapp-bin: 1.1.2-11

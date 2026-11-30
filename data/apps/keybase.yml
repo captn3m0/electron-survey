@@ -50,3 +50,4 @@ we_checked: 9f61543ded55
 prefer: homebrew
 prefer_reason: cask keybase ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_votes: 100

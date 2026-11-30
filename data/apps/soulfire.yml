@@ -11,11 +11,13 @@ evidence:
   found_in: SoulFire-2.9.0-aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/AlexProgrammerDE/SoulFireClient/releases/download/2.9.0/SoulFire-2.9.0-aarch64.rpm
-  name: SoulFire-2.9.0-aarch64.rpm
+- url: https://github.com/AlexProgrammerDE/SoulFireClient/releases/download/2.10.8/SoulFire-2.10.8-aarch64.pacman
+  name: SoulFire-2.10.8-aarch64.pacman
   arch: aarch64
   source: aur-bin
-- url: https://github.com/AlexProgrammerDE/SoulFireClient/releases/download/2.9.0/SoulFire-2.9.0-x86_64.rpm
-  name: SoulFire-2.9.0-x86_64.rpm
+- url: https://github.com/AlexProgrammerDE/SoulFireClient/releases/download/2.10.8/SoulFire-2.10.8-x64.pacman
+  name: SoulFire-2.10.8-x64.pacman
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  soulfire-bin: 2.10.8-1

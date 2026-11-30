@@ -19,3 +19,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:38c066621c4d
+aur_bin_versions:
+  joindesktop-bin: 1.1.3-2

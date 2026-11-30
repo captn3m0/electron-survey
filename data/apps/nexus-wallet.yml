@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:13935c528013
+aur_bin_versions:
+  nexus-wallet-bin: 3.1.5-2

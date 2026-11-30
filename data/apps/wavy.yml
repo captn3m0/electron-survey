@@ -21,11 +21,9 @@ evidence:
 aur_votes: 1
 last_commit: '2024-11-01'
 aur_downloads:
-- url: https://github.com/novrain/wavy/releases/download/1.0.1/wavy-1.0.0-1.x86_64.rpm
-  name: wavy-1.0.0-1.x86_64.rpm
+- url: https://github.com/JedPlayYT/wavy/releases/download/v1.1.7/Wavy-1.1.7-amd64.deb
+  name: Wavy-1.1.7-amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/novrain/wavy/1.0.1/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
+aur_bin_versions:
+  wavy-bin: 1.1.7-1

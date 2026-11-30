@@ -11,7 +11,9 @@ evidence:
   found_in: apm-3.10.0-1.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/team-apm/apm/releases/download/v3.10.0/apm-3.10.0-1.x86_64.rpm
-  name: apm-3.10.0-1.x86_64.rpm
+- url: https://github.com/team-apm/apm/releases/download/v3.15.0/apm-3.15.0-1.x86_64.rpm
+  name: apm-3.15.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  aviutl-package-manager-bin: 3.15.0-1

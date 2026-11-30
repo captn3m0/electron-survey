@@ -40,3 +40,5 @@ aur_downloads:
   name: 256x256.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  desktop-schedule-bin: 1.1.0-8

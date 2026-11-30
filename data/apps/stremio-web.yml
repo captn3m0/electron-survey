@@ -27,7 +27,9 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-21'
 aur_downloads:
-- url: https://github.com/Zaarrg/stremio-web-desktop/releases/download/v612/stremio-web-desktop-1.0.0-1.x86_64.rpm
+- url: https://github.com/Zaarrg/stremio-web-desktop/releases/download/v703/stremio-web-desktop-1.0.0-1.x86_64.rpm
   name: stremio-web-desktop-1.0.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  stremio-web-desktop-bin: 703-1

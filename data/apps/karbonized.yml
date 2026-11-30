@@ -38,8 +38,10 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-10-01'
 aur_downloads:
-- url: https://github.com/yossTheDev/karbonized/releases/download/v1.12.0/karbonized-1.12.0.AppImage
-  name: karbonized-1.12.0.AppImage
+- url: https://github.com/yossTheDev/karbonized/releases/download/v2.2.0/karbonized-2.2.0.pacman
+  name: karbonized-2.2.0.pacman
   arch: any
   source: aur-bin
 aur_votes: 1
+aur_bin_versions:
+  karbonized-bin: 2.2.0-1

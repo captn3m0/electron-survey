@@ -40,3 +40,5 @@ aur_downloads:
   name: DarkOrbit-Client-2.8.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  darkorbit-client-bin: 2.8.0-9

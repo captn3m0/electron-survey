@@ -48,3 +48,5 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (pencil-bin) repackages the vendor
   binary
+aur_bin_versions:
+  pencil-bin: 3.1.1-1

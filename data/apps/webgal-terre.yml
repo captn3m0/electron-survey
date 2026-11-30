@@ -51,15 +51,17 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-21'
 aur_downloads:
-- url: https://raw.githubusercontent.com/MakinoharaShoko/WebGAL_Terre/4.6.2/LICENSE
+- url: https://raw.githubusercontent.com/MakinoharaShoko/WebGAL_Terre/4.6.7/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.2/WebGAL_Terre_Linux_Arm64_4.6.2.zip
-  name: WebGAL_Terre_Linux_Arm64_4.6.2.zip
+- url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
+  name: WebGAL_Terre_Linux_Arm64_4.6.7.zip
   arch: aarch64
   source: aur-bin
-- url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.2/WebGAL_Terre_Linux_4.6.2.zip
-  name: WebGAL_Terre_Linux_4.6.2.zip
+- url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
+  name: WebGAL_Terre_Linux_4.6.7.zip
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  webgal-terre-bin: 4.6.7-1

@@ -69,3 +69,5 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (panwriter-bin) repackages the
   vendor binary
+aur_bin_versions:
+  panwriter-bin: 0.8.10-1

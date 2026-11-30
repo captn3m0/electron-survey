@@ -36,3 +36,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  pgdm-ui-bin: 1.0.0-1

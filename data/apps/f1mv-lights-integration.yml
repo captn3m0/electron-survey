@@ -16,3 +16,5 @@ aur_downloads:
   name: F1MV-Lights-Integration-3.4.2.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  f1mv-lights-integration-bin: 3.4.2-1

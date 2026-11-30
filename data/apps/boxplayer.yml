@@ -12,11 +12,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.7/boxplayer-5.0.7-linux-arm64.AppImage
-  name: boxplayer-5.0.7-linux-arm64.AppImage
+- url: https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.48/boxplayer-5.0.48-linux-aarch64.pacman
+  name: boxplayer-5.0.48-linux-aarch64.pacman
   arch: aarch64
   source: aur-bin
-- url: https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.7/boxplayer-5.0.7-linux-x86_64.AppImage
-  name: boxplayer-5.0.7-linux-x86_64.AppImage
+- url: https://github.com/gaozhangmin/boxplayer/releases/download/v5.0.48/boxplayer-5.0.48-linux-x64.pacman
+  name: boxplayer-5.0.48-linux-x64.pacman
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  boxplayer-bin: 5.0.48-1

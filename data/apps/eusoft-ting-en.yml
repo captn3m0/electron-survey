@@ -11,8 +11,10 @@ evidence:
   found_in: eusoft-ting-en-bin
   signal: depends on electron11; reported as the newest 11.x release (11.5.0)
 aur_downloads:
-- url: https://static.frdic.com/pkg/ting_en/ting_en.deb
+- url: https://static.frdic.com/pkg/ting_en/ting_en.deb?v=26.9.1
   name: ting_en.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:beddd4cf1408
+aur_bin_versions:
+  eusoft-ting-en-bin: 26.9.1-1

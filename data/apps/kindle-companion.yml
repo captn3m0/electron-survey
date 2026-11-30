@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:698cc408a631
+aur_bin_versions:
+  kindle-companion-bin: 1.0.6-12

@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:04116eeb9997
+aur_bin_versions:
+  tome-bin: 0.11.1-2

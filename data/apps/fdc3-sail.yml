@@ -19,3 +19,5 @@ aur_downloads:
   name: FDC3-Sail-22.12.6-1030.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  fdc3-sail-bin: 22.12.6_1030-9

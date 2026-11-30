@@ -11,11 +11,13 @@ evidence:
   found_in: Chirpity-x86_64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/Mattk70/Chirpity-Electron/releases/download/v5.15.0/Chirpity-x86_64.AppImage
+- url: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.3.1/Chirpity-x86_64.AppImage
   name: Chirpity-x86_64.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/Mattk70/Chirpity-Electron/v5.15.0/license.txt
+- url: https://raw.githubusercontent.com/Mattk70/Chirpity-Electron/v6.3.1/license.txt
   name: license.txt
   arch: any
   source: aur-bin
+aur_bin_versions:
+  chirpity-bin: 6.3.1-1

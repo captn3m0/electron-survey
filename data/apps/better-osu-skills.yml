@@ -29,3 +29,5 @@ aur_downloads:
   name: better-osu-skills-1.0.6.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  better-osu-skills-bin: 1.0.6-7

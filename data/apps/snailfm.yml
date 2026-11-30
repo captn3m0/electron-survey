@@ -24,3 +24,5 @@ aur_downloads:
   name: SnailFM-2.1.8.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  snailfm-bin: 2.1.8-6

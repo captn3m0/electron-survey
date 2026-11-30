@@ -11,7 +11,9 @@ evidence:
   found_in: ShuTu-Linux-1.0.7.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/ShuTu-1.0.7/ShuTu-Linux-1.0.7.rpm
-  name: ShuTu-Linux-1.0.7.rpm
+- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/shutu-mirror/ShuTu-Linux-1.0.7.deb
+  name: ShuTu-Linux-1.0.7.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  shutu-client-bin: 1.0.7-5

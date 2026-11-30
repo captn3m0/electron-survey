@@ -30,12 +30,14 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-29'
 aur_downloads:
-- url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.70/encrypt0r-linux-deb.zip
+- url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-linux-deb.zip
   name: encrypt0r-linux-deb.zip
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/kunalnagar/encrypt0r/v3.12.70/LICENSE.md
+- url: https://raw.githubusercontent.com/kunalnagar/encrypt0r/v3.12.72/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v3.12.72
+aur_bin_versions:
+  encrypt0r-bin: 3.12.72-1

@@ -71,7 +71,9 @@ aur_votes: 10
 brew_installs: 100
 last_commit: '2022-04-21'
 aur_downloads:
-- url: https://github.com/ramboxapp/download/releases/download/v2.7.0/Rambox-2.7.0-linux-x64.deb
-  name: Rambox-2.7.0-linux-x64.deb
+- url: https://github.com/ramboxapp/download/releases/download/v3.2.0/Rambox-3.2.0-linux-x64.deb
+  name: Rambox-3.2.0-linux-x64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  rambox-pro-bin: 3.2.0-1

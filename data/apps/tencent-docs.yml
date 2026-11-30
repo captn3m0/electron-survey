@@ -37,3 +37,5 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: unreachable
+aur_bin_versions:
+  tencent-docs-bin: 3.10.29-1

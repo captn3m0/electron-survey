@@ -28,7 +28,9 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-10-02'
 aur_downloads:
-- url: https://github.com/jvegaf/harmony/releases/download/v1.6.0/harmony-1.6.0.AppImage
-  name: harmony-1.6.0.AppImage
+- url: https://github.com/jvegaf/harmony/releases/download/v1.6.5/harmony_1.6.5_amd64.deb
+  name: harmony_1.6.5_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  harmony-bin: 1.6.5-1

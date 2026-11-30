@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:749805e6b57c
+aur_bin_versions:
+  tiny-games-bin: 0.1.3-2

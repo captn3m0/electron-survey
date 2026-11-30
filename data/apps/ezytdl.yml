@@ -39,3 +39,5 @@ aur_downloads:
   name: ezytdl-linux.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ezytdl-bin: 3.0.3-1

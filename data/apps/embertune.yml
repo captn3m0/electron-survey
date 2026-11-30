@@ -32,3 +32,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  embertune-bin: 0.9.3-1

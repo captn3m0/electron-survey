@@ -34,3 +34,5 @@ aur_downloads:
   name: magicavoxel-launcher-1.0.2-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  magicavoxel-launcher-bin: 1.0.2-2

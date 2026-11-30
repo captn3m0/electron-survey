@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:dc28bb8229ce
+aur_bin_versions:
+  eusoft-ting-de-bin: 26.9.1-1

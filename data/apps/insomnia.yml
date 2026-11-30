@@ -55,7 +55,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:core@13.5.0
-last_commit: '2026-11-27'
+last_commit: '2026-11-30'
 latest: core@13.5.0
 src: https://github.com/Kong/insomnia/archive/refs/tags/core@13.5.0.zip
 downloads:
@@ -111,7 +111,7 @@ downloads:
   url: https://github.com/Kong/insomnia/releases/download/core%4013.5.0/sbom.spdx.json
 aur_bin_versions:
   inso-bin: 3.16.0-1
-  insomnia-bin: 1:13.0.2-1
+  insomnia-bin: 1:13.4.0-1
   insomnia-designer-bin: 2020.5.2-2
 electron: 41.0.3
 method: which-electron-rg

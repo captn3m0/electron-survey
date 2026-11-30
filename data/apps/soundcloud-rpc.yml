@@ -39,3 +39,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  soundcloud-rpc-bin: 0.1.9-2

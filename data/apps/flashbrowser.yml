@@ -15,3 +15,5 @@ aur_downloads:
   name: v0.81_FlashBrowser_x64.exe
   arch: any
   source: aur-bin
+aur_bin_versions:
+  flashbrowser-bin: 0.8.1-2

@@ -17,3 +17,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:88349345f171
+aur_bin_versions:
+  remindr-bin: 2.2.5-2

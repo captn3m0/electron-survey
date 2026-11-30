@@ -55,3 +55,5 @@ aur_downloads:
   name: zyfun-linux-3.4.7-x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  zyfun-bin: 3.4.7-1

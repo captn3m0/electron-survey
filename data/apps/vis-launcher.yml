@@ -11,11 +11,13 @@ evidence:
   found_in: VI-Software-Launcher-2.2.0-arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/VI-Software/vis-launcher/releases/download/v2.2.0/VI-Software-Launcher-2.2.0-arm64.AppImage
-  name: VI-Software-Launcher-2.2.0-arm64.AppImage
+- url: https://github.com/VI-Software/vis-launcher/releases/download/v2.3.0/VI-Software-Launcher-2.3.0-arm64.AppImage
+  name: VI-Software-Launcher-2.3.0-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/VI-Software/vis-launcher/releases/download/v2.2.0/VI-Software-Launcher-2.2.0-x86_64.AppImage
-  name: VI-Software-Launcher-2.2.0-x86_64.AppImage
+- url: https://github.com/VI-Software/vis-launcher/releases/download/v2.3.0/VI-Software-Launcher-2.3.0-x86_64.AppImage
+  name: VI-Software-Launcher-2.3.0-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  vis-launcher-bin: 2.3.0-1

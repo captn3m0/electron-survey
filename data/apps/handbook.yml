@@ -41,11 +41,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-09'
 aur_downloads:
-- url: https://github.com/ECRomaneli/Handbook/releases/download/1.5.0/handbook-1.5.0.x86_64.rpm
-  name: handbook-1.5.0.x86_64.rpm
+- url: https://github.com/ECRomaneli/Handbook/releases/download/1.6.3/handbook-1.6.3.x86_64.rpm
+  name: handbook-1.6.3.x86_64.rpm
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/ECRomaneli/Handbook/1.5.0/LICENSE
+- url: https://raw.githubusercontent.com/ECRomaneli/Handbook/1.6.3/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  handbook-bin: 1.6.3-1

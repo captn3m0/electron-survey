@@ -29,3 +29,5 @@ evidence:
   signal: which-electron rg signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+aur_bin_versions:
+  copytranslator-bin: 9.1.0-7

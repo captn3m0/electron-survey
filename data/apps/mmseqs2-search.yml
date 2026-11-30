@@ -19,3 +19,5 @@ aur_downloads:
   name: MMseqs2-Search-1.7.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  mmseqs2-search-bin: 1.7.0-5

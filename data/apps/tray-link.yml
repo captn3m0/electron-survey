@@ -32,3 +32,5 @@ aur_downloads:
   name: tray-link-2.3.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tray-link-bin: 2.3.0-1

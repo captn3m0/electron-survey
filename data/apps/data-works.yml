@@ -24,3 +24,5 @@ aur_downloads:
   name: DataWorks-1.0.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  data-works-bin: 1.0.0-11

@@ -43,3 +43,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  alice-ai-app-bin: 1.4.4-1

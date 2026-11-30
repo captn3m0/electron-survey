@@ -10,3 +10,9 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 pinned:
 - repository
+last_commit: '2026-06-19'
+latest: v0.2025.03.03
+src: https://github.com/machawk1/wail/archive/refs/tags/v0.2025.03.03.zip
+downloads:
+- name: WAIL_v0.2025.03.03_macOS.dmg
+  url: https://github.com/machawk1/wail/releases/download/v0.2025.03.03/WAIL_v0.2025.03.03_macOS.dmg

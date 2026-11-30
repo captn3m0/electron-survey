@@ -45,3 +45,5 @@ aur_downloads:
   name: broadcast-1.0.5.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  broadcast-bin: 1.0.5-10

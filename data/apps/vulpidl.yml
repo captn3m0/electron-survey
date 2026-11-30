@@ -31,3 +31,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.0.0
+aur_bin_versions:
+  vulpidl-bin: 1.0.0-1

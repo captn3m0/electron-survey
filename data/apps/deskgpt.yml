@@ -24,3 +24,5 @@ aur_downloads:
   name: deskgpt_1.0.0_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  deskgpt-bin: 1.0.0-7

@@ -36,3 +36,5 @@ aur_downloads:
   name: Shibuya-0.2.8.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  shibuya-bin: 0.2.8-2

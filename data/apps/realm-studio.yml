@@ -27,3 +27,5 @@ aur_downloads:
   name: Realm.Studio-20.0.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  realm-studio-bin: 20.0.0-2

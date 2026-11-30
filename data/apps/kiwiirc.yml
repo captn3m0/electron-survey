@@ -24,3 +24,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:2b07d3cb63cd
+aur_bin_versions:
+  kiwiirc-desktop-bin: 1.7.1-8

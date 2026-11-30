@@ -15,3 +15,5 @@ aur_downloads:
   name: expertisex-3.3.0.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  expertisex-bin: 3.3.0-1

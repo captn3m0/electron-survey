@@ -30,7 +30,17 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-22'
 aur_downloads:
-- url: https://github.com/jamieweavis/streaker/releases/download/v2.6.1/streaker-2.6.1-1.x86_64.rpm
-  name: streaker-2.6.1-1.x86_64.rpm
+- url: https://raw.githubusercontent.com/jamieweavis/streaker/v3.2.0/LICENSE
+  name: LICENSE
   arch: any
   source: aur-bin
+- url: https://github.com/jamieweavis/streaker/releases/download/v3.2.0/Streaker-3.2.0-linux-aarch64.deb
+  name: Streaker-3.2.0-linux-aarch64.deb
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/jamieweavis/streaker/releases/download/v3.2.0/Streaker-3.2.0-linux-x86_64.deb
+  name: Streaker-3.2.0-linux-x86_64.deb
+  arch: x86_64
+  source: aur-bin
+aur_bin_versions:
+  streaker-bin: 3.2.0-1

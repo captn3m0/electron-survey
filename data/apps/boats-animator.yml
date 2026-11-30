@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:fc280a19b5b9
+aur_bin_versions:
+  boats-animator-bin: 0.13.0-11

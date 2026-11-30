@@ -20,3 +20,5 @@ aur_downloads:
   name: Audius-1.5.55.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  audius-client-bin: 1.5.55-1

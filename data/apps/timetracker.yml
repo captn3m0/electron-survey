@@ -38,3 +38,5 @@ aur_downloads:
   name: TimeTracker-0.9.24-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  timetracker-bin: 0.9.24-3

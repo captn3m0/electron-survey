@@ -26,3 +26,5 @@ aur_downloads:
   name: paster_1.0.0_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  paster-bin: 1.0.0-6

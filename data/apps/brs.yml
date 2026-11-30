@@ -6,51 +6,47 @@ aur:
 - brs-desktop-bin
 electron: 39.8.10
 method: aur-depends
-latest: v2.6.2
-src: https://github.com/lvcabral/brs-desktop/archive/refs/tags/v2.6.2.zip
+latest: v2.7.0
+src: https://github.com/lvcabral/brs-desktop/archive/refs/tags/v2.7.0.zip
 downloads:
-- name: brs-desktop-2.6.2-linux-amd64.deb
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-linux-amd64.deb
-- name: brs-desktop-2.6.2-linux-arm64.deb
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-linux-arm64.deb
-- name: brs-desktop-2.6.2-linux-armv7l.AppImage
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-linux-armv7l.AppImage
-- name: brs-desktop-2.6.2-linux-x86_64.AppImage
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-linux-x86_64.AppImage
-- name: brs-desktop-2.6.2-macOS-arm64.dmg
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS-arm64.dmg
-- name: brs-desktop-2.6.2-macOS-arm64.zip
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS-arm64.zip
-- name: brs-desktop-2.6.2-macOS-x64.dmg
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS-x64.dmg
-- name: brs-desktop-2.6.2-macOS-x64.zip
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS-x64.zip
-- name: brs-desktop-2.6.2-macOS.dmg
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS.dmg
-- name: brs-desktop-2.6.2-macOS.zip
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-macOS.zip
-- name: brs-desktop-2.6.2-windows.exe
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-windows.exe
-- name: brs-desktop-2.6.2-windows.exe.blockmap
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/brs-desktop-2.6.2-windows.exe.blockmap
+- name: brs-desktop-2.7.0-linux-amd64.deb
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-amd64.deb
+- name: brs-desktop-2.7.0-linux-armv7l.AppImage
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-armv7l.AppImage
+- name: brs-desktop-2.7.0-linux-x86_64.AppImage
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-x86_64.AppImage
+- name: brs-desktop-2.7.0-macOS-arm64.dmg
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-arm64.dmg
+- name: brs-desktop-2.7.0-macOS-arm64.zip
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-arm64.zip
+- name: brs-desktop-2.7.0-macOS-x64.dmg
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-x64.dmg
+- name: brs-desktop-2.7.0-macOS-x64.zip
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-x64.zip
+- name: brs-desktop-2.7.0-windows.exe
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-windows.exe
+- name: brs-desktop-2.7.0-windows.exe.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-windows.exe.blockmap
 - name: latest.yml
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.2/latest.yml
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/latest.yml
 we_tried: we1.2.1+p1:v2.6.2
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/brs-desktop-bin
   found_in: brs-desktop-bin
   signal: depends on electron39; reported as the newest 39.x release (39.8.10)
-last_commit: '2026-11-16'
+last_commit: '2026-11-29'
 aur_downloads:
-- url: https://raw.githubusercontent.com/lvcabral/brs-desktop/v2.2.0/LICENSE
+- url: https://raw.githubusercontent.com/lvcabral/brs-desktop/v2.6.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/lvcabral/brs-desktop/releases/download/v2.2.0/brs-desktop-2.2.0-linux-amd64.deb
-  name: brs-desktop-2.2.0-linux-amd64.deb
+- url: https://github.com/lvcabral/brs-desktop/releases/download/v2.6.1/brs-desktop-2.6.1-linux-amd64.deb
+  name: brs-desktop-2.6.1-linux-amd64.deb
   arch: x86_64
   source: aur-bin
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (brs-desktop-bin) repackages the
   vendor binary
+aur_bin_versions:
+  brs-desktop-bin: 2.6.1-1

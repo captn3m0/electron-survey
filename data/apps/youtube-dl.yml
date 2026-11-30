@@ -37,7 +37,9 @@ evidence:
 aur_votes: 1
 last_commit: '2025-09-07'
 aur_downloads:
-- url: https://github.com/StefanLobbenmeier/youtube-dl-gui/releases/download/v2.5.6/Open-Video-Downloader-2.5.6.AppImage
-  name: Open-Video-Downloader-2.5.6.AppImage
+- url: https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_amd64.deb
+  name: Open.Video.Downloader_3.2.1_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  youtube-dl-gui-bin: 3.2.1-1

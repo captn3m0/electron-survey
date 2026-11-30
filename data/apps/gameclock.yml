@@ -27,3 +27,5 @@ aur_downloads:
   name: GameClock-2.7.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  gameclock-bin: 2.7.0-1

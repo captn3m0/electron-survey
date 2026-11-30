@@ -19,7 +19,7 @@ evidence:
 aur_votes: 1
 brew_installs: 100
 aur_downloads:
-- url: https://dl.todesktop.com/210203cqcj00tw1/versions/4.0.1/linux/deb/x64
+- url: https://dl.todesktop.com/210203cqcj00tw1/versions/4.0.6/linux/deb/x64
   name: x64
   arch: any
   source: aur-bin
@@ -27,3 +27,6 @@ aur_downloads:
   name: x64
   arch: any
   source: aur-bin
+aur_bin_versions:
+  morgen-bin: 4.0.6-1
+  morgen3-bin: 3.6.19-1

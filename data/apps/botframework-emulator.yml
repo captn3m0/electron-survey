@@ -35,3 +35,5 @@ unmaintained_reason: Microsoft archived the BotFramework-Emulator repo; last rel
   v4.15.1 was 2024-10-01.
 unmaintained_source: https://github.com/microsoft/BotFramework-Emulator
 unmaintained_checked: '2026-08-28'
+aur_bin_versions:
+  botframework-emulator-bin: 4.15.1-2

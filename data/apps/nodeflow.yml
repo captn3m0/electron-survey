@@ -22,3 +22,5 @@ aur_downloads:
   name: License
   arch: any
   source: aur-bin
+aur_bin_versions:
+  nodeflow-bin: 0.0.2_alpha-10

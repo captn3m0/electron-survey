@@ -24,3 +24,5 @@ aur_downloads:
   name: imageconverter2-1.0.9.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  imageconverter2-bin: 1.0.9-7

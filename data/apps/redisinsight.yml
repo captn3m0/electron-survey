@@ -41,13 +41,15 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-11-24'
+last_commit: '2026-11-30'
 aur:
 - redisinsight-bin
 - redisinsight-git
 aur_votes: 10
 aur_downloads:
-- url: https://download.redisinsight.redis.com/releases/3.6.0/Redis-Insight-linux-x86_64.AppImage
+- url: https://download.redisinsight.redis.com/releases/3.8.0/Redis-Insight-linux-x86_64.AppImage
   name: Redis-Insight-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  redisinsight-bin: 3.8.0-1

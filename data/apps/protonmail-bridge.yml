@@ -50,8 +50,6 @@ latest: v3.27.2
 src: https://github.com/ProtonMail/proton-bridge/archive/refs/tags/v3.27.2.zip
 brew_installs: 1000
 last_commit: '2026-11-06'
-homepage: true
-aur_votes: 10
 dead: true
 dead_kind: not-electron
 dead_reason: Proton Mail Bridge is a Go/Qt application; the AUR proton-mail package

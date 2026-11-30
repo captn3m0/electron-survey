@@ -19,3 +19,6 @@ evidence:
   found_in: DK-C%2B%2B-win32-x64.7z
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2024-02-06'
+aur_downloads: []
+aur_bin_versions:
+  dk-c++-bin: 1.3.0-8

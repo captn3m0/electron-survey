@@ -39,3 +39,5 @@ aur_downloads:
   name: etcher-ng_1.19.17_x64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  etcher-ng-bin: 1.19.17-3

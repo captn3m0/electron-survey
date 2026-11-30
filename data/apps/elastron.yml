@@ -15,3 +15,5 @@ aur_downloads:
   name: Elastron-2.0.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  elastron-bin: 2.0.0-1

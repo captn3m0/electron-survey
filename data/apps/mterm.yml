@@ -10,3 +10,6 @@ evidence:
   source: https://aur.archlinux.org/packages/mterm-bin
   found_in: mterm-bin
   signal: depends on electron28; reported as the newest 28.x release (28.3.3)
+aur_downloads: []
+aur_bin_versions:
+  mterm-bin: 1.0.34_beta-1

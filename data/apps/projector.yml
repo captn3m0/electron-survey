@@ -23,3 +23,5 @@ aur_downloads:
   name: projector-linux-x64-launcher-v1.1.0.zip
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  projector-bin: 1.1.0-1

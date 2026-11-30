@@ -22,3 +22,5 @@ aur_downloads:
   name: next.library-0.1.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  next-library-bin: 0.1.0-11

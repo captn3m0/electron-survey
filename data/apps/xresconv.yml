@@ -76,23 +76,21 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-17'
 aur_downloads:
-- url: https://raw.githubusercontent.com/xresloader/xresconv-gui/v2.6.0/doc/logo.png
+- url: https://raw.githubusercontent.com/owent/xresconv-gui/v3.2.0/docs/logo.png
   name: logo.png
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/owent/xresconv-gui/v2.6.0/LICENSE
+- url: https://raw.githubusercontent.com/owent/xresconv-gui/v3.2.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/xresloader/xresconv-gui/releases/download/v2.6.0/xresconv-gui-linux-arm64.tar.xz
-  name: xresconv-gui-linux-arm64.tar.xz
+- url: https://github.com/xresloader/xresconv-gui/releases/download/v3.2.0/xresconv-gui-3.2.0-linux-aarch64-bootstrap.tar.zst
+  name: xresconv-gui-3.2.0-linux-aarch64-bootstrap.tar.zst
   arch: aarch64
   source: aur-bin
-- url: https://github.com/xresloader/xresconv-gui/releases/download/v2.6.0/xresconv-gui-linux-armv7l.tar.xz
-  name: xresconv-gui-linux-armv7l.tar.xz
-  arch: armv7h
-  source: aur-bin
-- url: https://github.com/xresloader/xresconv-gui/releases/download/v2.6.0/xresconv-gui-linux-x64.tar.xz
-  name: xresconv-gui-linux-x64.tar.xz
+- url: https://github.com/xresloader/xresconv-gui/releases/download/v3.2.0/xresconv-gui-3.2.0-linux-x86_64-bootstrap.tar.zst
+  name: xresconv-gui-3.2.0-linux-x86_64-bootstrap.tar.zst
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  xresconv-gui-bin: 3.2.0-1

@@ -20,11 +20,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-02'
 aur_downloads:
-- url: https://github.com/hmlendea/dl-desktop/releases/download/v4.2.0/dl-desktop_4.2.0_linux.zip
-  name: dl-desktop_4.2.0_linux.zip
-  arch: any
+- url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_arm64.zip
+  name: dl-desktop_4.3.2_linux_arm64.zip
+  arch: aarch64
   source: aur-bin
-- url: https://raw.githubusercontent.com/hmlendea/dl-desktop/v4.2.0/icon.png
-  name: icon.png
-  arch: any
+- url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_x64.zip
+  name: dl-desktop_4.3.2_linux_x64.zip
+  arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  duolingo-desktop-bin: 4.3.2-1

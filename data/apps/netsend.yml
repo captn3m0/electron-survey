@@ -27,3 +27,5 @@ aur_downloads:
   name: NetSend_2.0.5_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  netsend-bin: 2.0.5-12

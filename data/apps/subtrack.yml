@@ -26,3 +26,5 @@ aur_downloads:
   name: SubTrack-1.1.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  subtrack-bin: 1.1.1-1

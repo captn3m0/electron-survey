@@ -26,3 +26,5 @@ aur_downloads:
   name: Deskcal-linux-1.0.6.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  deskcal-bin: 1.0.6-12

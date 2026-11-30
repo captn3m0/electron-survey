@@ -28,3 +28,5 @@ aur_downloads:
   name: colony-player_1.4.0_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  colony-player-bin: 1.4.0-2

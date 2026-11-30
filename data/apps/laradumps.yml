@@ -30,11 +30,13 @@ aur:
 name: LaraDumps
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/laradumps/app/releases/download/v4.14.2/LaraDumps-4.14.2.AppImage
-  name: LaraDumps-4.14.2.AppImage
+- url: https://github.com/laradumps/app/releases/download/v4.20.0/LaraDumps-4.20.0.AppImage
+  name: LaraDumps-4.20.0.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/laradumps/app/v4.14.2/LICENSE
+- url: https://raw.githubusercontent.com/laradumps/app/v4.20.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  laradumps-bin: 4.20.0-1

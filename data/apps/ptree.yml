@@ -16,3 +16,5 @@ aur_downloads:
   name: PTree-linux.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ptree-bin: 2.3.1-1

@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:b08aac8f3c58
+aur_bin_versions:
+  mapeo-desktop-bin: 5.6.4-1

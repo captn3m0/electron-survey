@@ -5,8 +5,8 @@ aur:
 name: Open Stage Control
 aur_votes: 1
 aur_downloads:
-- url: https://openstagecontrol.ammd.net/packages/open-stage-control_1.30.4_linux-x64.zip
-  name: open-stage-control_1.30.4_linux-x64.zip
+- url: https://openstagecontrol.ammd.net/packages/open-stage-control_1.31.1_linux-x64.zip
+  name: open-stage-control_1.31.1_linux-x64.zip
   arch: any
   source: aur-bin
 electron: 36.9.5
@@ -16,3 +16,5 @@ evidence:
   source: https://openstagecontrol.ammd.net/packages/open-stage-control_1.30.4_linux-x64.zip
   found_in: open-stage-control_1.30.4_linux-x64.zip
   signal: which-electron rg signal (2 signals agreed)
+aur_bin_versions:
+  open-stage-control-bin: 1.31.1-1

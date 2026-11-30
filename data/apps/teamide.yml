@@ -65,3 +65,5 @@ aur_downloads:
   name: TeamIDE-linux-2.6.38.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  teamide-bin: 2.6.38-1

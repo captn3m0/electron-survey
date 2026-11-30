@@ -76,7 +76,7 @@ downloads:
 - name: latest.yml
   url: https://github.com/ente/photos-desktop/releases/download/v1.7.31/latest.yml
 aur_bin_versions:
-  ente-desktop-bin: 1.7.26-1
+  ente-desktop-bin: 1.7.31-1
 prefer: homebrew
 prefer_reason: cask ente ships the vendor's own macOS build, so its binary shows the
   Electron actually released

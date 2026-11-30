@@ -23,3 +23,5 @@ aur_downloads:
   name: GoogleMessages-x64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  google-messages-bin: 1.0.9_4-1

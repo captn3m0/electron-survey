@@ -28,3 +28,5 @@ aur_downloads:
   name: github-issue-alert_1.0.5_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  github-issue-alert-bin: 1.0.5-1

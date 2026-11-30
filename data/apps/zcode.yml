@@ -24,7 +24,7 @@ downloads:
   source: homebrew
   version: 3.6.5
 aur_bin_versions:
-  zcode-bin: 3.3.6-2
+  zcode-bin: 4.0.0-1
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (zcode-bin) repackages the vendor
   binary

@@ -26,3 +26,5 @@ aur_downloads:
   name: license.html
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ynote-desktop-bin: 8.2.100-1

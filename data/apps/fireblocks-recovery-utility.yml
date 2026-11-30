@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:a6b631ca92f0
+aur_bin_versions:
+  fireblocks-recovery-utility-bin: 1.7.0-1

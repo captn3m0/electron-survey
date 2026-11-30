@@ -24,3 +24,5 @@ aur_downloads:
   name: WALC-0.3.3.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  walc-bin: 0.3.3-5

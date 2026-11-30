@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:145382eaa35b
+aur_bin_versions:
+  r5-wallet-bin: 1.0.4_beta-1

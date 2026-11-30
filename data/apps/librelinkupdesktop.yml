@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:0fd02aae1de8
+aur_bin_versions:
+  librelinkupdesktop-bin: 0.1.16-1

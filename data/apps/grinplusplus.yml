@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:5744e5e07376
+aur_bin_versions:
+  grinplusplus-bin: 1.2.9-2

@@ -30,3 +30,5 @@ aur_downloads:
   name: ResponsivelyApp-1.18.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  responsively-bin: 1.18.0-1

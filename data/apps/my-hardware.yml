@@ -30,3 +30,5 @@ aur_downloads:
   name: my-hardware-1.0.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  my-hardware-bin: 1.0.0-9

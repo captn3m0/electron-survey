@@ -21,10 +21,12 @@ evidence:
   found_in: Lens-2026.6.260931-latest-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
-- url: https://api.k8slens.dev/binaries/Lens-2026.4.151333-latest.x86_64.AppImage
-  name: Lens-2026.4.151333-latest.x86_64.AppImage
+- url: https://api.k8slens.dev/binaries/Lens-2026.9.181013-latest.x86_64.AppImage
+  name: Lens-2026.9.181013-latest.x86_64.AppImage
   arch: any
   source: aur-bin
 homepage: true
 aur_votes: 10
 brew_installs: 10000
+aur_bin_versions:
+  lens-bin: 2026.9.181013-1

@@ -31,3 +31,5 @@ aur_downloads:
   name: gk_3.1.62_linux_amd64.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  gitkraken-cli-bin: 3.1.62-1

@@ -54,3 +54,5 @@ aur_downloads:
   name: lyrs-0.26.4.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  lyrs-bin: 0.26.4-1

@@ -19,3 +19,5 @@ aur_downloads:
   name: git-good-v0.1.5.r10.g9793e78-1-x86_64.pkg.tar.xz
   arch: any
   source: aur-bin
+aur_bin_versions:
+  git-good-bin: 0.1.5-1

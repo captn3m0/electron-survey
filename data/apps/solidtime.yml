@@ -79,7 +79,7 @@ aur_downloads:
   source: aur-bin
 homebrew: false
 aur_bin_versions:
-  solidtime-bin: 0.2.7-1
+  solidtime-bin: 0.3.2-1
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (solidtime-bin) repackages the
   vendor binary

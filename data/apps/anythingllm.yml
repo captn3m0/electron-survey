@@ -32,3 +32,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 homepage: true
+aur_bin_versions:
+  anythingllm-desktop-bin: 1.16.1-1

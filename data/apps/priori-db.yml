@@ -25,3 +25,6 @@ evidence:
   found_in: priori-db-bin
   signal: depends on electron31; reported as the newest 31.x release (31.7.7)
 last_commit: '2026-11-15'
+aur_downloads: []
+aur_bin_versions:
+  priori-db-bin: 0.0.1_beta-1

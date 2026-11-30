@@ -23,3 +23,5 @@ aur_downloads:
   name: icon.ico
   arch: any
   source: aur-bin
+aur_bin_versions:
+  altarik-launcher-bin: 2.3.3-1

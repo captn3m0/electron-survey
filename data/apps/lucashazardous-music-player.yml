@@ -34,3 +34,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  lucashazardous-music-player-bin: 2.12.5-8

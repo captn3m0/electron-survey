@@ -26,3 +26,5 @@ aur_downloads:
   name: melodify-1.0.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  melodify-bin: 1.0.0-2

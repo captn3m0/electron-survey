@@ -22,3 +22,5 @@ aur_downloads:
   name: shoppinglist-linux-x64.7z
   arch: any
   source: aur-bin
+aur_bin_versions:
+  shoppinglist-bin: 1.0.0-9

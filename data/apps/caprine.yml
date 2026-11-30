@@ -75,3 +75,5 @@ aur_downloads:
   source: aur-bin
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+aur_bin_versions:
+  caprine-bin: 2.61.0-1

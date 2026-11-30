@@ -15,3 +15,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  autho-iptv-bin: 0.6.4_beta-1

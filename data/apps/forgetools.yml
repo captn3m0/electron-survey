@@ -28,11 +28,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-10'
 aur_downloads:
-- url: https://github.com/tengfone/forgetools/releases/download/v2.0.2/ForgeTools-2.0.2.AppImage
-  name: ForgeTools-2.0.2.AppImage
+- url: https://github.com/tengfone/forgetools/releases/download/v1.2.1/ForgeTools-1.2.1-amd64.deb
+  name: ForgeTools-1.2.1-amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/tengfone/forgetools/v2.0.2/LICENSE
+- url: https://raw.githubusercontent.com/tengfone/forgetools/v1.2.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  forgetools-bin: 1.2.1-1

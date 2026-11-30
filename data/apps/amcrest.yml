@@ -33,3 +33,5 @@ aur_downloads:
   name: amcrest-desktop-1.0.1-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  amcrest-desktop-bin: 1.0.1-10

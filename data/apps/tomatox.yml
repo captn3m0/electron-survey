@@ -44,3 +44,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tomatox-bin: 2.0.2-8

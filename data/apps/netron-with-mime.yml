@@ -11,11 +11,13 @@ evidence:
   found_in: Netron-9.1.8-x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/lutzroeder/netron/v9.1.8/LICENSE
+- url: https://raw.githubusercontent.com/lutzroeder/netron/v9.3.7/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/lutzroeder/netron/releases/download/v9.1.8/Netron-9.1.8-x86_64.rpm
-  name: Netron-9.1.8-x86_64.rpm
+- url: https://github.com/lutzroeder/netron/releases/download/v9.3.7/Netron-9.3.7-amd64.deb
+  name: Netron-9.3.7-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  netron-with-mime-bin: 9.3.7-2

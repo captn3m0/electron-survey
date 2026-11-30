@@ -26,3 +26,5 @@ aur_downloads:
   name: Desktop.Notifier-0.0.7.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  desktop-notifier-bin: 0.0.8-12

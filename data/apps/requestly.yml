@@ -33,3 +33,5 @@ aur_downloads:
   name: index.html
   arch: any
   source: aur-bin
+aur_bin_versions:
+  requestly-bin: 26.6.29-1

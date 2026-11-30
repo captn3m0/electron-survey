@@ -36,3 +36,5 @@ aur_downloads:
   name: nats-js-client-Linux-0.1.5.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  nats-js-client-bin: 0.1.5-2

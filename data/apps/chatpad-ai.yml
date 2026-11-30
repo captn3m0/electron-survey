@@ -15,3 +15,5 @@ aur_downloads:
   name: 230313oyppkw40a
   arch: any
   source: aur-bin
+aur_bin_versions:
+  chatpad-ai-bin: 1.4.0-10

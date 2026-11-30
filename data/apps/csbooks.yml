@@ -30,3 +30,5 @@ evidence:
   source: https://github.com/caesiumstudio/csBooks-updates/releases/download/latest/csBooks-9.0.0.x86_64.rpm
   found_in: csBooks-9.0.0.x86_64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  csbooks-bin: 9.0.0-1

@@ -22,3 +22,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  beaker-ng-bin: 1.2.3-4

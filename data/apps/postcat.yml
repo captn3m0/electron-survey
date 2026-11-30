@@ -68,3 +68,5 @@ aur_downloads:
   name: Postcat-0.5.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  postcat-bin: 0.5.1-9

@@ -2,3 +2,15 @@ id: devin
 name: Devin
 website: https://devin.ai/desktop
 homebrew: devin-desktop
+aur:
+- devin-desktop
+electron: 43.8.13
+method: aur-depends
+evidence:
+  kind: aur-depends
+  source: https://aur.archlinux.org/packages/devin-desktop
+  found_in: devin-desktop
+  signal: depends on electron43; reported as the newest 43.x release (43.8.13)
+homepage: true
+aur_votes: 10
+brew_installs: 10000

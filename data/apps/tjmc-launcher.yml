@@ -23,3 +23,5 @@ aur_downloads:
   name: TJMC-Launcher-setup-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  tjmc-launcher-bin: 0.2.10-2

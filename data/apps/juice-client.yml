@@ -15,3 +15,5 @@ aur_downloads:
   name: juice-client-1.1.18-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  juice-client-bin: 1.1.18-1

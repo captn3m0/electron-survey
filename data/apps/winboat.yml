@@ -6,3 +6,27 @@ aur:
 additionalAUR:
 - winboat-electron
 repository: https://github.com/winboat-org/winboat
+last_commit: '2026-10-04'
+latest: v0.9.2
+src: https://github.com/winboat-org/winboat/archive/refs/tags/v0.9.2.zip
+downloads:
+- name: winboat-0.9.2-amd64.deb
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-amd64.deb
+- name: winboat-0.9.2-x64.tar.gz
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-x64.tar.gz
+- name: winboat-0.9.2-x86_64.AppImage
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-x86_64.AppImage
+- name: winboat-0.9.2-x86_64.rpm
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-0.9.2-x86_64.rpm
+- name: winboat-linux-unpacked.zip
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat-linux-unpacked.zip
+- name: winboat_guest_server.zip
+  url: https://github.com/winboat-org/winboat/releases/download/v0.9.2/winboat_guest_server.zip
+electron: 44.0.0
+method: src-package-lock
+evidence:
+  kind: lockfile
+  found_in: winboat-0.9.2/package-lock.json
+  signal: electron pinned in package-lock.json
+  source: https://github.com/winboat-org/winboat/archive/refs/tags/v0.9.2.zip
+electron_src: https://github.com/winboat-org/winboat/archive/refs/tags/v0.9.2.zip

@@ -34,3 +34,5 @@ aur_downloads:
   name: screen-area-share-1.4.2-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  screen-area-share-bin: 1.4.2-1

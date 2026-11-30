@@ -28,11 +28,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/mkoskim/mawejs/releases/download/v0.25.0/mawejs-0.25.0.AppImage
-  name: mawejs-0.25.0.AppImage
+- url: https://github.com/mkoskim/mawejs/releases/download/v0.29.0/mawejs-0.29.0.AppImage
+  name: mawejs-0.29.0.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/mkoskim/mawejs/v0.25.0/LICENSE
+- url: https://raw.githubusercontent.com/mkoskim/mawejs/v0.29.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mawejs-bin: 0.29.0-1

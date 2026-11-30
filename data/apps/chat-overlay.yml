@@ -30,7 +30,9 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-29'
 aur_downloads:
-- url: https://github.com/laplace-live/chat-overlay/releases/download/v1.1.0/chat-overlay-1.1.0-1.x86_64.rpm
-  name: chat-overlay-1.1.0-1.x86_64.rpm
+- url: https://github.com/laplace-live/chat-overlay/releases/download/v1.2.5/chat-overlay_1.2.5_amd64.deb
+  name: chat-overlay_1.2.5_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  chat-overlay-bin: 1.2.5-1

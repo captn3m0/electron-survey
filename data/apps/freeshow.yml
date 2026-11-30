@@ -58,7 +58,9 @@ evidence:
   found_in: FreeShow-1.6.4-aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.3/FreeShow-1.6.3-amd64.deb
-  name: FreeShow-1.6.3-amd64.deb
+- url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-amd64.deb
+  name: FreeShow-1.6.7-amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  freeshow-electron-bin: 1.6.7-1

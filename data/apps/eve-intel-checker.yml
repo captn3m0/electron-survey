@@ -24,3 +24,5 @@ aur_downloads:
   name: EveIntelChecker-1.0.12.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  eve-intel-checker-bin: 1.0.12-2
