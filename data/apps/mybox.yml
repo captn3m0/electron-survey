@@ -24,3 +24,5 @@ aur_downloads:
   name: portal-0.1.0.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mybox-bin: 0.1.0-1

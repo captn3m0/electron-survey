@@ -6,3 +6,19 @@ homebrew: false
 name: Companion
 pinned:
 - repository
+last_commit: '2026-09-12'
+latest: v1.5.9
+src: https://github.com/leonaaraujo/companion/archive/refs/tags/v1.5.9.zip
+downloads:
+- name: Companion-1.5.9.AppImage
+  url: https://github.com/leonaaraujo/companion/releases/download/v1.5.9/Companion-1.5.9.AppImage
+- name: Companion.1.5.9.exe
+  url: https://github.com/leonaaraujo/companion/releases/download/v1.5.9/Companion.1.5.9.exe
+electron: 11.5.0
+method: src-package-lock
+evidence:
+  kind: lockfile
+  found_in: companion-1.5.9/package-lock.json
+  signal: electron pinned in package-lock.json
+  source: https://github.com/leonaaraujo/companion/archive/refs/tags/v1.5.9.zip
+electron_src: https://github.com/leonaaraujo/companion/archive/refs/tags/v1.5.9.zip

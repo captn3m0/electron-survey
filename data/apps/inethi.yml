@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:5cfe8a935408
+aur_bin_versions:
+  inethi-bin: 1.0.1-7

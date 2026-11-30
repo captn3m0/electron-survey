@@ -50,12 +50,14 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/legiz-ru/prizrak-box/releases/download/v1.0.21-alpha22/linux-arm64-aur.tar.zst
+- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0-rc05/linux-arm64-aur.tar.zst
   name: linux-arm64-aur.tar.zst
   arch: aarch64
   source: aur-bin
-- url: https://github.com/legiz-ru/prizrak-box/releases/download/v1.0.21-alpha22/linux-amd64-aur.tar.zst
+- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0-rc05/linux-amd64-aur.tar.zst
   name: linux-amd64-aur.tar.zst
   arch: x86_64
   source: aur-bin
 aur_votes: 1
+aur_bin_versions:
+  prizrak-box-bin: 2.0.0_rc05-1

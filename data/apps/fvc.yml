@@ -27,3 +27,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v2.3.2
+aur_bin_versions:
+  fvc-bin: 2.3.2-12

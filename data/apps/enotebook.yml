@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:b559295cdd7c
+aur_bin_versions:
+  enotebook-bin: 1.0.0-7

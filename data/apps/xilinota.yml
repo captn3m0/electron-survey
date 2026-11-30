@@ -36,3 +36,5 @@ aur_downloads:
   name: Xilinota-2.15.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  xilinota-bin: 2.15.1-4

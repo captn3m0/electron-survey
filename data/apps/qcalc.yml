@@ -45,11 +45,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-15'
 aur_downloads:
-- url: https://github.com/from104/qcalc/releases/download/v0.12.0/QCalc-0.12.0-linux.AppImage
-  name: QCalc-0.12.0-linux.AppImage
+- url: https://github.com/from104/qcalc/releases/download/v0.13.7/QCalc-0.13.7-1.x86_64.rpm
+  name: QCalc-0.13.7-1.x86_64.rpm
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/from104/qcalc/v0.12.0/LICENSE
+- url: https://raw.githubusercontent.com/from104/qcalc/v0.13.7/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  qcalc-bin: 0.13.7-1

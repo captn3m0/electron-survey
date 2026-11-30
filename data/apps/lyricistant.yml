@@ -19,3 +19,5 @@ aur_downloads:
   name: lyricistant-linux_x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  lyricistant-bin: 3.4.7-2

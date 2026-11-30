@@ -33,3 +33,5 @@ evidence:
   source: https://github.com/headsetapp/headset-electron/releases/download/v4.2.1/headset-4.2.1-1.x86_64.rpm
   found_in: headset-4.2.1-1.x86_64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  headset-bin: 4.2.1-10

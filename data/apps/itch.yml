@@ -28,7 +28,7 @@ evidence:
 homepage: true
 aur_votes: 100
 brew_installs: 100
-last_commit: '2026-11-25'
+last_commit: '2026-11-30'
 we_tried: we1.2.1+p1:v26.22.0
 aur_downloads:
 - url: https://github.com/itchio/itch/archive/refs/tags/v26.13.0.tar.gz
@@ -44,7 +44,7 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  itch-setup-bin: 1.29.0-1
+  itch-setup-bin: 1.31.0-1
 emudhra:
   status: missing
   found: 0

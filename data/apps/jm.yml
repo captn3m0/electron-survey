@@ -27,3 +27,5 @@ aur_downloads:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (jm-desktop-bin) repackages the
   vendor binary
+aur_bin_versions:
+  jm-desktop-bin: 2.2.1-1

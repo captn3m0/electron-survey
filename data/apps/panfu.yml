@@ -24,3 +24,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:e339c39a2153
+aur_bin_versions:
+  panfu-desktop-bin: 1.6.1-1

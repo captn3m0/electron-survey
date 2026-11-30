@@ -67,3 +67,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  refi-app-bin: 0.0.19-11

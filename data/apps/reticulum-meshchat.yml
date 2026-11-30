@@ -20,3 +20,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  reticulum-meshchat-bin: 2.4.0-1

@@ -58,3 +58,5 @@ aur_downloads:
   name: RenderTune-linux-x64.tar.bz2
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  rendertune-bin: 2.0.12-1

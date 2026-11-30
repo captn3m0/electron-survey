@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:38ee28d05840
+aur_bin_versions:
+  supalive-bin: 0.0.35-6

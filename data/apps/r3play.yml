@@ -20,3 +20,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  r3play-bin: 2.0.0_alpha_2-5

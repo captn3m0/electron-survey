@@ -48,3 +48,5 @@ aur_downloads:
   name: uyou.ToDo-3.2.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  uyou-todo-bin: 3.2.0-1

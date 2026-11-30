@@ -45,3 +45,5 @@ aur_downloads:
   name: logo-transparent-100.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  rebaslight-bin: 3.7.3-8

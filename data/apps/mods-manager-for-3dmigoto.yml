@@ -19,3 +19,5 @@ aur_downloads:
   name: icon.ico
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mods-manager-for-3dmigoto-bin: 1.10.4-2

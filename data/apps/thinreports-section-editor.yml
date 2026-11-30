@@ -22,3 +22,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  thinreports-section-editor-bin: 1.0.0_dev-8

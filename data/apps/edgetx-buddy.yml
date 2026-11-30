@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 aur_votes: 1
+aur_bin_versions:
+  edgetx-buddy-bin: 0.1.0-14

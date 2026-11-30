@@ -19,3 +19,5 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  space-client-bin: 2.0.11-1

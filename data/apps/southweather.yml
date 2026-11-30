@@ -20,3 +20,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:1e483d50e71b
+aur_bin_versions:
+  southweather-bin: 1.0.3-1

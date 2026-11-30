@@ -28,3 +28,5 @@ aur_downloads:
   name: Feishin-linux-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  iipython-feishin-electron-bin: 26.05.10_1.0-1

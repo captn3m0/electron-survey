@@ -30,3 +30,5 @@ aur_downloads:
   name: LICENCE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  youtube-smarttv-emu-bin: 1.1.0-1

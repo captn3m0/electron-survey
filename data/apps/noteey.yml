@@ -30,3 +30,5 @@ evidence:
   source: https://github.com/andyyoungm/muenzo/releases/download/v1.60.1/Noteey-1.60.1.universal.zip
   found_in: Noteey-1.60.1.universal.zip
   signal: which-electron rg signal
+aur_bin_versions:
+  noteey-bin: 1.53.0-1

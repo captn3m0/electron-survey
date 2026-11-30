@@ -26,3 +26,5 @@ aur_downloads:
   name: WebCatalog-74.0.2-arm64.AppImage
   arch: aarch64
   source: aur-bin
+aur_bin_versions:
+  webcatalog-bin: 74.0.2-1

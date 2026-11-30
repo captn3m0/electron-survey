@@ -18,3 +18,5 @@ aur_downloads:
   name: Explorama-linux.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  explorama-bin: 1.0.0_alpha.4-5

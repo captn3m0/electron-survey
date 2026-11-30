@@ -34,7 +34,9 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/Owca525/animu/releases/download/v0.7.16/animu-0.7.16.deb
-  name: animu-0.7.16.deb
+- url: https://github.com/Owca525/animu/releases/download/v0.8.5/animu-0.8.5.deb
+  name: animu-0.8.5.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  animu-bin: 0.8.5-1

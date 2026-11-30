@@ -19,3 +19,5 @@ aur_downloads:
   name: Prompt-Booster-0.8.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  prompt-booster-bin: 0.8.0-1

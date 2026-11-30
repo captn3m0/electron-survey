@@ -86,3 +86,4 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (p3x-onenote-bin) repackages the
   vendor binary
+aur_votes: 1

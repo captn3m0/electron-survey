@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:eb7f29d944ee
+aur_bin_versions:
+  paradise-pi-bin: 2.5.1-6

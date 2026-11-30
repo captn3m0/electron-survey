@@ -10,3 +10,6 @@ evidence:
   source: https://aur.archlinux.org/packages/trep-tracker-bin
   found_in: trep-tracker-bin
   signal: depends on electron31; reported as the newest 31.x release (31.7.7)
+aur_downloads: []
+aur_bin_versions:
+  trep-tracker-bin: 2.5.1_beta-2

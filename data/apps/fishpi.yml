@@ -19,3 +19,5 @@ aur_downloads:
   name: 256x256.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  fishpi-bin: 1.3.9-2

@@ -35,3 +35,4 @@ we_checked: 1dfe77f61c6b
 prefer: homebrew
 prefer_reason: cask claude ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_votes: 10

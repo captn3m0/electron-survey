@@ -33,3 +33,5 @@ aur_downloads:
   name: icon.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  huelectron-bin: 0.6.1-10

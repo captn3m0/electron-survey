@@ -44,3 +44,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  rekordfix-bin: 0.16.0-1

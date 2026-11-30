@@ -23,3 +23,5 @@ aur_downloads:
   name: CloudHub_x64_5.0.5_2601301020.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  cloudhub-bin: 5.0.5-1

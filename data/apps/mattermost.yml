@@ -86,7 +86,7 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/mattermost/desktop/archive/refs/tags/v6.4.0.zip
 brew_installs: 1000
-last_commit: '2026-11-27'
+last_commit: '2026-11-29'
 prefer: homebrew
 prefer_reason: cask mattermost ships the vendor's own macOS build, so its binary shows
   the Electron actually released

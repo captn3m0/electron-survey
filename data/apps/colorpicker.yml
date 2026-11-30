@@ -51,3 +51,4 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (colorpicker-app-bin) repackages
   the vendor binary
+aur_votes: 1

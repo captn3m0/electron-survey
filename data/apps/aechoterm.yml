@@ -25,3 +25,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:b86e79adf7ac
+aur_bin_versions:
+  aechoterm-bin: 4.0.2-3

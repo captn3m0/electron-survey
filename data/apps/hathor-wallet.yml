@@ -19,3 +19,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  hathor-wallet-bin: 0.35.0-1

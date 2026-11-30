@@ -38,7 +38,7 @@ method: which-electron-rg
 latest: v1.0.9
 src: https://github.com/rowboatlabs/rowboat/archive/refs/tags/v1.0.9.zip
 brew_installs: 100
-last_commit: '2026-11-28'
+last_commit: '2026-11-29'
 evidence:
   kind: binary
   source: https://github.com/rowboatlabs/rowboat/releases/download/v0.8.0/Rowboat-linux-0.8.0-1.x86_64.rpm
@@ -51,3 +51,5 @@ aur_downloads:
   name: rowboat-linux_0.8.9_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  rowboat-bin: 0.8.9-1

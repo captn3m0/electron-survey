@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:fa619f6a152f
+aur_bin_versions:
+  neoplayer-bin: 1.5.5-1

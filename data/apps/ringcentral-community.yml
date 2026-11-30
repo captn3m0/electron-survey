@@ -24,11 +24,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-07-27'
 aur_downloads:
-- url: https://github.com/ringcentral/ringcentral-community-app/releases/download/v0.0.12/ringcentral-community-app-0.0.12.x86_64.rpm
-  name: ringcentral-community-app-0.0.12.x86_64.rpm
+- url: https://github.com/ringcentral/ringcentral-community-app/releases/download/v0.0.13/ringcentral-community-app-0.0.13.x86_64.rpm
+  name: ringcentral-community-app-0.0.13.x86_64.rpm
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/ringcentral/ringcentral-community-app/v0.0.12/LICENSE
+- url: https://raw.githubusercontent.com/ringcentral/ringcentral-community-app/v0.0.13/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ringcentral-community-app-bin: 0.0.13-1

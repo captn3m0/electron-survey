@@ -22,11 +22,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-05'
 aur_downloads:
-- url: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.35.0/phoenix-v1.35.0-linux-amd64.deb
-  name: phoenix-v1.35.0-linux-amd64.deb
+- url: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.37.0/phoenix-v1.37.0-linux-amd64.deb
+  name: phoenix-v1.37.0-linux-amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/dragonrealms-phoenix/phoenix/v1.35.0/LICENSE.md
+- url: https://raw.githubusercontent.com/dragonrealms-phoenix/phoenix/v1.37.0/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  dragonrealms-phoenix-bin: 1.37.0-1

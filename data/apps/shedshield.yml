@@ -23,3 +23,6 @@ evidence:
   found_in: shedshield-bin
   signal: depends on electron25; reported as the newest 25.x release (25.9.8)
 last_commit: '2024-09-04'
+aur_downloads: []
+aur_bin_versions:
+  shedshield-bin: 0.0.3_beta-5

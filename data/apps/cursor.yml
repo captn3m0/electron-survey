@@ -76,8 +76,8 @@ aur_downloads:
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  cursor-bin: 3.12.30-1
-  cursor-early-access-bin: 3.12.30-1
+  cursor-bin: 3.32.10-1
+  cursor-early-access-bin: 3.32.10-1
 emudhra:
   status: blocked
   found: 8
@@ -91,3 +91,4 @@ we_checked: 0635145f8ada
 prefer: homebrew
 prefer_reason: cask cursor ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_votes: 10

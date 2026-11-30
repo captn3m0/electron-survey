@@ -25,3 +25,5 @@ aur_downloads:
   name: albumate-0.1.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  albumate-bin: 0.1.0-3

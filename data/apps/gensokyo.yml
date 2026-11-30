@@ -34,3 +34,5 @@ aur_downloads:
   name: Debian.zip
   arch: any
   source: aur-bin
+aur_bin_versions:
+  gensokyo-bin: 1.0.0-1

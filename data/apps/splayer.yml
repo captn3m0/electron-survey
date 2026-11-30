@@ -32,3 +32,5 @@ evidence:
   source: https://github.com/imsyy/SPlayer/releases/download/v3.1.1/splayer-3.1.1-aarch64.rpm
   found_in: splayer-3.1.1-aarch64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  splayer-bin: 3.1.1-1

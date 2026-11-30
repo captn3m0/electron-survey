@@ -47,3 +47,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  bookmarks-manager-bin: 0.1.2-10

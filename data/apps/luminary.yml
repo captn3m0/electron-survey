@@ -23,3 +23,5 @@ aur_downloads:
   name: Luminary_0.1.2_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  luminary-bin: 0.1.2-1

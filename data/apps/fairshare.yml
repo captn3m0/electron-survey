@@ -46,3 +46,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  fairshare-bin: 2.1.0-10

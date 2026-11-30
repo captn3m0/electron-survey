@@ -18,3 +18,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  singland-bin: pre_alpha_4-5

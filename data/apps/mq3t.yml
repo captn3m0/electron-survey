@@ -24,3 +24,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:079c0146fb6b
+aur_bin_versions:
+  mq3t-bin: 2.0.1-1

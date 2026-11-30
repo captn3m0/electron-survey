@@ -69,3 +69,5 @@ aur_downloads:
   name: frame-0.6.11.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  frame-eth-bin: 0.6.11-2

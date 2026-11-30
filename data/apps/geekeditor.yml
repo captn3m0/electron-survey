@@ -17,3 +17,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:6c51eeb92be5
+aur_bin_versions:
+  geekeditor-bin: 1.4.9-12

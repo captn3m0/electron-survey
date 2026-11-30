@@ -51,3 +51,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v0.6.2
+aur_bin_versions:
+  quark-electron-bin: 0.6.4-1

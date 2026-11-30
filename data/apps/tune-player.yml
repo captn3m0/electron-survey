@@ -26,3 +26,5 @@ aur_downloads:
   name: license.txt
   arch: any
   source: aur-bin
+aur_bin_versions:
+  tune-player-bin: 1.0.0-2

@@ -31,3 +31,5 @@ evidence:
   source: https://github.com/brimdata/zui/releases/download/v1.18.0/zui-1.18.0.x86_64.rpm
   found_in: zui-1.18.0.x86_64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  zui-bin: 1.18.0-3

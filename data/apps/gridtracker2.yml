@@ -17,7 +17,7 @@ downloads:
   name: GridTracker2-2.260705.2-universal-mac.zip
   version: 2.260705.2
 aur_votes: 1
-brew_installs: 10
+brew_installs: 100
 aur_downloads:
 - url: https://download2.gridtracker.org/GridTracker2-2.250914.1-x64.tar.gz
   name: GridTracker2-2.250914.1-x64.tar.gz
@@ -36,3 +36,5 @@ evidence:
   source: https://download2.gridtracker.org/GridTracker2-2.260705.2-universal-mac.zip
   found_in: GridTracker2-2.260705.2-universal-mac.zip
   signal: which-electron rg signal
+aur_bin_versions:
+  gridtracker2-bin: 2.250914.1-1

@@ -33,3 +33,5 @@ aur_downloads:
   name: Nikode-4.7.3.pacman
   arch: any
   source: aur-bin
+aur_bin_versions:
+  nikode-bin: 4.7.3-1

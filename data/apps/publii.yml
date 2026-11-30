@@ -36,7 +36,9 @@ evidence:
 aur_votes: 1
 brew_installs: 100
 aur_downloads:
-- url: https://getpublii.com/download/Publii-0.47.7.rpm
-  name: Publii-0.47.7.rpm
+- url: https://getpublii.com/download/Publii-0.48.3.rpm
+  name: Publii-0.48.3.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  publii-bin: 0.48.3-1

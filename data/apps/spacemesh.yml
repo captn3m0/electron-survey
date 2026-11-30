@@ -19,3 +19,5 @@ aur_downloads:
   name: spacemesh_app_1.8.3_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  spacemesh-bin: 1.8.3-1

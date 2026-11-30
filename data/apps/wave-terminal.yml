@@ -93,3 +93,5 @@ aur_downloads:
   name: waveterm-linux-x64-0.14.5.pacman
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  waveterm-bin: 0.14.5-2

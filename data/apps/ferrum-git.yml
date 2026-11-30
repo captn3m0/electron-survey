@@ -16,7 +16,9 @@ evidence:
 last_commit: '2026-06-01'
 src: https://github.com/prezdev88/ferrum/archive/refs/heads/master.zip
 aur_downloads:
-- url: https://github.com/probablykasper/ferrum/releases/download/v1.0.0/Ferrum-v1.0.0-linux-x86_64.rpm
-  name: Ferrum-v1.0.0-linux-x86_64.rpm
+- url: https://github.com/probablykasper/ferrum/releases/download/v1.3.2/Ferrum-v1.3.2-linux-x86_64.rpm
+  name: Ferrum-v1.3.2-linux-x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ferrum-bin: 1.3.2-1

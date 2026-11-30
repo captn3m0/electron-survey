@@ -75,13 +75,19 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-11-28'
+last_commit: '2026-11-30'
 aur_downloads:
-- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.43.0/Headlamp-0.43.0-linux-x64.tar.gz
-  name: Headlamp-0.43.0-linux-x64.tar.gz
-  arch: any
-  source: aur-bin
 - url: https://raw.githubusercontent.com/kubernetes-sigs/headlamp/main/frontend/src/resources/icon-dark.svg
   name: icon-dark.svg
   arch: any
   source: aur-bin
+- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-x64.tar.gz
+  name: Headlamp-0.46.0-linux-x64.tar.gz
+  arch: x86_64
+  source: aur-bin
+- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-arm64.tar.gz
+  name: Headlamp-0.46.0-linux-arm64.tar.gz
+  arch: aarch64
+  source: aur-bin
+aur_bin_versions:
+  headlamp-bin: 0.46.0-1

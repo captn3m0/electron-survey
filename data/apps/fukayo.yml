@@ -30,3 +30,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  fukayo-bin: 0.20.7_beta-1

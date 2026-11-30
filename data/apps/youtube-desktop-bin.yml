@@ -41,3 +41,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.0.5
+aur_bin_versions:
+  youtube-app-bin: 2.0.1-1

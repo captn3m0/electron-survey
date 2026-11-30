@@ -31,3 +31,5 @@ aur_downloads:
   name: board4you-1.0.9.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  board4you-bin: 1.0.9-2

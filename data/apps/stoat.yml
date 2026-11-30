@@ -14,11 +14,13 @@ evidence:
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/stoatchat/for-desktop/releases/download/v1.4.2/Stoat-linux-arm64-1.4.2.zip
-  name: Stoat-linux-arm64-1.4.2.zip
+- url: https://github.com/stoatchat/for-desktop/releases/download/v1.5.4/Stoat-1.5.4-anylinux-aarch64.AppImage
+  name: Stoat-1.5.4-anylinux-aarch64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/stoatchat/for-desktop/releases/download/v1.4.2/Stoat-linux-x64-1.4.2.zip
-  name: Stoat-linux-x64-1.4.2.zip
+- url: https://github.com/stoatchat/for-desktop/releases/download/v1.5.4/Stoat-1.5.4-anylinux-x86_64.AppImage
+  name: Stoat-1.5.4-anylinux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  stoat-desktop-bin: 1.5.4-1

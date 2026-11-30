@@ -65,3 +65,5 @@ aur_downloads:
   name: BingGPT-Linux-x86_64-0.4.8.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  binggpt-ee-bin: 0.4.8-2

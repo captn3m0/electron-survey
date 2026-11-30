@@ -24,11 +24,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-12'
 aur_downloads:
-- url: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.3.1/servicebus-browser-linux.AppImage
+- url: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.4.0/servicebus-browser-linux.AppImage
   name: servicebus-browser-linux.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/mligtenberg/ServicebusBrowser/2.3.1/LICENSE
+- url: https://raw.githubusercontent.com/mligtenberg/ServicebusBrowser/2.4.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  servicebus-browser-bin: 2.4.0-1

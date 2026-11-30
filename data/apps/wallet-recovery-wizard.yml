@@ -30,9 +30,11 @@ evidence:
   source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.11.0/Wallet.Recovery.Wizard-5.11.0-arm64.dmg
   found_in: Wallet.Recovery.Wizard-5.11.0-arm64.dmg
   signal: which-electron rg signal
-last_commit: '2026-11-28'
+last_commit: '2026-11-30'
 aur_downloads:
-- url: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.11.0/Wallet.Recovery.Wizard-Linux-5.11.0.deb
-  name: Wallet.Recovery.Wizard-Linux-5.11.0.deb
+- url: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.15.0/Wallet.Recovery.Wizard-Linux-5.15.0.deb
+  name: Wallet.Recovery.Wizard-Linux-5.15.0.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  wallet-recovery-wizard-bin: 5.15.0-1

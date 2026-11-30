@@ -23,3 +23,5 @@ aur_downloads:
   name: tC-linux-x64-3.7.0-MAX-c16e207.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  translationcore-bin: 3.7.0-1

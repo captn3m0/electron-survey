@@ -39,7 +39,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 aur_bin_versions:
-  rocketchat-client-bin: 4.15.5-1
+  rocketchat-client-bin: 4.19.4-1
 emudhra:
   status: missing
   found: 0
@@ -53,3 +53,4 @@ we_checked: ae5ca6cb9535
 prefer: homebrew
 prefer_reason: cask rocket-chat ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+aur_votes: 10

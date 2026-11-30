@@ -26,3 +26,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.0.1
+aur_bin_versions:
+  hexpick-bin: 1.0.1-3

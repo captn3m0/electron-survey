@@ -28,3 +28,5 @@ aur_downloads:
   name: dicionario.js_2.7.5_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  dicionario.js-bin: 2.7.5-4

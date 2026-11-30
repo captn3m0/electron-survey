@@ -24,3 +24,5 @@ aur_downloads:
   name: Transformer-Lab-0.27.8.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  transformerlab-bin: 0.27.8-1

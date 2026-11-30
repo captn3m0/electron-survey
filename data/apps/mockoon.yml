@@ -57,7 +57,7 @@ downloads:
 - name: web-app-dist-v9.10.0.zip
   url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/web-app-dist-v9.10.0.zip
 aur_bin_versions:
-  mockoon-bin: 9.7.0-2
+  mockoon-bin: 9.10.0-1
 electron: 42.4.1
 method: which-electron-rg
 evidence:

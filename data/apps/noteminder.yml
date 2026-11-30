@@ -34,11 +34,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-08-19'
 aur_downloads:
-- url: https://raw.githubusercontent.com/hypn05/NoteMinder/v1.1.6/LICENSE
+- url: https://raw.githubusercontent.com/hypn05/NoteMinder/v1.4.2/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/hypn05/NoteMinder/releases/download/v1.1.6/NoteMinder-1.1.6-arm64.AppImage
-  name: NoteMinder-1.1.6-arm64.AppImage
+- url: https://github.com/hypn05/NoteMinder/releases/download/v1.4.2/NoteMinder-1.4.2-arm64.AppImage
+  name: NoteMinder-1.4.2-arm64.AppImage
   arch: aarch64
   source: aur-bin
+aur_bin_versions:
+  noteminder-bin: 1.4.2-1

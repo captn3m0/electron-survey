@@ -39,3 +39,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  pony-house-bin: 1.5.0-2

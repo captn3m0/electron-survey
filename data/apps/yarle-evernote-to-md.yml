@@ -44,3 +44,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  yarle-evernote-to-md-bin: 6.16.1-1

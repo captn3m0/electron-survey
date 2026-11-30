@@ -32,3 +32,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  dhis2-downloader-bin: 0.6.3-1

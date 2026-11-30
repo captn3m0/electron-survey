@@ -72,3 +72,5 @@ aur_downloads:
   name: EchoPlayer-1.4.1-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  echoplayer-bin: 1.4.1-1

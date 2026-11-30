@@ -30,3 +30,5 @@ aur_downloads:
   name: icon.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  texturelab-bin: 0.3.3-10

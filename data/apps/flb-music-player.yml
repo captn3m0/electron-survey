@@ -15,3 +15,5 @@ aur_downloads:
   name: FLB-Music-1.2.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  flb-music-player-bin: 1.2.1-11

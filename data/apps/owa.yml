@@ -39,3 +39,5 @@ aur_downloads:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (owa-desktop-bin) repackages the
   vendor binary
+aur_bin_versions:
+  owa-desktop-bin: 1.0.1-9

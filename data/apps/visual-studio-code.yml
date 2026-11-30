@@ -111,3 +111,57 @@ we_checked: dd5bddc72e28
 prefer: homebrew
 prefer_reason: cask visual-studio-code ships the vendor's own macOS build, so its
   binary shows the Electron actually released
+aur_downloads:
+- url: https://update.code.visualstudio.com/1.148.0/linux-deb-x64/stable
+  name: stable
+  arch: x86_64
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.148.0/linux-deb-arm64/stable
+  name: stable
+  arch: aarch64
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.148.0/linux-deb-armhf/stable
+  name: stable
+  arch: armv7h
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.148.0/linux-rpm-arm64/stable
+  name: stable
+  arch: aarch64
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.148.0/linux-rpm-armhf/stable
+  name: stable
+  arch: armv7h
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.148.0/linux-rpm-x64/stable
+  name: stable
+  arch: x86_64
+  source: aur-bin
+- url: https://raw.githubusercontent.com/microsoft/vscode/1.117.0/resources/linux/code.desktop
+  name: code.desktop
+  arch: any
+  source: aur-bin
+- url: https://raw.githubusercontent.com/microsoft/vscode/1.117.0/resources/linux/code-url-handler.desktop
+  name: code-url-handler.desktop
+  arch: any
+  source: aur-bin
+- url: https://raw.githubusercontent.com/microsoft/vscode/1.117.0/resources/linux/code-workspace.xml
+  name: code-workspace.xml
+  arch: any
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.117.0/linux-x64/stable
+  name: stable
+  arch: x86_64
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.117.0/linux-arm64/stable
+  name: stable
+  arch: aarch64
+  source: aur-bin
+- url: https://update.code.visualstudio.com/1.117.0/linux-armhf/stable
+  name: stable
+  arch: armv7h
+  source: aur-bin
+aur_bin_versions:
+  visual-studio-code-bin: 1.148.0-1
+  visual-studio-code-electron-bin: 1.148.0-2
+  visual-studio-code-live-bin: 1.117.0-1
+aur_votes: 1000

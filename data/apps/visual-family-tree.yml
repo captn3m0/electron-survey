@@ -40,3 +40,5 @@ aur_downloads:
   name: README.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  visualfamilytree-bin: 1.4.0-10

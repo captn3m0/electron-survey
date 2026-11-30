@@ -48,3 +48,5 @@ aur_downloads:
   name: NipaPlay-1.7.0-linux-x64.zip
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  nipaplay-bin: 1.7.0-1

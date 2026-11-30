@@ -43,3 +43,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:v1.0
+aur_bin_versions:
+  electron-pdf-viewer-bin: 1.0-10

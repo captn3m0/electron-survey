@@ -41,3 +41,5 @@ aur_downloads:
   name: webeep-sync-redhat.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  webeep-sync-bin: 1.0.3-9

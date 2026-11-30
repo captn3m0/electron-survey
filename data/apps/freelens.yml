@@ -228,13 +228,15 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-11-29'
+last_commit: '2026-11-30'
 aur_downloads:
-- url: https://github.com/freelensapp/freelens/releases/download/v1.10.3/Freelens-1.10.3-linux-amd64.AppImage
-  name: Freelens-1.10.3-linux-amd64.AppImage
+- url: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-linux-amd64.AppImage
+  name: Freelens-2.1.0-linux-amd64.AppImage
   arch: x86_64
   source: aur-bin
-- url: https://github.com/freelensapp/freelens/releases/download/v1.10.3/Freelens-1.10.3-linux-arm64.AppImage
-  name: Freelens-1.10.3-linux-arm64.AppImage
+- url: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-linux-arm64.AppImage
+  name: Freelens-2.1.0-linux-arm64.AppImage
   arch: aarch64
   source: aur-bin
+aur_bin_versions:
+  freelens-bin: 2.1.0-1

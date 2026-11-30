@@ -43,3 +43,5 @@ aur_downloads:
   name: franz_5.11.0_amd64.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  franz-bin: 5.11.0-1

@@ -48,8 +48,10 @@ evidence:
   signal: depends on electron36; reported as the newest 36.x release (36.9.5)
 last_commit: '2026-06-23'
 aur_downloads:
-- url: https://github.com/kutay-celebi/ntracker/releases/download/1.5.0/ntrack_1.5.0_amd64.deb
-  name: ntrack_1.5.0_amd64.deb
+- url: https://github.com/kutay-celebi/ntracker/releases/download/1.5.1/ntrack_1.5.1_amd64.deb
+  name: ntrack_1.5.1_amd64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:1.5.1
+aur_bin_versions:
+  ntrack-bin: 1.5.1-1

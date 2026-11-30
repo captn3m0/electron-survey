@@ -28,3 +28,5 @@ aur_downloads:
   name: ohhaibrowser-3.4.0.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  ohhaibrowser-bin: 3.4.0-1

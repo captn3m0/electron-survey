@@ -16,3 +16,5 @@ evidence:
   source: https://github.com/Anand-Rift/VectorX_Benchmarker/releases/download/VectorX_v.2.0.0_Major_Release/VectorXBenchmark-cpu-linux-x64.zip
   found_in: VectorXBenchmark-cpu-linux-x64.zip
   signal: which-electron rg signal (2 signals agreed)
+aur_bin_versions:
+  vectorx-bin: 2.0.0-1

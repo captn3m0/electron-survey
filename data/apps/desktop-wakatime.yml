@@ -31,3 +31,5 @@ aur_downloads:
   name: wakatime-linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  desktop-wakatime-bin: 3.0.0+1-1

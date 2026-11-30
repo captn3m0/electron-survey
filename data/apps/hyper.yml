@@ -101,3 +101,5 @@ unmaintained_checked: '2026-11-28'
 prefer: homebrew
 prefer_reason: cask hyper ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_bin_versions:
+  hyper-bin: 3.4.1-1

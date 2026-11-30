@@ -35,3 +35,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  bilibili-manga-downloader-bin: 3.2.2-3

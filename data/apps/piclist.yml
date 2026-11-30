@@ -102,15 +102,17 @@ evidence:
 brew_installs: 100
 last_commit: '2026-11-29'
 aur_downloads:
-- url: https://raw.githubusercontent.com/Kuingsmile/PicList/v3.5.0/LICENSE
+- url: https://raw.githubusercontent.com/Kuingsmile/PicList/v3.6.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-aarch64.rpm
-  name: PicList-3.5.0-aarch64.rpm
+- url: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-aarch64.rpm
+  name: PicList-3.6.1-aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-x86_64.rpm
-  name: PicList-3.5.0-x86_64.rpm
+- url: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-x86_64.rpm
+  name: PicList-3.6.1-x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  piclist-bin: 3.6.1-1

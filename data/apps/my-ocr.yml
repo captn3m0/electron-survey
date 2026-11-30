@@ -42,3 +42,5 @@ aur_downloads:
   name: MY-OCR_1.0.3_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  my-ocr-bin: 1.0.3-2

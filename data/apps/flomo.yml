@@ -13,8 +13,8 @@ evidence:
   found_in: flomo-bin
   signal: depends on electron36; reported as the newest 36.x release (36.9.5)
 aur_downloads:
-- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/flomo/flomo-5.26.51.exe
-  name: flomo-5.26.51.exe
+- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/flomo-mirrors/flomo-5.26.111-x64.exe
+  name: flomo-5.26.111-x64.exe
   arch: any
   source: aur-bin
 - url: https://help.flomoapp.com/legal/
@@ -22,3 +22,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:432c0cb37892
+aur_bin_versions:
+  flomo-bin: 5.26.111-1

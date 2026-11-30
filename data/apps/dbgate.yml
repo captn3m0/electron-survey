@@ -154,15 +154,11 @@ aur_votes: 10
 brew_installs: 1000
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://raw.githubusercontent.com/dbgate/dbgate/v5.2.10-beta.4/LICENSE
-  name: LICENSE
+- url: https://github.com/dbgate/dbgate/releases/download/v7.3.6/dbgate-7.3.6-linux_amd64.deb
+  name: dbgate-7.3.6-linux_amd64.deb
   arch: any
   source: aur-bin
-- url: https://github.com/dbgate/dbgate/releases/download/v7.2.3/dbgate-7.2.3-linux_amd64.deb
-  name: dbgate-7.2.3-linux_amd64.deb
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/dbgate/dbgate/v7.2.3/LICENSE
+- url: https://raw.githubusercontent.com/dbgate/dbgate/v7.3.6/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
@@ -170,3 +166,5 @@ we_tried: we1.2.1+p1:v7.3.6
 prefer: homebrew
 prefer_reason: cask dbgate ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_bin_versions:
+  dbgate-bin: 7.3.6-1

@@ -12,11 +12,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.7.17-linux-aarch64.rpm
-  name: XTerminal-5.7.17-linux-aarch64.rpm
+- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.8.6-linux-aarch64.rpm
+  name: XTerminal-5.8.6-linux-aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.7.17-linux-x86_64.rpm
-  name: XTerminal-5.7.17-linux-x86_64.rpm
+- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.8.6-linux-x86_64.rpm
+  name: XTerminal-5.8.6-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  xterminal-bin: 5.8.6-1

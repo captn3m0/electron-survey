@@ -14,16 +14,16 @@ evidence:
 last_commit: '2026-11-28'
 src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.70.0.zip
 aur_downloads:
-- url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.57.0/LICENSE
+- url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.70.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Dotneteer/kliveide/releases/download/v0.57.0/KliveIdeSetup-0.57.0-arm64.AppImage
-  name: KliveIdeSetup-0.57.0-arm64.AppImage
+- url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
+  name: KliveIdeSetup-0.70.0-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Dotneteer/kliveide/releases/download/v0.57.0/KliveIdeSetup-0.57.0-x86_64.AppImage
-  name: KliveIdeSetup-0.57.0-x86_64.AppImage
+- url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-x86_64.AppImage
+  name: KliveIdeSetup-0.70.0-x86_64.AppImage
   arch: x86_64
   source: aur-bin
 latest: v0.70.0
@@ -48,3 +48,5 @@ downloads:
   checksum: fed9caf82d7e539d2b70069b028a735278249401031842d017d237e8a3715cd6
 - name: SHA256SUMS.txt
   url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/SHA256SUMS.txt
+aur_bin_versions:
+  klive-ide-bin: 0.70.0-1

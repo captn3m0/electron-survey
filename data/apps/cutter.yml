@@ -44,3 +44,4 @@ dead_kind: not-electron
 dead_reason: Qt/C++ GUI
 dead_source: https://github.com/rizinorg/cutter
 dead_checked: '2026-11-28'
+aur_votes: 1

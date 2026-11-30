@@ -11,7 +11,9 @@ evidence:
   found_in: eagle-animation-2.17.2-linux.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/brick-a-brack/eagle-animation/releases/download/v2.17.2/eagle-animation-2.17.2-linux.rpm
-  name: eagle-animation-2.17.2-linux.rpm
+- url: https://github.com/brick-a-brack/eagle-animation/releases/download/v2.19.3/eagle-animation-2.19.3-linux.deb
+  name: eagle-animation-2.19.3-linux.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  eagle-animation-bin: 2.19.3-1

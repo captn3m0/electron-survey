@@ -31,3 +31,5 @@ aur_downloads:
   name: License.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  airdrop-tool-bin: 0.3.31-8

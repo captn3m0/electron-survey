@@ -51,3 +51,5 @@ aur_downloads:
   name: linked-1.5.2.pacman
   arch: any
   source: aur-bin
+aur_bin_versions:
+  linked-bin: 1.5.2-11

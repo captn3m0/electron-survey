@@ -12,11 +12,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.4/OpenMarch-linux-arm64.AppImage
+- url: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.7/OpenMarch-linux-arm64.AppImage
   name: OpenMarch-linux-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.4/OpenMarch-linux-x86_64.AppImage
+- url: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.7/OpenMarch-linux-x86_64.AppImage
   name: OpenMarch-linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  openmarch-bin: 0.1.7-1

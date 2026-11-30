@@ -39,3 +39,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  exodus-bin: 26.5.7-2

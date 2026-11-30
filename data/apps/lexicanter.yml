@@ -48,11 +48,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-10-30'
 aur_downloads:
-- url: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.0/Lexicanter-2.3.0-arm64.AppImage
-  name: Lexicanter-2.3.0-arm64.AppImage
+- url: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.2/Lexicanter-2.3.2-arm64.AppImage
+  name: Lexicanter-2.3.2-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.0/Lexicanter-2.3.0.AppImage
-  name: Lexicanter-2.3.0.AppImage
+- url: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.2/Lexicanter-2.3.2.AppImage
+  name: Lexicanter-2.3.2.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  lexicanter-bin: 2.3.2-1

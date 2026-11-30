@@ -56,3 +56,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  spark-wallet-bin: 0.3.1-7

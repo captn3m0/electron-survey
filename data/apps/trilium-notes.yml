@@ -9,58 +9,60 @@ packages:
   os: macos
   arch: arm64
 brew_installs: 1000
-last_commit: '2026-11-28'
-latest: v0.107.0
-src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip
+last_commit: '2026-11-30'
+latest: v0.108.0
+src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.108.0.zip
 downloads:
-- name: TriliumNotes-Server-v0.107.0-linux-arm64.tar.xz
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-Server-v0.107.0-linux-arm64.tar.xz
-- name: TriliumNotes-Server-v0.107.0-linux-x64.tar.xz
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-Server-v0.107.0-linux-x64.tar.xz
-- name: TriliumNotes-v0.107.0-linux-arm64.AppImage
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-arm64.AppImage
-- name: TriliumNotes-v0.107.0-linux-arm64.deb
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-arm64.deb
-- name: TriliumNotes-v0.107.0-linux-arm64.flatpak
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-arm64.flatpak
-- name: TriliumNotes-v0.107.0-linux-arm64.rpm
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-arm64.rpm
-- name: TriliumNotes-v0.107.0-linux-arm64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-arm64.zip
-- name: TriliumNotes-v0.107.0-linux-x64.AppImage
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-x64.AppImage
-- name: TriliumNotes-v0.107.0-linux-x64.deb
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-x64.deb
-- name: TriliumNotes-v0.107.0-linux-x64.flatpak
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-x64.flatpak
-- name: TriliumNotes-v0.107.0-linux-x64.rpm
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-x64.rpm
-- name: TriliumNotes-v0.107.0-linux-x64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-linux-x64.zip
-- name: TriliumNotes-v0.107.0-macos-arm64.dmg
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-macos-arm64.dmg
-- name: TriliumNotes-v0.107.0-macos-arm64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-macos-arm64.zip
-- name: TriliumNotes-v0.107.0-macos-x64.dmg
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-macos-x64.dmg
-- name: TriliumNotes-v0.107.0-macos-x64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-macos-x64.zip
-- name: TriliumNotes-v0.107.0-windows-arm64.exe
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-arm64.exe
-- name: TriliumNotes-v0.107.0-windows-arm64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-arm64.zip
-- name: TriliumNotes-v0.107.0-windows-x64.exe
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.exe
-- name: TriliumNotes-v0.107.0-windows-x64.zip
-  url: https://github.com/TriliumNext/Trilium/releases/download/v0.107.0/TriliumNotes-v0.107.0-windows-x64.zip
-electron: 40.6.1
+- name: TriliumNotes-Server-v0.108.0-linux-arm64.tar.xz
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-Server-v0.108.0-linux-arm64.tar.xz
+- name: TriliumNotes-Server-v0.108.0-linux-x64.tar.xz
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-Server-v0.108.0-linux-x64.tar.xz
+- name: TriliumNotes-v0.108.0-android.apk
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-android.apk
+- name: TriliumNotes-v0.108.0-linux-arm64.AppImage
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-arm64.AppImage
+- name: TriliumNotes-v0.108.0-linux-arm64.deb
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-arm64.deb
+- name: TriliumNotes-v0.108.0-linux-arm64.flatpak
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-arm64.flatpak
+- name: TriliumNotes-v0.108.0-linux-arm64.rpm
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-arm64.rpm
+- name: TriliumNotes-v0.108.0-linux-arm64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-arm64.zip
+- name: TriliumNotes-v0.108.0-linux-x64.AppImage
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-x64.AppImage
+- name: TriliumNotes-v0.108.0-linux-x64.deb
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-x64.deb
+- name: TriliumNotes-v0.108.0-linux-x64.flatpak
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-x64.flatpak
+- name: TriliumNotes-v0.108.0-linux-x64.rpm
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-x64.rpm
+- name: TriliumNotes-v0.108.0-linux-x64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-linux-x64.zip
+- name: TriliumNotes-v0.108.0-macos-arm64.dmg
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-arm64.dmg
+- name: TriliumNotes-v0.108.0-macos-arm64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-arm64.zip
+- name: TriliumNotes-v0.108.0-macos-x64.dmg
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-x64.dmg
+- name: TriliumNotes-v0.108.0-macos-x64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-x64.zip
+- name: TriliumNotes-v0.108.0-windows-arm64.exe
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-arm64.exe
+- name: TriliumNotes-v0.108.0-windows-arm64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-arm64.zip
+- name: TriliumNotes-v0.108.0-windows-x64.exe
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-x64.exe
+- name: TriliumNotes-v0.108.0-windows-x64.zip
+  url: https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-windows-x64.zip
+electron: 45.4.1
 method: src-pnpm-lock
 evidence:
   kind: lockfile
-  found_in: Trilium-0.102.1/pnpm-lock.yaml
+  found_in: Trilium-0.108.0/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip
-electron_src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.107.0.zip
+  source: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.108.0.zip
+electron_src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.108.0.zip
 prefer: homebrew
 prefer_reason: cask trilium-notes ships the vendor's own macOS build, so its binary
   shows the Electron actually released

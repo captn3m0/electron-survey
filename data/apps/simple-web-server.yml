@@ -86,3 +86,5 @@ aur_downloads:
   name: Simple-Web-Server-Linux-1.2.17-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  simple-web-server-bin: 1.2.17-1

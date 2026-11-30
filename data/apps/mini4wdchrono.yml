@@ -28,3 +28,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mini4wdchrono-bin: 0.18.1-9

@@ -42,3 +42,5 @@ aur_downloads:
   name: 512x512.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  guiwrapper-bin: 0.7.4-2

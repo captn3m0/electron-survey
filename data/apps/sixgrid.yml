@@ -32,3 +32,5 @@ aur_downloads:
   name: sixgrid-linux-amd64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  sixgrid-bin: 0.3.7_3-3

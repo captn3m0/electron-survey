@@ -29,7 +29,9 @@ evidence:
 aur_votes: 1
 last_commit: '2026-10-13'
 aur_downloads:
-- url: https://github.com/asivery/ElectronWMD/releases/download/v0.5.2-1.5.3/electronwmd-0.5.2-1.5.3-linux_x86_64.AppImage
-  name: electronwmd-0.5.2-1.5.3-linux_x86_64.AppImage
+- url: https://github.com/asivery/ElectronWMD/releases/download/v0.5.3-1.6.1/electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
+  name: electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  electronwmd-bin: 0.5.3_1.6.1-2

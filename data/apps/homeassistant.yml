@@ -42,3 +42,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  homeassistant-desktop-bin: 1.1.1-2

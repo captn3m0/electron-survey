@@ -23,8 +23,8 @@ evidence:
   signal: which-electron rg signal
 brew_installs: 100
 aur_downloads:
-- url: https://download.akiflow.com/builds/Akiflow-2.72.5-7536ef84-x64.exe
-  name: Akiflow-2.72.5-7536ef84-x64.exe
+- url: https://download.akiflow.com/builds/Akiflow-2.86.9-779a9203-x64.exe
+  name: Akiflow-2.86.9-779a9203-x64.exe
   arch: any
   source: aur-bin
 - url: https://raw.githubusercontent.com/shrimpwtf/akiflow-arch/main/patch-main.py
@@ -51,3 +51,13 @@ aur_downloads:
   name: akiflow.png
   arch: any
   source: aur-bin
+- url: https://raw.githubusercontent.com/shrimpwtf/akiflow-arch/main/kwin-script/akiflow-popup/metadata.json
+  name: metadata.json
+  arch: any
+  source: aur-bin
+- url: https://raw.githubusercontent.com/shrimpwtf/akiflow-arch/main/kwin-script/akiflow-popup/contents/code/main.js
+  name: main.js
+  arch: any
+  source: aur-bin
+aur_bin_versions:
+  akiflow-bin: 2.86.9-1

@@ -31,3 +31,5 @@ aur_downloads:
   name: icon.svg
   arch: any
   source: aur-bin
+aur_bin_versions:
+  abird-bin: 0.1.6-1

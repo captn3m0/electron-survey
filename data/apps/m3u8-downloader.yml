@@ -50,3 +50,5 @@ aur_downloads:
   name: icon256x256.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  m3u8downloader-bin: 0.8.2-1

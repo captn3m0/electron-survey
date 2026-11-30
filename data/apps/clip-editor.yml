@@ -31,3 +31,5 @@ aur_downloads:
   name: clip-editor-0.2.7-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  clip-editor-bin: 0.2.7-1

@@ -19,3 +19,5 @@ aur_downloads:
   name: localchat_0.11.0_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  localchat-bin: 0.11.0-4

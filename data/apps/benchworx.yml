@@ -13,3 +13,6 @@ evidence:
   signal: depends on electron12; reported as the newest 12.x release (12.2.3)
 last_commit: '2023-03-06'
 src: https://github.com/simonireilly/dynamoDB-benchworx/archive/refs/heads/main.zip
+aur_downloads: []
+aur_bin_versions:
+  benchworx-bin: 0.0.1_beta.3-10

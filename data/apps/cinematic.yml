@@ -22,3 +22,5 @@ aur_downloads:
   name: cinematic-3.2.1-aarch64.pacman
   arch: aarch64
   source: aur-bin
+aur_bin_versions:
+  cinematic-bin: 3.2.1-1

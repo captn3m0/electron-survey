@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:973b2723c5f4
+aur_bin_versions:
+  horanghill-bin: 0.4.8-9

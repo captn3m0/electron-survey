@@ -36,3 +36,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  electron-calculator-bin: 1.1.2-7

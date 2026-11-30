@@ -22,3 +22,5 @@ aur_downloads:
   name: license.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  borg-explorer-bin: 0.0.9-5

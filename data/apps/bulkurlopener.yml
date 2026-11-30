@@ -23,3 +23,5 @@ aur_downloads:
   name: 128.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  bulkurlopener-bin: 1.12.0-10

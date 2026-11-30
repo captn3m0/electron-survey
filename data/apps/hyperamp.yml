@@ -23,3 +23,5 @@ aur_downloads:
   name: Hyperamp-1.2.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  hyperamp-bin: 1.2.0-2

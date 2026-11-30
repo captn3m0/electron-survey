@@ -23,3 +23,5 @@ aur_downloads:
   name: He3_linux_amd64_2.0.20.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  he3-tools-bin: 2.0.20-5

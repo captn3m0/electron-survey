@@ -27,3 +27,5 @@ aur_downloads:
   name: Plexamp-4.13.2.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  plexamp-bin: 4.13.2-1

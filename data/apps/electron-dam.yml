@@ -30,3 +30,5 @@ aur_downloads:
   name: electron-dam.linux.1.1.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  electron-dam-bin: 1.1.1-1

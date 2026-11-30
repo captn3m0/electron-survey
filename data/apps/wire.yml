@@ -25,14 +25,14 @@ evidence:
   source: https://aur.archlinux.org/packages/wire-desktop-git
   found_in: wire-desktop-git
   signal: depends on electron38; reported as the newest 38.x release (38.8.6)
-homepage: true
 brew_installs: 100
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
-last_commit: '2026-11-28'
+last_commit: '2026-11-29'
 latest: windows/3.46.5382
 src: https://github.com/wireapp/wire-desktop/archive/refs/tags/windows/3.46.5382.zip
 pinned:
 - repository
+aur_votes: 1

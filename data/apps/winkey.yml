@@ -27,3 +27,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:Update
+aur_bin_versions:
+  winkey-bin: 2.0.0-1

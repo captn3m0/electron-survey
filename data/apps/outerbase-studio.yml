@@ -46,3 +46,5 @@ evidence:
   source: https://github.com/outerbase/studio-desktop/releases/download/v0.1.29/Outerbase-Studio-Linux-0.1.29.AppImage
   found_in: Outerbase-Studio-Linux-0.1.29.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  outerbase-studio-desktop-bin: 0.1.29-1

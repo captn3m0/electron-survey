@@ -107,11 +107,13 @@ aur_votes: 10
 brew_installs: 10000
 last_commit: '2026-11-27'
 aur_downloads:
-- url: https://github.com/usebruno/bruno/releases/download/v4.0.0/bruno_4.0.0_amd64_linux.deb
-  name: bruno_4.0.0_amd64_linux.deb
+- url: https://github.com/usebruno/bruno/releases/download/v4.3.0/bruno_4.3.0_amd64_linux.deb
+  name: bruno_4.3.0_amd64_linux.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/usebruno/bruno/v4.0.0/license.md
+- url: https://raw.githubusercontent.com/usebruno/bruno/v4.3.0/license.md
   name: license.md
   arch: any
   source: aur-bin
+aur_bin_versions:
+  bruno-bin: 4.3.0-1

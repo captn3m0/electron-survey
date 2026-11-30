@@ -11,11 +11,17 @@ evidence:
   found_in: baiduwenku-bin
   signal: depends on electron22; reported as the newest 22.x release (22.3.27)
 aur_downloads:
-- url: https://edu-wenku.bdimg.com/v1/na/0807/PC%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%89%88%E6%9C%AC%E5%8C%85/wenku-Setup-3.4.1.exe
-  name: wenku-Setup-3.4.1.exe
-  arch: any
-  source: aur-bin
 - url: https://edu-wenku.bdimg.com/v1/pc/protocols/help24-new.htm
   name: help24-new.htm
   arch: any
   source: aur-bin
+- url: https://github.com/kota-rina3/hokeshi/releases/download/BaiduWenku-3.4.3/com.wenku.baidu.uos_3.4.3_arm64.deb
+  name: com.wenku.baidu.uos_3.4.3_arm64.deb
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/kota-rina3/hokeshi/releases/download/BaiduWenku-3.4.3/com.wenku.baidu.uos_3.4.3_amd64.deb
+  name: com.wenku.baidu.uos_3.4.3_amd64.deb
+  arch: x86_64
+  source: aur-bin
+aur_bin_versions:
+  baiduwenku-bin: 3.4.3-1

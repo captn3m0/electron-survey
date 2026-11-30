@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:516dd3bed31d
+aur_bin_versions:
+  querym-bin: 0.5.9-7

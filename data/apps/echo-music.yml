@@ -49,18 +49,14 @@ downloads:
   url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest-mac.yml
 - name: latest.yml
   url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest.yml
-last_commit: '2026-11-28'
+last_commit: '2026-11-29'
 aur_downloads:
-- url: https://raw.githubusercontent.com/hoowhoami/EchoMusic/v2.2.8/LICENSE
-  name: LICENSE
-  arch: any
-  source: aur-bin
-- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.2.8/EchoMusic-2.2.8-linux-aarch64.rpm
-  name: EchoMusic-2.2.8-linux-aarch64.rpm
+- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-aarch64.rpm
+  name: EchoMusic-2.3.2-linux-aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.2.8/EchoMusic-2.2.8-linux-x86_64.rpm
-  name: EchoMusic-2.2.8-linux-x86_64.rpm
+- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x86_64.rpm
+  name: EchoMusic-2.3.2-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
 evidence:
@@ -68,3 +64,5 @@ evidence:
   source: https://github.com/hoowhoami/EchoMusic/releases/download/v2.2.8/EchoMusic-2.2.8-linux-aarch64.rpm
   found_in: EchoMusic-2.2.8-linux-aarch64.rpm
   signal: which-electron rg signal
+aur_bin_versions:
+  echo-music-bin: 2.3.2-2

@@ -70,3 +70,8 @@ unmaintained_reason: GitHub repo archived; Homebrew cask deprecated 2025-11-30 a
   unmaintained.
 unmaintained_source: https://github.com/BoostIO/BoostNote-App
 unmaintained_checked: '2026-08-28'
+homebrew_disabled: true
+homebrew_disable_reason: unmaintained
+aur_bin_versions:
+  boost-note-local-bin: 0.23.0-1
+  boostnote-bin: 0.16.1-1

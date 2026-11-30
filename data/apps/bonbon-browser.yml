@@ -22,3 +22,5 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:5f8ac77927bc
+aur_bin_versions:
+  bonbon-browser-bin: 1.0.7-2

@@ -37,3 +37,6 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-09-30'
+aur_downloads: []
+aur_bin_versions:
+  betterx-desktop-bin: 2.1.0-1

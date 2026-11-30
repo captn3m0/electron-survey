@@ -42,3 +42,5 @@ aur_downloads:
   name: Plutonia-linux-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  plutonia-bin: 1.1.19-1

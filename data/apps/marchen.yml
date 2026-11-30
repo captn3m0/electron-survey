@@ -11,11 +11,13 @@ evidence:
   found_in: Marchen-0.1.0-arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/marchen-dev/marchen-player/releases/download/v0.1.0/Marchen-0.1.0-arm64.AppImage
-  name: Marchen-0.1.0-arm64.AppImage
+- url: https://github.com/marchen-dev/marchen-player/releases/download/v1.1.9/Marchen-1.1.9-linux-arm64.deb
+  name: Marchen-1.1.9-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/marchen-dev/marchen-player/releases/download/v0.1.0/Marchen-0.1.0-x86_64.AppImage
-  name: Marchen-0.1.0-x86_64.AppImage
+- url: https://github.com/marchen-dev/marchen-player/releases/download/v1.1.9/Marchen-1.1.9-linux-amd64.deb
+  name: Marchen-1.1.9-linux-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  marchen-bin: 1.1.9-1

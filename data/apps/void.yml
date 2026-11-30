@@ -37,3 +37,5 @@ aur_downloads:
   name: code.sh
   arch: any
   source: aur-bin
+aur_bin_versions:
+  void-bin: 1.99.30044-1

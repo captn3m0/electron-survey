@@ -20,3 +20,5 @@ aur_downloads:
   name: agreement.html
   arch: any
   source: aur-bin
+aur_bin_versions:
+  baidu-translate-client-bin: 2.4.1-1

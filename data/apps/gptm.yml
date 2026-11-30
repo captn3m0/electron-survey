@@ -33,3 +33,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.2
+aur_bin_versions:
+  gptm-bin: 1.2-2

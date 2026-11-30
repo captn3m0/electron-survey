@@ -11,8 +11,6 @@ evidence:
   found_in: AI-Chat-1.2.5-linux-x86_64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-aur_downloads:
-- url: https://github.com/rabrain/ai-chat/releases/download/v1.2.5/AI-Chat-1.2.5-linux-x86_64.AppImage
-  name: AI-Chat-1.2.5-linux-x86_64.AppImage
-  arch: any
-  source: aur-bin
+aur_downloads: []
+aur_bin_versions:
+  ai-chat-bin: 1.2.5-4

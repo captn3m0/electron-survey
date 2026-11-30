@@ -14,11 +14,17 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/steveseguin/electroncapture/releases/download/v2.23.3/elecap-2.23.3-aarch64.rpm
-  name: elecap-2.23.3-aarch64.rpm
+- url: https://github.com/steveseguin/electroncapture/releases/download/v2.23.5/elecap-2.23.5-arm64.deb
+  name: elecap-2.23.5-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/steveseguin/electroncapture/releases/download/v2.23.3/elecap-2.23.3-x86_64.rpm
-  name: elecap-2.23.3-x86_64.rpm
+- url: https://github.com/steveseguin/electroncapture/releases/download/v2.23.5/elecap-2.23.5-armv7l.deb
+  name: elecap-2.23.5-armv7l.deb
+  arch: armv7h
+  source: aur-bin
+- url: https://github.com/steveseguin/electroncapture/releases/download/v2.23.5/elecap-2.23.5-amd64.deb
+  name: elecap-2.23.5-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  elecap-bin: 2.23.5-2

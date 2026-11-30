@@ -11,16 +11,18 @@ evidence:
   found_in: Godot_Launcher-1.10.1-linux_aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/godotlauncher/launcher/v1.10.1/LICENSE.txt
+- url: https://raw.githubusercontent.com/godotlauncher/launcher/v1.14.0/LICENSE.txt
   name: LICENSE.txt
   arch: any
   source: aur-bin
-- url: https://github.com/godotlauncher/launcher/releases/download/v1.10.1/Godot_Launcher-1.10.1-linux_aarch64.rpm
-  name: Godot_Launcher-1.10.1-linux_aarch64.rpm
+- url: https://github.com/godotlauncher/launcher/releases/download/v1.14.0/Godot_Launcher-1.14.0-linux_aarch64.rpm
+  name: Godot_Launcher-1.14.0-linux_aarch64.rpm
   arch: aarch64
   source: aur-bin
-- url: https://github.com/godotlauncher/launcher/releases/download/v1.10.1/Godot_Launcher-1.10.1-linux_x86_64.rpm
-  name: Godot_Launcher-1.10.1-linux_x86_64.rpm
+- url: https://github.com/godotlauncher/launcher/releases/download/v1.14.0/Godot_Launcher-1.14.0-linux_x86_64.rpm
+  name: Godot_Launcher-1.14.0-linux_x86_64.rpm
   arch: x86_64
   source: aur-bin
 aur_votes: 1
+aur_bin_versions:
+  godot-launcher-bin: 1.14.0-1

@@ -15,3 +15,5 @@ aur_downloads:
   name: Sheikah-Witnet-wallet-2.0.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  sheikah-witnet-wallet-bin: 2.0.0-1

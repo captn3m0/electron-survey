@@ -68,3 +68,5 @@ aur_downloads:
 prefer: homebrew
 prefer_reason: cask monokle ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+aur_bin_versions:
+  monokle-bin: 2.4.8-3

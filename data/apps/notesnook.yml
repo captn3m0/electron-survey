@@ -88,11 +88,13 @@ aur_votes: 10
 brew_installs: 1000
 last_commit: '2026-11-28'
 aur_downloads:
-- url: https://github.com/streetwriters/notesnook/releases/download/v3.4.4/notesnook_linux_arm64.AppImage
+- url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_linux_arm64.AppImage
   name: notesnook_linux_arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/streetwriters/notesnook/releases/download/v3.4.4/notesnook_linux_x86_64.AppImage
+- url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_linux_x86_64.AppImage
   name: notesnook_linux_x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  notesnook-electron-bin: 3.4.14-1

@@ -26,3 +26,5 @@ aur_downloads:
   name: favicon-128x128.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  medikojs-client-bin: 0.0.4-1

@@ -11,11 +11,13 @@ evidence:
   found_in: Neanes-0.5.45-arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/neanes/neanes/releases/download/v0.5.45/Neanes-0.5.45-arm64.AppImage
-  name: Neanes-0.5.45-arm64.AppImage
+- url: https://github.com/neanes/neanes/releases/download/v0.5.59/Neanes-0.5.59-arm64.AppImage
+  name: Neanes-0.5.59-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/neanes/neanes/releases/download/v0.5.45/Neanes-0.5.45.AppImage
-  name: Neanes-0.5.45.AppImage
+- url: https://github.com/neanes/neanes/releases/download/v0.5.59/Neanes-0.5.59.AppImage
+  name: Neanes-0.5.59.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  neanes-bin: 0.5.59-1

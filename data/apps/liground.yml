@@ -16,3 +16,5 @@ aur_downloads:
   name: liground-0.6.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  liground-bin: 0.6.0-1

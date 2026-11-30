@@ -30,3 +30,5 @@ aur_downloads:
   name: icon.png
   arch: any
   source: aur-bin
+aur_bin_versions:
+  cozy-overlay-desktop-bin: 0.1-2

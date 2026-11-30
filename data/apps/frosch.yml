@@ -38,3 +38,5 @@ aur_downloads:
   name: Frosch-linux-x64.zip
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  frosch-bin: 2.0.2-12

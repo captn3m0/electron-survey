@@ -22,3 +22,5 @@ aur_downloads:
   name: formidable_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  formidable-bin: 2.0.12-1

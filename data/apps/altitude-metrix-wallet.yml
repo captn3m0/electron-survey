@@ -29,3 +29,5 @@ aur_downloads:
   name: Altitude-Metrix-Wallet-linux-x64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  altitude-metrix-wallet-bin: 3.4.2-2

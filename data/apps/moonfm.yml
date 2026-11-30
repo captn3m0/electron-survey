@@ -15,3 +15,5 @@ aur_downloads:
   name: MoonFM-5.0.3-x86_64.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  moonfm-bin: 5.0.3-1

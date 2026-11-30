@@ -11,11 +11,13 @@ evidence:
   found_in: AxonOps.Workbench-1.1.0-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/axonops/axonops-workbench-cassandra/releases/download/v1.1.0/AxonOps.Workbench-1.1.0-linux-aarch64.rpm
-  name: AxonOps.Workbench-1.1.0-linux-aarch64.rpm
+- url: https://github.com/axonops/axonops-workbench-cassandra/releases/download/v1.2.6/AxonOps.Workbench-1.2.6-linux-arm64.deb
+  name: AxonOps.Workbench-1.2.6-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/axonops/axonops-workbench-cassandra/releases/download/v1.1.0/AxonOps.Workbench-1.1.0-linux-x86_64.rpm
-  name: AxonOps.Workbench-1.1.0-linux-x86_64.rpm
+- url: https://github.com/axonops/axonops-workbench-cassandra/releases/download/v1.2.6/AxonOps.Workbench-1.2.6-linux-amd64.deb
+  name: AxonOps.Workbench-1.2.6-linux-amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  axonops-workbench-bin: 1.2.6-1

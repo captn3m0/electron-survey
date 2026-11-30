@@ -15,3 +15,5 @@ aur_downloads:
   name: DeepNotes-1.0.25.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  deepnotes-bin: 1.0.25-2

@@ -78,22 +78,16 @@ downloads:
 - name: TurboWarp.Portable.1.17.1.x64.exe
   url: https://github.com/TurboWarp/desktop/releases/download/v1.17.1/TurboWarp.Portable.1.17.1.x64.exe
 aur_votes: 1
-last_commit: '2026-11-28'
+last_commit: '2026-11-29'
 aur_downloads:
-- url: https://github.com/TurboWarp/desktop/releases/download/v1.16.0/TurboWarp-linux-x64-1.16.0.tar.gz
-  name: TurboWarp-linux-x64-1.16.0.tar.gz
-  arch: x86_64
-  source: aur-bin
-- url: https://github.com/TurboWarp/desktop/releases/download/v1.16.0/TurboWarp-linux-arm64-1.16.0.tar.gz
-  name: TurboWarp-linux-arm64-1.16.0.tar.gz
-  arch: aarch64
-  source: aur-bin
-- url: https://github.com/TurboWarp/desktop/releases/download/v1.16.0/TurboWarp-linux-armv7l-1.16.0.tar.gz
-  name: TurboWarp-linux-armv7l-1.16.0.tar.gz
-  arch: armv7h
+- url: https://github.com/TurboWarp/desktop/releases/download/v1.17.1/TurboWarp-linux-armv7l-1.17.1.tar.gz
+  name: TurboWarp-linux-armv7l-1.17.1.tar.gz
+  arch: any
   source: aur-bin
 evidence:
   kind: binary
   source: https://github.com/TurboWarp/desktop/releases/download/v1.16.0/TurboWarp-linux-arm64-1.16.0.AppImage
   found_in: TurboWarp-linux-arm64-1.16.0.AppImage
   signal: which-electron rg signal
+aur_bin_versions:
+  turbowarp-desktop-bin: 1.17.1-1

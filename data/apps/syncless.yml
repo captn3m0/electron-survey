@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:23ba0dc2c53a
+aur_bin_versions:
+  syncless-bin: 0.0.63-1

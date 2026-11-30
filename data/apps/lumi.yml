@@ -20,3 +20,5 @@ aur_downloads:
   name: lumi-1.0.0-aarch64.pacman
   arch: aarch64
   source: aur-bin
+aur_bin_versions:
+  lumi-bin: 1.0.0-1

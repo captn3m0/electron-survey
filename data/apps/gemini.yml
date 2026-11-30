@@ -25,7 +25,6 @@ evidence:
   found_in: package.json
   signal: no lockfile; a package.json range was resolved to its highest known match
   reconstructed: true
-homepage: true
 last_commit: '2026-11-01'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best

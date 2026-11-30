@@ -56,3 +56,5 @@ aur_downloads:
   name: Less.Player.v0.1.37.linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  less-player-bin: 0.1.37-1

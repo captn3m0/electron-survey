@@ -31,3 +31,5 @@ aur_downloads:
   name: Threema-Latest.deb
   arch: any
   source: aur-bin
+aur_bin_versions:
+  threema-desktop-bin: 1.2.50-1

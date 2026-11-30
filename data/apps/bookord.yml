@@ -39,3 +39,5 @@ aur_downloads:
   name: bookord-0.3.3-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  bookord-bin: 0.3.3-2

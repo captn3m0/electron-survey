@@ -32,3 +32,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  yakuza-bin: 0.2.4-2

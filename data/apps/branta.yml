@@ -25,3 +25,5 @@ aur_downloads:
   name: branta-0.7.0-1.x86_64.rpm
   arch: any
   source: aur-bin
+aur_bin_versions:
+  branta-bin: 0.7.0-1

@@ -19,3 +19,5 @@ aur_downloads:
   name: terms
   arch: any
   source: aur-bin
+aur_bin_versions:
+  catalystplus-desktop-bin: 3.8.2-2

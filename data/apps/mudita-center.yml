@@ -16,3 +16,5 @@ aur_downloads:
   name: Mudita-Center.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  mudita-center-bin: 4.0.0-4

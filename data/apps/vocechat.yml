@@ -34,3 +34,5 @@ aur_downloads:
   name: VoceChat-0.9.3.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  vocechat-desktop-bin: 0.9.3-1

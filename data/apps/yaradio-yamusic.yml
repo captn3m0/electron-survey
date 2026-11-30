@@ -42,3 +42,5 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
+aur_bin_versions:
+  yaradio-yamusic-bin: 1.0.6-8

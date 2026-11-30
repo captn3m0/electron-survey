@@ -37,3 +37,5 @@ aur_downloads:
   name: LICENSE.txt
   arch: any
   source: aur-bin
+aur_bin_versions:
+  vscodius-bin: 1.98.2-1

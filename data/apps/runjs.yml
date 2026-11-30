@@ -30,3 +30,5 @@ aur_downloads:
   name: RunJS-4.1.0.AppImage
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  runjs-electron-bin: 4.1.0-1

@@ -23,3 +23,5 @@ aur_downloads:
   name: nativefier-gui-linux-x64.zip
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  nativefier-gui-bin: 0.9.0-8

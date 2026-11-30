@@ -15,3 +15,5 @@ evidence:
   source: https://aur.archlinux.org/packages/cornelsen-offline-lernen-bin
   found_in: cornelsen-offline-lernen-bin
   signal: depends on electron37; reported as the newest 37.x release (37.10.3)
+aur_bin_versions:
+  cornelsen-offline-lernen-bin: 44.0.0-3

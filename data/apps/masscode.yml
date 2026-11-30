@@ -32,7 +32,9 @@ aur_votes: 1
 brew_installs: 100
 last_commit: '2022-05-04'
 aur_downloads:
-- url: https://github.com/massCodeIO/massCode/releases/download/v5.9.1/massCode-5.9.1.AppImage
-  name: massCode-5.9.1.AppImage
+- url: https://github.com/massCodeIO/massCode/releases/download/v6.4.0/massCode-6.4.0.AppImage
+  name: massCode-6.4.0.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  masscode-bin: 6.4.0-1

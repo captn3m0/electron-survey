@@ -15,3 +15,5 @@ aur_downloads:
   name: Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
   arch: any
   source: aur-bin
+aur_bin_versions:
+  chain-desktop-wallet-bin: 1.5.1-2

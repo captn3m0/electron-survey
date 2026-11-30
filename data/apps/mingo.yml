@@ -23,3 +23,5 @@ aur_downloads:
   name: mingo_2026.5.0_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  mingo-bin: 2026.5.0-1

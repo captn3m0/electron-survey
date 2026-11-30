@@ -20,3 +20,5 @@ aur_downloads:
   name: AlgerMusicPlayer-5.1.0-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  algermusicplayer-bin: 5.1.0-1

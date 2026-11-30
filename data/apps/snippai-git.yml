@@ -25,3 +25,5 @@ aur_downloads:
   name: Snippai-linux-x64-snippai_0.3.2_amd64.deb
   arch: x86_64
   source: aur-bin
+aur_bin_versions:
+  snippai-bin: 0.3.2-1

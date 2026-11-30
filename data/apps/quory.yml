@@ -40,3 +40,5 @@ downloads:
   checksum: c500b7174ac2e72529691b51126c5209914880136887853d977710ef19dd88c9
 - name: SHA256SUMS.txt
   url: https://github.com/CNimmo16/quory/releases/download/%40quory/client%401.0.11/SHA256SUMS.txt
+aur_bin_versions:
+  quory-bin: 1.0.6-2

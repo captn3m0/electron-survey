@@ -16,3 +16,5 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:urls:ec657f9e1881
+aur_bin_versions:
+  lala-companion-bin: 0.0.16-1
