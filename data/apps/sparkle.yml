@@ -4,52 +4,52 @@ website: https://github.com/xishang0128/sparkle
 repository: https://github.com/xishang0128/sparkle
 aur:
 - sparkle-electron-git
-latest: 1.26.10
-src: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.10.zip
+latest: 1.26.11
+src: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.11.zip
 downloads:
 - name: latest.yml
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/latest.yml
-- name: sparkle-linux-1.26.10-aarch64.pkg.tar.zst
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-aarch64.pkg.tar.zst
-- name: sparkle-linux-1.26.10-aarch64.rpm
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-aarch64.rpm
-- name: sparkle-linux-1.26.10-amd64.deb
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-amd64.deb
-- name: sparkle-linux-1.26.10-arm64.deb
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-arm64.deb
-- name: sparkle-linux-1.26.10-loong64.deb
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-loong64.deb
-- name: sparkle-linux-1.26.10-loong64.pkg.tar.zst
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-loong64.pkg.tar.zst
-- name: sparkle-linux-1.26.10-loongarch64.rpm
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-loongarch64.rpm
-- name: sparkle-linux-1.26.10-x64.pkg.tar.zst
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-x64.pkg.tar.zst
-- name: sparkle-linux-1.26.10-x86_64.rpm
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-linux-1.26.10-x86_64.rpm
-- name: sparkle-macos-1.26.10-arm64.pkg
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-macos-1.26.10-arm64.pkg
-- name: sparkle-macos-1.26.10-x64.pkg
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-macos-1.26.10-x64.pkg
-- name: sparkle-windows-1.26.10-arm64-portable.7z
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-windows-1.26.10-arm64-portable.7z
-- name: sparkle-windows-1.26.10-arm64-setup.exe
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-windows-1.26.10-arm64-setup.exe
-- name: sparkle-windows-1.26.10-x64-portable.7z
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-windows-1.26.10-x64-portable.7z
-- name: sparkle-windows-1.26.10-x64-setup.exe
-  url: https://github.com/xishang0128/sparkle/releases/download/1.26.10/sparkle-windows-1.26.10-x64-setup.exe
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/latest.yml
+- name: sparkle-linux-1.26.11-aarch64.pkg.tar.zst
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.pkg.tar.zst
+- name: sparkle-linux-1.26.11-aarch64.rpm
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-aarch64.rpm
+- name: sparkle-linux-1.26.11-amd64.deb
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-amd64.deb
+- name: sparkle-linux-1.26.11-arm64.deb
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-arm64.deb
+- name: sparkle-linux-1.26.11-loong64.deb
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.deb
+- name: sparkle-linux-1.26.11-loong64.pkg.tar.zst
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loong64.pkg.tar.zst
+- name: sparkle-linux-1.26.11-loongarch64.rpm
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-loongarch64.rpm
+- name: sparkle-linux-1.26.11-x64.pkg.tar.zst
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x64.pkg.tar.zst
+- name: sparkle-linux-1.26.11-x86_64.rpm
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-linux-1.26.11-x86_64.rpm
+- name: sparkle-macos-1.26.11-arm64.pkg
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-arm64.pkg
+- name: sparkle-macos-1.26.11-x64.pkg
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-macos-1.26.11-x64.pkg
+- name: sparkle-windows-1.26.11-arm64-portable.7z
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-arm64-portable.7z
+- name: sparkle-windows-1.26.11-arm64-setup.exe
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-arm64-setup.exe
+- name: sparkle-windows-1.26.11-x64-portable.7z
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-portable.7z
+- name: sparkle-windows-1.26.11-x64-setup.exe
+  url: https://github.com/xishang0128/sparkle/releases/download/1.26.11/sparkle-windows-1.26.11-x64-setup.exe
 homebrew: false
-electron: 45.1.0
+electron: 45.3.2
 method: src-pnpm-lock
-electron_src: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.10.zip
+electron_src: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.11.zip
 evidence:
   kind: lockfile
-  found_in: sparkle-1.26.10/pnpm-lock.yaml
+  found_in: sparkle-1.26.11/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.10.zip
+  source: https://github.com/xishang0128/sparkle/archive/refs/tags/1.26.11.zip
 aur_votes: 1
-last_commit: '2026-11-16'
+last_commit: '2026-11-30'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence

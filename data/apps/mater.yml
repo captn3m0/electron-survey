@@ -10,11 +10,11 @@ packages:
   os: macos
 electron: 40.0.0
 method: which-electron-rg
-latest: v3.0.2
-src: https://github.com/jasonlong/mater/archive/refs/tags/v3.0.2.zip
+latest: v3.0.3
+src: https://github.com/jasonlong/mater/archive/refs/tags/v3.0.3.zip
 downloads:
-- name: Mater-v3.0.2-macos.zip
-  url: https://github.com/jasonlong/mater/releases/download/v3.0.2/Mater-v3.0.2-macos.zip
+- name: Mater-v3.0.3-macos.zip
+  url: https://github.com/jasonlong/mater/releases/download/v3.0.3/Mater-v3.0.3-macos.zip
 homebrew: mater
 we_tried: we1.2.1+p1:v3.0.1
 evidence:
@@ -23,7 +23,7 @@ evidence:
   found_in: Mater-linux-x64-2.0.3.zip
   signal: which-electron rg signal (2 signals agreed)
 brew_installs: 100
-last_commit: '2026-11-12'
+last_commit: '2026-11-30'
 aur_downloads:
 - url: https://github.com/jasonlong/mater/releases/download/v2.0.3/Mater-linux-x64-2.0.3.zip
   name: Mater-linux-x64-2.0.3.zip

@@ -12,9 +12,9 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/repath-studio/repath-studio/releases/download/v0.4.29/repath-studio-linux.AppImage
+- url: https://github.com/repath-studio/repath-studio/releases/download/v0.4.30/repath-studio-linux.AppImage
   name: repath-studio-linux.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  repath-studio-bin: 0.4.29-1
+  repath-studio-bin: 0.4.30-1

@@ -120,7 +120,7 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-11-29'
+last_commit: '2026-11-30'
 aur_downloads:
 - url: https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-linux-7.2.3-amd64.deb
   name: Ferdium-linux-7.2.3-amd64.deb

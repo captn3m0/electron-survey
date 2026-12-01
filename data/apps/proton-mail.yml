@@ -9,7 +9,7 @@ packages:
   os: macos
 homebrew: proton-mail
 brew_installs: 1000
-last_commit: '2026-11-27'
+last_commit: '2026-11-30'
 aur:
 - proton-mail
 - proton-mail-bin

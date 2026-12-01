@@ -24,7 +24,7 @@ name: Standard Notes
 homepage: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-11-23'
+last_commit: '2026-11-30'
 downloads:
 - name: standard-notes-3.203.0-linux-arm64.deb
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-arm64.deb

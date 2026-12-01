@@ -30,7 +30,7 @@ homepage: true
 aur_votes: 100
 brew_installs: 1000
 aur_downloads:
-- url: https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-371.261123.0/tutanota-desktop-linux.AppImage
+- url: https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-373.261126.0/tutanota-desktop-linux.AppImage
   name: tutanota-desktop-linux.AppImage
   arch: any
   source: aur-bin
@@ -38,9 +38,9 @@ aur_downloads:
   name: linux-sig.bin
   arch: any
   source: aur-bin
-- url: https://github.com/tutao/tutanota/raw/tutanota-desktop-release-371.261123.0/tutao-pub.pem
+- url: https://github.com/tutao/tutanota/raw/tutanota-desktop-release-373.261126.0/tutao-pub.pem
   name: tutao-pub.pem
   arch: any
   source: aur-bin
 aur_bin_versions:
-  tutanota-desktop-bin: 371.261123.0-1
+  tutanota-desktop-bin: 373.261126.0-1

@@ -24,7 +24,7 @@ aur_downloads:
   arch: aarch64
   source: aur-bin
 we_tried: we1.2.1+p1:v9.5.0
-last_commit: '2026-11-27'
+last_commit: '2026-12-01'
 latest: v9.10.0
 src: https://github.com/mockoon/mockoon/archive/refs/tags/v9.10.0.zip
 downloads:

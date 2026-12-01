@@ -49,7 +49,7 @@ downloads:
   url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest-mac.yml
 - name: latest.yml
   url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest.yml
-last_commit: '2026-11-29'
+last_commit: '2026-11-30'
 aur_downloads:
 - url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-aarch64.rpm
   name: EchoMusic-2.3.2-linux-aarch64.rpm
