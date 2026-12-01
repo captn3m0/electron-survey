@@ -11,13 +11,13 @@ evidence:
   found_in: liveplay-2.3.4.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/tdoukinitsas/liveplay/releases/download/v2.5.3/liveplay-2.5.3.x86_64.rpm
-  name: liveplay-2.5.3.x86_64.rpm
+- url: https://github.com/tdoukinitsas/liveplay/releases/download/v2.6.0/liveplay_2.6.0_amd64.deb
+  name: liveplay_2.6.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/tdoukinitsas/liveplay/v2.5.3/LICENCE.txt
+- url: https://raw.githubusercontent.com/tdoukinitsas/liveplay/v2.6.0/LICENCE.txt
   name: LICENCE.txt
   arch: any
   source: aur-bin
 aur_bin_versions:
-  liveplay-bin: 2.5.3-1
+  liveplay-bin: 2.6.0-1

@@ -6,58 +6,66 @@ aur:
 - prizrak-box-bin
 electron: 36.8.1
 method: which-electron-rg
-latest: v1.0.20
-src: https://github.com/legiz-ru/prizrak-box/archive/refs/tags/v1.0.20.zip
+latest: v2.0.0
+src: https://github.com/legiz-ru/prizrak-box/archive/refs/tags/v2.0.0.zip
 downloads:
 - name: linux-amd64-aur.tar.zst
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-amd64-aur.tar.zst
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-amd64-aur.tar.zst
 - name: linux-amd64.deb
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-amd64.deb
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-amd64.deb
 - name: linux-amd64.rpm
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-amd64.rpm
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-amd64.rpm
 - name: linux-arm64-aur.tar.zst
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-arm64-aur.tar.zst
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-arm64-aur.tar.zst
 - name: linux-arm64.deb
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-arm64.deb
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-arm64.deb
 - name: linux-arm64.rpm
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-arm64.rpm
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-arm64.rpm
+- name: macos-amd64.dmg
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/macos-amd64.dmg
 - name: macos-amd64.zip
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/macos-amd64.zip
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/macos-amd64.zip
+- name: macos-arm64.dmg
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/macos-arm64.dmg
 - name: macos-arm64.zip
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/macos-arm64.zip
-- name: RELEASES
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/RELEASES
-- name: windows-amd64-full.nupkg
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-amd64-full.nupkg
-- name: windows-amd64-Setup.exe
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-amd64-Setup.exe
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/macos-arm64.zip
+- name: prizrak-box-android-arm64-v8a.apk
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-android-arm64-v8a.apk
+- name: prizrak-box-android-armeabi-v7a.apk
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-android-armeabi-v7a.apk
+- name: prizrak-box-android-universal.apk
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-android-universal.apk
+- name: prizrak-box-android-x86.apk
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-android-x86.apk
+- name: prizrak-box-android-x86_64.apk
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-android-x86_64.apk
+- name: prizrak-box-setup-win-amd64.exe
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-setup-win-amd64.exe
+- name: prizrak-box-setup-win-arm64.exe
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/prizrak-box-setup-win-arm64.exe
 - name: windows-amd64.msi
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-amd64.msi
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/windows-amd64.msi
 - name: windows-amd64.zip
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-amd64.zip
-- name: windows-arm64-full.nupkg
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-arm64-full.nupkg
-- name: windows-arm64-Setup.exe
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-arm64-Setup.exe
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/windows-amd64.zip
 - name: windows-arm64.msi
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-arm64.msi
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/windows-arm64.msi
 - name: windows-arm64.zip
-  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/windows-arm64.zip
+  url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/windows-arm64.zip
 evidence:
   kind: binary
   source: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-amd64.rpm
   found_in: linux-amd64.rpm
   signal: which-electron rg signal
-last_commit: '2026-11-27'
+last_commit: '2026-12-01'
 aur_downloads:
-- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0-rc05/linux-arm64-aur.tar.zst
+- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-arm64-aur.tar.zst
   name: linux-arm64-aur.tar.zst
   arch: aarch64
   source: aur-bin
-- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0-rc05/linux-amd64-aur.tar.zst
+- url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-amd64-aur.tar.zst
   name: linux-amd64-aur.tar.zst
   arch: x86_64
   source: aur-bin
 aur_votes: 1
 aur_bin_versions:
-  prizrak-box-bin: 2.0.0_rc05-1
+  prizrak-box-bin: 2.0.0-1

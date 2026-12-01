@@ -12,13 +12,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/kaishuu0123/text-diff-view/releases/download/v1.11.3/text-diff-view-1.11.3.AppImage
-  name: text-diff-view-1.11.3.AppImage
+- url: https://github.com/kaishuu0123/text-diff-view/releases/download/v1.11.4/text-diff-view-1.11.4.AppImage
+  name: text-diff-view-1.11.4.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/kaishuu0123/text-diff-view/v1.11.3/LICENSE
+- url: https://raw.githubusercontent.com/kaishuu0123/text-diff-view/v1.11.4/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  text-diff-view-bin: 1.11.3-1
+  text-diff-view-bin: 1.11.4-1

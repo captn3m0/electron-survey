@@ -8,7 +8,7 @@ name: Riot
 aur_votes: 10
 brew_installs: 1000
 repository_path: apps/desktop
-last_commit: '2026-11-24'
+last_commit: '2026-11-30'
 emudhra:
   status: missing
   found: 0
