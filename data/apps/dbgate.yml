@@ -152,7 +152,7 @@ evidence:
   source: https://github.com/dbgate/dbgate/archive/refs/tags/v7.3.7.zip
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-11-30'
+last_commit: '2026-12-01'
 aur_downloads:
 - url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_amd64.deb
   name: dbgate-7.3.7-linux_amd64.deb

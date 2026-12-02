@@ -89,7 +89,7 @@ evidence:
 homepage: true
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-11-30'
+last_commit: '2026-12-01'
 prefer: homebrew
 prefer_reason: cask beekeeper-studio ships the vendor's own macOS build, so its binary
   shows the Electron actually released

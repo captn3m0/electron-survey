@@ -36,13 +36,13 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-11-30'
 aur_downloads:
-- url: https://github.com/nlbwqmz/wj-markdown-editor/releases/download/3.1.1/wj-markdown-editor-linux-x86_64-3.1.1.rpm
-  name: wj-markdown-editor-linux-x86_64-3.1.1.rpm
+- url: https://github.com/nlbwqmz/wj-markdown-editor/releases/download/3.1.2/wj-markdown-editor-linux-amd64-3.1.2.deb
+  name: wj-markdown-editor-linux-amd64-3.1.2.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/nlbwqmz/wj-markdown-editor/3.1.1/LICENSE
+- url: https://raw.githubusercontent.com/nlbwqmz/wj-markdown-editor/3.1.2/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  wj-markdown-editor-bin: 3.1.1-1
+  wj-markdown-editor-bin: 3.1.2-1

@@ -11,9 +11,13 @@ evidence:
   found_in: hexhoot-1.0.4-1.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/zenineasa/HexHoot/releases/download/v1.0.4/hexhoot-1.0.4-1.x86_64.rpm
-  name: hexhoot-1.0.4-1.x86_64.rpm
-  arch: any
+- url: https://github.com/zenineasa/HexHoot/releases/download/v2.0.0/hexhoot_2.0.0-1_arm64.deb
+  name: hexhoot_2.0.0-1_arm64.deb
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/zenineasa/HexHoot/releases/download/v2.0.0/hexhoot_2.0.0-1_amd64.deb
+  name: hexhoot_2.0.0-1_amd64.deb
+  arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  hexhoot-bin: 1.0.4-3
+  hexhoot-bin: 2.0.0-1

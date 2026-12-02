@@ -19,12 +19,12 @@ evidence:
 aur_votes: 10
 brew_installs: 100
 aur_downloads:
-- url: https://github.com/ente-io/photos-desktop/releases/download/v1.7.31/ente-1.7.31-aarch64.pacman
-  name: ente-1.7.31-aarch64.pacman
+- url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-aarch64.pacman
+  name: ente-2.0.0-aarch64.pacman
   arch: aarch64
   source: aur-bin
-- url: https://github.com/ente-io/photos-desktop/releases/download/v1.7.31/ente-1.7.31-x64.pacman
-  name: ente-1.7.31-x64.pacman
+- url: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-x64.pacman
+  name: ente-2.0.0-x64.pacman
   arch: x86_64
   source: aur-bin
 last_commit: '2026-11-30'
@@ -76,7 +76,7 @@ downloads:
 - name: latest.yml
   url: https://github.com/ente/photos-desktop/releases/download/v2.0.0/latest.yml
 aur_bin_versions:
-  ente-desktop-bin: 1.7.31-1
+  ente-desktop-bin: 2.0.0-1
 prefer: homebrew
 prefer_reason: cask ente ships the vendor's own macOS build, so its binary shows the
   Electron actually released
