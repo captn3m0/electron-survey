@@ -44,7 +44,7 @@ downloads:
 - name: Selenium-IDE-Setup-4.1.0-beta.3.exe.blockmap
   url: https://github.com/SeleniumHQ/selenium-ide/releases/download/v4.1.0-beta.3/Selenium-IDE-Setup-4.1.0-beta.3.exe.blockmap
 aur_votes: 1
-last_commit: '2026-11-30'
+last_commit: '2026-12-02'
 aur_downloads: []
 aur_bin_versions:
   selenium-ide-bin: 4.1.0_beta.3-1

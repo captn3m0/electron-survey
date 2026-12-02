@@ -1,29 +1,29 @@
 id: barklarm
 repository: https://github.com/kanekotic/barklarm
 website: https://www.barklarm.com/
-latest: v4.0.3
-src: https://github.com/kanekotic/barklarm/archive/refs/tags/v4.0.3.zip
+latest: v4.1.1
+src: https://github.com/kanekotic/barklarm/archive/refs/tags/v4.1.1.zip
 downloads:
-- name: Barklarm-4.0.3-1.aarch64.rpm
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm-4.0.3-1.aarch64.rpm
-- name: Barklarm-4.0.3-1.x86_64.rpm
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm-4.0.3-1.x86_64.rpm
-- name: Barklarm_4.0.3_aarch64.AppImage
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_aarch64.AppImage
-- name: Barklarm_4.0.3_aarch64.dmg
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_aarch64.dmg
-- name: Barklarm_4.0.3_amd64.AppImage
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_amd64.AppImage
-- name: Barklarm_4.0.3_amd64.deb
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_amd64.deb
-- name: Barklarm_4.0.3_arm64.deb
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_arm64.deb
-- name: Barklarm_4.0.3_x64-setup.exe
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_x64-setup.exe
-- name: Barklarm_4.0.3_x64.dmg
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_x64.dmg
-- name: Barklarm_4.0.3_x64_en-US.msi
-  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_x64_en-US.msi
+- name: Barklarm-4.1.1-1.aarch64.rpm
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm-4.1.1-1.aarch64.rpm
+- name: Barklarm-4.1.1-1.x86_64.rpm
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm-4.1.1-1.x86_64.rpm
+- name: Barklarm_4.1.1_aarch64.AppImage
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_aarch64.AppImage
+- name: Barklarm_4.1.1_aarch64.dmg
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_aarch64.dmg
+- name: Barklarm_4.1.1_amd64.AppImage
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_amd64.AppImage
+- name: Barklarm_4.1.1_amd64.deb
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_amd64.deb
+- name: Barklarm_4.1.1_arm64.deb
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_arm64.deb
+- name: Barklarm_4.1.1_x64-setup.exe
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_x64-setup.exe
+- name: Barklarm_4.1.1_x64.dmg
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_x64.dmg
+- name: Barklarm_4.1.1_x64_en-US.msi
+  url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_x64_en-US.msi
 electron: 31.3.1
 method: which-electron-rg
 aur:
@@ -35,11 +35,11 @@ evidence:
   source: https://github.com/Barklarm/barklarm-app/releases/download/v2.4.8/barklarm-2.4.8-1.x86_64.rpm
   found_in: barklarm-2.4.8-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-11-30'
+last_commit: '2026-12-01'
 aur_downloads:
-- url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.0.3/Barklarm_4.0.3_amd64.deb
-  name: Barklarm_4.0.3_amd64.deb
+- url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_amd64.deb
+  name: Barklarm_4.1.1_amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  barklarm-bin: 4.0.3-1
+  barklarm-bin: 4.1.1-1

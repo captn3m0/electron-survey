@@ -1,96 +1,96 @@
 id: marktext
 repository: https://github.com/marktext/marktext
 website: https://github.com/marktext/marktext
-latest: v0.23.0
-src: https://github.com/marktext/marktext/archive/refs/tags/v0.23.0.zip
+latest: v0.24.0
+src: https://github.com/marktext/marktext/archive/refs/tags/v0.24.0.zip
 downloads:
 - name: builder-debug.yml
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/builder-debug.yml
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/builder-debug.yml
   checksum: d637278f9d8428eace4839ae69a430d21e2e5dcf0d489b00bd221fbe7a724fe2
 - name: latest-linux-arm64.yml
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/latest-linux-arm64.yml
-  checksum: c3e4629434b69d509ff132b97d3f4b94008dd9fd594a14dd18363b8a5fc8e45e
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/latest-linux-arm64.yml
+  checksum: fe6f08b62b3137039b9d0fcea0830aa23e8a6f10a38eb4e52be75b22506d833c
 - name: latest-linux.yml
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/latest-linux.yml
-  checksum: 2c259b4151b370e39971b44678ac569a0b84e10045354e634f7fdddfaf3c59de
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/latest-linux.yml
+  checksum: 2c99a6a313f2b0f4de3f39db88f481d0f7eddae921f5a41a38556272a3ed153a
 - name: latest-mac.yml
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/latest-mac.yml
-  checksum: eedba6f832f6188ccfd1569b387a9f4fa6e96a94532df6040e466b59296696a1
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/latest-mac.yml
+  checksum: 689d554673db76b004c0b66f6b10939f2d3dcfd3e6b89569aeb1749a65b0e747
 - name: latest.yml
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/latest.yml
-  checksum: b33fef85b3450166763e28f40d5d76f5e7305c6c4a32c4bfa1626933d458f901
-- name: marktext-linux-0.23.0.AppImage
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.AppImage
-  checksum: 40a2697337fecfa3c821469333c4b43fcbcbfdf711ea713643e638079a547cd8
-- name: marktext-linux-0.23.0.deb
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.deb
-  checksum: 08ca17b684668b0c5ef927b81ace69b2ba420e2e89a3fd7a9f192bab7443807d
-- name: marktext-linux-0.23.0.rpm
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.rpm
-  checksum: c23051c4c78928e5eb7959f60351d515ae7786de85a15e6fe7413d8fafec13e8
-- name: marktext-linux-0.23.0.snap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.snap
-  checksum: 53cd529d056778bf97469995b1d558501a434971aa770a5e7770494d38486b48
-- name: marktext-linux-0.23.0.tar.gz
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-0.23.0.tar.gz
-  checksum: ed377fe3a2c255212667a083a3e5e645633a5fd760ad7554c3f56785541b9214
-- name: marktext-linux-arm64-0.23.0.AppImage
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-arm64-0.23.0.AppImage
-  checksum: e0837723a1322b55edeb6a9b512f3209be3f04a15b0646741d2e55a2b68e5a0e
-- name: marktext-linux-arm64-0.23.0.deb
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-arm64-0.23.0.deb
-  checksum: 7918e3843f9eb3a15e51abcb79340d3b31c3aad65e322a37997ca5dba52d15a1
-- name: marktext-linux-arm64-0.23.0.rpm
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-arm64-0.23.0.rpm
-  checksum: 646804d05b2ac4190ef10eff391e3f53eb3d5a4a31a006154fb398bcbbd556e8
-- name: marktext-linux-arm64-0.23.0.tar.gz
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-linux-arm64-0.23.0.tar.gz
-  checksum: 26621c952bbbec5f5f399834eed3cafe7598c47ce5fe3f6d0d4c8fc6b4855797
-- name: marktext-mac-arm64-0.23.0.dmg
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-arm64-0.23.0.dmg
-  checksum: d7e9ef4fc7c7f353003fc3f34d3a56514a8b05e19298a74ed6ce13c26fe2679f
-- name: marktext-mac-arm64-0.23.0.dmg.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-arm64-0.23.0.dmg.blockmap
-  checksum: 9c65de9eeaccf91fb41f7b0d0697e06fe284e9bfce8d4b3d935e606a9debd58a
-- name: marktext-mac-arm64-0.23.0.zip
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-arm64-0.23.0.zip
-  checksum: 91af19c192c2a7bcce7edd1daf4acde0f1f15445abdd619b8a4f60bb4b05dfc9
-- name: marktext-mac-arm64-0.23.0.zip.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-arm64-0.23.0.zip.blockmap
-  checksum: 9748e6a5acc5d7e6a3bfe85de3afd0453bceb5d785470dd2d1da0df92ef5c653
-- name: marktext-mac-x64-0.23.0.dmg
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-x64-0.23.0.dmg
-  checksum: 2f78980ea1c2fb7deea56a1fd61e97031457443be52631c09a1611cff5f71108
-- name: marktext-mac-x64-0.23.0.dmg.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-x64-0.23.0.dmg.blockmap
-  checksum: 523777603491bb187efc4979009bbb8b880eb814ce2be2647a2bd2549e057cf1
-- name: marktext-mac-x64-0.23.0.zip
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-x64-0.23.0.zip
-  checksum: 2ad2fb2f335e4452dd9c4af1d101e3bd7a8411b0a8857c92f5ccebf686c11de5
-- name: marktext-mac-x64-0.23.0.zip.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-mac-x64-0.23.0.zip.blockmap
-  checksum: 90abd6d4d89250444e64729c31643c8a8332e88bc943fd03575178eb63f36154
-- name: marktext-win-arm64-0.23.0-setup.exe
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-arm64-0.23.0-setup.exe
-  checksum: 215fe896f23498a6c4e1e1e159d825d69582ba31288feaa64067a26e4c787509
-- name: marktext-win-arm64-0.23.0-setup.exe.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-arm64-0.23.0-setup.exe.blockmap
-  checksum: e0cdcc401e831f39a53a50d3e677d9507faff0bdce9166bd5eb6fe3bdc99a116
-- name: marktext-win-arm64-0.23.0.zip
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-arm64-0.23.0.zip
-  checksum: 182d7eaad1f1c924b8262b3e3d4310bba68d413b02b7c26a7596193321a83827
-- name: marktext-win-x64-0.23.0-setup.exe
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe
-  checksum: 49bf66035f92072ce7dd8fa2f88b91f7036d674c05f872355a2d6e366fc53964
-- name: marktext-win-x64-0.23.0-setup.exe.blockmap
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0-setup.exe.blockmap
-  checksum: 91a28ffd9f1bc8277ca01edc9444e958774958189d7feeeb756261c566ba845f
-- name: marktext-win-x64-0.23.0.zip
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/marktext-win-x64-0.23.0.zip
-  checksum: 10ff69f91303f1009e7bdb1f490a4b30d716804ebc95b9e98c12b0c84cffa16f
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/latest.yml
+  checksum: f5e36b0e79249745ff7b2932a663b54c2594a981bb29c0eeedb4b0024f75a789
+- name: marktext-linux-0.24.0.AppImage
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.AppImage
+  checksum: 3a2dfa5f7ef081733fefd63c57dfea8407100e2d1f32413a94c3e3d7118b25db
+- name: marktext-linux-0.24.0.deb
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.deb
+  checksum: 3c668b582bc5f18686bf9b47879f3b3e93a41c5e154fb35e00ac85c4c68137ed
+- name: marktext-linux-0.24.0.rpm
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.rpm
+  checksum: 9e026187c5516c8d86b684aef63354b59ef4f8dc6128ed34ba3206fd6df9ba6b
+- name: marktext-linux-0.24.0.snap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.snap
+  checksum: 26350b37e4aea2b33926a10cc62f5f70ae93f605cad148313c4ff59cfc9f13c7
+- name: marktext-linux-0.24.0.tar.gz
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.tar.gz
+  checksum: 58f64ca4557a12872405b62f8442d735689d1e388ea3207891fcac463646e7f7
+- name: marktext-linux-arm64-0.24.0.AppImage
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.AppImage
+  checksum: 94e5ed798bac3a01484d7dc0fda07d840fac3f0bd9c82b7138257f6852aa73f0
+- name: marktext-linux-arm64-0.24.0.deb
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.deb
+  checksum: b313c37f07cadbd5dc5105613367cfbe9b27def14cde90a5c79d9baf42ab0776
+- name: marktext-linux-arm64-0.24.0.rpm
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.rpm
+  checksum: 2fb3a2a26dcdc88e29890bf663bbd9f56a5d25f6c8aeb683eb7de7cd950d05a8
+- name: marktext-linux-arm64-0.24.0.tar.gz
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-arm64-0.24.0.tar.gz
+  checksum: b79b9f109cab0f4a791b3a5c27dc815c08b4c4ba1b60f2e8bac2ded52ee39fea
+- name: marktext-mac-arm64-0.24.0.dmg
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-arm64-0.24.0.dmg
+  checksum: 726631145cf2255be9ae2e4fbe06ac81181bf44da8425e73da59c9c12469a5cf
+- name: marktext-mac-arm64-0.24.0.dmg.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-arm64-0.24.0.dmg.blockmap
+  checksum: f7ac9910fe5591818a0ea99a4abae6854b2f8855b31b444cff8187eac00a8935
+- name: marktext-mac-arm64-0.24.0.zip
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-arm64-0.24.0.zip
+  checksum: 7bba1ada401bbac5be4aa46de8761d0995c986d51643d17ecfecbeaf8251cab3
+- name: marktext-mac-arm64-0.24.0.zip.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-arm64-0.24.0.zip.blockmap
+  checksum: 641e6d494f7a587af71af8217648f51a9762a9d7638017211c32a0974f4713c5
+- name: marktext-mac-x64-0.24.0.dmg
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-x64-0.24.0.dmg
+  checksum: 05acf2e446fb67af67df926fa2aca98b4d68404a94e92927ba9857aa15c8d970
+- name: marktext-mac-x64-0.24.0.dmg.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-x64-0.24.0.dmg.blockmap
+  checksum: 6160b632f439ca9a3bb6a1db9e36dfb59e13f428bdaf01041a4510d79cac8709
+- name: marktext-mac-x64-0.24.0.zip
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-x64-0.24.0.zip
+  checksum: a77d6966ca07c5bfa9ea591f6f183e78bc4d62321a43545ec7fd5a97830ed215
+- name: marktext-mac-x64-0.24.0.zip.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-mac-x64-0.24.0.zip.blockmap
+  checksum: ef9454e5340febc5d5b9d6479109ac31ee83ca2d6360257f2437f9cc2ac55f71
+- name: marktext-win-arm64-0.24.0-setup.exe
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0-setup.exe
+  checksum: 5931d99780453fec410b4513e63ad6668652994425a43931bd2714e8e5733c5b
+- name: marktext-win-arm64-0.24.0-setup.exe.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0-setup.exe.blockmap
+  checksum: bbe1dcabd4b17a50bc9beca64f3bedf7db488a1ea1a2bac665a14d5d7eacf387
+- name: marktext-win-arm64-0.24.0.zip
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-arm64-0.24.0.zip
+  checksum: 126c2d0a6a073314476a4491fa6dc6ea4414d1c7a423ac8334161daff511eaa7
+- name: marktext-win-x64-0.24.0-setup.exe
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe
+  checksum: 5570fb9158e05c81ac7903ce5e8a8e9eac11b33ea0e834c9f10ba1fdfe3d8fec
+- name: marktext-win-x64-0.24.0-setup.exe.blockmap
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0-setup.exe.blockmap
+  checksum: c254fbf9536ae2d5230624bb8cc926e9e494ad035cafd79e8a7c33eaccebdb07
+- name: marktext-win-x64-0.24.0.zip
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-win-x64-0.24.0.zip
+  checksum: 5128a043c6b450795e49804c18682c02b441f08cbc80fa9a46674a92aeda470d
 - name: SHA256SUMS.txt
-  url: https://github.com/marktext/marktext/releases/download/v0.23.0/SHA256SUMS.txt
-electron: 42.1.0
+  url: https://github.com/marktext/marktext/releases/download/v0.24.0/SHA256SUMS.txt
+electron: 45.0.0
 method: src-pnpm-lock
 aur:
 - marktext
@@ -113,12 +113,12 @@ packages:
   os: macos
   arch: arm64
 name: MarkText
-electron_src: https://github.com/marktext/marktext/archive/refs/tags/v0.23.0.zip
+electron_src: https://github.com/marktext/marktext/archive/refs/tags/v0.24.0.zip
 evidence:
   kind: lockfile
-  found_in: marktext-0.23.0/pnpm-lock.yaml
+  found_in: marktext-0.24.0/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/marktext/marktext/archive/refs/tags/v0.23.0.zip
+  source: https://github.com/marktext/marktext/archive/refs/tags/v0.24.0.zip
 homepage: true
 aur_votes: 10
-last_commit: '2026-11-25'
+last_commit: '2026-12-01'

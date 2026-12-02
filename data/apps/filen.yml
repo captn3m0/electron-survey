@@ -25,13 +25,13 @@ evidence:
 aur_votes: 10
 brew_installs: 100
 aur_downloads:
-- url: https://github.com/FilenCloudDienste/filen-desktop/releases/download/v3.0.54/Filen_linux_arm64.deb
+- url: https://github.com/FilenCloudDienste/filen-desktop/releases/download/v3.0.55/Filen_linux_arm64.deb
   name: Filen_linux_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/FilenCloudDienste/filen-desktop/releases/download/v3.0.54/Filen_linux_amd64.deb
+- url: https://github.com/FilenCloudDienste/filen-desktop/releases/download/v3.0.55/Filen_linux_amd64.deb
   name: Filen_linux_amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  filen-desktop-bin: 3.0.54-1
+  filen-desktop-bin: 3.0.55-1

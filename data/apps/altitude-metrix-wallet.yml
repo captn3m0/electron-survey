@@ -6,28 +6,40 @@ aur:
 - altitude-metrix-wallet-bin
 electron: 33.0.2
 method: which-electron-rg
-latest: 3.4.2
-src: https://github.com/TheLindaProjectInc/Altitude/archive/refs/tags/3.4.2.zip
+latest: 4.0.0
+src: https://github.com/TheLindaProjectInc/Altitude/archive/refs/tags/4.0.0.zip
 downloads:
-- name: Altitude-Metrix-Wallet-linux-x64.AppImage
-  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-linux-x64.AppImage
-- name: Altitude-Metrix-Wallet-mac-x64.dmg
-  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-mac-x64.dmg
-- name: Altitude-Metrix-Wallet-win32-x64.exe
-  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-win32-x64.exe
-- name: Altitude-Metrix-Wallet-win32-x86.exe
-  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-win32-x86.exe
+- name: Altitude-Metrix-Wallet-Linux-x64.AppImage
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-Linux-x64.AppImage
+- name: Altitude-Metrix-Wallet-macOS-arm64.dmg
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-macOS-arm64.dmg
+- name: Altitude-Metrix-Wallet-macOS-arm64.zip
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-macOS-arm64.zip
+- name: Altitude-Metrix-Wallet-macOS-x64.dmg
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-macOS-x64.dmg
+- name: Altitude-Metrix-Wallet-macOS-x64.zip
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-macOS-x64.zip
+- name: Altitude-Metrix-Wallet-Windows-ia32.exe
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-Windows-ia32.exe
+- name: Altitude-Metrix-Wallet-Windows-x64.exe
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-Windows-x64.exe
+- name: latest-linux.yml
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/latest-linux.yml
+- name: latest-mac.yml
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/latest-mac.yml
+- name: latest.yml
+  url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/latest.yml
 we_tried: we0:3.4.2
 evidence:
   kind: binary
   source: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-linux-x64.AppImage
   found_in: Altitude-Metrix-Wallet-linux-x64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-11-13'
+last_commit: '2026-12-01'
 aur_downloads:
-- url: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-linux-x64.AppImage
+- url: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-linux-x64.AppImage
   name: Altitude-Metrix-Wallet-linux-x64.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  altitude-metrix-wallet-bin: 3.4.2-2
+  altitude-metrix-wallet-bin: 4.0.0-1

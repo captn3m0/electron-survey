@@ -75,7 +75,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 brew_installs: 10
-last_commit: '2026-11-30'
+last_commit: '2026-12-01'
 aur_downloads:
 - url: https://github.com/tropy/tropy/releases/download/v1.17.3/tropy-1.17.3-x64-shared.tar.bz2
   name: tropy-1.17.3-x64-shared.tar.bz2
