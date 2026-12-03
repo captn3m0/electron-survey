@@ -45,6 +45,8 @@ downloads:
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.deb
 - name: electerm-6.0.6-linux-arm64-legacy.tar.gz
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64-legacy.tar.gz
+- name: electerm-6.0.6-linux-arm64.AppImage
+  url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.AppImage
 - name: electerm-6.0.6-linux-arm64.deb
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-arm64.deb
 - name: electerm-6.0.6-linux-arm64.tar.gz
@@ -57,6 +59,8 @@ downloads:
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.rpm
 - name: electerm-6.0.6-linux-armv7l-legacy.tar.gz
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l-legacy.tar.gz
+- name: electerm-6.0.6-linux-armv7l.AppImage
+  url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.AppImage
 - name: electerm-6.0.6-linux-armv7l.deb
   url: https://github.com/electerm/electerm/releases/download/v6.0.6/electerm-6.0.6-linux-armv7l.deb
 - name: electerm-6.0.6-linux-armv7l.rpm
@@ -135,5 +139,5 @@ evidence:
   found_in: electerm-3.15.159-linux-aarch64-legacy.rpm
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-01'
+last_commit: '2026-12-03'
 aur_votes: 1

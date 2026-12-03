@@ -58,7 +58,7 @@ evidence:
 homepage: true
 aur_votes: 100
 brew_installs: 100
-last_commit: '2026-12-01'
+last_commit: '2026-12-03'
 aur_downloads:
 - url: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/mailspring-1.26.2-0.1.aarch64.rpm
   name: mailspring-1.26.2-0.1.aarch64.rpm

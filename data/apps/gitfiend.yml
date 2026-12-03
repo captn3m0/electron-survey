@@ -27,23 +27,23 @@ aur:
 - gitfiend
 homebrew: gitfiend
 downloads:
-- name: gitfiend-1.0.3-1.x86_64.rpm
-  url: https://github.com/GitFiend/Support/releases/download/v1.0.0-preview/gitfiend-1.0.3-1.x86_64.rpm
-- name: GitFiend_1.0.3_aarch64.dmg
-  url: https://github.com/GitFiend/Support/releases/download/v1.0.0-preview/GitFiend_1.0.3_aarch64.dmg
-- name: gitfiend_1.0.3_amd64.deb
-  url: https://github.com/GitFiend/Support/releases/download/v1.0.0-preview/gitfiend_1.0.3_amd64.deb
-- name: gitfiend_1.0.3_x64-setup.exe
-  url: https://github.com/GitFiend/Support/releases/download/v1.0.0-preview/gitfiend_1.0.3_x64-setup.exe
-- name: gitfiend_1.0.3_x86_64.AppImage
-  url: https://github.com/GitFiend/Support/releases/download/v1.0.0-preview/gitfiend_1.0.3_x86_64.AppImage
+- name: gitfiend-1.0.4-1.x86_64.rpm
+  url: https://github.com/GitFiend/Support/releases/download/v1.0.4/gitfiend-1.0.4-1.x86_64.rpm
+- name: GitFiend_1.0.4_aarch64.dmg
+  url: https://github.com/GitFiend/Support/releases/download/v1.0.4/GitFiend_1.0.4_aarch64.dmg
+- name: gitfiend_1.0.4_amd64.deb
+  url: https://github.com/GitFiend/Support/releases/download/v1.0.4/gitfiend_1.0.4_amd64.deb
+- name: gitfiend_1.0.4_x64-setup.exe
+  url: https://github.com/GitFiend/Support/releases/download/v1.0.4/gitfiend_1.0.4_x64-setup.exe
+- name: gitfiend_1.0.4_x86_64.AppImage
+  url: https://github.com/GitFiend/Support/releases/download/v1.0.4/gitfiend_1.0.4_x86_64.AppImage
 electron: 29.4.2
 method: which-electron-rg
-latest: v1.0.0-preview
-src: https://github.com/GitFiend/Support/archive/refs/tags/v1.0.0-preview.zip
+latest: v1.0.4
+src: https://github.com/GitFiend/Support/archive/refs/tags/v1.0.4.zip
 aur_votes: 10
 brew_installs: 10
-last_commit: '2026-09-27'
+last_commit: '2026-12-02'
 evidence:
   kind: binary
   source: https://github.com/GitFiend/Support/releases/download/v0.45.3/GitFiend-0.45.3.x86_64.rpm

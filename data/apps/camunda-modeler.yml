@@ -43,7 +43,7 @@ evidence:
   found_in: camunda-modeler-5.49.0-mac-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-01'
+last_commit: '2026-12-02'
 emudhra:
   status: missing
   found: 0
