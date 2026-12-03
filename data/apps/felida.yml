@@ -26,3 +26,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   felida-bin: 0.2.4-10
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/raluvy95/FelidaBrowser
+unmaintained_checked: '2026-12-03'

@@ -24,3 +24,7 @@ prefer_reason: no usable cask; the AUR -bin package (graviton-bin) repackages th
   vendor binary
 aur_bin_versions:
   graviton-bin: 2.3.0-1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Graviton-Code-Editor/Graviton-App
+unmaintained_checked: '2026-12-03'

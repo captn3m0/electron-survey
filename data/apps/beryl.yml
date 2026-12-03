@@ -25,3 +25,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2024-06-19'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/BrenekH/beryl
+unmaintained_checked: '2026-12-03'

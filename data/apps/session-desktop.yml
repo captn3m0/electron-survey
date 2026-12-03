@@ -82,3 +82,7 @@ emudhra:
   checked: '2026-12-03'
   checked_for: 40.0.0@v1.14.3
 we_checked: 33f7f51894d8
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/oxen-io/session-desktop
+unmaintained_checked: '2026-12-03'

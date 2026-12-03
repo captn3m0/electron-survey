@@ -17,3 +17,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2022-11-10'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/MrAnyx/HashTag
+unmaintained_checked: '2026-12-03'

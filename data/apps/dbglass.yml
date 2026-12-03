@@ -18,3 +18,7 @@ name: DBGlass
 electron: 1.4.4
 method: which-electron-version_file
 last_commit: '2017-09-29'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/web-pal/DBGlass
+unmaintained_checked: '2026-12-03'

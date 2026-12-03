@@ -28,3 +28,7 @@ evidence:
   signal: electron pinned in pnpm-lock.yaml
   reconstructed: true
 last_commit: '2026-09-06'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/ankurk91/google-chat-electron
+unmaintained_checked: '2026-12-03'

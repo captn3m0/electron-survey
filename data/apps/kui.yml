@@ -42,3 +42,7 @@ evidence:
   signal: which-electron rg signal
 homebrew_disabled: true
 homebrew_disable_reason: discontinued
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/kubernetes-sigs/kui
+unmaintained_checked: '2026-12-03'

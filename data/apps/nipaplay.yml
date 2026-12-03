@@ -50,3 +50,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nipaplay-bin: 1.7.0-1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/MCDFsteve/NipaPlay
+unmaintained_checked: '2026-12-03'

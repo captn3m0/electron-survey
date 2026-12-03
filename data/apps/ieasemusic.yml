@@ -42,3 +42,7 @@ evidence:
   source: https://github.com/trazyn/ieaseMusic/releases/download/v1.3.4/ieaseMusic-1.3.4-linux-x86_64.AppImage
   found_in: ieaseMusic-1.3.4-linux-x86_64.AppImage
   signal: which-electron fingerprint signal (2 signals agreed)
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/trazyn/ieaseMusic
+unmaintained_checked: '2026-12-03'

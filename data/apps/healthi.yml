@@ -18,3 +18,7 @@ evidence:
   found_in: Healthi-4.0.1-mac.zip
   signal: which-electron fingerprint signal (2 signals agreed)
 last_commit: '2026-07-07'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/pablopunk/healthi-app
+unmaintained_checked: '2026-12-03'

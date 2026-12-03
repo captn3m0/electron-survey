@@ -37,3 +37,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bilibili-manga-downloader-bin: 3.2.2-3
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/MOMOYATW/bilibili_manga_downloader
+unmaintained_checked: '2026-12-03'

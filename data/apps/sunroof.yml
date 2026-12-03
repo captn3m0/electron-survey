@@ -57,3 +57,7 @@ evidence:
   signal: electron pinned in pnpm-lock.yaml
   reconstructed: true
 last_commit: '2024-07-29'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/verticalsync/Sunroof
+unmaintained_checked: '2026-12-03'

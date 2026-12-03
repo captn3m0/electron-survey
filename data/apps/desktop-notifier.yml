@@ -28,3 +28,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   desktop-notifier-bin: 0.0.8-12
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/maxgfr/desktop-notifier
+unmaintained_checked: '2026-12-03'

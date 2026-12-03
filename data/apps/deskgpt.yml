@@ -26,3 +26,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   deskgpt-bin: 1.0.0-7
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/0x11c11e/DeskGPT
+unmaintained_checked: '2026-12-03'

@@ -39,3 +39,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   void-bin: 1.99.30044-1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/voideditor/void
+unmaintained_checked: '2026-12-03'

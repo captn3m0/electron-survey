@@ -26,3 +26,7 @@ last_commit: '2024-09-04'
 aur_downloads: []
 aur_bin_versions:
   shedshield-bin: 0.0.3_beta-5
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/ZJouba/ShedShield
+unmaintained_checked: '2026-12-03'

@@ -25,3 +25,7 @@ evidence:
   source: https://github.com/mozilla/tofino/releases/download/v0.2.0/Tofino-0.2.0-full.nupkg
   found_in: Tofino-0.2.0-full.nupkg
   signal: which-electron fingerprint signal (2 signals agreed)
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/mozilla/tofino
+unmaintained_checked: '2026-12-03'

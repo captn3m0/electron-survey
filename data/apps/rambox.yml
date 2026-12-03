@@ -77,3 +77,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   rambox-pro-bin: 3.2.0-1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/saenzramiro/rambox
+unmaintained_checked: '2026-12-03'

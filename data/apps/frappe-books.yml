@@ -112,3 +112,7 @@ emudhra:
   checked: '2026-12-03'
   checked_for: 22.3.27@v0.36.0
 we_checked: a880caba4f86
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/frappe/books
+unmaintained_checked: '2026-12-03'

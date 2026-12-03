@@ -20,3 +20,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2020-03-20'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Playork/StickyNotes
+unmaintained_checked: '2026-12-03'

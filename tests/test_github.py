@@ -25,3 +25,14 @@ def test_parse_checksums_plain_and_star():
 def test_parse_checksums_ignores_odd_lines():
     text = "onlyonefield\nhash file extra\n"
     assert gh._parse_checksums(text) == {}
+
+
+def test_archive_status_labels_unmaintained():
+    got = gh._archive_status({"id": "x"}, {"archived": True}, "https://github.com/o/r")
+    assert got["unmaintained"] is True
+    assert got["unmaintained_source"] == "https://github.com/o/r"
+
+
+def test_archive_status_keeps_existing_and_skips_live():
+    assert gh._archive_status({"unmaintained": True}, {"archived": True}, "u") == {}
+    assert gh._archive_status({"id": "x"}, {"archived": False}, "u") == {}

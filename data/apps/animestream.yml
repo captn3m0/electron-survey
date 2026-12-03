@@ -22,3 +22,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   animestream-bin: 1.0.0-7
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/frostnova721/animestream-electron
+unmaintained_checked: '2026-12-03'

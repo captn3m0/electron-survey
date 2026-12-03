@@ -19,3 +19,7 @@ evidence:
   found_in: StageRetriever-windows-amd64.7z
   signal: which-electron rg signal
 last_commit: '2024-07-17'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/gabrielesilinic/stage-retriever
+unmaintained_checked: '2026-12-03'

@@ -13,3 +13,7 @@ evidence:
   source: https://github.com/EnderAdel/EnderFramework/archive/refs/heads/master.zip
 electron_src: https://github.com/EnderAdel/EnderFramework/archive/refs/heads/master.zip
 electron_src_commit: '2021-04-07'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/EnderAdel/EnderFramework
+unmaintained_checked: '2026-12-03'

@@ -36,3 +36,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   quasar-todo-bin: 0.1.4-7
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/spenserblack/quasar-todo
+unmaintained_checked: '2026-12-03'

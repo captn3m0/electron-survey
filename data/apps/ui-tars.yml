@@ -37,3 +37,7 @@ emudhra:
   checked: '2026-12-03'
   checked_for: 34.1.1@v0.3.1
 we_checked: 2dd94beb7ebb
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/bytedance/UI-TARS-desktop
+unmaintained_checked: '2026-12-03'
