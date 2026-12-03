@@ -7,57 +7,12 @@ downloads:
 - name: tabby.Setup.1.3.6.exe
   url: https://github.com/natixco/tabby/releases/download/v1.3.6/tabby.Setup.1.3.6.exe
 electron: 7.1.7
-aur:
-- tabby
-homebrew: tabby
-packages:
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-setup-x64.exe
-  format: exe
-  os: windows
-  arch: x64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-setup-arm64.exe
-  format: exe
-  os: windows
-  arch: arm64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-macos-x86_64.dmg
-  format: dmg
-  os: macos
-  arch: x64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-macos-arm64.dmg
-  format: dmg
-  os: macos
-  arch: arm64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-linux-x64.deb
-  format: deb
-  os: linux
-  arch: x64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-linux-arm64.deb
-  format: deb
-  os: linux
-  arch: arm64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-linux-x64.rpm
-  format: rpm
-  os: linux
-  arch: x64
-- url: https://github.com/Eugeny/tabby/releases/latest/download/tabby-1.0.230-linux-x64.AppImage
-  format: appimage
-  os: linux
-  arch: x64
-- url: https://github.com/Eugeny/tabby/releases/download/v1.0.234/tabby-1.0.234-macos-arm64.zip
-  format: zip
-  os: macos
-  arch: arm64
 name: Tabby
 homepage: true
-aur_votes: 10
-brew_installs: 10000
 last_commit: '2021-03-28'
-emudhra:
-  status: missing
-  found: 0
-  of: 8
-  electron: 43.7.0
-  source: https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-arm64.zip
-  found_in: tabby-1.0.238-macos-arm64.zip
-  checked: '2026-12-03'
-  checked_for: 7.1.7@v1.3.6
+aur: false
+homebrew: false
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/natixco/tabby
+unmaintained_checked: '2026-12-03'
