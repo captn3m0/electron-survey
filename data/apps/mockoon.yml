@@ -24,7 +24,7 @@ aur_downloads:
   arch: aarch64
   source: aur-bin
 we_tried: we1.2.1+p1:v9.5.0
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 latest: v9.10.0
 src: https://github.com/mockoon/mockoon/archive/refs/tags/v9.10.0.zip
 downloads:
@@ -58,23 +58,23 @@ downloads:
   url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/web-app-dist-v9.10.0.zip
 aur_bin_versions:
   mockoon-bin: 9.10.0-1
-electron: 42.4.1
+electron: 45.1.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/mockoon/mockoon/releases/download/v9.7.0/mockoon.setup.9.7.0.arm64.dmg
-  found_in: mockoon.setup.9.7.0.arm64.dmg
+  source: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.arm64.dmg
+  found_in: mockoon.setup.9.10.0.arm64.dmg
   signal: which-electron rg signal
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 42.4.1
-  source: https://github.com/mockoon/mockoon/releases/download/v9.7.0/mockoon.setup.9.7.0.arm64.dmg
-  found_in: mockoon.setup.9.7.0.arm64.dmg
-  checked: '2026-11-28'
-  checked_for: 42.4.1@v9.10.0
-we_checked: 53055a80f96b
+  electron: 45.1.0
+  source: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.arm64.dmg
+  found_in: mockoon.setup.9.10.0.arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.1.0@v9.10.0
+we_checked: b84b3da26a84
 prefer: homebrew
 prefer_reason: cask mockoon ships the vendor's own macOS build, so its binary shows
   the Electron actually released

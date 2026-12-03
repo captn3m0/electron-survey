@@ -8,13 +8,13 @@ packages:
 - url: https://github.com/ente-io/photos-desktop/releases/download/v1.7.26/ente-1.7.26-universal.dmg
   format: dmg
   os: macos
-electron: 42.3.3
+electron: 42.11.18
 method: which-electron-rg
 homebrew: ente
 evidence:
   kind: binary
-  source: https://github.com/ente/photos-desktop/releases/download/v1.7.26/ente-1.7.26-aarch64.rpm
-  found_in: ente-1.7.26-aarch64.rpm
+  source: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-universal.dmg
+  found_in: ente-2.0.0-universal.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
@@ -80,3 +80,13 @@ aur_bin_versions:
 prefer: homebrew
 prefer_reason: cask ente ships the vendor's own macOS build, so its binary shows the
   Electron actually released
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.18
+  source: https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-universal.dmg
+  found_in: ente-2.0.0-universal.dmg
+  checked: '2026-12-03'
+  checked_for: 42.11.18@v2.0.0
+we_checked: a8801f97d7a6

@@ -6,17 +6,17 @@ aur:
 - any-sync-gui
 electron: 25.3.2
 method: which-electron-rg
-latest: v1.7.0
-src: https://github.com/easyhutu/any-sync-gui/archive/refs/tags/v1.7.0.zip
+latest: v1.8.0
+src: https://github.com/easyhutu/any-sync-gui/archive/refs/tags/v1.8.0.zip
 downloads:
-- name: LanSync-1.7.0-arm64.dmg
-  url: https://github.com/easyhutu/any-sync-gui/releases/download/v1.7.0/LanSync-1.7.0-arm64.dmg
-- name: LanSync-darwin-arm64-1.7.0.zip
-  url: https://github.com/easyhutu/any-sync-gui/releases/download/v1.7.0/LanSync-darwin-arm64-1.7.0.zip
+- name: LanSync-1.8.0-arm64.dmg
+  url: https://github.com/easyhutu/any-sync-gui/releases/download/v1.8.0/LanSync-1.8.0-arm64.dmg
+- name: LanSync-darwin-arm64-1.8.0.zip
+  url: https://github.com/easyhutu/any-sync-gui/releases/download/v1.8.0/LanSync-darwin-arm64-1.8.0.zip
 we_tried: we0:v1.6.0
 evidence:
   kind: binary
   source: https://github.com/easyhutu/any-sync-gui/releases/download/v1.6.0/Lan.-darwin-x64-1.2.0.zip
   found_in: Lan.-darwin-x64-1.2.0.zip
   signal: which-electron rg signal
-last_commit: '2026-11-30'
+last_commit: '2026-12-03'

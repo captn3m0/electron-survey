@@ -7,7 +7,7 @@ packages:
   os: macos
   arch: arm64
 homebrew: auto-claude
-we_tried: we1.2.1+p1:urls:58f7a69aefeb
+we_tried: we1.2.1+p2:v2.7.6
 brew_installs: 100
 repository: https://github.com/AndyMik90/Aperant
 last_commit: '2026-06-14'
@@ -61,3 +61,12 @@ electron_src: https://github.com/AndyMik90/Aperant/archive/refs/tags/v2.7.6.zip
 prefer: homebrew
 prefer_reason: cask auto-claude ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/AndyMik90/Aperant/releases/download/v2.7.6/Auto-Claude-2.7.6-darwin-x64.zip
+  found_in: Auto-Claude-2.7.6-darwin-x64.zip
+  checked: '2026-12-03'
+  checked_for: 40.0.0@v2.7.6

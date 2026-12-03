@@ -159,8 +159,8 @@ latest: v1.13.3
 src: https://github.com/emqx/MQTTX/archive/refs/tags/v1.13.3.zip
 evidence:
   kind: binary
-  source: https://github.com/emqx/MQTTX/releases/download/v1.13.0/MQTTX-1.13.0.aarch64.rpm
-  found_in: MQTTX-1.13.0.aarch64.rpm
+  source: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg
+  found_in: MQTTX-1.13.3-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -181,3 +181,13 @@ aur_downloads:
 aur_bin_versions:
   mqttx-bin: 1.13.3-1
   mqttx-clean-bin: 1.13.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg
+  found_in: MQTTX-1.13.3-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 39.2.7@v1.13.3
+we_checked: f33bc1af6076

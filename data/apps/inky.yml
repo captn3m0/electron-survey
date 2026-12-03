@@ -21,3 +21,12 @@ evidence:
   source: https://github.com/inkle/inky/releases/download/0.15.2/inky.dmg
   found_in: inky.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.4
+  source: https://github.com/inkle/inky/releases/download/0.15.2/inky.dmg
+  found_in: inky.dmg
+  checked: '2026-12-03'
+  checked_for: 30.0.4@

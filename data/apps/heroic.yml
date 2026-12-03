@@ -69,8 +69,18 @@ name: Heroic
 electron_src: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/archive/refs/tags/v2.22.4.zip
 evidence:
   kind: binary
-  source: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-linux-aarch64.rpm
-  found_in: Heroic-2.22.4-linux-aarch64.rpm
+  source: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-macOS-arm64.dmg
+  found_in: Heroic-2.22.4-macOS-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-12-02'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.1
+  source: https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-macOS-arm64.dmg
+  found_in: Heroic-2.22.4-macOS-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.1.1@v2.22.4
+we_checked: 2e05d209286d

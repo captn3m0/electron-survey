@@ -44,12 +44,22 @@ packages:
   os: linux
   arch: x64
 name: Obsidian
-electron: 39.8.3
+electron: 43.8.9
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.12.7/Obsidian-1.12.7-arm64.AppImage
-  found_in: Obsidian-1.12.7-arm64.AppImage
+  source: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg
+  found_in: Obsidian-1.15.1.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 100000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.9
+  source: https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg
+  found_in: Obsidian-1.15.1.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.9@v1.12.7
+we_checked: 7bd459c27442

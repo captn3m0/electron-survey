@@ -54,3 +54,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.0.0
+  source: https://github.com/tmdh/laravel-kit/releases/download/v2.0.9/Laravel-Kit-2.0.9-arm64-mac.zip
+  found_in: Laravel-Kit-2.0.9-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 33.0.0@v2.0.9

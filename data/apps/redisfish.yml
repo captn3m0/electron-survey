@@ -7,7 +7,7 @@ aur:
 electron: 13.6.9
 method: which-electron-rg
 latest: v1.0.2
-src: https://github.com/Kuari/RedisFish/archive/refs/tags/v1.0.2.zip
+src: https://github.com/Kuari/RedisFish/archive/refs/heads/main.zip
 downloads:
 - name: latest-linux.yml
   url: https://github.com/hunter-ji/RedisFish/releases/download/v1.0.2/latest-linux.yml

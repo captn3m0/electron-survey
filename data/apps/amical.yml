@@ -43,14 +43,24 @@ downloads:
   url: https://github.com/amicalhq/amical/releases/download/v1.13.2/RELEASES-windows-arm64
 - name: RELEASES-windows-x64
   url: https://github.com/amicalhq/amical/releases/download/v1.13.2/RELEASES-windows-x64
-electron: 38.1.0
+electron: 44.3.0
 method: which-electron-rg
 latest: v1.13.2
 src: https://github.com/amicalhq/amical/archive/refs/tags/v1.13.2.zip
 evidence:
   kind: binary
-  source: https://github.com/amicalhq/amical/releases/download/v1.11.3/Amical-1.11.3-full.nupkg
-  found_in: Amical-1.11.3-full.nupkg
+  source: https://github.com/amicalhq/amical/releases/download/v1.13.2/Amical-macos-arm64.dmg
+  found_in: Amical-macos-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-11-24'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.3.0
+  source: https://github.com/amicalhq/amical/releases/download/v1.13.2/Amical-macos-arm64.dmg
+  found_in: Amical-macos-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.3.0@v1.13.2
+we_checked: 04316feaed23

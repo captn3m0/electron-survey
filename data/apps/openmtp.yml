@@ -29,11 +29,21 @@ latest: v3.3.0
 src: https://github.com/ganeshrvel/openmtp/archive/refs/tags/v3.3.0.zip
 evidence:
   kind: binary
-  source: https://github.com/ganeshrvel/openmtp/releases/download/v3.2.25/openmtp-3.2.25-mac-arm64.zip
-  found_in: openmtp-3.2.25-mac-arm64.zip
+  source: https://github.com/ganeshrvel/openmtp/releases/download/v3.3.0/openmtp-3.3.0-mac-arm64.zip
+  found_in: openmtp-3.3.0-mac-arm64.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
 last_commit: '2026-09-23'
 aur:
 - openmtp-git
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.3.15
+  source: https://github.com/ganeshrvel/openmtp/releases/download/v3.3.0/openmtp-3.3.0-mac-arm64.zip
+  found_in: openmtp-3.3.0-mac-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 18.3.15@v3.3.0
+we_checked: a9ec215c1af4

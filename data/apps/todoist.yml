@@ -8,13 +8,23 @@ downloads:
 - url: https://electron-dl.todoist.com/mac/Todoist-darwin-9.29.1-arm64-latest.dmg
   name: Todoist-darwin-9.29.1-arm64-latest.dmg
   version: 9.29.1
-electron: 42.4.1
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://electron-dl.todoist.com/mac/Todoist-darwin-9.29.1-arm64-latest.dmg
-  found_in: Todoist-darwin-9.29.1-arm64-latest.dmg
+  source: https://electron-dl.todoist.com/mac/Todoist-darwin-9.37.0-arm64-latest.dmg
+  found_in: Todoist-darwin-9.37.0-arm64-latest.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://electron-dl.todoist.com/mac/Todoist-darwin-9.37.0-arm64-latest.dmg
+  found_in: Todoist-darwin-9.37.0-arm64-latest.dmg
+  checked: '2026-12-03'
+  checked_for: 45.5.0@
+we_checked: 89204113e5c0

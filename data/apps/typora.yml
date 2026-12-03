@@ -33,7 +33,7 @@ downloads:
 - url: https://downloads.typora.io/mac/Typora-1.13.8.dmg
   name: Typora-1.13.8.dmg
   version: 1.13.8
-electron: 30.0.9
+electron: 30.1.2
 method: which-electron-rg
 we_tried: we1.2.1+p1:urls:142c717ffd72
 homepage: true
@@ -50,8 +50,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://downloads.typoraio.cn/linux/typora_1.9.3_arm64.deb
-  found_in: typora_1.9.3_arm64.deb
+  source: https://downloads.typoraio.cn/linux/typora_1.9.3_amd64.deb
+  found_in: typora_1.9.3_amd64.deb
   signal: which-electron rg signal
 aur_bin_versions:
   typora-free-bin: 1.9.3-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.1.2
+  source: https://downloads.typoraio.cn/linux/typora_1.9.3_amd64.deb
+  found_in: typora_1.9.3_amd64.deb
+  checked: '2026-12-03'
+  checked_for: 30.1.2@
+we_checked: abe6f80291d2

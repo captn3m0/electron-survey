@@ -54,7 +54,7 @@ downloads:
 - name: tagspaces-win-x64-6.15.1.zip
   url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-x64-6.15.1.zip
   checksum: 93c161ed851ee53ee5991be10376f781c130ec0d9079634108090e9fe1335f07
-electron: 42.4.0
+electron: 45.2.1
 method: which-electron-rg
 aur:
 - tagspaces
@@ -69,8 +69,8 @@ packages:
 electron_src: https://github.com/tagspaces/tagspaces/archive/refs/tags/v6.14.0.zip
 evidence:
   kind: binary
-  source: https://github.com/tagspaces/tagspaces/releases/download/v6.13.12/tagspaces-linux-amd64-6.13.12.deb
-  found_in: tagspaces-linux-amd64-6.13.12.deb
+  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.dmg
+  found_in: tagspaces-mac-arm64-6.15.1.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -83,3 +83,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tagspaces-bin: 6.15.1-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.1
+  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.dmg
+  found_in: tagspaces-mac-arm64-6.15.1.dmg
+  checked: '2026-12-03'
+  checked_for: 45.2.1@v6.15.1
+we_checked: 0015d5816c46

@@ -6,7 +6,7 @@ aur:
 - postman-electron-bin
 - postman-live-bin
 - postman9-bin
-electron: 37.10.3
+electron: 38.8.6
 method: which-electron-rg
 homebrew: postman
 downloads:
@@ -41,7 +41,7 @@ packages:
 name: Postman
 evidence:
   kind: binary
-  source: https://dl.pstmn.io/download/version/12.20.2/osx_arm64
+  source: https://dl.pstmn.io/download/version/12.39.4/osx_arm64
   found_in: osx_arm64
   signal: which-electron rg signal
 homepage: true
@@ -80,12 +80,12 @@ emudhra:
   status: missing
   found: 0
   of: 8
-  electron: 37.10.3
-  source: https://dl.pstmn.io/download/version/12.20.2/osx_arm64
+  electron: 38.8.6
+  source: https://dl.pstmn.io/download/version/12.39.4/osx_arm64
   found_in: osx_arm64
-  checked: '2026-11-27'
-  checked_for: 37.10.3@
-we_checked: 6946b43751b3
+  checked: '2026-12-03'
+  checked_for: 38.8.6@
+we_checked: aca7c22f55a8
 prefer: homebrew
 prefer_reason: cask postman ships the vendor's own macOS build; the AUR Electron dependency
   was an older major

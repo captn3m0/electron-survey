@@ -24,3 +24,13 @@ evidence:
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-11-13'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.2.0
+  source: https://github.com/actuallymentor/battery/releases/download/v1.4.0/battery-1.4.0-mac-arm64.zip
+  found_in: battery-1.4.0-mac-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 29.2.0@v1.4.0
+we_checked: dc2756e90219

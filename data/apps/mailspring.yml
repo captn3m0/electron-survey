@@ -22,7 +22,7 @@ downloads:
   url: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/MailspringSetup.exe
 - name: RELEASES
   url: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/RELEASES
-electron: 41.7.2
+electron: 44.9.1
 method: which-electron-rg
 aur:
 - mailspring-bin
@@ -52,8 +52,8 @@ name: Mailspring
 electron_src: https://github.com/Foundry376/Mailspring/archive/refs/tags/1.24.0.zip
 evidence:
   kind: binary
-  source: https://github.com/Foundry376/Mailspring/releases/download/1.23.0/mailspring-1.23.0-0.1.x86_64.rpm
-  found_in: mailspring-1.23.0-0.1.x86_64.rpm
+  source: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/Mailspring-AppleSilicon.zip
+  found_in: Mailspring-AppleSilicon.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
@@ -70,3 +70,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mailspring-bin: 1.26.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.9.1
+  source: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/Mailspring-AppleSilicon.zip
+  found_in: Mailspring-AppleSilicon.zip
+  checked: '2026-12-03'
+  checked_for: 44.9.1@1.26.2
+we_checked: 188116d43e13

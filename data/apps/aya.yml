@@ -35,8 +35,18 @@ latest: v1.14.2
 src: https://github.com/liriliri/aya/archive/refs/tags/v1.14.2.zip
 evidence:
   kind: binary
-  source: https://github.com/liriliri/aya/releases/download/v1.14.2/AYA-1.14.2-linux-x86_64.AppImage
-  found_in: AYA-1.14.2-linux-x86_64.AppImage
+  source: https://github.com/liriliri/aya/releases/download/v1.14.2/AYA-1.14.2-mac-arm64.dmg
+  found_in: AYA-1.14.2-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2025-12-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.5.1
+  source: https://github.com/liriliri/aya/releases/download/v1.14.2/AYA-1.14.2-mac-arm64.dmg
+  found_in: AYA-1.14.2-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 30.5.1@v1.14.2
+we_checked: 6c69349aa007

@@ -51,14 +51,14 @@ downloads:
   url: https://github.com/heptameta/project-meta/releases/download/v1.119.0/latest-mac.yml
 - name: latest.yml
   url: https://github.com/heptameta/project-meta/releases/download/v1.119.0/latest.yml
-electron: 36.9.3
+electron: 37.10.3
 method: which-electron-rg
 latest: v1.119.0
 src: https://github.com/heptameta/project-meta/archive/refs/tags/v1.119.0.zip
 evidence:
   kind: binary
-  source: https://github.com/heptameta/project-meta/releases/download/v1.98.6/Heptabase-1.98.6.AppImage
-  found_in: Heptabase-1.98.6.AppImage
+  source: https://github.com/heptameta/project-meta/releases/download/v1.119.0/Heptabase-1.119.0-arm64-mac.zip
+  found_in: Heptabase-1.119.0-arm64-mac.zip
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 brew_installs: 100
@@ -70,3 +70,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   heptabase-bin: 1.112.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://github.com/heptameta/project-meta/releases/download/v1.119.0/Heptabase-1.119.0-arm64-mac.zip
+  found_in: Heptabase-1.119.0-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 37.10.3@v1.119.0
+we_checked: 553974d7cd58

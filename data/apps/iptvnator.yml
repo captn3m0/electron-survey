@@ -65,17 +65,27 @@ downloads:
 - name: linux-frame-copy-runtime-sources.tar.xz
   url: https://github.com/4gray/iptvnator/releases/download/v0.25.0/linux-frame-copy-runtime-sources.tar.xz
 electron: 43.8.4
-method: src-pnpm-lock
+method: which-electron-rg
 homebrew: iptvnator
 name: IPTVnator
 electron_src: https://github.com/4gray/iptvnator/archive/refs/tags/v0.25.0.zip
 evidence:
-  kind: lockfile
-  found_in: iptvnator-0.25.0/pnpm-lock.yaml
-  signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/4gray/iptvnator/archive/refs/tags/v0.25.0.zip
+  kind: binary
+  source: https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-mac-arm64.dmg
+  found_in: iptvnator-0.25.0-mac-arm64.dmg
+  signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-12-03'
 prefer: homebrew
 prefer_reason: cask iptvnator ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-mac-arm64.dmg
+  found_in: iptvnator-0.25.0-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.4@v0.25.0
+we_checked: 41419c1163b7

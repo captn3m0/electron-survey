@@ -31,13 +31,13 @@ downloads:
 - name: Redis-Insight-win-installer.exe
   url: https://github.com/redis/RedisInsight/releases/download/3.10.2/Redis-Insight-win-installer.exe
 homebrew: redis-insight
-electron: 41.7.2
+electron: 43.8.7
 method: which-electron-rg
 electron_src: https://github.com/redis/RedisInsight/archive/refs/tags/3.8.0.zip
 evidence:
   kind: binary
-  source: https://download.redisinsight.redis.com/releases/3.6.0/Redis-Insight-linux-x86_64.AppImage
-  found_in: Redis-Insight-linux-x86_64.AppImage
+  source: https://s3.amazonaws.com/redisinsight.download/public/releases/3.10.2/Redis-Insight-mac-arm64.dmg
+  found_in: Redis-Insight-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
@@ -53,3 +53,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   redisinsight-bin: 3.8.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.7
+  source: https://s3.amazonaws.com/redisinsight.download/public/releases/3.10.2/Redis-Insight-mac-arm64.dmg
+  found_in: Redis-Insight-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.7@3.10.2
+we_checked: c5548727279c

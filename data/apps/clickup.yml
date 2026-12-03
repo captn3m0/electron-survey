@@ -15,12 +15,22 @@ downloads:
 - url: https://download.todesktop.com/221003ra4tebclw/ClickUp%203.5.230%20-%20Build%20260616wecrh5vza-arm64.dmg
   name: ClickUp%203.5.230%20-%20Build%20260616wecrh5vza-arm64.dmg
   version: 3.5.230,260616wecrh5vza
-electron: 41.2.0
+electron: 44.9.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://download.todesktop.com/221003ra4tebclw/ClickUp%203.5.230%20-%20Build%20260616wecrh5vza-arm64.dmg
-  found_in: ClickUp%203.5.230%20-%20Build%20260616wecrh5vza-arm64.dmg
+  source: https://download.todesktop.com/221003ra4tebclw/ClickUp%203.5.402%20-%20Build%20261028rnqdrclpe-arm64.dmg
+  found_in: ClickUp%203.5.402%20-%20Build%20261028rnqdrclpe-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.9.3
+  source: https://download.todesktop.com/221003ra4tebclw/ClickUp%203.5.402%20-%20Build%20261028rnqdrclpe-arm64.dmg
+  found_in: ClickUp%203.5.402%20-%20Build%20261028rnqdrclpe-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.9.3@
+we_checked: d8a33d44c5ef

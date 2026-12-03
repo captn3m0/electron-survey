@@ -17,8 +17,8 @@ downloads:
   version: 4.13.2
 evidence:
   kind: binary
-  source: https://plexamp.plex.tv/plexamp.plex.tv/desktop/Plexamp-4.13.2-arm64.dmg
-  found_in: Plexamp-4.13.2-arm64.dmg
+  source: https://plexamp.plex.tv/plexamp.plex.tv/desktop/Plexamp-4.13.2.AppImage
+  found_in: Plexamp-4.13.2.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -29,3 +29,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   plexamp-bin: 4.13.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.2.0
+  source: https://plexamp.plex.tv/plexamp.plex.tv/desktop/Plexamp-4.13.2.AppImage
+  found_in: Plexamp-4.13.2.AppImage
+  checked: '2026-12-03'
+  checked_for: 41.2.0@
+we_checked: 5449ee1b96ba

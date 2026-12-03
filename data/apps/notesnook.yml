@@ -81,7 +81,7 @@ latest: v3.4.14
 src: https://github.com/streetwriters/notesnook/archive/refs/tags/v3.4.14.zip
 evidence:
   kind: binary
-  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.4/notesnook_mac_arm64.dmg
+  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg
   found_in: notesnook_mac_arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
@@ -98,3 +98,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   notesnook-electron-bin: 3.4.14-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg
+  found_in: notesnook_mac_arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 37.10.3@v3.4.14
+we_checked: 3f97b2ce7595

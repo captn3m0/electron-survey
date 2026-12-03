@@ -34,3 +34,13 @@ aur_downloads:
 homepage: true
 aur_bin_versions:
   anythingllm-desktop-bin: 1.16.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.7
+  source: https://cdn.anythingllm.com/latest/AnythingLLMDesktop-Silicon.dmg
+  found_in: AnythingLLMDesktop-Silicon.dmg
+  checked: '2026-12-03'
+  checked_for: 31.7.7@
+we_checked: 0c160b2dfc28

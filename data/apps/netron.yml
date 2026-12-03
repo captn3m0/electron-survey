@@ -23,7 +23,7 @@ downloads:
 - name: Netron-Setup-9.3.8.exe
   url: https://github.com/lutzroeder/netron/releases/download/v9.3.8/Netron-Setup-9.3.8.exe
 electron: 45.5.0
-method: src-package-lock
+method: which-electron-rg
 aur:
 - netron
 homebrew: netron
@@ -37,13 +37,23 @@ packages:
 name: Netron
 electron_src: https://github.com/lutzroeder/netron/archive/refs/tags/v9.3.8.zip
 evidence:
-  kind: lockfile
-  found_in: netron-9.3.8/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/lutzroeder/netron/archive/refs/tags/v9.3.8.zip
+  kind: binary
+  source: https://github.com/lutzroeder/netron/releases/download/v9.3.8/Netron-9.3.8-mac.zip
+  found_in: Netron-9.3.8-mac.zip
+  signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-12-02'
 prefer: homebrew
 prefer_reason: cask netron ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/lutzroeder/netron/releases/download/v9.3.8/Netron-9.3.8-mac.zip
+  found_in: Netron-9.3.8-mac.zip
+  checked: '2026-12-03'
+  checked_for: 45.5.0@v9.3.8
+we_checked: 489460c80173

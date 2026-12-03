@@ -14,13 +14,13 @@ downloads:
 - url: https://hey.com/desktop/HEY-1.3.3-arm64-mac.zip
   name: HEY-1.3.3-arm64-mac.zip
   version: 1.3.3
-electron: 40.8.5
+electron: 43.8.10
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://hey.com/desktop/HEY-1.3.3-arm64-mac.zip
-  found_in: HEY-1.3.3-arm64-mac.zip
+  source: https://hey.com/desktop/HEY-1.3.10-arm64-mac.zip
+  found_in: HEY-1.3.10-arm64-mac.zip
   signal: which-electron rg signal
 aur_downloads:
 - url: https://api.snapcraft.io/api/v1/snaps/download/lfWUNpR7PrPGsDfuxIhVxbj0wZHoH7bK_28.snap
@@ -33,3 +33,13 @@ prefer: homebrew
 prefer_reason: cask hey-desktop ships the vendor's own macOS build, so its binary
   shows the Electron actually released
 aur_votes: 1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.10
+  source: https://hey.com/desktop/HEY-1.3.10-arm64-mac.zip
+  found_in: HEY-1.3.10-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 43.8.10@
+we_checked: b108fd9637a8

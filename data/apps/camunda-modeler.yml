@@ -26,7 +26,7 @@ downloads:
   url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-win-x64.zip
 - name: latest-mac.yml
   url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/latest-mac.yml
-electron: 42.1.0
+electron: 45.2.1
 method: which-electron-rg
 aur: false
 homebrew: camunda-modeler
@@ -39,21 +39,21 @@ name: Camunda Modeler
 electron_src: https://github.com/camunda/camunda-modeler/archive/refs/tags/v5.54.0.zip
 evidence:
   kind: binary
-  source: https://downloads.camunda.cloud/release/camunda-modeler/5.49.0/camunda-modeler-5.49.0-mac-arm64.zip
-  found_in: camunda-modeler-5.49.0-mac-arm64.zip
+  source: https://downloads.camunda.cloud/release/camunda-modeler/5.54.0/camunda-modeler-5.54.0-mac-arm64.dmg
+  found_in: camunda-modeler-5.54.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 42.1.0
-  source: https://downloads.camunda.cloud/release/camunda-modeler/5.49.0/camunda-modeler-5.49.0-mac-arm64.zip
-  found_in: camunda-modeler-5.49.0-mac-arm64.zip
-  checked: '2026-11-28'
-  checked_for: 42.1.0@v5.54.0
-we_checked: 13b7806ac2db
+  electron: 45.2.1
+  source: https://downloads.camunda.cloud/release/camunda-modeler/5.54.0/camunda-modeler-5.54.0-mac-arm64.dmg
+  found_in: camunda-modeler-5.54.0-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.2.1@v5.54.0
+we_checked: a28a4a53d798
 prefer: homebrew
 prefer_reason: cask camunda-modeler ships the vendor's own macOS build, so its binary
   shows the Electron actually released

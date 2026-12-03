@@ -41,7 +41,7 @@ packages:
   arch: arm64
 aur:
 - vscodium-electron-bin
-electron: 42.2.0
+electron: 43.7.7
 method: which-electron-rg
 homebrew: vscodium
 downloads:
@@ -469,8 +469,8 @@ latest: 1.143.17232
 src: https://github.com/VSCodium/vscodium/archive/refs/tags/1.143.17232.zip
 evidence:
   kind: binary
-  source: https://github.com/VSCodium/vscodium/releases/download/1.126.04524/codium-1.126.04524-el8.aarch64.rpm
-  found_in: codium-1.126.04524-el8.aarch64.rpm
+  source: https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-arm64-1.143.17232.zip
+  found_in: VSCodium-darwin-arm64-1.143.17232.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
@@ -491,3 +491,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   vscodium-electron-bin: 1.143.17232-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.7.7
+  source: https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-darwin-arm64-1.143.17232.zip
+  found_in: VSCodium-darwin-arm64-1.143.17232.zip
+  checked: '2026-12-03'
+  checked_for: 43.7.7@1.143.17232
+we_checked: 3261b2046583

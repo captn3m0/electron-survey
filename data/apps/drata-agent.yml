@@ -45,15 +45,25 @@ downloads:
   url: https://github.com/drata/drata-agent/releases/download/3.9.1/win-x64-osqueryi.exe
 homebrew: drata-agent
 electron: 38.2.2
-method: src-yarn-lock
+method: which-electron-rg
 electron_src: https://github.com/drata/drata-agent/archive/refs/tags/3.9.1.zip
 evidence:
-  kind: lockfile
-  found_in: drata-agent-3.9.1/yarn.lock
-  signal: electron pinned in yarn.lock
-  source: https://github.com/drata/drata-agent/archive/refs/tags/3.9.1.zip
+  kind: binary
+  source: https://github.com/drata/agent-releases/releases/download/3.9.0/Drata-Agent-mac.dmg
+  found_in: Drata-Agent-mac.dmg
+  signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-11-02'
 prefer: homebrew
 prefer_reason: cask drata-agent ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.2.2
+  source: https://github.com/drata/agent-releases/releases/download/3.9.0/Drata-Agent-mac.dmg
+  found_in: Drata-Agent-mac.dmg
+  checked: '2026-12-03'
+  checked_for: 38.2.2@3.9.1
+we_checked: 681f76a1964a

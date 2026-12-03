@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   threema-desktop-bin: 1.2.50-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.4.0
+  source: https://releases.threema.ch/web-electron/v1/release/Threema-Latest.dmg
+  found_in: Threema-Latest.dmg
+  checked: '2026-12-03'
+  checked_for: 37.4.0@
+we_checked: cd1f3f4193ed

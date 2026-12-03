@@ -12,7 +12,7 @@ downloads:
   url: https://github.com/itchio/itch/releases/download/v26.22.0/itch-v26.22.0-linux-amd64.tar.gz
 - name: itch-v26.22.0-windows-amd64.tar.gz
   url: https://github.com/itchio/itch/releases/download/v26.22.0/itch-v26.22.0-windows-amd64.tar.gz
-electron: 43.0.0
+electron: 44.5.1
 method: which-electron-rg
 homebrew: itch
 name: itch
@@ -22,8 +22,8 @@ aur:
 electron_src: https://github.com/itchio/itch/archive/refs/tags/v26.22.0.zip
 evidence:
   kind: binary
-  source: https://github.com/itchio/itch/releases/download/v26.15.0/itch-v26.15.0-darwin-arm64.tar.gz
-  found_in: itch-v26.15.0-darwin-arm64.tar.gz
+  source: https://github.com/itchio/itch/releases/download/v26.22.0/itch-v26.22.0-darwin-arm64.tar.gz
+  found_in: itch-v26.22.0-darwin-arm64.tar.gz
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
@@ -49,12 +49,12 @@ emudhra:
   status: missing
   found: 0
   of: 8
-  electron: 43.0.0
-  source: https://github.com/itchio/itch/releases/download/v26.15.0/itch-v26.15.0-darwin-arm64.tar.gz
-  found_in: itch-v26.15.0-darwin-arm64.tar.gz
-  checked: '2026-11-28'
-  checked_for: 43.0.0@v26.22.0
-we_checked: 0416a1484ca1
+  electron: 44.5.1
+  source: https://github.com/itchio/itch/releases/download/v26.22.0/itch-v26.22.0-darwin-arm64.tar.gz
+  found_in: itch-v26.22.0-darwin-arm64.tar.gz
+  checked: '2026-12-03'
+  checked_for: 44.5.1@v26.22.0
+we_checked: 1dff66145567
 prefer: homebrew
 prefer_reason: cask itch ships the vendor's own macOS build, so its binary shows the
   Electron actually released

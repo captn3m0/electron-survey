@@ -47,7 +47,7 @@ downloads:
 - name: latest.yml
   url: https://github.com/vercel/hyper/releases/download/v3.4.1/latest.yml
 electron: 20.3.6
-method: src-yarn-lock
+method: which-electron-rg
 homebrew: hyper
 packages:
 - url: https://releases.hyper.is/download/win
@@ -73,11 +73,10 @@ aur:
 - hyper-git
 electron_src: https://github.com/vercel/hyper/archive/refs/tags/v3.4.1.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Avercel%2Fhyper+path%3Ayarn.lock+electron&type=code
-  found_in: yarn.lock
-  signal: electron pinned in yarn.lock
-  reconstructed: true
+  kind: binary
+  source: https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.zip
+  found_in: Hyper-3.4.1-mac-arm64.zip
+  signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 1000
@@ -103,3 +102,13 @@ prefer_reason: cask hyper ships the vendor's own macOS build, so its binary show
   the Electron actually released
 aur_bin_versions:
   hyper-bin: 3.4.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.3.6
+  source: https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.zip
+  found_in: Hyper-3.4.1-mac-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 20.3.6@v3.4.1
+we_checked: fe6587311329

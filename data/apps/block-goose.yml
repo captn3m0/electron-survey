@@ -105,13 +105,23 @@ downloads:
 we_tried: we0:v1.43.0
 latest: v1.61.1
 src: https://github.com/block/goose/archive/refs/tags/v1.61.1.zip
-electron: 41.0.0
+electron: 45.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/aaif-goose/goose/releases/download/v1.43.0/Goose-1.43.0-1.x86_64-vulkan.rpm
-  found_in: Goose-1.43.0-1.x86_64-vulkan.rpm
+  source: https://github.com/block/goose/releases/download/v1.61.1/Goose.zip
+  found_in: Goose.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
 last_commit: '2026-12-03'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://github.com/block/goose/releases/download/v1.61.1/Goose.zip
+  found_in: Goose.zip
+  checked: '2026-12-03'
+  checked_for: 45.4.1@v1.61.1
+we_checked: ed328347a6f3

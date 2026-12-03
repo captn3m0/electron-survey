@@ -14,11 +14,21 @@ downloads:
   name: AigcPanel-2.0.0-mac-arm64.dmg
   version: 2.0.0
 we_tried: we0:urls:9285f422c711
-electron: 29.4.6
+electron: 45.4.1
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.0.0/AigcPanel-2.0.0-mac-arm64.dmg
-  found_in: AigcPanel-2.0.0-mac-arm64.dmg
+  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.8.0/AigcPanel-2.8.0-mac-arm64.dmg
+  found_in: AigcPanel-2.8.0-mac-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.8.0/AigcPanel-2.8.0-mac-arm64.dmg
+  found_in: AigcPanel-2.8.0-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.4.1@
+we_checked: 6fedbdef2d1f

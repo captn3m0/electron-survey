@@ -37,7 +37,7 @@ downloads:
 - name: LosslessCut-win-x64.7z
   url: https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-win-x64.7z
 electron: 42.11.15
-method: src-yarn-lock
+method: which-electron-rg
 homebrew: losslesscut
 name: LosslessCut
 aur:
@@ -49,13 +49,23 @@ packages:
   arch: arm64
 electron_src: https://github.com/mifi/lossless-cut/archive/refs/tags/v3.70.2.zip
 evidence:
-  kind: lockfile
-  found_in: lossless-cut-3.70.2/yarn.lock
-  signal: electron pinned in yarn.lock
-  source: https://github.com/mifi/lossless-cut/archive/refs/tags/v3.70.2.zip
+  kind: binary
+  source: https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg
+  found_in: LosslessCut-mac-arm64.dmg
+  signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-11-25'
 aur_votes: 1
 prefer: homebrew
 prefer_reason: cask losslesscut ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.11.15
+  source: https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-arm64.dmg
+  found_in: LosslessCut-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 42.11.15@v3.70.2
+we_checked: db74295d155d

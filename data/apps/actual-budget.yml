@@ -11,7 +11,7 @@ aur:
 - actual-bin
 - actual-server
 - actual-server-runit
-electron: 41.7.1
+electron: 43.8.1
 method: which-electron-rg
 latest: v26.12.0
 src: https://github.com/actualbudget/actual/archive/refs/tags/v26.12.0.zip
@@ -40,8 +40,8 @@ homebrew: actual
 we_tried: we0:v26.7.0
 evidence:
   kind: binary
-  source: https://github.com/actualbudget/actual/releases/download/v26.7.0/Actual-linux-arm64.AppImage
-  found_in: Actual-linux-arm64.AppImage
+  source: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg
+  found_in: Actual-mac-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
@@ -61,3 +61,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   actual-bin: 26.12.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.1
+  source: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg
+  found_in: Actual-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.1@v26.12.0
+we_checked: 59f89de52127

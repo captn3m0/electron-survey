@@ -216,14 +216,14 @@ downloads:
   url: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Release
 - name: Release.gpg
   url: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Release.gpg
-electron: 41.10.0
+electron: 44.11.5
 method: which-electron-rg
 latest: v2.1.0
 src: https://github.com/freelensapp/freelens/archive/refs/tags/v2.1.0.zip
 evidence:
   kind: binary
-  source: https://github.com/freelensapp/freelens/releases/download/v1.10.3/Freelens-1.10.3-linux-amd64.rpm
-  found_in: Freelens-1.10.3-linux-amd64.rpm
+  source: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-macos-arm64.dmg
+  found_in: Freelens-2.1.0-macos-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -240,3 +240,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   freelens-bin: 2.1.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.5
+  source: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-macos-arm64.dmg
+  found_in: Freelens-2.1.0-macos-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.11.5@v2.1.0
+we_checked: 925597a3a3e3

@@ -16,3 +16,13 @@ evidence:
   found_in: PopSQL-1.0.135-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.0.2
+  source: https://popsql-releases.s3.amazonaws.com/mac/PopSQL-1.0.135-arm64.dmg
+  found_in: PopSQL-1.0.135-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 27.0.2@
+we_checked: 0f5ffeeac361

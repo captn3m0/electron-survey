@@ -98,7 +98,7 @@ aur_downloads:
   name: SwitchHosts-5.0.3-linux-x86_64.rpm
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:v5.0.3
+we_tried: we1.2.1+p2:v5.0.3
 aur_bin_versions:
   switchhosts-bin: 5.0.3-1
 electron_src: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip

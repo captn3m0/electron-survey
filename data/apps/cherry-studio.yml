@@ -11,7 +11,7 @@ packages:
 additionalAUR:
 - cherry-studio-electron-bin
 - cherry-studio-git
-electron: 41.2.1
+electron: 45.2.2
 method: which-electron-rg
 homebrew: cherry-studio
 downloads:
@@ -20,9 +20,19 @@ downloads:
   version: 1.9.12
 evidence:
   kind: binary
-  source: https://github.com/CherryHQ/cherry-studio/releases/download/v1.9.12/Cherry-Studio-1.9.12-arm64.dmg
-  found_in: Cherry-Studio-1.9.12-arm64.dmg
+  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-arm64.dmg
+  found_in: Cherry-Studio-2.2.6-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.2
+  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-mac-arm64.dmg
+  found_in: Cherry-Studio-2.2.6-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.2.2@
+we_checked: c1419eb59953

@@ -17,7 +17,7 @@ aur:
 - mongodb-compass
 aur_votes: 10
 repository: https://github.com/mongodb-js/compass
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 downloads:
 - name: manifest.json
   url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/manifest.json
@@ -143,24 +143,24 @@ downloads:
   url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/MongoDBCompassReadonly-1.53.3-full.nupkg.sig
 repository_path: packages/compass
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 41.1.1
-  source: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
-  found_in: mongodb-compass-1.49.12-darwin-arm64.dmg
-  checked: '2026-11-28'
-  checked_for: 41.1.1@
-we_checked: 2388067110bf
+  electron: 45.4.1
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.53.4-darwin-arm64.dmg
+  found_in: mongodb-compass-1.53.4-darwin-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.4.1@
+we_checked: f18c847beacb
 src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
-electron: 41.1.1
+electron: 45.4.1
 method: which-electron-rg
 electron_src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
 electron_src_commit: '2026-11-20'
 evidence:
   kind: binary
-  source: https://downloads.mongodb.com/compass/mongodb-compass-1.49.12-darwin-arm64.dmg
-  found_in: mongodb-compass-1.49.12-darwin-arm64.dmg
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.53.4-darwin-arm64.dmg
+  found_in: mongodb-compass-1.53.4-darwin-arm64.dmg
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask mongodb-compass ships the vendor's own macOS build, so its binary

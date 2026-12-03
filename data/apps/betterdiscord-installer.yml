@@ -36,8 +36,8 @@ latest: v2.0.0
 src: https://github.com/BetterDiscord/Installer/archive/refs/tags/v2.0.0.zip
 evidence:
   kind: binary
-  source: https://github.com/BetterDiscord/Installer/releases/download/v1.3.0/BetterDiscord-Linux.AppImage
-  found_in: BetterDiscord-Linux.AppImage
+  source: https://github.com/BetterDiscord/Installer/releases/download/v1.3.0/BetterDiscord-Mac.zip
+  found_in: BetterDiscord-Mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -57,3 +57,13 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   betterdiscord-installer-bin: 2.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/BetterDiscord/Installer/releases/download/v1.3.0/BetterDiscord-Mac.zip
+  found_in: BetterDiscord-Mac.zip
+  checked: '2026-12-03'
+  checked_for: 13.6.9@v2.0.0
+we_checked: a35ab0c1aa35

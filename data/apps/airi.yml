@@ -8,7 +8,7 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 41.2.1
+electron: 43.8.4
 method: which-electron-rg
 homebrew: airi
 downloads:
@@ -17,8 +17,8 @@ downloads:
   version: 0.11.3
 evidence:
   kind: binary
-  source: https://github.com/moeru-ai/airi/releases/download/v0.11.3/AIRI-0.11.3-linux-aarch64.rpm
-  found_in: AIRI-0.11.3-linux-aarch64.rpm
+  source: https://github.com/moeru-ai/airi/releases/download/v0.15.5/AIRI-0.15.5-darwin-arm64.dmg
+  found_in: AIRI-0.15.5-darwin-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -37,3 +37,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   airi-bin: 0.15.5-2
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/moeru-ai/airi/releases/download/v0.15.5/AIRI-0.15.5-darwin-arm64.dmg
+  found_in: AIRI-0.15.5-darwin-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.4@
+we_checked: 9246a1e451fb

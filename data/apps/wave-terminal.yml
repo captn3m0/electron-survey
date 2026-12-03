@@ -77,8 +77,8 @@ latest: v0.14.5
 src: https://github.com/wavetermdev/waveterm/archive/refs/tags/v0.14.5.zip
 evidence:
   kind: binary
-  source: https://github.com/wavetermdev/waveterm/releases/download/v0.14.5/waveterm-linux-aarch64-0.14.5.rpm
-  found_in: waveterm-linux-aarch64-0.14.5.rpm
+  source: https://dl.waveterm.dev/releases-w2/Wave-darwin-arm64-0.14.5.dmg
+  found_in: Wave-darwin-arm64-0.14.5.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
@@ -95,3 +95,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   waveterm-bin: 0.14.5-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.1.0
+  source: https://dl.waveterm.dev/releases-w2/Wave-darwin-arm64-0.14.5.dmg
+  found_in: Wave-darwin-arm64-0.14.5.dmg
+  checked: '2026-12-03'
+  checked_for: 41.1.0@v0.14.5
+we_checked: 004654e987e7

@@ -23,3 +23,13 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.0.0
+  source: https://desktop-auto-upgrade.molotov.tv/mac/m1/Molotov-7.0.0-mac.zip
+  found_in: Molotov-7.0.0-mac.zip
+  checked: '2026-12-03'
+  checked_for: 34.0.0@
+we_checked: 9ffd810fdf94

@@ -11,11 +11,21 @@ downloads:
 - url: https://calendar-desktop-release.notion-static.com/Notion%20Calendar-darwin-arm64-1.138.0.zip
   name: Notion%20Calendar-darwin-arm64-1.138.0.zip
   version: 1.138.0
-electron: 41.5.0
+electron: 44.10.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://calendar-desktop-release.notion-static.com/Notion%20Calendar-darwin-arm64-1.138.0.zip
-  found_in: Notion%20Calendar-darwin-arm64-1.138.0.zip
+  source: https://calendar-desktop-release.notion-static.com/Notion%20Calendar-darwin-arm64-1.144.0.zip
+  found_in: Notion%20Calendar-darwin-arm64-1.144.0.zip
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.2
+  source: https://calendar-desktop-release.notion-static.com/Notion%20Calendar-darwin-arm64-1.144.0.zip
+  found_in: Notion%20Calendar-darwin-arm64-1.144.0.zip
+  checked: '2026-12-03'
+  checked_for: 44.10.2@
+we_checked: 6532049c09db

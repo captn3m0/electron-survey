@@ -21,3 +21,13 @@ evidence:
   source: https://download.infra.app/darwin/Infra-darwin-universal-0.47.0.zip
   found_in: Infra-darwin-universal-0.47.0.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.0.3
+  source: https://download.infra.app/darwin/Infra-darwin-universal-0.47.0.zip
+  found_in: Infra-darwin-universal-0.47.0.zip
+  checked: '2026-12-03'
+  checked_for: 18.0.3@
+we_checked: ec1f8e7cee8c

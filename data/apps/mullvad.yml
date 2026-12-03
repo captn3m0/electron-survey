@@ -19,3 +19,20 @@ prefer: homebrew
 prefer_reason: cask mullvad-vpn ships the vendor's own macOS build, so its binary
   shows the Electron actually released
 brew_installs: 1000
+electron: 42.5.1
+method: which-electron-rg
+evidence:
+  kind: binary
+  source: https://mullvad.net/download/app/rpm/latest
+  found_in: latest
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.5.1
+  source: https://mullvad.net/download/app/rpm/latest
+  found_in: latest
+  checked: '2026-12-03'
+  checked_for: 42.5.1@
+we_checked: 477d11525b44

@@ -19,3 +19,12 @@ evidence:
   source: https://cdn.inmusicbrands.com/Software/SI04/inMusic%20Software%20Center-darwin-universal-1.39.0.zip
   found_in: inMusic%20Software%20Center-darwin-universal-1.39.0.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://cdn.inmusicbrands.com/SI04/1411/inMusic%20Software%20Center-darwin-universal-1.41.0.zip
+  found_in: inMusic%20Software%20Center-darwin-universal-1.41.0.zip
+  checked: '2026-12-03'
+  checked_for: 39.8.0@

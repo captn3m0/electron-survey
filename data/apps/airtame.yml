@@ -14,6 +14,16 @@ aur_votes: 1
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://downloads-cdn.airtame.com/app/latest/mac/Airtame-4.15.0.dmg
-  found_in: Airtame-4.15.0.dmg
+  source: https://downloads-cdn.airtame.com/app/latest/mac/Airtame-4.16.1.dmg
+  found_in: Airtame-4.16.1.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.0
+  source: https://downloads-cdn.airtame.com/app/latest/mac/Airtame-4.16.1.dmg
+  found_in: Airtame-4.16.1.dmg
+  checked: '2026-12-03'
+  checked_for: 29.1.0@
+we_checked: 69902233f4da

@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   requestly-bin: 26.6.29-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.4.1
+  source: https://github.com/requestly/requestly-desktop-app/releases/download/v26.6.29/Requestly-26.6.29-arm64.dmg
+  found_in: Requestly-26.6.29-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 42.4.1@
+we_checked: 1d90c9ecef47

@@ -44,7 +44,7 @@ downloads:
   url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest-mac.yml
 - name: latest.yml
   url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest.yml
-electron: 40.8.3
+electron: 42.11.18
 method: which-electron-rg
 aur:
 - joplin-desktop
@@ -74,22 +74,22 @@ name: Joplin
 electron_src: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.zip
 evidence:
   kind: binary
-  source: https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG
-  found_in: Joplin-3.6.15-arm64.DMG
+  source: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG
+  found_in: Joplin-3.7.24-arm64.DMG
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
 last_commit: '2026-12-02'
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.8.3
-  source: https://github.com/laurent22/joplin/releases/download/v3.6.15/Joplin-3.6.15-arm64.DMG
-  found_in: Joplin-3.6.15-arm64.DMG
-  checked: '2026-11-28'
-  checked_for: 40.8.3@v3.7.24
-we_checked: 1050384213b9
+  electron: 42.11.18
+  source: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG
+  found_in: Joplin-3.7.24-arm64.DMG
+  checked: '2026-12-03'
+  checked_for: 42.11.18@v3.7.24
+we_checked: 10d3e7cb03ea
 prefer: homebrew
 prefer_reason: cask joplin ships the vendor's own macOS build, so its binary shows
   the Electron actually released

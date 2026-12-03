@@ -8,7 +8,7 @@ downloads:
   name: FontBase-2026.2.5.dmg
   version: 2026.2.5
 name: FontBase
-electron: 39.6.1
+electron: 40.8.5
 method: which-electron-rg
 packages:
 - url: https://releases.fontba.se/mac/FontBase-2026.5.17.dmg
@@ -16,8 +16,18 @@ packages:
   os: macos
 evidence:
   kind: binary
-  source: https://releases.fontba.se/mac/FontBase-2026.2.5.dmg
-  found_in: FontBase-2026.2.5.dmg
+  source: https://releases.fontba.se/mac/FontBase-2026.7.4.dmg
+  found_in: FontBase-2026.7.4.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.5
+  source: https://releases.fontba.se/mac/FontBase-2026.7.4.dmg
+  found_in: FontBase-2026.7.4.dmg
+  checked: '2026-12-03'
+  checked_for: 40.8.5@
+we_checked: 758680ccf49d

@@ -21,3 +21,13 @@ homebrew_disabled: true
 homebrew_disable_reason: unmaintained
 last_commit: '2024-05-07'
 src: https://github.com/wiziple/1clipboard/archive/refs/heads/master.zip
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.35.6
+  source: https://1clipboard.io/download/darwin/1Clipboard.dmg
+  found_in: 1Clipboard.dmg
+  checked: '2026-12-03'
+  checked_for: 0.35.6@
+we_checked: fecec7a9f927

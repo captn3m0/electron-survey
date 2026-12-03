@@ -11,11 +11,21 @@ downloads:
 - url: https://d1a1dx1sgvjqrz.cloudfront.net/aqua-voice-updates/darwin/arm64/Aqua%20Voice-darwin-arm64-0.12.1.zip
   name: Aqua%20Voice-darwin-arm64-0.12.1.zip
   version: 0.12.1
-electron: 32.3.3
+electron: 42.3.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://d1a1dx1sgvjqrz.cloudfront.net/aqua-voice-updates/darwin/arm64/Aqua%20Voice-darwin-arm64-0.12.1.zip
-  found_in: Aqua%20Voice-darwin-arm64-0.12.1.zip
+  source: https://updates.aquavoice.com/stable/darwin/arm64/Aqua%20Voice-darwin-arm64-0.17.2.zip
+  found_in: Aqua%20Voice-darwin-arm64-0.17.2.zip
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.3.0
+  source: https://updates.aquavoice.com/stable/darwin/arm64/Aqua%20Voice-darwin-arm64-0.17.2.zip
+  found_in: Aqua%20Voice-darwin-arm64-0.17.2.zip
+  checked: '2026-12-03'
+  checked_for: 42.3.0@
+we_checked: 4dc590a25b53

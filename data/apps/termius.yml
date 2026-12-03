@@ -16,7 +16,7 @@ downloads:
 - url: https://autoupdate.termius.com/mac-arm64/Termius.dmg
   name: Termius.dmg
   version: 9.41.1
-electron: 21.4.4
+electron: 43.8.1
 method: which-electron-rg
 evidence:
   kind: binary
@@ -31,3 +31,13 @@ aur_downloads:
   name: Termius.deb
   arch: any
   source: aur-bin
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.1
+  source: https://autoupdate.termius.com/mac-arm64/Termius.dmg
+  found_in: Termius.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.1@
+we_checked: abe70b157f3b

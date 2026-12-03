@@ -48,3 +48,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.4.1
+  source: https://github.com/szTheory/exifcleaner/releases/download/v4.2.1/ExifCleaner-4.2.1-arm64.dmg
+  found_in: ExifCleaner-4.2.1-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.9.3@v4.8.0

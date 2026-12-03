@@ -15,12 +15,22 @@ packages:
 name: Figma
 additionalAUR:
 - figma-linux-next
-electron: 39.8.2
+electron: 44.11.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://desktop.figma.com/mac-arm/Figma-126.2.9.zip
-  found_in: Figma-126.2.9.zip
+  source: https://desktop.figma.com/mac-arm/Figma-126.11.11.zip
+  found_in: Figma-126.11.11.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.3
+  source: https://desktop.figma.com/mac-arm/Figma-126.11.11.zip
+  found_in: Figma-126.11.11.zip
+  checked: '2026-12-03'
+  checked_for: 44.11.3@
+we_checked: 4d40826e3ba1

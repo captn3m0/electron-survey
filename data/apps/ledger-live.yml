@@ -7,7 +7,7 @@ aur:
 - ledger-live-bin
 - ledger-live-client-bin
 - ledger-live-desktop-appimage
-electron: 42.5.0
+electron: 45.3.2
 method: which-electron-rg
 latest: live-mobile@4.31.0
 src: https://github.com/LedgerHQ/ledger-live/archive/refs/tags/live-mobile@4.31.0.zip
@@ -29,8 +29,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://download.live.ledger.com/ledger-live-desktop-4.11.0-linux-x86_64.AppImage
-  found_in: ledger-live-desktop-4.11.0-linux-x86_64.AppImage
+  source: https://download.live.ledger.com/ledger-live-desktop-4.30.0-linux-x86_64.AppImage
+  found_in: ledger-live-desktop-4.30.0-linux-x86_64.AppImage
   signal: which-electron rg signal
 aur_bin_versions:
   ledger-live-bin: 4.30.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://download.live.ledger.com/ledger-live-desktop-4.30.0-linux-x86_64.AppImage
+  found_in: ledger-live-desktop-4.30.0-linux-x86_64.AppImage
+  checked: '2026-12-03'
+  checked_for: 45.3.2@live-mobile@4.31.0
+we_checked: 85dcd08c25a9

@@ -69,8 +69,8 @@ latest: v0.46.0
 src: https://github.com/kubernetes-sigs/headlamp/archive/refs/tags/v0.46.0.zip
 evidence:
   kind: binary
-  source: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.43.0/Headlamp-0.43.0-linux-arm64.AppImage
-  found_in: Headlamp-0.43.0-linux-arm64.AppImage
+  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-arm64.dmg
+  found_in: Headlamp-0.46.0-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -91,3 +91,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   headlamp-bin: 0.46.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.8.6
+  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-arm64.dmg
+  found_in: Headlamp-0.46.0-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 38.8.6@v0.46.0
+we_checked: ed8ef5a21220

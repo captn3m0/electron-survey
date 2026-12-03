@@ -30,12 +30,12 @@ downloads:
   url: https://github.com/koush/vysor.io/releases/download/v6.0.23/vysor_6.0.23_amd64.deb
 latest: v6.0.23
 src: https://github.com/koush/vysor.io/archive/refs/tags/v6.0.23.zip
-electron: 24.3.0
+electron: 38.8.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/koush/vysor.io/releases/download/v5.0.7/vysor-5.0.7-full.nupkg
-  found_in: vysor-5.0.7-full.nupkg
+  source: https://github.com/koush/vysor.io/releases/download/v6.0.23/Vysor-darwin-arm64-6.0.23.zip
+  found_in: Vysor-darwin-arm64-6.0.23.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -47,3 +47,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   vysor-bin: 5.0.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.8.6
+  source: https://github.com/koush/vysor.io/releases/download/v6.0.23/Vysor-darwin-arm64-6.0.23.zip
+  found_in: Vysor-darwin-arm64-6.0.23.zip
+  checked: '2026-12-03'
+  checked_for: 38.8.6@v6.0.23
+we_checked: 0dcdc1631d39

@@ -11,11 +11,21 @@ packages:
   os: macos
   arch: arm64
 name: Front
-electron: 37.9.0
+electron: 43.8.7
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://dl.frontapp.com/desktop/builds/3.71.1/Front-3.71.1-arm64.zip
-  found_in: Front-3.71.1-arm64.zip
+  source: https://dl.frontapp.com/desktop/builds/3.82.4/Front-3.82.4-arm64.zip
+  found_in: Front-3.82.4-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.7
+  source: https://dl.frontapp.com/desktop/builds/3.82.4/Front-3.82.4-arm64.zip
+  found_in: Front-3.82.4-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 43.8.7@
+we_checked: f345430b5eb4

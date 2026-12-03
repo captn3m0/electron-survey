@@ -16,10 +16,20 @@ electron: 37.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-4.10.3.33593722-ed480cd7.zip
-  found_in: CodeBuddy-darwin-arm64-4.10.3.33593722-ed480cd7.zip
+  source: https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip
+  found_in: CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip
   signal: which-electron rg signal
 brew_installs: 100
 prefer: homebrew
 prefer_reason: cask codebuddy ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.7.0
+  source: https://codebuddy-1328495429.cos.accelerate.myqcloud.com/aiide/darwin-arm64/CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip
+  found_in: CodeBuddy-darwin-arm64-4.12.2.41207131-425ab70e.zip
+  checked: '2026-12-03'
+  checked_for: 37.7.0@
+we_checked: b206562c58e6

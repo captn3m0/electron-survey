@@ -22,7 +22,7 @@ aur:
 - session-desktop
 - session-desktop-bin
 - session-desktop-git
-electron: 25.8.4
+electron: 40.0.0
 method: which-electron-rg
 homebrew: session
 downloads:
@@ -58,8 +58,8 @@ latest: v1.14.3
 src: https://github.com/oxen-io/session-desktop/archive/refs/tags/v1.14.3.zip
 evidence:
   kind: binary
-  source: https://github.com/oxen-io/session-desktop/releases/download/v1.14.3/session-desktop-linux-x86_64-1.14.3.rpm
-  found_in: session-desktop-linux-x86_64-1.14.3.rpm
+  source: https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-mac-arm64-1.18.5.dmg
+  found_in: session-desktop-mac-arm64-1.18.5.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -72,3 +72,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   session-desktop-bin: 1.18.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-mac-arm64-1.18.5.dmg
+  found_in: session-desktop-mac-arm64-1.18.5.dmg
+  checked: '2026-12-03'
+  checked_for: 40.0.0@v1.14.3
+we_checked: 33f7f51894d8
