@@ -24,3 +24,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.5
+  source: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/4.4.0/Beaver-notes-4.4.0-universal.dmg
+  found_in: Beaver-notes-4.4.0-universal.dmg
+  checked: '2026-12-03'
+  checked_for: 40.8.5@
+we_checked: 3bf5e6ecbf97

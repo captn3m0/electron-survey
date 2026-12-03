@@ -11,11 +11,21 @@ packages:
   os: macos
   arch: arm64
 name: Asana
-electron: 37.7.0
+electron: 45.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://desktop-downloads.asana.com/darwin_arm64/prod/v2.6.0/Asana-darwin-arm64-2.6.0.zip
-  found_in: Asana-darwin-arm64-2.6.0.zip
+  source: https://desktop-downloads.asana.com/darwin_arm64/prod/v2.12.0/Asana-darwin-arm64-2.12.0.zip
+  found_in: Asana-darwin-arm64-2.12.0.zip
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://desktop-downloads.asana.com/darwin_arm64/prod/v2.12.0/Asana-darwin-arm64-2.12.0.zip
+  found_in: Asana-darwin-arm64-2.12.0.zip
+  checked: '2026-12-03'
+  checked_for: 45.4.1@
+we_checked: b9f0a3c193b4

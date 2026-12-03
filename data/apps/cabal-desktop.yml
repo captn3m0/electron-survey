@@ -47,8 +47,8 @@ latest: v8.0.0
 src: https://github.com/cabal-club/cabal-desktop/archive/refs/tags/v8.0.0.zip
 evidence:
   kind: binary
-  source: https://github.com/cabal-club/cabal-desktop/releases/download/v8.0.0/cabal-desktop-8.0.0-linux-x86_64.AppImage
-  found_in: cabal-desktop-8.0.0-linux-x86_64.AppImage
+  source: https://github.com/cabal-club/cabal-desktop/releases/download/v8.0.0/cabal-desktop-8.0.0-mac.dmg
+  found_in: cabal-desktop-8.0.0-mac.dmg
   signal: which-electron rg signal
 brew_installs: 100
 homebrew_deprecated: true
@@ -56,3 +56,13 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2024-02-21'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 14.0.0
+  source: https://github.com/cabal-club/cabal-desktop/releases/download/v8.0.0/cabal-desktop-8.0.0-mac.dmg
+  found_in: cabal-desktop-8.0.0-mac.dmg
+  checked: '2026-12-03'
+  checked_for: 14.0.0@v8.0.0
+we_checked: 425d6557253c

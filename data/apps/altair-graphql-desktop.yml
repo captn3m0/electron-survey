@@ -29,7 +29,7 @@ packages:
   arch: arm64
 aur:
 - altair-bin
-electron: 33.2.1
+electron: 38.3.0
 method: which-electron-rg
 homebrew: altair-graphql-client
 downloads:
@@ -72,8 +72,8 @@ src: https://github.com/altair-graphql/altair/archive/refs/tags/v8.5.11.zip
 we_tried: we0:v8.5.7
 evidence:
   kind: binary
-  source: https://github.com/altair-graphql/altair/releases/download/v8.5.7/altair_8.5.7_arm64_linux.AppImage
-  found_in: altair_8.5.7_arm64_linux.AppImage
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.11/altair_8.5.11_arm64_mac.zip
+  found_in: altair_8.5.11_arm64_mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -93,3 +93,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   altair-bin: 8.5.11-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.3.0
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.11/altair_8.5.11_arm64_mac.zip
+  found_in: altair_8.5.11_arm64_mac.zip
+  checked: '2026-12-03'
+  checked_for: 38.3.0@v8.5.11
+we_checked: 265aca3ec811

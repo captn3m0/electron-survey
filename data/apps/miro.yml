@@ -16,7 +16,7 @@ downloads:
 - url: https://desktop.miro.com/platforms/darwin-arm64/Install-Miro.dmg
   name: Install-Miro.dmg
   version: 0.11.160
-electron: 38.8.6
+electron: 43.8.3
 method: which-electron-rg
 evidence:
   kind: binary
@@ -24,3 +24,13 @@ evidence:
   found_in: Install-Miro.dmg
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://desktop.miro.com/platforms/darwin-arm64/Install-Miro.dmg
+  found_in: Install-Miro.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.3@
+we_checked: 34c9a8d075dc

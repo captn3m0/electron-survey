@@ -57,14 +57,14 @@ downloads:
   url: https://github.com/appium/appium-inspector/releases/download/v2026.11.6/latest-mac.yml
 - name: latest.yml
   url: https://github.com/appium/appium-inspector/releases/download/v2026.11.6/latest.yml
-electron: 41.3.0
+electron: 41.10.3
 method: which-electron-rg
 latest: v2026.11.6
 src: https://github.com/appium/appium-inspector/archive/refs/tags/v2026.11.6.zip
 evidence:
   kind: binary
-  source: https://github.com/appium/appium-inspector/releases/download/v2026.5.1/Appium-Inspector-2026.5.1-linux-arm64.AppImage
-  found_in: Appium-Inspector-2026.5.1-linux-arm64.AppImage
+  source: https://github.com/appium/appium-inspector/releases/download/v2026.7.1/Appium-Inspector-2026.7.1-mac-arm64.zip
+  found_in: Appium-Inspector-2026.7.1-mac-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
 homebrew_deprecated: true
@@ -72,3 +72,13 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-12-03'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.3
+  source: https://github.com/appium/appium-inspector/releases/download/v2026.7.1/Appium-Inspector-2026.7.1-mac-arm64.zip
+  found_in: Appium-Inspector-2026.7.1-mac-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 41.10.3@v2026.11.6
+we_checked: 17453f8ec77f

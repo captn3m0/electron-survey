@@ -19,8 +19,8 @@ name: Responsively App
 electron_src: https://github.com/responsively-org/responsively-app/archive/refs/tags/v1.18.0.zip
 evidence:
   kind: binary
-  source: https://github.com/responsively-org/responsively-app-releases/releases/download/v1.18.0/ResponsivelyApp-1.18.0.AppImage
-  found_in: ResponsivelyApp-1.18.0.AppImage
+  source: https://github.com/responsively-org/responsively-app-releases/releases/download/v1.18.0/ResponsivelyApp-1.18.0-arm64.dmg
+  found_in: ResponsivelyApp-1.18.0-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   responsively-bin: 1.18.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.0.4
+  source: https://github.com/responsively-org/responsively-app-releases/releases/download/v1.18.0/ResponsivelyApp-1.18.0-arm64.dmg
+  found_in: ResponsivelyApp-1.18.0-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 27.0.4@v1.18.0
+we_checked: ec9a2c963636

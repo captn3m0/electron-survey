@@ -51,11 +51,11 @@ downloads:
   url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest.yml
 homebrew: freeshow
 brew_installs: 100
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.4/FreeShow-1.6.4-aarch64.rpm
-  found_in: FreeShow-1.6.4-aarch64.rpm
+  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip
+  found_in: FreeShow-1.6.7-arm64.zip
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-amd64.deb
@@ -64,3 +64,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   freeshow-electron-bin: 1.6.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip
+  found_in: FreeShow-1.6.7-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 37.10.3@v1.6.7
+we_checked: f93e206a1257

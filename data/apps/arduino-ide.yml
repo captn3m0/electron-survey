@@ -42,10 +42,20 @@ homebrew: arduino-ide
 we_tried: we0:2.3.10
 evidence:
   kind: binary
-  source: https://github.com/arduino/arduino-ide/releases/download/2.3.10/arduino-ide_2.3.10_Linux_64bit.AppImage
-  found_in: arduino-ide_2.3.10_Linux_64bit.AppImage
+  source: https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_macOS_ARM64.dmg
+  found_in: arduino-ide_2.3.11_macOS_ARM64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
 brew_installs: 10000
 last_commit: '2026-11-16'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.1.2
+  source: https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_macOS_ARM64.dmg
+  found_in: arduino-ide_2.3.11_macOS_ARM64.dmg
+  checked: '2026-12-03'
+  checked_for: 30.1.2@2.3.11
+we_checked: b2996f9de75a

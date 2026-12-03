@@ -31,7 +31,7 @@ aur:
 - affine
 - affine-bin
 - affine-canary-bin
-electron: 39.8.6
+electron: 39.8.10
 method: which-electron-rg
 homebrew: affine
 downloads:
@@ -76,9 +76,9 @@ src: https://github.com/toeverything/AFFiNE/archive/refs/tags/v0.27.4.zip
 we_tried: we0:v0.27.0
 evidence:
   kind: binary
-  source: https://github.com/toeverything/AFFiNE/releases/download/v0.27.2/affine-0.27.2-stable-linux-x64.zip
-  found_in: affine-0.27.2-stable-linux-x64.zip
-  signal: which-electron rg signal (2 signals agreed)
+  source: https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-macos-arm64.zip
+  found_in: affine-0.27.4-stable-macos-arm64.zip
+  signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
 last_commit: '2026-12-03'
@@ -97,3 +97,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   affine-bin: 0.27.4-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-macos-arm64.zip
+  found_in: affine-0.27.4-stable-macos-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 39.8.10@v0.27.4
+we_checked: bc564511f1bd

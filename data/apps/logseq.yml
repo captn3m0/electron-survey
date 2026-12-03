@@ -104,8 +104,8 @@ latest: 2.0.2
 src: https://github.com/logseq/logseq/archive/refs/tags/2.0.2.zip
 evidence:
   kind: binary
-  source: https://github.com/logseq/logseq/releases/download/2.0.1/Logseq-linux-arm64-2.0.1.AppImage
-  found_in: Logseq-linux-arm64-2.0.1.AppImage
+  source: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg
+  found_in: Logseq-darwin-arm64-2.0.2.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -121,3 +121,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   logseq-desktop-electron-bin: 0.10.15-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.3.0
+  source: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg
+  found_in: Logseq-darwin-arm64-2.0.2.dmg
+  checked: '2026-12-03'
+  checked_for: 42.3.0@2.0.2
+we_checked: cd4496790314

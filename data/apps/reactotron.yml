@@ -28,9 +28,19 @@ latest: reactotron-react-native@5.3.1
 src: https://github.com/infinitered/reactotron/archive/refs/tags/reactotron-react-native@5.3.1.zip
 evidence:
   kind: binary
-  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.10.0/Reactotron-3.10.0.AppImage
-  found_in: Reactotron-3.10.0.AppImage
+  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.0/Reactotron-3.11.0-arm64-mac.zip
+  found_in: Reactotron-3.11.0-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-11-12'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.0.3
+  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.0/Reactotron-3.11.0-arm64-mac.zip
+  found_in: Reactotron-3.11.0-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 27.0.3@reactotron-react-native@5.3.1
+we_checked: c248fc6b7c17

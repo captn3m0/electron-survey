@@ -12,11 +12,21 @@ downloads:
   name: Basecamp-5.1.4-mac.zip
   version: 5.1.4
 we_tried: we0:urls:d5bb323429c7
-electron: 42.1.0
+electron: 43.8.12
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://basecamp.com/desktop/Basecamp-5.1.4-mac.zip
-  found_in: Basecamp-5.1.4-mac.zip
+  source: https://basecamp.com/desktop/Basecamp-5.2.5-mac.zip
+  found_in: Basecamp-5.2.5-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.12
+  source: https://basecamp.com/desktop/Basecamp-5.2.5-mac.zip
+  found_in: Basecamp-5.2.5-mac.zip
+  checked: '2026-12-03'
+  checked_for: 43.8.12@
+we_checked: 9ebba0a2970a

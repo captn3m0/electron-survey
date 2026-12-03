@@ -56,8 +56,8 @@ latest: v2.61.0
 src: https://github.com/sindresorhus/caprine/archive/refs/tags/v2.61.0.zip
 evidence:
   kind: binary
-  source: https://github.com/sindresorhus/caprine/releases/download/v2.61.0/Caprine-2.61.0.AppImage
-  found_in: Caprine-2.61.0.AppImage
+  source: https://github.com/sindresorhus/caprine/releases/download/v2.61.0/Caprine-2.61.0-arm64.dmg
+  found_in: Caprine-2.61.0-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -77,3 +77,13 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   caprine-bin: 2.61.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.0.1
+  source: https://github.com/sindresorhus/caprine/releases/download/v2.61.0/Caprine-2.61.0-arm64.dmg
+  found_in: Caprine-2.61.0-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 29.0.1@v2.61.0
+we_checked: 952300ccf663

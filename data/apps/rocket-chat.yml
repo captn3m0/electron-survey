@@ -24,12 +24,12 @@ packages:
   format: dmg
   os: macos
 name: Rocket.Chat
-electron: 42.5.0
+electron: 43.8.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.15.6/rocketchat-4.15.6-mac.dmg
-  found_in: rocketchat-4.15.6-mac.dmg
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.4/rocketchat-4.19.4-mac.dmg
+  found_in: rocketchat-4.19.4-mac.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
@@ -41,15 +41,15 @@ aur_downloads:
 aur_bin_versions:
   rocketchat-client-bin: 4.19.4-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 42.5.0
-  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.15.6/rocketchat-4.15.6-mac.dmg
-  found_in: rocketchat-4.15.6-mac.dmg
-  checked: '2026-11-28'
-  checked_for: 42.5.0@
-we_checked: ae5ca6cb9535
+  electron: 43.8.1
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.4/rocketchat-4.19.4-mac.dmg
+  found_in: rocketchat-4.19.4-mac.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.1@
+we_checked: 39d851c85a18
 prefer: homebrew
 prefer_reason: cask rocket-chat ships the vendor's own macOS build, so its binary
   shows the Electron actually released

@@ -65,6 +65,16 @@ brew_installs: 100
 last_commit: '2025-09-10'
 evidence:
   kind: binary
-  source: https://github.com/ThePacielloGroup/CCAe/releases/download/v3.5.5/CCA-3.5.5.zip
-  found_in: CCA-3.5.5.zip
+  source: https://github.com/ThePacielloGroup/CCAe/releases/download/v3.5.5/CCA-3.5.5.dmg
+  found_in: CCA-3.5.5.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.7.5
+  source: https://github.com/ThePacielloGroup/CCAe/releases/download/v3.5.5/CCA-3.5.5.dmg
+  found_in: CCA-3.5.5.dmg
+  checked: '2026-12-03'
+  checked_for: 35.7.5@v3.5.5
+we_checked: b9ee67ab4370

@@ -14,12 +14,22 @@ packages:
   arch: arm64
 name: Inkdrop
 we_tried: we1.2.1+p1:urls:58c1a4705ff7
-electron: 39.4.0
+electron: 44.10.2
 method: which-electron-rg
 aur_votes: 10
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://d3ip0rje8grhnl.cloudfront.net/v5.11.8/Inkdrop-5.11.8-arm64-Mac.zip
-  found_in: Inkdrop-5.11.8-arm64-Mac.zip
+  source: https://dist.inkdrop.app/releases/inkdrop-6.3.1-arm64-mac.zip
+  found_in: inkdrop-6.3.1-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.2
+  source: https://dist.inkdrop.app/releases/inkdrop-6.3.1-arm64-mac.zip
+  found_in: inkdrop-6.3.1-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 44.10.2@
+we_checked: 07402a12c3c1

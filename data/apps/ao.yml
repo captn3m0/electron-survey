@@ -26,3 +26,13 @@ evidence:
   source: https://github.com/klaussinani/ao/releases/download/v6.9.0/Ao-6.9.0.dmg
   found_in: Ao-6.9.0.dmg
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.2.2
+  source: https://github.com/klaussinani/ao/releases/download/v6.9.0/Ao-6.9.0.dmg
+  found_in: Ao-6.9.0.dmg
+  checked: '2026-12-03'
+  checked_for: 4.2.2@
+we_checked: 7b918ac43c8a

@@ -74,9 +74,18 @@ evidence:
 brew_installs: 100
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.7.5
+  source: https://github.com/koodo-reader/koodo-reader/releases/download/v2.4.9/Koodo-Reader-2.4.9-arm64.dmg
+  found_in: Koodo-Reader-2.4.9-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 35.7.5@v2.4.9

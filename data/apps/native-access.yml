@@ -11,7 +11,7 @@ downloads:
 - url: https://na-update.native-instruments.com/arm64/Native-Access-arm64-mac-latest.zip
   name: Native-Access-arm64-mac-latest.zip
   version: 3.25.1
-electron: 41.7.0
+electron: 44.5.1
 method: which-electron-rg
 evidence:
   kind: binary
@@ -19,3 +19,13 @@ evidence:
   found_in: Native-Access-arm64-mac-latest.zip
   signal: which-electron rg signal
 brew_installs: 1000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.5.1
+  source: https://na-update.native-instruments.com/arm64/Native-Access-arm64-mac-latest.zip
+  found_in: Native-Access-arm64-mac-latest.zip
+  checked: '2026-12-03'
+  checked_for: 44.5.1@
+we_checked: f8f91dd3cd05

@@ -7,7 +7,7 @@ packages:
   os: macos
   arch: arm64
 aur: false
-electron: 39.2.7
+electron: 43.2.0
 method: which-electron-rg
 homebrew: screen-studio
 downloads:
@@ -16,20 +16,20 @@ downloads:
   version: 3.7.3-4475
 evidence:
   kind: binary
-  source: https://screenstudioassets.com/releases/3.7.3-4475/Screen%20Studio-3.7.3-4475-arm64-mac.zip
-  found_in: Screen%20Studio-3.7.3-4475-arm64-mac.zip
+  source: https://screenstudioassets.com/releases/4.2.1-5116/Screen%20Studio-4.2.1-5116-arm64-mac.zip
+  found_in: Screen%20Studio-4.2.1-5116-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 1000
 emudhra:
   status: missing
   found: 0
   of: 8
-  electron: 39.2.7
-  source: https://screenstudioassets.com/releases/3.7.3-4475/Screen%20Studio-3.7.3-4475-arm64-mac.zip
-  found_in: Screen%20Studio-3.7.3-4475-arm64-mac.zip
-  checked: '2026-11-28'
-  checked_for: 39.2.7@
-we_checked: 3a5aebdc38a7
+  electron: 43.2.0
+  source: https://screenstudioassets.com/releases/4.2.1-5116/Screen%20Studio-4.2.1-5116-arm64-mac.zip
+  found_in: Screen%20Studio-4.2.1-5116-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 43.2.0@
+we_checked: 9ec76cd63e63
 prefer: homebrew
 prefer_reason: cask screen-studio ships the vendor's own macOS build, so its binary
   shows the Electron actually released

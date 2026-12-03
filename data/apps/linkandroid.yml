@@ -21,3 +21,12 @@ evidence:
   source: https://github.com/modstart-lib/linkandroid/releases/download/v2.0.0/LinkAndroid-2.0.0-mac-arm64.dmg
   found_in: LinkAndroid-2.0.0-mac-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://github.com/modstart-lib/linkandroid/releases/download/v2.6.0/LinkAndroid-2.6.0-mac-arm64.dmg
+  found_in: LinkAndroid-2.6.0-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 29.4.6@

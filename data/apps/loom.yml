@@ -18,24 +18,24 @@ packages:
   invalid: true
   invalid_reason: HTTP 403
 name: Loom
-electron: 39.2.6
+electron: 43.8.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://packages.loom.com/desktop-packages/Loom-0.362.1-arm64.dmg
-  found_in: Loom-0.362.1-arm64.dmg
+  source: https://packages.loom.com/desktop-packages/Loom-0.389.1-arm64.dmg
+  found_in: Loom-0.389.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 39.2.6
-  source: https://packages.loom.com/desktop-packages/Loom-0.362.1-arm64.dmg
-  found_in: Loom-0.362.1-arm64.dmg
-  checked: '2026-11-28'
-  checked_for: 39.2.6@
-we_checked: 344efa0f5522
+  electron: 43.8.3
+  source: https://packages.loom.com/desktop-packages/Loom-0.389.1-arm64.dmg
+  found_in: Loom-0.389.1-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.3@
+we_checked: a4a0576e6b8f
 prefer: homebrew
 prefer_reason: cask loom ships the vendor's own macOS build, so its binary shows the
   Electron actually released

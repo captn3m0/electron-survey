@@ -21,12 +21,22 @@ downloads:
 - url: https://packages.element.io/desktop/update/macos/Element-1.12.23-universal-mac.zip
   name: Element-1.12.23-universal-mac.zip
   version: 1.12.23
-electron: 42.4.1
+electron: 44.10.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://packages.element.io/desktop/update/macos/Element-1.12.23-universal-mac.zip
-  found_in: Element-1.12.23-universal-mac.zip
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.36-universal-mac.zip
+  found_in: Element-1.12.36-universal-mac.zip
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.2
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.36-universal-mac.zip
+  found_in: Element-1.12.36-universal-mac.zip
+  checked: '2026-12-03'
+  checked_for: 44.10.2@
+we_checked: 238d9f5d079c

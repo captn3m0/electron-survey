@@ -19,12 +19,12 @@ downloads:
 - url: https://app.tuta.com/desktop/tutanota-desktop-mac.dmg
   name: tutanota-desktop-mac.dmg
   version: 355.260710.0
-electron: 43.1.1
+electron: 45.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://mail.tutanota.com/desktop/tutanota-desktop-linux.AppImage
-  found_in: tutanota-desktop-linux.AppImage
+  source: https://app.tuta.com/desktop/tutanota-desktop-mac.dmg
+  found_in: tutanota-desktop-mac.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tutanota-desktop-bin: 373.261126.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://app.tuta.com/desktop/tutanota-desktop-mac.dmg
+  found_in: tutanota-desktop-mac.dmg
+  checked: '2026-12-03'
+  checked_for: 45.4.1@
+we_checked: b127d7a4a5ee

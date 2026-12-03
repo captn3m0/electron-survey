@@ -24,7 +24,7 @@ aur:
 - folo-appimage
 - folo-bin
 - folo-git
-electron: 43.1.0
+electron: 44.4.3
 method: which-electron-rg
 homebrew: folo
 downloads:
@@ -58,9 +58,9 @@ latest: desktop/v1.18.0
 src: https://github.com/RSSNext/Folo/archive/refs/tags/desktop/v1.18.0.zip
 evidence:
   kind: binary
-  source: https://github.com/RSSNext/Folo/releases/download/desktop/v1.11.0/Folo-1.11.0-linux-x64.AppImage
-  found_in: Folo-1.11.0-linux-x64.AppImage
-  signal: which-electron rg signal (2 signals agreed)
+  source: https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.18.0/Folo-1.18.0-macos-arm64.dmg
+  found_in: Folo-1.18.0-macos-arm64.dmg
+  signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
 last_commit: '2026-12-02'
@@ -71,3 +71,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   folo-bin: 1.18.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.18.0/Folo-1.18.0-macos-arm64.dmg
+  found_in: Folo-1.18.0-macos-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.4.3@desktop/v1.18.0
+we_checked: ac7f8e377d15

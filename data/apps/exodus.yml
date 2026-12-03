@@ -17,9 +17,9 @@ electron: 41.0.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads.exodus.com/releases/exodus-linux-x64-26.7.1.deb
-  found_in: exodus-linux-x64-26.7.1.deb
-  signal: which-electron rg signal
+  source: https://downloads.exodus.com/releases/exodus-linux-x64-26.5.7.zip
+  found_in: exodus-linux-x64-26.5.7.zip
+  signal: which-electron rg signal (2 signals agreed)
 homepage: true
 aur_votes: 100
 aur_downloads:
@@ -41,3 +41,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   exodus-bin: 26.5.7-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.0.3
+  source: https://downloads.exodus.com/releases/exodus-linux-x64-26.5.7.zip
+  found_in: exodus-linux-x64-26.5.7.zip
+  checked: '2026-12-03'
+  checked_for: 41.0.3@
+we_checked: c18515a6e362

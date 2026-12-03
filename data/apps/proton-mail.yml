@@ -9,7 +9,7 @@ packages:
   os: macos
 homebrew: proton-mail
 brew_installs: 1000
-last_commit: '2026-12-01'
+last_commit: '2026-12-03'
 aur:
 - proton-mail
 - proton-mail-bin
@@ -20,23 +20,23 @@ aur_downloads: []
 aur_bin_versions:
   proton-mail-bin: 1.16.1-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.10.1
-  source: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
+  electron: 43.8.6
+  source: https://proton.me/download/mail/macos/1.16.1/ProtonMail-desktop.dmg
   found_in: ProtonMail-desktop.dmg
-  checked: '2026-11-28'
-  checked_for: 40.10.1@
-we_checked: '480842603423'
+  checked: '2026-12-03'
+  checked_for: 43.8.6@
+we_checked: b06dcde11c2b
 src: https://github.com/ProtonMail/WebClients/archive/refs/heads/main.zip
-electron: 40.10.1
+electron: 43.8.6
 method: which-electron-rg
 electron_src: https://github.com/ProtonMail/WebClients/archive/refs/heads/main.zip
 electron_src_commit: '2026-11-27'
 evidence:
   kind: binary
-  source: https://proton.me/download/mail/macos/1.13.3/ProtonMail-desktop.dmg
+  source: https://proton.me/download/mail/macos/1.16.1/ProtonMail-desktop.dmg
   found_in: ProtonMail-desktop.dmg
   signal: which-electron rg signal
 prefer: homebrew

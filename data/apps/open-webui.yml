@@ -58,13 +58,13 @@ downloads:
   url: https://github.com/open-webui/desktop/releases/download/v0.1.4/open-webui_x86_64.AppImage
 homebrew: open-webui
 electron: 45.2.1
-method: src-package-lock
+method: which-electron-rg
 electron_src: https://github.com/open-webui/desktop/archive/refs/tags/v0.1.4.zip
 evidence:
-  kind: lockfile
-  found_in: desktop-0.1.4/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/open-webui/desktop/archive/refs/tags/v0.1.4.zip
+  kind: binary
+  source: https://github.com/open-webui/desktop/releases/download/v0.1.4/open-webui-arm64.dmg
+  found_in: open-webui-arm64.dmg
+  signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-11-02'
@@ -79,3 +79,13 @@ prefer_reason: cask open-webui ships the vendor's own macOS build, so its binary
   the Electron actually released
 aur_bin_versions:
   open-webui-desktop-bin: 0.1.4-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.1
+  source: https://github.com/open-webui/desktop/releases/download/v0.1.4/open-webui-arm64.dmg
+  found_in: open-webui-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 45.2.1@v0.1.4
+we_checked: 473d2e859008

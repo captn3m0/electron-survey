@@ -14,7 +14,7 @@ packages:
 aur:
 - trezor-bridge-bin
 - trezor-suite-bin
-electron: 42.5.0
+electron: 44.11.2
 method: which-electron-rg
 latest: v26.11.2
 src: https://github.com/trezor/trezor-suite/archive/refs/tags/v26.11.2.zip
@@ -68,8 +68,8 @@ downloads:
 homebrew: trezor-suite
 evidence:
   kind: binary
-  source: https://github.com/trezor/trezor-suite/releases/download/v26.7.2/Trezor-Suite-26.7.2-linux-arm64.AppImage
-  found_in: Trezor-Suite-26.7.2-linux-arm64.AppImage
+  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.11.2-mac-arm64.dmg
+  found_in: Trezor-Suite-26.11.2-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -103,3 +103,13 @@ aur_downloads:
 aur_bin_versions:
   trezor-bridge-bin: 2.0.30-4
   trezor-suite-bin: 26.11.2-2
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.2
+  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.11.2-mac-arm64.dmg
+  found_in: Trezor-Suite-26.11.2-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.11.2@v26.11.2
+we_checked: b3777232dd1c

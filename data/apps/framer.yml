@@ -11,11 +11,21 @@ downloads:
 - url: https://updates.framer.com/electron/darwin/arm64/Framer-2026.24.3.zip
   name: Framer-2026.24.3.zip
   version: 2026.24.3
-electron: 42.3.0
+electron: 42.11.17
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.24.3.zip
-  found_in: Framer-2026.24.3.zip
+  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.46.10.zip
+  found_in: Framer-2026.46.10.zip
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.17
+  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.46.10.zip
+  found_in: Framer-2026.46.10.zip
+  checked: '2026-12-03'
+  checked_for: 42.11.17@
+we_checked: 81f04fa062f4

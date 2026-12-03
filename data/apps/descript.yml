@@ -18,3 +18,13 @@ evidence:
   found_in: Descript-114.0.4-release.20250509.32955-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.0.2
+  source: https://electron.descript.com/Descript-114.0.4-release.20250509.32955-arm64.dmg
+  found_in: Descript-114.0.4-release.20250509.32955-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 20.0.2@
+we_checked: 8386184507a3

@@ -77,13 +77,13 @@ downloads:
   checksum: fcacefe186666b3dc9904ecd6a0d9c8f51da803c90a01db5a39e8181b4c1282d
 latest: v3.8.12
 src: https://github.com/siyuan-note/siyuan/archive/refs/tags/v3.8.12.zip
-electron: 42.6.1
+electron: 44.11.5
 method: which-electron-rg
 electron_src: https://github.com/siyuan-note/siyuan/archive/refs/tags/v3.8.0.zip
 evidence:
   kind: binary
-  source: https://github.com/siyuan-note/siyuan/releases/download/v3.7.3/siyuan-3.7.3-linux.AppImage
-  found_in: siyuan-3.7.3-linux.AppImage
+  source: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac-arm64.dmg
+  found_in: siyuan-3.8.12-mac-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
@@ -96,3 +96,13 @@ aur_downloads:
 homepage: true
 aur_bin_versions:
   siyuan-bin: 3.8.12-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.5
+  source: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac-arm64.dmg
+  found_in: siyuan-3.8.12-mac-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.11.5@v3.8.12
+we_checked: f42c94e48eaa

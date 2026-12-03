@@ -53,7 +53,7 @@ latest: v4.3.1
 src: https://github.com/SpecterOps/BloodHound-Legacy/archive/refs/tags/v4.3.1.zip
 evidence:
   kind: binary
-  source: https://github.com/SpecterOps/BloodHound-Legacy/releases/download/v4.3.1/BloodHound-darwin-arm64.zip
+  source: https://github.com/BloodHoundAD/BloodHound/releases/download/v4.3.1/BloodHound-darwin-arm64.zip
   found_in: BloodHound-darwin-arm64.zip
   signal: which-electron rg signal (2 signals agreed)
 brew_installs: 100
@@ -62,3 +62,13 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-03-02'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/BloodHoundAD/BloodHound/releases/download/v4.3.1/BloodHound-darwin-arm64.zip
+  found_in: BloodHound-darwin-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 11.5.0@v4.3.1
+we_checked: 04d9a8508f2b

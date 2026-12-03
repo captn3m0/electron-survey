@@ -11,7 +11,7 @@ packages:
   arch: arm64
 brew_installs: 1000
 we_tried: we1.2.1+p1:v20.1.0
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 latest: v20.2.0
 src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
 downloads:
@@ -60,15 +60,25 @@ downloads:
 - name: superProductivity.exe
   url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity.exe
 electron: 44.10.0
-method: src-package-lock
+method: which-electron-rg
 evidence:
-  kind: lockfile
-  found_in: super-productivity-20.2.0/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
+  kind: binary
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg
+  found_in: superProductivity-arm64.dmg
+  signal: which-electron rg signal
 electron_src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
 prefer: homebrew
 prefer_reason: cask super-productivity ships the vendor's own macOS build, so its
   binary shows the Electron actually released
 pinned:
 - repository
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.0
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg
+  found_in: superProductivity-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.10.0@v20.2.0
+we_checked: 4e68d26d030d

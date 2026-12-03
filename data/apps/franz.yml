@@ -28,12 +28,12 @@ packages:
   os: macos
   arch: arm64
 name: Franz
-electron: 33.3.0
+electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/meetfranz/franz/releases/latest/download/Franz-5.11.0.AppImage
-  found_in: Franz-5.11.0.AppImage
+  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.0/Franz-arm64.dmg
+  found_in: Franz-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -45,3 +45,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   franz-bin: 5.11.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.0
+  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.0/Franz-arm64.dmg
+  found_in: Franz-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.10.0@
+we_checked: 0101be8add51

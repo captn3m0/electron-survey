@@ -91,3 +91,12 @@ last_commit: '2026-05-08'
 prefer: homebrew
 prefer_reason: cask keeweb ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.0.7
+  source: https://github.com/keeweb/keeweb/releases/download/v1.18.7/KeeWeb-1.18.7.mac.arm64.dmg
+  found_in: KeeWeb-1.18.7.mac.arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 12.0.7@v1.18.7

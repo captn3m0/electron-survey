@@ -1847,7 +1847,13 @@ by_chromium:
     medium: 178
     low: 23
     total: 506
-  156.0.8078.114: *id061
+  156.0.8078.114:
+    critical: 59
+    high: 246
+    medium: 178
+    low: 23
+    total: 506
+  156.0.8078.129: *id061
 by_electron:
   0.20.0:
     chromium: 39.0.2171.65
@@ -10622,6 +10628,13 @@ by_electron:
     total: 506
   45.6.0:
     chromium: 156.0.8078.114
+    critical: 59
+    high: 246
+    medium: 178
+    low: 23
+    total: 506
+  45.6.1:
+    chromium: 156.0.8078.129
     critical: 59
     high: 246
     medium: 178

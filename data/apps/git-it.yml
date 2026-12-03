@@ -38,3 +38,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.8.6
+  source: https://github.com/jlord/git-it-electron/releases/download/4.4.0/Git-it-Mac-x64.zip
+  found_in: Git-it-Mac-x64.zip
+  checked: '2026-12-03'
+  checked_for: 36.4.0@v6.0.1

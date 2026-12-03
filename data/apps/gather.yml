@@ -61,14 +61,24 @@ downloads:
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-28T05.25.12.952Z
 - name: latest.yml-backup-2026-11-28T18.06.47.670Z
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-28T18.06.47.670Z
-electron: 37.6.0
+electron: 45.3.3
 method: which-electron-rg
 latest: v1.43.3
 src: https://github.com/gathertown/gather-town-desktop-releases/archive/refs/tags/v1.43.3.zip
 evidence:
   kind: binary
-  source: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.39.2/Gather-1.39.2-arm64-mac.zip
-  found_in: Gather-1.39.2-arm64-mac.zip
+  source: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip
+  found_in: Gather-1.43.3-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-11-30'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.3
+  source: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip
+  found_in: Gather-1.43.3-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 45.3.3@v1.43.3
+we_checked: 753f46144e44

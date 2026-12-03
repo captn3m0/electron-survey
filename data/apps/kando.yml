@@ -74,3 +74,12 @@ evidence:
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-12-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.7.0
+  source: https://github.com/kando-menu/kando/releases/download/v3.0.1/Kando-3.0.1-arm64.dmg
+  found_in: Kando-3.0.1-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 41.2.0@v3.0.1

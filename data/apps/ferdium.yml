@@ -38,7 +38,7 @@ aur:
 - ferdium-git
 - ferdium-nightly
 - ferdium-nightly-bin
-electron: 37.6.0
+electron: 43.3.0
 method: which-electron-rg
 homebrew: ferdium
 downloads:
@@ -114,8 +114,8 @@ latest: v7.2.3
 src: https://github.com/ferdium/ferdium-app/archive/refs/tags/v7.2.3.zip
 evidence:
   kind: binary
-  source: https://github.com/ferdium/ferdium-app/releases/download/v7.1.2/Ferdium-linux-7.1.2-aarch64.rpm
-  found_in: Ferdium-linux-7.1.2-aarch64.rpm
+  source: https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-mac-7.2.3-arm64.dmg
+  found_in: Ferdium-mac-7.2.3-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -132,3 +132,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ferdium-bin: 7.2.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.3.0
+  source: https://github.com/ferdium/ferdium-app/releases/download/v7.2.3/Ferdium-mac-7.2.3-arm64.dmg
+  found_in: Ferdium-mac-7.2.3-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 43.3.0@v7.2.3
+we_checked: 642bff9fbd98

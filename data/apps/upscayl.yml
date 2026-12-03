@@ -55,14 +55,13 @@ downloads:
 latest: v2.15.0
 src: https://github.com/upscayl/upscayl/archive/refs/tags/v2.15.0.zip
 electron: 27.3.10
-method: src-package-lock
+method: which-electron-rg
 electron_src: https://github.com/upscayl/upscayl/archive/refs/tags/v2.15.0.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Aupscayl%2Fupscayl+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg
+  found_in: upscayl-2.15.0-mac.dmg
+  signal: which-electron rg signal
 homepage: true
 aur_votes: 1
 brew_installs: 10000
@@ -70,3 +69,13 @@ last_commit: '2026-12-02'
 prefer: homebrew
 prefer_reason: cask upscayl ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.3.10
+  source: https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg
+  found_in: upscayl-2.15.0-mac.dmg
+  checked: '2026-12-03'
+  checked_for: 27.3.10@v2.15.0
+we_checked: e49bea1b9bdf

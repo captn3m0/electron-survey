@@ -79,16 +79,26 @@ downloads:
 - name: Windows.Pulsar.Setup.1.133.1.exe
   url: https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Windows.Pulsar.Setup.1.133.1.exe
   checksum: 0cadf8fc6da9762b0acfba01b1e2e538bf54ed580ddc0cb3a610b6a393ec3374
-electron: 30.5.1
+electron: 32.3.3
 method: which-electron-rg
 latest: v1.133.1
 src: https://github.com/pulsar-edit/pulsar/archive/refs/tags/v1.133.1.zip
 evidence:
   kind: binary
-  source: https://github.com/pulsar-edit/pulsar/releases/download/v1.132.1/ARM.Linux.pulsar-1.132.1.aarch64.rpm
-  found_in: ARM.Linux.pulsar-1.132.1.aarch64.rpm
+  source: https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Silicon.Mac.Pulsar-1.133.1-arm64.dmg
+  found_in: Silicon.Mac.Pulsar-1.133.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-12-02'
 aur:
 - pulsar-git
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.3.3
+  source: https://github.com/pulsar-edit/pulsar/releases/download/v1.133.1/Silicon.Mac.Pulsar-1.133.1-arm64.dmg
+  found_in: Silicon.Mac.Pulsar-1.133.1-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 32.3.3@v1.133.1
+we_checked: 4daadd6fb4d8

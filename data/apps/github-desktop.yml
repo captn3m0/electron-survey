@@ -22,7 +22,7 @@ downloads:
 - name: GitHubDesktopSetup-x64.msi
   url: https://github.com/desktop/desktop/releases/download/release-3.7.1/GitHubDesktopSetup-x64.msi
   checksum: 75aa838ab0956a5c28e4f34a3bfee26d5e7eed115000146513766c2d1a2f06a1
-electron: 32.3.0
+electron: 44.11.2
 method: which-electron-rg
 aur:
 - github-desktop
@@ -42,13 +42,13 @@ packages:
 electron_src: https://github.com/desktop/desktop/archive/refs/tags/release-3.6.3.zip
 evidence:
   kind: binary
-  source: https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-amd64-3.4.13-linux1.deb
-  found_in: GitHubDesktop-linux-amd64-3.4.13-linux1.deb
+  source: https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktop-arm64.zip
+  found_in: GitHubDesktop-arm64.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
 brew_installs: 10000
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 aur_downloads:
 - url: https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-amd64-3.4.13-linux1.deb
   name: GitHubDesktop-linux-amd64-3.4.13-linux1.deb
@@ -85,3 +85,13 @@ aur_downloads:
 aur_bin_versions:
   github-desktop-bin: 3.4.13_linux1-1
   github-desktop-zh-bin: 3.4.13_linux1-15
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.2
+  source: https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktop-arm64.zip
+  found_in: GitHubDesktop-arm64.zip
+  checked: '2026-12-03'
+  checked_for: 44.11.2@release-3.7.1
+we_checked: 6763873f55ed

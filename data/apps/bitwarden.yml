@@ -51,7 +51,7 @@ downloads:
   url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-windows-2026.11.1.zip
 - name: bw_2026.11.1_amd64.snap
   url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw_2026.11.1_amd64.snap
-electron: 41.7.2
+electron: 43.8.6
 method: which-electron-rg
 latest: cli-v2026.11.1
 src: https://github.com/bitwarden/clients/archive/refs/tags/cli-v2026.11.1.zip
@@ -60,8 +60,8 @@ brew_installs: 10000
 last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.7.0/bitwarden_2026.7.0_arm64.tar.gz
-  found_in: bitwarden_2026.7.0_arm64.tar.gz
+  source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
+  found_in: bit-Bitwarden-2026.11.0-universal.dmg
   signal: which-electron rg signal
 aur_downloads:
 - url: https://raw.githubusercontent.com/bitwarden/clients/refs/tags/desktop-v2026.11.0/LICENSE_BITWARDEN.txt
@@ -78,8 +78,17 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitwarden-bin: 2026.11.0-2
-we_checked: f5de98404974
+we_checked: 2d49f4292c55
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
 aur_votes: 10
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.6
+  source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
+  found_in: bit-Bitwarden-2026.11.0-universal.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.6@cli-v2026.11.1

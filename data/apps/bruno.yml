@@ -32,7 +32,7 @@ aur:
 - bruno-bin
 - bruno-electron
 - bruno-git
-electron: 37.6.1
+electron: 43.8.4
 method: which-electron-rg
 homebrew: bruno
 downloads:
@@ -99,8 +99,8 @@ src: https://github.com/usebruno/bruno/archive/refs/tags/v4.4.0.zip
 we_tried: we0:v3.5.3
 evidence:
   kind: binary
-  source: https://github.com/usebruno/bruno/releases/download/v3.5.3/bruno_3.5.3_aarch64_linux.rpm
-  found_in: bruno_3.5.3_aarch64_linux.rpm
+  source: https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.dmg
+  found_in: bruno_4.4.0_arm64_mac.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -117,3 +117,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bruno-bin: 4.3.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.dmg
+  found_in: bruno_4.4.0_arm64_mac.dmg
+  checked: '2026-12-03'
+  checked_for: 43.8.4@v4.4.0
+we_checked: 2986d8e205c2

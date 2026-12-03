@@ -17,8 +17,8 @@ downloads:
   version: 2.8.39
 evidence:
   kind: binary
-  source: https://file-assets.apifox.com/download/2.8.39/Apifox-macOS-arm64-2.8.39.dmg
-  found_in: Apifox-macOS-arm64-2.8.39.dmg
+  source: https://file-assets.apifox.com/download/2.8.55/Apifox-macOS-arm64-2.8.55.dmg
+  found_in: Apifox-macOS-arm64-2.8.55.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   apifox-bin: 2.8.55-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.7.0
+  source: https://file-assets.apifox.com/download/2.8.55/Apifox-macOS-arm64-2.8.55.dmg
+  found_in: Apifox-macOS-arm64-2.8.55.dmg
+  checked: '2026-12-03'
+  checked_for: 37.7.0@
+we_checked: bda7b50c1692

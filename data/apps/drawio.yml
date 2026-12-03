@@ -107,16 +107,26 @@ downloads:
 - name: latest.yml
   url: https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/latest.yml
   checksum: bb624338dd437641a0689e4f862a31b91413b8ad3239a7da6416776c6c228ca8
-electron: 42.7.1
+electron: 44.11.3
 method: which-electron-rg
 latest: v32.7.4
 src: https://github.com/jgraph/drawio-desktop/archive/refs/tags/v32.7.4.zip
 evidence:
   kind: binary
-  source: https://github.com/jgraph/drawio-desktop/releases/download/v30.4.1/drawio-aarch64-30.4.1.rpm
-  found_in: drawio-aarch64-30.4.1.rpm
+  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4.dmg
+  found_in: draw.io-arm64-32.7.4.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
 brew_installs: 10000
-last_commit: '2026-11-17'
+last_commit: '2026-12-03'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.3
+  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-arm64-32.7.4.dmg
+  found_in: draw.io-arm64-32.7.4.dmg
+  checked: '2026-12-03'
+  checked_for: 44.11.3@v32.7.4
+we_checked: 521e5ee1392b

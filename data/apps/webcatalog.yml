@@ -8,12 +8,12 @@ downloads:
   name: WebCatalog-74.0.2-universal.dmg
   version: 74.0.2
 name: WebCatalog
-electron: 41.0.4
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://cdn-2.webcatalog.io/webcatalog/WebCatalog-74.0.2-universal.dmg
-  found_in: WebCatalog-74.0.2-universal.dmg
+  source: https://cdn-2.webcatalog.io/webcatalog/WebCatalog-82.7.0-universal.dmg
+  found_in: WebCatalog-82.7.0-universal.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -28,3 +28,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   webcatalog-bin: 74.0.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://cdn-2.webcatalog.io/webcatalog/WebCatalog-82.7.0-universal.dmg
+  found_in: WebCatalog-82.7.0-universal.dmg
+  checked: '2026-12-03'
+  checked_for: 45.5.0@
+we_checked: 35f2695050a8

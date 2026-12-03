@@ -31,8 +31,8 @@ name: YTMDesktop App
 electron_src: https://github.com/adlerluiz/ytmdesktop/archive/refs/tags/v2.1.0.zip
 evidence:
   kind: binary
-  source: https://github.com/ytmdesktop/ytmdesktop/releases/download/v2.0.11/youtube-music-desktop-app_2.0.11_amd64.deb
-  found_in: youtube-music-desktop-app_2.0.11_amd64.deb
+  source: https://github.com/ytmdesktop/ytmdesktop/releases/download/v2.0.11/YouTube.Music.Desktop.App-darwin-arm64-2.0.11.zip
+  found_in: YouTube.Music.Desktop.App-darwin-arm64-2.0.11.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -49,3 +49,13 @@ homebrew_disable_reason: fails_gatekeeper_check
 we_tried: we1.2.1+p1:v2.0.12
 aur_bin_versions:
   ytmdesktop-bin: 2.1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.4.0
+  source: https://github.com/ytmdesktop/ytmdesktop/releases/download/v2.0.11/YouTube.Music.Desktop.App-darwin-arm64-2.0.11.zip
+  found_in: YouTube.Music.Desktop.App-darwin-arm64-2.0.11.zip
+  checked: '2026-12-03'
+  checked_for: 40.4.0@v2.1.0
+we_checked: 05cc886d2f3e

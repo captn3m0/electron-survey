@@ -23,16 +23,15 @@ downloads:
 - name: latest-mac.yml
   url: https://github.com/wulkano/Kap/releases/download/v3.6.0/latest-mac.yml
 electron: 13.6.9
-method: src-yarn-lock
+method: which-electron-rg
 homebrew: kap
 name: Kap
 electron_src: https://github.com/wulkano/kap/archive/refs/tags/v3.6.0.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Awulkano%2Fkap+path%3Ayarn.lock+electron&type=code
-  found_in: yarn.lock
-  signal: electron pinned in yarn.lock
-  reconstructed: true
+  kind: binary
+  source: https://github.com/wulkano/kap/releases/download/v3.6.0/Kap-3.6.0-arm64.dmg
+  found_in: Kap-3.6.0-arm64.dmg
+  signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2024-11-12'
 unmaintained: true
@@ -42,3 +41,13 @@ unmaintained_checked: '2026-11-28'
 prefer: homebrew
 prefer_reason: cask kap ships the vendor's own macOS build, so its binary shows the
   Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/wulkano/kap/releases/download/v3.6.0/Kap-3.6.0-arm64.dmg
+  found_in: Kap-3.6.0-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 13.6.9@v3.6.0
+we_checked: d3492013ad8d

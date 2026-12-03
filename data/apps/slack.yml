@@ -5,7 +5,7 @@ aur:
 - slack-desktop
 - slack-desktop-wayland
 - slack-electron
-electron: 40.8.2
+electron: 45.3.2
 method: which-electron-rg
 homebrew: slack
 downloads:
@@ -31,9 +31,19 @@ packages:
 name: Slack
 evidence:
   kind: binary
-  source: https://downloads.slack-edge.com/desktop-releases/mac/arm64/4.48.102/Slack-4.48.102-macOS.dmg
-  found_in: Slack-4.48.102-macOS.dmg
+  source: https://downloads.slack-edge.com/desktop-releases/mac/arm64/4.53.292/Slack-4.53.292-macOS.dmg
+  found_in: Slack-4.53.292-macOS.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
 brew_installs: 10000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://downloads.slack-edge.com/desktop-releases/mac/arm64/4.53.292/Slack-4.53.292-macOS.dmg
+  found_in: Slack-4.53.292-macOS.dmg
+  checked: '2026-12-03'
+  checked_for: 45.3.2@
+we_checked: 1beb445144a2

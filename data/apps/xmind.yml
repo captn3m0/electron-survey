@@ -12,13 +12,23 @@ downloads:
 - url: https://dl3.xmind.net/Xmind-for-macOS-26.04.01341-202607130058.dmg
   name: Xmind-for-macOS-26.04.01341-202607130058.dmg
   version: 26.04.01341-202607130058
-electron: 36.9.4
+electron: 39.8.10
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://dl3.xmind.net/Xmind-for-macOS-26.04.01341-202607130058.dmg
-  found_in: Xmind-for-macOS-26.04.01341-202607130058.dmg
+  source: https://dl3.xmind.net/Xmind-for-macOS-27.01.05089-202611160640.dmg
+  found_in: Xmind-for-macOS-27.01.05089-202611160640.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 1000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://dl3.xmind.net/Xmind-for-macOS-27.01.05089-202611160640.dmg
+  found_in: Xmind-for-macOS-27.01.05089-202611160640.dmg
+  checked: '2026-12-03'
+  checked_for: 39.8.10@
+we_checked: c56af85b8b2c

@@ -16,12 +16,12 @@ downloads:
 - url: https://api.gitkraken.dev/releases/standalone/production/darwin/arm64/12.2.1/GitKraken-v12.2.1.zip
   name: GitKraken-v12.2.1.zip
   version: 12.2.1
-electron: 41.3.0
+electron: 41.10.7
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://api.gitkraken.dev/releases/standalone/production/darwin/arm64/12.2.1/GitKraken-v12.2.1.zip
-  found_in: GitKraken-v12.2.1.zip
+  source: https://api.gitkraken.dev/releases/standalone/production/darwin/arm64/12.7.1/GitKraken-v12.7.1.zip
+  found_in: GitKraken-v12.7.1.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   gitkraken-cli-bin: 3.1.62-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.7
+  source: https://api.gitkraken.dev/releases/standalone/production/darwin/arm64/12.7.1/GitKraken-v12.7.1.zip
+  found_in: GitKraken-v12.7.1.zip
+  checked: '2026-12-03'
+  checked_for: 41.10.7@
+we_checked: 77243b302478

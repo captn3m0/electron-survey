@@ -98,3 +98,13 @@ evidence:
 homepage: true
 aur_votes: 10
 last_commit: '2026-11-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.0
+  source: https://github.com/SpacingBat3/WebCord/releases/download/v4.14.0/webcord-4.14.0-1.arm64.rpm
+  found_in: webcord-4.14.0-1.arm64.rpm
+  checked: '2026-12-03'
+  checked_for: 43.1.0@v4.14.0
+we_checked: 37f23d932fb7

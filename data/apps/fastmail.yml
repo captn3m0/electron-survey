@@ -13,12 +13,22 @@ downloads:
 - url: https://dl.fastmailcdn.com/desktop/production/mac/arm64/Fastmail-1.5.1-arm64-mac.zip
   name: Fastmail-1.5.1-arm64-mac.zip
   version: 1.5.1
-electron: 43.1.1
+electron: 43.8.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://dl.fastmailcdn.com/desktop/production/mac/arm64/Fastmail-1.5.1-arm64-mac.zip
-  found_in: Fastmail-1.5.1-arm64-mac.zip
+  source: https://dl.fastmailcdn.com/desktop/production/mac/arm64/Fastmail-1.9.0-arm64-mac.zip
+  found_in: Fastmail-1.9.0-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://dl.fastmailcdn.com/desktop/production/mac/arm64/Fastmail-1.9.0-arm64-mac.zip
+  found_in: Fastmail-1.9.0-arm64-mac.zip
+  checked: '2026-12-03'
+  checked_for: 43.8.3@
+we_checked: aff000220990

@@ -17,9 +17,9 @@ electron: 19.1.9
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://image.easyeda.com/files/easyeda-mac-arm64-6.5.51.zip
-  found_in: easyeda-mac-arm64-6.5.51.zip
-  signal: which-electron rg signal (3 signals agreed)
+  source: https://image.easyeda.com/files/easyeda-linux-x64-6.5.61.zip
+  found_in: easyeda-linux-x64-6.5.61.zip
+  signal: which-electron rg signal (2 signals agreed)
 brew_installs: 100
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
@@ -36,3 +36,13 @@ prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (easyeda-bin) repackages the vendor
   binary
 aur_votes: 1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://image.easyeda.com/files/easyeda-linux-x64-6.5.61.zip
+  found_in: easyeda-linux-x64-6.5.61.zip
+  checked: '2026-12-03'
+  checked_for: 19.1.9@
+we_checked: 739b13520de5

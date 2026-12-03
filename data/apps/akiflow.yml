@@ -14,12 +14,12 @@ downloads:
   name: Akiflow-2.74.21-d6d9f817-universal.dmg
   version: 2.74.21,d6d9f817
 we_tried: we0:urls:8edffade44b6
-electron: 40.4.1
+electron: 45.3.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://download.akiflow.com/builds/Akiflow-2.74.21-d6d9f817-universal.dmg
-  found_in: Akiflow-2.74.21-d6d9f817-universal.dmg
+  source: https://download.akiflow.com/builds/Akiflow-2.86.9-779a9203-universal.dmg
+  found_in: Akiflow-2.86.9-779a9203-universal.dmg
   signal: which-electron rg signal
 brew_installs: 100
 aur_downloads:
@@ -61,3 +61,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   akiflow-bin: 2.86.9-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.3
+  source: https://download.akiflow.com/builds/Akiflow-2.86.9-779a9203-universal.dmg
+  found_in: Akiflow-2.86.9-779a9203-universal.dmg
+  checked: '2026-12-03'
+  checked_for: 45.3.3@
+we_checked: 7f82eb05bf40

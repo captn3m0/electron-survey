@@ -9,7 +9,7 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 40.4.0
+electron: 44.4.3
 method: which-electron-rg
 latest: v0.0.64
 src: https://github.com/DmytroVasin/DrawPen/archive/refs/tags/v0.0.64.zip
@@ -43,8 +43,8 @@ downloads:
 homebrew: drawpen
 evidence:
   kind: binary
-  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.53/drawpen-0.0.53-1.x86_64.rpm
-  found_in: drawpen-0.0.53-1.x86_64.rpm
+  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-arm64.dmg
+  found_in: DrawPen-0.0.64-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-11-29'
@@ -55,3 +55,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   drawpen-bin: 0.0.62-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-arm64.dmg
+  found_in: DrawPen-0.0.64-arm64.dmg
+  checked: '2026-12-03'
+  checked_for: 44.4.3@v0.0.64
+we_checked: 0aecb7d7e5bc
