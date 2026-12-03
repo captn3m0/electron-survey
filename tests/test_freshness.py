@@ -118,3 +118,10 @@ def test_an_app_on_the_newest_release_is_not_behind_its_own_stream(survey):
     assert row["patches_behind"] == 0
     assert row["stream_days_behind"] == 0
     assert row["majors_behind"] == 0
+
+
+def test_a_major_with_no_stream_data_is_eol_not_supported(survey):
+    (survey / "data" / "apps" / "ancient.yml").write_text(yaml.dump({"id": "ancient", "electron": "1.8.7"}))
+    row = _run(survey)["ancient"]
+    assert row["eol"] is True
+    assert row["status"] == "red"
