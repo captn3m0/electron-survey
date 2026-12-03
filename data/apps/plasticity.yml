@@ -21,26 +21,22 @@ packages:
   arch: x64
 homebrew: plasticity
 downloads:
-- name: Plasticity-26.2.9-1.x86_64.rpm
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity-26.2.9-1.x86_64.rpm
-- name: Plasticity-26.2.9-full.nupkg
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity-26.2.9-full.nupkg
-- name: Plasticity-26.2.9.Setup.exe
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity-26.2.9.Setup.exe
-- name: Plasticity-darwin-arm64-26.2.9.zip
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity-darwin-arm64-26.2.9.zip
-- name: Plasticity-darwin-x64-26.2.9.zip
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity-darwin-x64-26.2.9.zip
+- name: Plasticity-26.2.11-1.x86_64.rpm
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/Plasticity-26.2.11-1.x86_64.rpm
+- name: Plasticity-26.2.11.Setup.exe
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/Plasticity-26.2.11.Setup.exe
+- name: Plasticity-darwin-arm64-26.2.11.zip
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/Plasticity-darwin-arm64-26.2.11.zip
+- name: Plasticity-darwin-x64-26.2.11.zip
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/Plasticity-darwin-x64-26.2.11.zip
 - name: Plasticity.msi
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/Plasticity.msi
-- name: plasticity_26.2.9_amd64.deb
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/plasticity_26.2.9_amd64.deb
-- name: RELEASES
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.9/RELEASES
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/Plasticity.msi
+- name: plasticity_26.2.11_amd64.deb
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.11/plasticity_26.2.11_amd64.deb
 electron: 26.6.9
 method: which-electron-rg
-latest: v26.2.9
-src: https://github.com/nkallen/plasticity/archive/refs/tags/v26.2.9.zip
+latest: v26.2.11
+src: https://github.com/nkallen/plasticity/archive/refs/tags/v26.2.11.zip
 brew_installs: 100
 last_commit: '2026-11-30'
 evidence:

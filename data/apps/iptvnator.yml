@@ -75,7 +75,7 @@ evidence:
   signal: electron pinned in pnpm-lock.yaml
   source: https://github.com/4gray/iptvnator/archive/refs/tags/v0.25.0.zip
 brew_installs: 1000
-last_commit: '2026-12-01'
+last_commit: '2026-12-03'
 prefer: homebrew
 prefer_reason: cask iptvnator ships the vendor's own macOS build, so its binary shows
   the Electron actually released

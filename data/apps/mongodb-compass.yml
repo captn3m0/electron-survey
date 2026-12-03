@@ -17,7 +17,7 @@ aur:
 - mongodb-compass
 aur_votes: 10
 repository: https://github.com/mongodb-js/compass
-last_commit: '2026-11-30'
+last_commit: '2026-12-02'
 downloads:
 - name: manifest.json
   url: https://github.com/mongodb-js/compass/releases/download/v1.53.3/manifest.json
