@@ -104,7 +104,8 @@ def freshness(app_ids: tuple[str, ...]) -> None:
             continue
         major = t[0]
         stream = streams.get(major)
-        is_eol = bool(stream and stream.is_eol)
+        # endoflife.date has no stream for 1.x; an unknown older major is EOL, not supported.
+        is_eol = bool(stream.is_eol) if stream else major < current_major
 
         latest_in_major = stream.latest if stream else None
         if not latest_in_major and by_major.get(major):
