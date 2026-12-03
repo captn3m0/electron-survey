@@ -24,3 +24,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nodeflow-bin: 0.0.2_alpha-10
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/maxnth/NodeFlow
+unmaintained_checked: '2026-12-03'

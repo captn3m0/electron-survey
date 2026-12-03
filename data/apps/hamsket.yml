@@ -34,3 +34,7 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2024-05-01'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/TheGoddessInari/hamsket
+unmaintained_checked: '2026-12-03'

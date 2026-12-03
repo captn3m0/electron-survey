@@ -30,3 +30,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   interastral-peace-chat-bin: 1.0.0-9
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/niizam/ipc
+unmaintained_checked: '2026-12-03'

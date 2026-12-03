@@ -67,3 +67,7 @@ homebrew_deprecation_reason: discontinued
 homebrew_disabled: true
 homebrew_disable_reason: discontinued
 last_commit: '2024-02-17'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/jeffvli/sonixd
+unmaintained_checked: '2026-12-03'

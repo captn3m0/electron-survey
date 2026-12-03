@@ -17,3 +17,7 @@ evidence:
   found_in: spotbar-1.0.0.dmg
   signal: which-electron rg signal
 last_commit: '2023-05-14'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/levarr/Spotbar
+unmaintained_checked: '2026-12-03'

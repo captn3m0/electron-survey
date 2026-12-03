@@ -25,3 +25,7 @@ evidence:
   signal: electron pinned in yarn.lock
   reconstructed: true
 last_commit: '2021-04-10'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Saul-Mirone/homura
+unmaintained_checked: '2026-12-03'

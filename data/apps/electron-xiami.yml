@@ -30,3 +30,7 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2021-02-05'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/eNkru/electron-xiami
+unmaintained_checked: '2026-12-03'

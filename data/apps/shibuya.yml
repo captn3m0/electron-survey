@@ -38,3 +38,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   shibuya-bin: 0.2.8-2
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/SkywardAI/shibuya
+unmaintained_checked: '2026-12-03'

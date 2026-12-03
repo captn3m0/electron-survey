@@ -23,3 +23,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2022-01-14'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/ZeroX-DG/SnippetStore
+unmaintained_checked: '2026-12-03'

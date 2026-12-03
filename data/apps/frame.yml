@@ -71,3 +71,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   frame-eth-bin: 0.6.11-2
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/floating/frame.git
+unmaintained_checked: '2026-12-03'

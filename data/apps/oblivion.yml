@@ -54,3 +54,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-06-30'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/bepass-org/oblivion-desktop
+unmaintained_checked: '2026-12-03'

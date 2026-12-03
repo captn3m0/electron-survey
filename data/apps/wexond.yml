@@ -40,3 +40,7 @@ evidence:
   signal: electron pinned in yarn.lock
   reconstructed: true
 last_commit: '2023-06-04'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/wexond/wexond
+unmaintained_checked: '2026-12-03'

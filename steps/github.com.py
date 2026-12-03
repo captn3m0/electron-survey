@@ -5,6 +5,7 @@ its tag, a zip archive URL, and any attached release assets (with
 checksums resolved where available).
 """
 
+import datetime
 import logging
 import os
 import re
@@ -114,6 +115,21 @@ def _parse_checksums(text: str) -> dict[str, str]:
     return result
 
 
+ARCHIVED_REASON = "repository archived upstream"
+
+
+def _archive_status(entry: dict[str, Any], repo_meta: dict[str, Any], repo_url: str) -> dict[str, Any]:
+    """Label an archived repo unmaintained, keeping any hand-set liveness fields."""
+    if repo_meta.get("archived") and not entry.get("unmaintained"):
+        return {
+            "unmaintained": True,
+            "unmaintained_reason": ARCHIVED_REASON,
+            "unmaintained_source": repo_url,
+            "unmaintained_checked": datetime.date.today().isoformat(),
+        }
+    return {}
+
+
 def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     """Fetch repo metadata and the latest stable GitHub release for *entry*.
 
@@ -147,7 +163,7 @@ def process(entry: dict[str, Any]) -> dict[str, Any] | None:
     meta_resp.raise_for_status()
     repo_meta: dict[str, Any] = meta_resp.json()
 
-    result: dict[str, Any] = {}
+    result: dict[str, Any] = _archive_status(entry, repo_meta, repo_url)
     if pushed_at := repo_meta.get("pushed_at"):
         result["last_commit"] = pushed_at[:10]
     default_branch: str = repo_meta.get("default_branch") or "main"

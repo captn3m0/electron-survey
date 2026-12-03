@@ -39,3 +39,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   redisfish-bin: 1.0.2-9
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Kuari/RedisFish
+unmaintained_checked: '2026-12-03'

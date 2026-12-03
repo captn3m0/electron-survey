@@ -53,3 +53,7 @@ aur_downloads:
 we_tried: we1.2.1+p1:v0.6.2
 aur_bin_versions:
   quark-electron-bin: 0.6.4-1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Nishkalkashyap/Quark-electron
+unmaintained_checked: '2026-12-03'

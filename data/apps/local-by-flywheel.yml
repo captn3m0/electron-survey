@@ -18,3 +18,7 @@ evidence:
   source: https://cdn.localwp.com/releases-stable/10.0.0+6907/local-10.0.0-linux.rpm
   found_in: local-10.0.0-linux.rpm
   signal: which-electron rg signal
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/getflywheel/local-components
+unmaintained_checked: '2026-12-03'

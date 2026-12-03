@@ -35,3 +35,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2025-11-15'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/glyphr-studio/Glyphr-Studio-Desktop
+unmaintained_checked: '2026-12-03'

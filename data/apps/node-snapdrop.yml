@@ -38,3 +38,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   node-snapdrop-electron-bin: 1.0.4-8
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/JustSch/node-snapdrop-electron
+unmaintained_checked: '2026-12-03'

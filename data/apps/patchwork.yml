@@ -41,3 +41,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2021-05-12'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/ssbc/patchwork
+unmaintained_checked: '2026-12-03'

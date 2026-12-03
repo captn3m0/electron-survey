@@ -44,3 +44,7 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2022-01-06'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/datproject/dat-desktop
+unmaintained_checked: '2026-12-03'

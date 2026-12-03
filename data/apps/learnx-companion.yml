@@ -35,3 +35,7 @@ evidence:
   found_in: learnX-companion-linux-x86_64-v2.5.0.AppImage
   signal: which-electron rg signal
 last_commit: '2024-04-30'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/robertying/learnX-companion
+unmaintained_checked: '2026-12-03'

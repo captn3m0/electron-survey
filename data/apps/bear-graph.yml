@@ -20,3 +20,7 @@ evidence:
   found_in: Bear.Graph-darwin-arm64-1.0.0.zip
   signal: which-electron rg signal
 last_commit: '2023-08-04'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Chuckleroot/bear-graph
+unmaintained_checked: '2026-12-03'

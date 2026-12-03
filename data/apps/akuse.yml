@@ -36,3 +36,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-02-02'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/akuse-app/Akuse
+unmaintained_checked: '2026-12-03'

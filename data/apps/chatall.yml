@@ -94,3 +94,7 @@ emudhra:
   checked: '2026-12-03'
   checked_for: 33.4.11@v1.85.110
 we_checked: 1277c3ff0df1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/ai-shifu/ChatALL
+unmaintained_checked: '2026-12-03'

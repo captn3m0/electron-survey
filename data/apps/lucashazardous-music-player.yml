@@ -36,3 +36,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lucashazardous-music-player-bin: 2.12.5-8
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/LucasHazardous/music-player
+unmaintained_checked: '2026-12-03'

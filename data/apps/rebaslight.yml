@@ -47,3 +47,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   rebaslight-bin: 3.7.3-8
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/rebaslight/rebaslight
+unmaintained_checked: '2026-12-03'

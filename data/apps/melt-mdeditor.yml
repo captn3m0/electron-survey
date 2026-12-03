@@ -14,3 +14,7 @@ evidence:
   found_in: melt-mdeditor-git
   signal: depends on electron27; reported as the newest 27.x release (27.3.11)
 last_commit: '2024-02-07'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/qazsato/melt
+unmaintained_checked: '2026-12-03'

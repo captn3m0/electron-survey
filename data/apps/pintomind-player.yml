@@ -19,3 +19,7 @@ evidence:
   found_in: pintomind-player.AppImage
   signal: which-electron rg signal
 last_commit: '2025-05-14'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/favo/electron-player
+unmaintained_checked: '2026-12-03'

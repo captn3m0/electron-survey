@@ -16,3 +16,7 @@ evidence:
   signal: electron pinned in package-lock.json
   reconstructed: true
 last_commit: '2026-02-12'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/greboid/tithon
+unmaintained_checked: '2026-12-03'

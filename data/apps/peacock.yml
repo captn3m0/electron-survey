@@ -32,3 +32,7 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2020-08-18'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/peacockweb/peacock
+unmaintained_checked: '2026-12-03'
