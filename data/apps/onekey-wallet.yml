@@ -3,7 +3,7 @@ name: Onekey Wallet
 website: https://onekey.so/
 aur:
 - onekey-wallet-bin
-electron: 39.8.9
+electron: 44.11.5
 method: which-electron-rg
 homebrew: onekey
 downloads:
@@ -23,8 +23,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.5.0/OneKey-Wallet-6.5.0-linux-arm64.AppImage
-  found_in: OneKey-Wallet-6.5.0-linux-arm64.AppImage
+  source: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-mac-arm64.dmg
+  found_in: OneKey-Wallet-6.8.0-mac-arm64.dmg
   signal: which-electron rg signal
 aur_bin_versions:
   onekey-wallet-bin: 6.7.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.5
+  source: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-mac-arm64.dmg
+  found_in: OneKey-Wallet-6.8.0-mac-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 44.11.5@
+we_checked: 67fee490a07d

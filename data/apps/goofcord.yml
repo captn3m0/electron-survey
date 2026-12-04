@@ -4,7 +4,7 @@ website: https://github.com/Milkshiift/GoofCord
 repository: https://github.com/Milkshiift/GoofCord
 aur:
 - goofcord-bin
-electron: 43.1.1
+electron: 44.5.1
 method: which-electron-rg
 latest: v2.3.2
 src: https://github.com/Milkshiift/GoofCord/archive/refs/tags/v2.3.2.zip
@@ -54,8 +54,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.0/GoofCord-2.3.0-linux-aarch64.rpm
-  found_in: GoofCord-2.3.0-linux-aarch64.rpm
+  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
+  found_in: GoofCord-2.3.1-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
   goofcord-bin: 2.3.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.5.1
+  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
+  found_in: GoofCord-2.3.1-linux-aarch64.rpm
+  checked: '2026-12-04'
+  checked_for: 44.5.1@v2.3.2
+we_checked: 643f45bfa778

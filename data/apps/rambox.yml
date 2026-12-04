@@ -81,3 +81,12 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/saenzramiro/rambox
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.1
+  source: https://github.com/ramboxapp/download/releases/download/v3.2.0/Rambox-3.2.0-mac.zip
+  found_in: Rambox-3.2.0-mac.zip
+  checked: '2026-12-04'
+  checked_for: 13.6.3@0.8.0

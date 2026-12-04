@@ -29,3 +29,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   realm-studio-bin: 20.0.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.1.2
+  source: https://github.com/realm/realm-studio/releases/download/v15.2.1/Realm.Studio-15.2.1.dmg
+  found_in: Realm.Studio-15.2.1.dmg
+  checked: '2026-12-04'
+  checked_for: 27.1.2@
+we_checked: 45e3fdc04c47

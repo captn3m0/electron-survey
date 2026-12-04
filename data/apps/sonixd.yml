@@ -71,3 +71,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/jeffvli/sonixd
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.1
+  source: https://github.com/jeffvli/sonixd/releases/download/v0.15.5/Sonixd-0.15.5-linux-arm64.AppImage
+  found_in: Sonixd-0.15.5-linux-arm64.AppImage
+  checked: '2026-12-04'
+  checked_for: 22.3.1@v0.15.5
+we_checked: 4a228aa33fca

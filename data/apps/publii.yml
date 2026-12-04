@@ -21,7 +21,7 @@ packages:
 aur:
 - publii-bin
 - publii-git
-electron: 39.8.9
+electron: 43.8.7
 method: which-electron-rg
 homebrew: publii
 downloads:
@@ -30,8 +30,8 @@ downloads:
   version: 0.47.7,17468
 evidence:
   kind: binary
-  source: https://getpublii.com/download/Publii-0.47.6.AppImage
-  found_in: Publii-0.47.6.AppImage
+  source: https://getpublii.com/download/Publii-0.48.3-arm64.dmg
+  found_in: Publii-0.48.3-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   publii-bin: 0.48.3-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.7
+  source: https://getpublii.com/download/Publii-0.48.3-arm64.dmg
+  found_in: Publii-0.48.3-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 43.8.7@
+we_checked: f4b43429ff74

@@ -19,3 +19,13 @@ evidence:
   source: https://download.pretzel.rocks/Pretzel-2.13.2-universal-mac.zip
   found_in: Pretzel-2.13.2-universal-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.7.5
+  source: https://download.pretzel.rocks/Pretzel-2.13.2-universal-mac.zip
+  found_in: Pretzel-2.13.2-universal-mac.zip
+  checked: '2026-12-04'
+  checked_for: 35.7.5@
+we_checked: 158a9b2c8f25

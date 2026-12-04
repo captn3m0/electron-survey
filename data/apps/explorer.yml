@@ -25,3 +25,13 @@ evidence:
   source: https://github.com/jfbouzereau/explorer/releases/download/1.104/Explorer-darwin-x64.zip
   found_in: Explorer-darwin-x64.zip
   signal: which-electron fingerprint signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.35.6
+  source: https://github.com/jfbouzereau/explorer/releases/download/1.104/Explorer-darwin-x64.zip
+  found_in: Explorer-darwin-x64.zip
+  checked: '2026-12-04'
+  checked_for: 0.35.6@1.104
+we_checked: b9e58501eeb4

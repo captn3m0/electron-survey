@@ -17,7 +17,7 @@ downloads:
 - name: colorpicker_2.3.0_amd64.snap
   url: https://github.com/Toinane/colorpicker/releases/download/2.3.0/colorpicker_2.3.0_amd64.snap
 electron: 38.2.0
-method: src-package-lock
+method: which-electron-rg
 aur:
 - colorpicker-app-bin
 - colorpicker-fr
@@ -30,11 +30,10 @@ packages:
   arch: arm64
 electron_src: https://github.com/Toinane/colorpicker/archive/refs/tags/2.3.0.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3AToinane%2Fcolorpicker+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/toinane/colorpicker/releases/download/2.3.0/Colorpicker-2.3.0-arm64.dmg
+  found_in: Colorpicker-2.3.0-arm64.dmg
+  signal: which-electron rg signal
 brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
@@ -52,3 +51,13 @@ prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (colorpicker-app-bin) repackages
   the vendor binary
 aur_votes: 1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.2.0
+  source: https://github.com/toinane/colorpicker/releases/download/2.3.0/Colorpicker-2.3.0-arm64.dmg
+  found_in: Colorpicker-2.3.0-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 38.2.0@2.3.0
+we_checked: e92859dc3cf3

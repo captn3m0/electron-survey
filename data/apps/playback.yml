@@ -21,3 +21,13 @@ evidence:
   source: https://github.com/mafintosh/playback/releases/download/v1.6.0/Playback.app.zip
   found_in: Playback.app.zip
   signal: which-electron fingerprint signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.35.4
+  source: https://github.com/mafintosh/playback/releases/download/v1.6.0/Playback.app.zip
+  found_in: Playback.app.zip
+  checked: '2026-12-04'
+  checked_for: 0.35.4@v1.6.0
+we_checked: a4f97d3bee3c

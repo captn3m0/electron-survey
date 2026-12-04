@@ -14,3 +14,13 @@ evidence:
   source: https://downloads.startinfinity.com/desktop/production/1.2.2/infinity_1.2.2_darwin_universal.dmg
   found_in: infinity_1.2.2_darwin_universal.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.3.1
+  source: https://downloads.startinfinity.com/desktop/production/1.2.2/infinity_1.2.2_darwin_universal.dmg
+  found_in: infinity_1.2.2_darwin_universal.dmg
+  checked: '2026-12-04'
+  checked_for: 24.3.1@
+we_checked: 89d5d7826b33

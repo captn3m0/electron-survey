@@ -11,13 +11,13 @@ downloads:
 - url: https://cdn.inmusicbrands.com/Software/SI04/inMusic%20Software%20Center-darwin-universal-1.39.0.zip
   name: inMusic%20Software%20Center-darwin-universal-1.39.0.zip
   version: 1.39.0
-electron: 39.8.0
+electron: 39.8.10
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://cdn.inmusicbrands.com/Software/SI04/inMusic%20Software%20Center-darwin-universal-1.39.0.zip
-  found_in: inMusic%20Software%20Center-darwin-universal-1.39.0.zip
+  source: https://cdn.inmusicbrands.com/SI04/1411/inMusic%20Software%20Center-darwin-universal-1.41.0.zip
+  found_in: inMusic%20Software%20Center-darwin-universal-1.41.0.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
@@ -26,5 +26,6 @@ emudhra:
   electron: 39.8.10
   source: https://cdn.inmusicbrands.com/SI04/1411/inMusic%20Software%20Center-darwin-universal-1.41.0.zip
   found_in: inMusic%20Software%20Center-darwin-universal-1.41.0.zip
-  checked: '2026-12-03'
-  checked_for: 39.8.0@
+  checked: '2026-12-04'
+  checked_for: 39.8.10@
+we_checked: 4b761ff4175a

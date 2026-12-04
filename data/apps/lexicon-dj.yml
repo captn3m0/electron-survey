@@ -16,8 +16,18 @@ method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://update.rekord.cloud/releases/lexicon/latest/lexicon-1.11.10-mac-aarch64.zip
-  found_in: lexicon-1.11.10-mac-aarch64.zip
+  source: https://update.rekord.cloud/releases/lexicon/latest/lexicon-1.12.5-mac-aarch64.zip
+  found_in: lexicon-1.12.5-mac-aarch64.zip
   signal: which-electron rg signal
 aur:
 - lexicon-beta
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.3.3
+  source: https://update.rekord.cloud/releases/lexicon/latest/lexicon-1.12.5-mac-aarch64.zip
+  found_in: lexicon-1.12.5-mac-aarch64.zip
+  checked: '2026-12-04'
+  checked_for: 32.3.3@
+we_checked: 2199a55eb681

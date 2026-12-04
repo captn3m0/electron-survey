@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   envkey-desktop-bin: 2.4.18-4
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.2.12
+  source: https://github.com/envkey/envkey-app/releases/download/darwin-x64-prod-v1.5.10/EnvKey-1.5.10-mac.zip
+  found_in: EnvKey-1.5.10-mac.zip
+  checked: '2026-12-04'
+  checked_for: 4.2.12@
+we_checked: 94509c8480ba

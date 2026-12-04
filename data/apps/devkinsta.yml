@@ -19,3 +19,13 @@ evidence:
   source: https://devkinsta-updates.s3.amazonaws.com/DevKinsta-2.13.6-arm64.zip
   found_in: DevKinsta-2.13.6-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.1
+  source: https://devkinsta-updates.s3.amazonaws.com/DevKinsta-2.13.6-arm64.zip
+  found_in: DevKinsta-2.13.6-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 26.6.1@
+we_checked: a5a72f64a0ca

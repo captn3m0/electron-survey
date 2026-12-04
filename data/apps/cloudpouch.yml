@@ -45,6 +45,16 @@ brew_installs: 10
 last_commit: '2026-11-22'
 evidence:
   kind: binary
-  source: https://github.com/CloudPouch/CloudPouch.dev/releases/download/v1.49.0/CloudPouch-1.49.0.AppImage
-  found_in: CloudPouch-1.49.0.AppImage
+  source: https://github.com/CloudPouch/CloudPouch.dev/releases/download/v2.1.0/CloudPouch-2.1.0-universal-mac.zip
+  found_in: CloudPouch-2.1.0-universal-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.0.0
+  source: https://github.com/CloudPouch/CloudPouch.dev/releases/download/v2.1.0/CloudPouch-2.1.0-universal-mac.zip
+  found_in: CloudPouch-2.1.0-universal-mac.zip
+  checked: '2026-12-04'
+  checked_for: 43.0.0@v2.1.0
+we_checked: 6d6ac0e7bdcc

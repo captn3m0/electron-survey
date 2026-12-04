@@ -12,8 +12,8 @@ downloads:
   version: 8.2.71
 evidence:
   kind: binary
-  source: https://artifact.lx.netease.com/download/ynote-electron/%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.71-arm64.dmg
-  found_in: '%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.71-arm64.dmg'
+  source: https://artifact.lx.netease.com/download/ynote-electron/%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.100-arm64.dmg
+  found_in: '%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.100-arm64.dmg'
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -28,3 +28,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ynote-desktop-bin: 8.2.100-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.27
+  source: https://artifact.lx.netease.com/download/ynote-electron/%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.100-arm64.dmg
+  found_in: '%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.100-arm64.dmg'
+  checked: '2026-12-04'
+  checked_for: 22.3.27@
+we_checked: 09758596d50f

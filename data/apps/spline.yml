@@ -11,11 +11,21 @@ downloads:
 - url: https://cdn.spline.design/_assets/Spline-0.12.11-arm64.mac.zip
   name: Spline-0.12.11-arm64.mac.zip
   version: 0.12.11
-electron: 39.0.0
+electron: 43.8.7
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://cdn.spline.design/_assets/Spline-0.12.11-arm64.mac.zip
-  found_in: Spline-0.12.11-arm64.mac.zip
+  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.52-arm64.mac.zip
+  found_in: Spline-0.20.52-arm64.mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.7
+  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.52-arm64.mac.zip
+  found_in: Spline-0.20.52-arm64.mac.zip
+  checked: '2026-12-04'
+  checked_for: 43.8.7@
+we_checked: 02b7a1c74d73

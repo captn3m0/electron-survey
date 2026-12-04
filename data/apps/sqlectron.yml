@@ -62,15 +62,25 @@ downloads:
 aur_bin_versions:
   sqlectron-gui-bin: 1.39.0-1
 electron: 24.8.8
-method: src-package-lock
+method: which-electron-rg
 evidence:
-  kind: lockfile
-  found_in: sqlectron-1.39.0/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
+  kind: binary
+  source: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0-arm64.dmg
+  found_in: sqlectron-1.39.0-arm64.dmg
+  signal: which-electron rg signal
 electron_src: https://github.com/sqlectron/sqlectron/archive/refs/tags/v1.39.0.zip
 prefer: homebrew
 prefer_reason: cask sqlectron ships the vendor's own macOS build, so its binary shows
   the Electron actually released
 pinned:
 - repository
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.8.8
+  source: https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0-arm64.dmg
+  found_in: sqlectron-1.39.0-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 24.8.8@v1.39.0
+we_checked: 7bad5850cf3d

@@ -19,3 +19,13 @@ evidence:
   source: https://keycombiner.com/download/KeyCombiner-0.8.0-universal.dmg
   found_in: KeyCombiner-0.8.0-universal.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.0.7
+  source: https://keycombiner.com/download/KeyCombiner-0.8.0-universal.dmg
+  found_in: KeyCombiner-0.8.0-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 16.0.7@
+we_checked: 106ad9c16e3f

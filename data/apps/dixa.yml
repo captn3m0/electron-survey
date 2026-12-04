@@ -32,6 +32,16 @@ brew_installs: 10
 last_commit: '2024-06-24'
 evidence:
   kind: binary
-  source: https://github.com/dixahq/dixa-desktop-app-release/releases/download/v4.0.12/dixa-4.0.12.zip
-  found_in: dixa-4.0.12.zip
+  source: https://github.com/dixahq/dixa-desktop-app-release/releases/download/v4.0.12/dixa-4.0.12.dmg
+  found_in: dixa-4.0.12.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.0.0
+  source: https://github.com/dixahq/dixa-desktop-app-release/releases/download/v4.0.12/dixa-4.0.12.dmg
+  found_in: dixa-4.0.12.dmg
+  checked: '2026-12-04'
+  checked_for: 24.0.0@v4.0.12
+we_checked: 9dcfa4d873ff

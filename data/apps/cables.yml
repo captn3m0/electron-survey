@@ -29,7 +29,7 @@ downloads:
   url: https://github.com/cables-gl/cables_electron/releases/download/v0.12.1/cables-0.12.1-mac-x64.dmg
 - name: cables-0.12.1-win-x64.zip
   url: https://github.com/cables-gl/cables_electron/releases/download/v0.12.1/cables-0.12.1-win-x64.zip
-electron: 31.7.3
+electron: 43.2.0
 method: which-electron-rg
 latest: v0.12.1
 src: https://github.com/cables-gl/cables_electron/archive/refs/tags/v0.12.1.zip
@@ -37,6 +37,16 @@ brew_installs: 10
 last_commit: '2026-12-02'
 evidence:
   kind: binary
-  source: https://github.com/cables-gl/cables_electron/releases/download/v0.11.0/cables-0.11.0-win-x64.zip
-  found_in: cables-0.11.0-win-x64.zip
+  source: https://github.com/cables-gl/cables_electron/releases/download/v0.12.1/cables-0.12.1-mac-arm64.dmg
+  found_in: cables-0.12.1-mac-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.2.0
+  source: https://github.com/cables-gl/cables_electron/releases/download/v0.12.1/cables-0.12.1-mac-arm64.dmg
+  found_in: cables-0.12.1-mac-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 43.2.0@v0.12.1
+we_checked: ff4c1c974842

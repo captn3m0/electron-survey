@@ -11,7 +11,7 @@ packages:
   os: macos
   arch: universal
 name: Zeplin
-electron: 38.1.0
+electron: 43.4.1
 method: which-electron-rg
 evidence:
   kind: binary
@@ -19,3 +19,13 @@ evidence:
   found_in: zeplin-darwin-universal.zip
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.4.1
+  source: https://pkg.zeplin.io/macos/latest/zeplin-darwin-universal.zip
+  found_in: zeplin-darwin-universal.zip
+  checked: '2026-12-04'
+  checked_for: 43.4.1@
+we_checked: 9025d8944cbc

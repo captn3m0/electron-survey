@@ -11,7 +11,7 @@ packages:
 additionalAUR:
 - pocket-casts-linux
 - pocket-casts-linux-git
-electron: 42.4.0
+electron: 45.1.0
 method: which-electron-rg
 latest: v0.14.0
 src: https://github.com/felicianotech/pocket-casts-desktop-app/archive/refs/tags/v0.14.0.zip
@@ -31,8 +31,8 @@ downloads:
 homebrew: pocket-casts
 evidence:
   kind: binary
-  source: https://github.com/FelicianoTech/pocket-casts-desktop-app/releases/download/v0.13.0/pocket-casts-0.13.0-1.arm64.rpm
-  found_in: pocket-casts-0.13.0-1.arm64.rpm
+  source: https://cdn.a8c-ci.services/pocket-casts-desktop/pocket-casts-desktop-darwin-universal-v2.4.6.dmg
+  found_in: pocket-casts-desktop-darwin-universal-v2.4.6.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -52,3 +52,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   pocket-casts-desktop-bin: 0.14.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.1.0
+  source: https://cdn.a8c-ci.services/pocket-casts-desktop/pocket-casts-desktop-darwin-universal-v2.4.6.dmg
+  found_in: pocket-casts-desktop-darwin-universal-v2.4.6.dmg
+  checked: '2026-12-04'
+  checked_for: 45.1.0@v0.14.0
+we_checked: 64f560a97d47

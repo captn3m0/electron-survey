@@ -6,11 +6,21 @@ downloads:
   name: Missive-11.12.4.dmg
   version: 11.12.4
 name: Missive
-electron: 38.2.2
+electron: 44.10.2
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://downloads.missiveapp.com/11.12.4/Missive-11.12.4.dmg
-  found_in: Missive-11.12.4.dmg
+  source: https://downloads.missiveapp.com/11.40.0/Missive-11.40.0.dmg
+  found_in: Missive-11.40.0.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.2
+  source: https://downloads.missiveapp.com/11.40.0/Missive-11.40.0.dmg
+  found_in: Missive-11.40.0.dmg
+  checked: '2026-12-04'
+  checked_for: 44.10.2@
+we_checked: 96f96a83374d

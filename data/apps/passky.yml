@@ -34,4 +34,8 @@ evidence:
   found_in: yarn.lock
   signal: electron pinned in yarn.lock
   reconstructed: true
-last_commit: '2026-03-09'
+last_commit: '2026-12-04'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Rabbit-Company/Passky-Desktop
+unmaintained_checked: '2026-12-04'

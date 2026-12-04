@@ -77,3 +77,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: null
+  source: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos.dmg
+  found_in: YesPlayMusic-3.1.1-macos.dmg
+  checked: '2026-12-04'
+  checked_for: 13.6.9@v3.1.1

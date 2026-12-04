@@ -43,6 +43,16 @@ brew_installs: 10
 last_commit: '2026-02-07'
 evidence:
   kind: binary
-  source: https://github.com/keyboardio/Chrysalis/releases/download/v0.13.3/Chrysalis-0.13.3-x64.AppImage
-  found_in: Chrysalis-0.13.3-x64.AppImage
-  signal: which-electron rg signal (2 signals agreed)
+  source: https://github.com/keyboardio/Chrysalis/releases/download/v0.13.3/Chrysalis-0.13.3-universal.dmg
+  found_in: Chrysalis-0.13.3-universal.dmg
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.1.1
+  source: https://github.com/keyboardio/Chrysalis/releases/download/v0.13.3/Chrysalis-0.13.3-universal.dmg
+  found_in: Chrysalis-0.13.3-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 23.1.1@v0.13.3
+we_checked: 7bf9a0087f56

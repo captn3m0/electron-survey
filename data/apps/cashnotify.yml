@@ -6,11 +6,21 @@ downloads:
   name: CashNotify-3.7.0.dmg
   version: 3.7.0
 name: CashNotify
-electron: 14.2.9
+electron: 45.1.0
 method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://github.com/BaguetteEngineering/download.cashnotify.com/releases/download/v3.7.0/CashNotify-3.7.0.dmg
-  found_in: CashNotify-3.7.0.dmg
+  source: https://github.com/BaguetteEngineering/download.cashnotify.com/releases/download/v3.9.0/CashNotify-3.9.0-universal.dmg
+  found_in: CashNotify-3.9.0-universal.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.1.0
+  source: https://github.com/BaguetteEngineering/download.cashnotify.com/releases/download/v3.9.0/CashNotify-3.9.0-universal.dmg
+  found_in: CashNotify-3.9.0-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 45.1.0@
+we_checked: 2b0b346a5930

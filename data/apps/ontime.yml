@@ -35,14 +35,24 @@ downloads:
   url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-x64.dmg
 - name: ontime-win64.exe
   url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-win64.exe
-electron: 38.2.1
+electron: 43.8.4
 method: which-electron-rg
 latest: v4.16.0
 src: https://github.com/cpvalente/ontime/archive/refs/tags/v4.16.0.zip
 brew_installs: 10
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/cpvalente/ontime/releases/download/v4.10.0/ontime-linux-arm64.AppImage
-  found_in: ontime-linux-arm64.AppImage
+  source: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-arm64.dmg
+  found_in: ontime-macOS-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-arm64.dmg
+  found_in: ontime-macOS-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 43.8.4@v4.16.0
+we_checked: 03dfba8d4b2c

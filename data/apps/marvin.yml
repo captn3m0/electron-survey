@@ -19,6 +19,16 @@ aur_votes: 1
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://amarm.s3.amazonaws.com/Marvin-1.70.0-arm64-mac.zip
-  found_in: Marvin-1.70.0-arm64-mac.zip
+  source: https://amarm.s3.amazonaws.com/Marvin-1.71.4-arm64-mac.zip
+  found_in: Marvin-1.71.4-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.1.0
+  source: https://amarm.s3.amazonaws.com/Marvin-1.71.4-arm64-mac.zip
+  found_in: Marvin-1.71.4-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 36.1.0@
+we_checked: 7d38df52f43f

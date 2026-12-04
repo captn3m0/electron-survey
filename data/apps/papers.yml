@@ -19,3 +19,13 @@ evidence:
   source: https://update.readcube.com/desktop/updates/Papers_Setup_4.37.2395-arm64.zip
   found_in: Papers_Setup_4.37.2395-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.0
+  source: https://update.readcube.com/desktop/updates/Papers_Setup_4.37.2395-arm64.zip
+  found_in: Papers_Setup_4.37.2395-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 25.9.0@
+we_checked: 92ea5d384d1c

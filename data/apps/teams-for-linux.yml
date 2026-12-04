@@ -87,3 +87,12 @@ evidence:
 homepage: true
 aur_votes: 100
 last_commit: '2026-12-03'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.32.1/teams-for-linux-2.32.1.aarch64.rpm
+  found_in: teams-for-linux-2.32.1.aarch64.rpm
+  checked: '2026-12-04'
+  checked_for: 45.3.2@v2.32.1

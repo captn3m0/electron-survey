@@ -75,3 +75,13 @@ homebrew_disable_reason: unmaintained
 aur_bin_versions:
   boost-note-local-bin: 0.23.0-1
   boostnote-bin: 0.16.1-1
+we_checked: a0322b9d7d3b
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.0.14
+  source: https://github.com/BoostIO/BoostNote-App/releases/download/v0.23.1/boost-note-mac.dmg
+  found_in: boost-note-mac.dmg
+  checked: '2026-12-04'
+  checked_for: 12.2.3@v0.23.1

@@ -16,6 +16,16 @@ method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://github.com/IconsetApp/iconset/releases/download/v2.5.0/Iconset-2.5.0-arm64-mac.zip
-  found_in: Iconset-2.5.0-arm64-mac.zip
+  source: https://github.com/IconsetApp/iconset/releases/download/v2.5.3/Iconset-2.5.3-arm64-mac.zip
+  found_in: Iconset-2.5.3-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.0.0
+  source: https://github.com/IconsetApp/iconset/releases/download/v2.5.3/Iconset-2.5.3-arm64-mac.zip
+  found_in: Iconset-2.5.3-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 18.0.0@
+we_checked: b0adc9281196

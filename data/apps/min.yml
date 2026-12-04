@@ -62,3 +62,12 @@ prefer_reason: no usable cask; the AUR -bin package (min-browser-bin) repackages
   vendor binary
 aur_bin_versions:
   min-browser-bin: 1.35.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.4.1
+  source: https://github.com/minbrowser/min/releases/download/v1.35.7/min-v1.35.7-mac-arm64.zip
+  found_in: min-v1.35.7-mac-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 40.6.1@v1.35.8

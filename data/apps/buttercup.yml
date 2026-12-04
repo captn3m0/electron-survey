@@ -61,3 +61,12 @@ unmaintained_checked: '2026-11-28'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.27
+  source: https://github.com/buttercup/buttercup-desktop/releases/download/v2.28.1/Buttercup-mac-x64-2.28.1.dmg
+  found_in: Buttercup-mac-x64-2.28.1.dmg
+  checked: '2026-12-04'
+  checked_for: 22.3.27@v2.28.1

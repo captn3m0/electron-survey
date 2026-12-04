@@ -30,8 +30,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/headsetapp/headset-electron/releases/download/v4.2.1/headset-4.2.1-1.x86_64.rpm
-  found_in: headset-4.2.1-1.x86_64.rpm
+  source: https://github.com/headsetapp/headset-electron/releases/download/v4.2.1/Headset-4.2.1-mac-arm64.zip
+  found_in: Headset-4.2.1-mac-arm64.zip
   signal: which-electron rg signal
 aur_bin_versions:
   headset-bin: 4.2.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 14.2.9
+  source: https://github.com/headsetapp/headset-electron/releases/download/v4.2.1/Headset-4.2.1-mac-arm64.zip
+  found_in: Headset-4.2.1-mac-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 14.2.9@
+we_checked: 39606fcd3b49

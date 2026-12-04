@@ -33,3 +33,13 @@ unmaintained_source: https://github.com/Riceneeder/electronic-wechat
 unmaintained_checked: '2026-08-28'
 aur_bin_versions:
   electronic-wechat-uos-bin: 2.3.2-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.3.3
+  source: https://github.com/Riceneeder/electronic-wechat/releases/download/v2.3.2-6/electronic-wechat_2.3.2_amd64.deb
+  found_in: electronic-wechat_2.3.2_amd64.deb
+  checked: '2026-12-04'
+  checked_for: 20.3.3@v2.3.2-6
+we_checked: 01d71230374f

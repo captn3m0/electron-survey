@@ -13,10 +13,20 @@ aur_votes: 1
 brew_installs: 10
 last_commit: '2026-10-13'
 src: https://github.com/Mobirise/Mobirise/archive/refs/heads/master.zip
-electron: 17.4.11
+electron: 32.3.3
 method: which-electron-rg
 evidence:
   kind: binary
   source: https://download.mobirise.com/MobiriseSetup-m.dmg
   found_in: MobiriseSetup-m.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.3.3
+  source: https://download.mobirise.com/MobiriseSetup-m.dmg
+  found_in: MobiriseSetup-m.dmg
+  checked: '2026-12-04'
+  checked_for: 32.3.3@
+we_checked: b7484568fb43

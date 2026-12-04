@@ -35,6 +35,16 @@ brew_installs: 10
 last_commit: '2026-12-01'
 evidence:
   kind: binary
-  source: https://github.com/decred/decred-binaries/releases/download/v2.1.5/decrediton-linux-amd64-v2.1.5.AppImage
-  found_in: decrediton-linux-amd64-v2.1.5.AppImage
+  source: https://github.com/decred/decred-binaries/releases/download/v2.1.7/decrediton-darwin-arm64-v2.1.7.dmg
+  found_in: decrediton-darwin-arm64-v2.1.7.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.4.3
+  source: https://github.com/decred/decred-binaries/releases/download/v2.1.7/decrediton-darwin-arm64-v2.1.7.dmg
+  found_in: decrediton-darwin-arm64-v2.1.7.dmg
+  checked: '2026-12-04'
+  checked_for: 26.4.3@release-v2.1.7
+we_checked: fd8d301c44a2

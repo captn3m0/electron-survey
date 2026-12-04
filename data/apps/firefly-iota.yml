@@ -35,11 +35,11 @@ latest: desktop-iota-2.1.2
 src: https://github.com/iotaledger/firefly/archive/refs/tags/desktop-iota-2.1.2.zip
 evidence:
   kind: binary
-  source: https://github.com/iotaledger/firefly/releases/download/desktop-canary-3.0.1/firefly-canary-desktop-3.0.1.AppImage
-  found_in: firefly-canary-desktop-3.0.1.AppImage
+  source: https://dl.firefly.iota.org/firefly-iota-desktop-2.1.2.dmg
+  found_in: firefly-iota-desktop-2.1.2.dmg
   signal: which-electron rg signal
 brew_installs: 10
-last_commit: '2026-12-02'
+last_commit: '2026-12-03'
 aur_downloads:
 - url: https://github.com/iotaledger/firefly/releases/download/desktop-iota-2.1.2/firefly-iota-desktop-2.1.2.AppImage
   name: firefly-iota-desktop-2.1.2.AppImage
@@ -55,3 +55,13 @@ aur_bin_versions:
   firefly-canary-desktop-bin: 3.0.1-2
   firefly-iota-desktop-bin: 2.1.2-1
   firefly-shimmer-desktop-bin: 2.2.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.0.2
+  source: https://dl.firefly.iota.org/firefly-iota-desktop-2.1.2.dmg
+  found_in: firefly-iota-desktop-2.1.2.dmg
+  checked: '2026-12-04'
+  checked_for: 27.0.2@desktop-iota-2.1.2
+we_checked: de82db8d2a9a

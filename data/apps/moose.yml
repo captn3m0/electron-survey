@@ -31,3 +31,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   moose-bin: 0.6.2-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 9.0.4
+  source: https://github.com/ritz078/moose/releases/download/v0.6.2/moose-0.6.2-mac.zip
+  found_in: moose-0.6.2-mac.zip
+  checked: '2026-12-04'
+  checked_for: 9.0.4@
+we_checked: 66f1ed9b682a

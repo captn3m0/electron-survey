@@ -19,3 +19,13 @@ evidence:
   found_in: motion-0.117.0-mac-aarch64.zip
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.5
+  source: https://github.com/usemotion/desktopapp/releases/download/0.117.0/motion-0.117.0-mac-aarch64.zip
+  found_in: motion-0.117.0-mac-aarch64.zip
+  checked: '2026-12-04'
+  checked_for: 36.9.5@
+we_checked: e34b1639c5eb

@@ -12,12 +12,22 @@ downloads:
 - url: https://github.com/replit/desktop/releases/download/v1.0.14/Replit.dmg
   name: Replit.dmg
   version: 1.0.14
-electron: 30.0.3
+electron: 46.0.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/replit/desktop/releases/download/v1.0.14/Replit.dmg
-  found_in: Replit.dmg
+  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.34/1796246161585583/Replit-1.1.34-arm64-mac.zip
+  found_in: Replit-1.1.34-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 46.0.0
+  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.34/1796246161585583/Replit-1.1.34-arm64-mac.zip
+  found_in: Replit-1.1.34-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 46.0.0@
+we_checked: 3d448b59a84f

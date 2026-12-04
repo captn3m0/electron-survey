@@ -143,8 +143,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_x86_64.AppImage
-  found_in: padloc_4.3.0_linux_electron_x86_64.AppImage
+  source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg
+  found_in: padloc_4.3.0_macos_electron_arm64.dmg
   signal: which-electron rg signal
 aur_bin_versions:
   padloc-bin: 4.3.0-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.0.5
+  source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg
+  found_in: padloc_4.3.0_macos_electron_arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 19.0.5@v4.3.0
+we_checked: 54f3e0c33afa

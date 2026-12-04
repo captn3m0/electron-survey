@@ -37,7 +37,7 @@ downloads:
 - name: PanWriter-Setup-0.8.10.exe.blockmap
   url: https://github.com/mb21/panwriter/releases/download/v0.8.10/PanWriter-Setup-0.8.10.exe.blockmap
 electron: 39.2.7
-method: src-package-lock
+method: which-electron-rg
 aur:
 - panwriter
 - panwriter-bin
@@ -45,11 +45,10 @@ homebrew: panwriter
 name: PanWriter
 electron_src: https://github.com/mb21/panwriter/archive/refs/tags/v0.8.10.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Amb21%2Fpanwriter+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/mb21/panwriter/releases/download/v0.8.10/PanWriter-0.8.10-arm64.dmg
+  found_in: PanWriter-0.8.10-arm64.dmg
+  signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
 homebrew_deprecated: true
@@ -71,3 +70,13 @@ prefer_reason: no usable cask; the AUR -bin package (panwriter-bin) repackages t
   vendor binary
 aur_bin_versions:
   panwriter-bin: 0.8.10-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://github.com/mb21/panwriter/releases/download/v0.8.10/PanWriter-0.8.10-arm64.dmg
+  found_in: PanWriter-0.8.10-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 39.2.7@v0.8.10
+we_checked: 7080602ff656

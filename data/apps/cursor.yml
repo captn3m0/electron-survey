@@ -60,15 +60,27 @@ homepage: true
 aur_downloads:
 - url: https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/deb/amd64/deb/cursor_3.32.25_amd64.deb
   name: cursor_3.32.25_amd64.deb
+  arch: any
+  source: aur-bin
+- url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.sh
+  name: code.sh
+  arch: any
+  source: aur-bin
+- url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.mjs
+  name: code.mjs
+  arch: any
+  source: aur-bin
+- url: https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/linux/x64/deb/amd64/deb/cursor_3.33.17_amd64.deb
+  name: cursor_3.33.17_amd64.deb
   arch: x86_64
   source: aur-bin
-- url: https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/arm64/deb/arm64/deb/cursor_3.32.25_arm64.deb
-  name: cursor_3.32.25_arm64.deb
+- url: https://downloads.cursor.com/production/b4e9523beb0e43cb5d43c9f131b378ae54351879/linux/arm64/deb/arm64/deb/cursor_3.33.17_arm64.deb
+  name: cursor_3.33.17_arm64.deb
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
   cursor-bin: 3.32.25-1
-  cursor-early-access-bin: 3.32.25-1
+  cursor-early-access-bin: 3.33.17-1
 emudhra:
   status: blocked
   found: 8
@@ -76,9 +88,9 @@ emudhra:
   electron: 43.8.9
   source: https://downloads.cursor.com/production/d3b7354f6e7809088c6623719f50cfbdf33a048f/linux/x64/deb/amd64/deb/cursor_3.32.25_amd64.deb
   found_in: cursor_3.32.25_amd64.deb
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   checked_for: 43.8.9@
-we_checked: e86ce31282c1
+we_checked: d30860b616b5
 prefer: homebrew
 prefer_reason: cask cursor ships the vendor's own macOS build, so its binary shows
   the Electron actually released

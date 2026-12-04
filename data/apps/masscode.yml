@@ -25,8 +25,8 @@ packages:
 electron_src: https://github.com/antonreshetov/massCode/archive/refs/tags/v1.3.1.zip
 evidence:
   kind: binary
-  source: https://github.com/massCodeIO/massCode/releases/download/v5.9.1/massCode-5.9.1.AppImage
-  found_in: massCode-5.9.1.AppImage
+  source: https://github.com/massCodeIO/massCode/releases/download/v6.4.0/massCode-6.4.0-arm64.dmg
+  found_in: massCode-6.4.0-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   masscode-bin: 6.4.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.1.1
+  source: https://github.com/massCodeIO/massCode/releases/download/v6.4.0/massCode-6.4.0-arm64.dmg
+  found_in: massCode-6.4.0-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 34.1.1@v1.3.1
+we_checked: e8c1698e7857

@@ -20,15 +20,25 @@ downloads:
   url: https://github.com/OutlineFoundation/outline-apps/releases/download/v1.10.1/Outline-Client.AppImage
 - name: Outline-Client.exe
   url: https://github.com/OutlineFoundation/outline-apps/releases/download/v1.10.1/Outline-Client.exe
-electron: 19.1.9
+electron: 30.5.1
 method: which-electron-rg
 latest: v1.10.1
 src: https://github.com/OutlineFoundation/outline-apps/archive/refs/tags/v1.10.1.zip
 evidence:
   kind: binary
-  source: https://github.com/OutlineFoundation/outline-apps/releases/download/v1.10.1/Outline-Client.AppImage
-  found_in: Outline-Client.AppImage
+  source: https://s3.amazonaws.com/outline-releases/manager/macos/1.23.0/1/Outline-Manager.dmg
+  found_in: Outline-Manager.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
 last_commit: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.5.1
+  source: https://s3.amazonaws.com/outline-releases/manager/macos/1.23.0/1/Outline-Manager.dmg
+  found_in: Outline-Manager.dmg
+  checked: '2026-12-04'
+  checked_for: 30.5.1@v1.10.1
+we_checked: c529d5ad9aa8

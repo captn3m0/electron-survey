@@ -4,7 +4,7 @@ website: https://github.com/piec/elecwhat/
 repository: https://github.com/piec/elecwhat
 aur:
 - elecwhat-bin
-electron: 40.1.0
+electron: 44.11.1
 method: which-electron-rg
 latest: v1.16.2
 src: https://github.com/piec/elecwhat/archive/refs/tags/v1.16.2.zip
@@ -32,8 +32,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/piec/elecwhat/releases/download/v1.14.0/elecwhat-1.14.0.x86_64.rpm
-  found_in: elecwhat-1.14.0.x86_64.rpm
+  source: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.rpm
+  found_in: elecwhat-1.16.2.x86_64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
   elecwhat-bin: 1.16.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.1
+  source: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.rpm
+  found_in: elecwhat-1.16.2.x86_64.rpm
+  checked: '2026-12-04'
+  checked_for: 44.11.1@v1.16.2
+we_checked: 5edbbd4f8f32

@@ -21,7 +21,7 @@ packages:
   arch: x64
 aur:
 - restfox-bin
-electron: 29.4.2
+electron: 44.4.3
 method: which-electron-rg
 homebrew: restfox
 downloads:
@@ -47,8 +47,8 @@ latest: v0.42.0
 src: https://github.com/flawiddsouza/Restfox/archive/refs/tags/v0.42.0.zip
 evidence:
   kind: binary
-  source: https://github.com/flawiddsouza/Restfox/releases/download/v0.40.0/Restfox-0.40.0-1.x86_64.rpm
-  found_in: Restfox-0.40.0-1.x86_64.rpm
+  source: https://github.com/flawiddsouza/Restfox/releases/download/v0.42.0/Restfox-darwin-arm64-0.42.0.zip
+  found_in: Restfox-darwin-arm64-0.42.0.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -64,3 +64,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   restfox-bin: 0.42.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/flawiddsouza/Restfox/releases/download/v0.42.0/Restfox-darwin-arm64-0.42.0.zip
+  found_in: Restfox-darwin-arm64-0.42.0.zip
+  checked: '2026-12-04'
+  checked_for: 44.4.3@v0.42.0
+we_checked: 7ffed680d0a0

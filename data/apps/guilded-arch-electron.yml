@@ -16,3 +16,13 @@ evidence:
   source: https://www.guilded.gg/AppBuilds/mac/Guilded-1.0.9329126-release.dmg
   found_in: Guilded-1.0.9329126-release.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.0
+  source: https://www.guilded.gg/AppBuilds/mac/Guilded-1.0.9329126-release.dmg
+  found_in: Guilded-1.0.9329126-release.dmg
+  checked: '2026-12-04'
+  checked_for: 29.1.0@
+we_checked: b6a5e607b608

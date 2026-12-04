@@ -16,8 +16,18 @@ downloads:
   version: 9.2.75.1001
 evidence:
   kind: binary
-  source: https://pcclient.download.youku.com/iku_electron_client/youkuclient_setup_9.2.75.1001.dmg
-  found_in: youkuclient_setup_9.2.75.1001.dmg
+  source: https://pcclient.download.youku.com/iku_electron_client/youkuclient_setup_9.5.6.1001.dmg
+  found_in: youkuclient_setup_9.5.6.1001.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 14.2.0
+  source: https://pcclient.download.youku.com/iku_electron_client/youkuclient_setup_9.5.6.1001.dmg
+  found_in: youkuclient_setup_9.5.6.1001.dmg
+  checked: '2026-12-04'
+  checked_for: 14.2.0@
+we_checked: c28f559658c2

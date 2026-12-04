@@ -64,3 +64,13 @@ homebrew_deprecation_reason: unmaintained
 homebrew_disabled: true
 homebrew_disable_reason: unmaintained
 last_commit: '2024-06-21'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 7.1.9
+  source: https://github.com/notable/notable/releases/download/v1.8.4/Notable-1.8.4.AppImage
+  found_in: Notable-1.8.4.AppImage
+  checked: '2026-12-04'
+  checked_for: 7.1.9@v1.8.4
+we_checked: 1742a1848526

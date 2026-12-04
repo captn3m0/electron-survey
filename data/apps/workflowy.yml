@@ -42,9 +42,19 @@ electron: 38.8.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/workflowy/desktop/releases/download/v4.3.2607221820/WorkFlowy-x86_64.rpm
-  found_in: WorkFlowy-x86_64.rpm
+  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip
+  found_in: WorkFlowy.zip
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
 last_commit: '2026-12-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.8.6
+  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip
+  found_in: WorkFlowy.zip
+  checked: '2026-12-04'
+  checked_for: 38.8.6@v4.3.2612011046
+we_checked: f902333299d6

@@ -55,7 +55,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:core@13.5.0
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 latest: core@13.5.0
 src: https://github.com/Kong/insomnia/archive/refs/tags/core@13.5.0.zip
 downloads:

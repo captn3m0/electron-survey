@@ -51,3 +51,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.0.1
+  source: https://github.com/tympanix/Electorrent/releases/download/v2.16.0/Electorrent-2.16.0-universal.dmg
+  found_in: Electorrent-2.16.0-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 45.4.1@v2.17.3

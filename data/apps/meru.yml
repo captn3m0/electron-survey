@@ -71,14 +71,24 @@ downloads:
   url: https://github.com/zoidsh/meru/releases/download/v3.65.0/meru_3.65.0_amd64.deb
 - name: meru_3.65.0_arm64.deb
   url: https://github.com/zoidsh/meru/releases/download/v3.65.0/meru_3.65.0_arm64.deb
-electron: 43.1.1
+electron: 45.2.3
 method: which-electron-rg
 latest: v3.65.0
 src: https://github.com/timche/gmail-desktop/archive/refs/tags/v3.65.0.zip
 evidence:
   kind: binary
-  source: https://github.com/zoidsh/meru/releases/download/v3.56.3/meru-3.56.3.aarch64.rpm
-  found_in: meru-3.56.3.aarch64.rpm
+  source: https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-3.65.0-arm64.dmg
+  found_in: Meru-3.65.0-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-11-29'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-3.65.0-arm64.dmg
+  found_in: Meru-3.65.0-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 45.2.3@v3.65.0
+we_checked: a905bf319c18

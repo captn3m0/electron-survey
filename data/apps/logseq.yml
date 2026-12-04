@@ -22,94 +22,94 @@ packages:
 aur:
 - logseq-desktop-electron-bin
 - logseq-desktop-git
-electron: 42.3.0
+electron: 42.11.16
 method: which-electron-rg
 homebrew: logseq
 downloads:
 - name: latest-arm64-mac.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-arm64-mac.yml
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-arm64-mac.yml
 - name: latest-arm64.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-arm64.yml
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-arm64.yml
 - name: latest-linux-arm64.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-linux-arm64.yml
-  checksum: 3ea67f61ea86ef77e4b994d9336b706fdf2fb0c2d7327e3a8cbdd28e5c8a6764
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-linux-arm64.yml
+  checksum: 6c8fe0e92fc589f04af4c1c5a1712b08de495aecb6620ca6e2a893daf7f22c68
 - name: latest-linux.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-linux.yml
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-linux.yml
 - name: latest-x64-mac.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-x64-mac.yml
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-x64-mac.yml
 - name: latest-x64.yml
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/latest-x64.yml
-- name: Logseq-android-2.0.2.apk
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-android-2.0.2.apk
-  checksum: e011983cdea2946711dd6ff35b00cff3321cd4f8937fee3f42e718f3aa6226e0
-- name: Logseq-darwin-arm64-2.0.2.dmg
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg
-  checksum: b9a16b6ddef1659aa3c2301ce37a0336377644bbf1016051e3d19d1a66776314
-- name: Logseq-darwin-arm64-2.0.2.dmg.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg.blockmap
-  checksum: 903bebe41982a98d227e48427ff583c733ed3ce09b882594204c87e80ec0baf2
-- name: Logseq-darwin-arm64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.zip
-  checksum: ffd6e086ba6f68a4748f80eaa8b38244a9cf78b05c076343d75e0230fe9440b4
-- name: Logseq-darwin-arm64-2.0.2.zip.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.zip.blockmap
-  checksum: cf93a9cfeb72c810fd5227fef372c951c38c1c65158fc20e2fd66007d60cf8dd
-- name: Logseq-darwin-x64-2.0.2.dmg
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.dmg
-  checksum: 7c3682b2e73ac69f531012e37f09633a4200abc3de54efca630fa6aafefc27a9
-- name: Logseq-darwin-x64-2.0.2.dmg.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.dmg.blockmap
-  checksum: 3d140a0c4f0fa037c2cbee08d035a4fd930128887907e3fccf1f4036fb0f4584
-- name: Logseq-darwin-x64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.zip
-  checksum: 5bb0e643ac81dd0bfb458f4fc70b5ad9b12e5d5b44f426679f56cf25cb66dc99
-- name: Logseq-darwin-x64-2.0.2.zip.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-x64-2.0.2.zip.blockmap
-  checksum: bb3fbd1674dd99159a8c80afa60e5fc266b792d9d54d3bc0d87f765e7ebd1079
-- name: Logseq-linux-arm64-2.0.2.AppImage
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-arm64-2.0.2.AppImage
-  checksum: 371d1c9e66e6ade39e71bc60ab4d49458c83812f143b939ae26ba39663651634
-- name: Logseq-linux-arm64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-arm64-2.0.2.zip
-  checksum: 9f0404ea59f5af58874ed51c9291bde0ebd2b0ae65fe3259abfc42d3188904d5
-- name: Logseq-linux-x86_64-2.0.2.AppImage
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-x86_64-2.0.2.AppImage
-  checksum: 1335725626f6cbfbf3b00b7743a60356d2d7dad123cf00bbf974a9beef556870
-- name: Logseq-linux-x86_64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-linux-x86_64-2.0.2.zip
-  checksum: 289eadd4dfcbdd2ab71aeb6cf02a53d0b5d7340865c528b1434bef8001900a9a
-- name: Logseq-win-arm64-2.0.2-nsis.exe
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2-nsis.exe
-  checksum: 44f60959e0d2bb71f573a8fabd3f5dc7abb3ec6bb0457aeb680e643a775424b4
-- name: Logseq-win-arm64-2.0.2-nsis.exe.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2-nsis.exe.blockmap
-  checksum: fadec17958238ef2fec7857958d549796464384388958bc6da82e1f0be733eca
-- name: Logseq-win-arm64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-arm64-2.0.2.zip
-  checksum: 786592461878ae5969d38369f0d62d59061c31673d3aa58141c0c598456e3e9e
-- name: Logseq-win-x64-2.0.2-nsis.exe
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe
-  checksum: 5d7f52fa676a65cb91b88a688ff2705de629dd60a0530dc6c9119e97b463d853
-- name: Logseq-win-x64-2.0.2-nsis.exe.blockmap
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2-nsis.exe.blockmap
-  checksum: 20dceaed6cf5f9ab3e93c982383c5913ac212ab16d91fc31c761fb25804e8efb
-- name: Logseq-win-x64-2.0.2.zip
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-win-x64-2.0.2.zip
-  checksum: 3332383c730bf8c0bd6bda9d5c60b669399f3ce9a1bee688dda12bfaaa5457db
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/latest-x64.yml
+- name: Logseq-android-2.0.3.apk
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-android-2.0.3.apk
+  checksum: a7f16354b8364933b9417d57ab93a0cb7e3e620fe893245aa2a91dc2d4bf8f14
+- name: Logseq-darwin-arm64-2.0.3.dmg
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg
+  checksum: 8c60691da32234584d503d99aebcbc1bd2e606244f2cefc1bcf43c1c4e26dc79
+- name: Logseq-darwin-arm64-2.0.3.dmg.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg.blockmap
+  checksum: ee66209a1527711a8bbd5b2eab1025e01ceacbe98f90ce276854396ee10eff19
+- name: Logseq-darwin-arm64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.zip
+  checksum: f920605f2cde6ac54bbc4803c2fa6b3a6a60f5f2ef2c25adc853af7c7392b426
+- name: Logseq-darwin-arm64-2.0.3.zip.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.zip.blockmap
+  checksum: 54561f64c9270426453d5362d95579de03f64136ae93f3ce9ae2714486d14831
+- name: Logseq-darwin-x64-2.0.3.dmg
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.dmg
+  checksum: 54c8ebe48967b56fa9fe4faef258c089a3952e1aec87f23b55458b6d72f179bf
+- name: Logseq-darwin-x64-2.0.3.dmg.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.dmg.blockmap
+  checksum: 9689c755e2bc9e2b43d75ac7784485a83c22123cc557ce2f1118e8cbbf914874
+- name: Logseq-darwin-x64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip
+  checksum: 9a61d7c682750f6f436a38a0efbc4734bf779f3ca3584d98e1e7922654c34304
+- name: Logseq-darwin-x64-2.0.3.zip.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.zip.blockmap
+  checksum: 3ee5fe4d758b3f251bd655a1bbf4f7fa08b7b259f9f66256a71935251058edc6
+- name: Logseq-linux-arm64-2.0.3.AppImage
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.AppImage
+  checksum: 8092101de574fbcd4e4a631f12f845e472dd32a920940eb0688045450e3aa36a
+- name: Logseq-linux-arm64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-arm64-2.0.3.zip
+  checksum: e2f78fe9c5ef19dd9e51f4141c6d0e68a1e19ba58856510c5034aca8aeaa8d19
+- name: Logseq-linux-x86_64-2.0.3.AppImage
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.AppImage
+  checksum: d01f5dfc0c0eda998e4b9ce3affc12495735c52f26611dee5b530ca8c5b8d4ac
+- name: Logseq-linux-x86_64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-linux-x86_64-2.0.3.zip
+  checksum: 7ddcd94ab916101a6c5552c412a1868a1da5e4a296a0a4ae38280b8030136fc5
+- name: Logseq-win-arm64-2.0.3-nsis.exe
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3-nsis.exe
+  checksum: dd8c255102a0177a548c3588e2629ae67a2e89fdf7f9d1593a87c43f82ac90ee
+- name: Logseq-win-arm64-2.0.3-nsis.exe.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3-nsis.exe.blockmap
+  checksum: 76c52406ba9a404d22bf615a11166f71016b8baf8307a73e278f0d398ec20f28
+- name: Logseq-win-arm64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-arm64-2.0.3.zip
+  checksum: 936086797452632efa676792b77fb2d3207f23e59fc3b83da1daeb636773e3fe
+- name: Logseq-win-x64-2.0.3-nsis.exe
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3-nsis.exe
+  checksum: a0a8a801f57440467ff8a4135ad7492da8887c5cf4e2566180b1433ddf135ba8
+- name: Logseq-win-x64-2.0.3-nsis.exe.blockmap
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3-nsis.exe.blockmap
+  checksum: ae24e7ad9c430fb43931821570357e10b3168a0f86910c9865696449311dc417
+- name: Logseq-win-x64-2.0.3.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-win-x64-2.0.3.zip
+  checksum: 52448cfb508d8a1fe393437485744c398420cb21631782ec3599afd57936861a
 - name: SHA256SUMS.txt
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/SHA256SUMS.txt
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/SHA256SUMS.txt
 - name: VERSION
-  url: https://github.com/logseq/logseq/releases/download/2.0.2/VERSION
-latest: 2.0.2
-src: https://github.com/logseq/logseq/archive/refs/tags/2.0.2.zip
+  url: https://github.com/logseq/logseq/releases/download/2.0.3/VERSION
+latest: 2.0.3
+src: https://github.com/logseq/logseq/archive/refs/tags/2.0.3.zip
 evidence:
   kind: binary
-  source: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg
-  found_in: Logseq-darwin-arm64-2.0.2.dmg
+  source: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg
+  found_in: Logseq-darwin-arm64-2.0.3.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 aur_downloads:
 - url: https://github.com/logseq/logseq/releases/download/0.10.15/Logseq-linux-arm64-0.10.15.zip
   name: Logseq-linux-arm64-0.10.15.zip
@@ -122,12 +122,12 @@ aur_downloads:
 aur_bin_versions:
   logseq-desktop-electron-bin: 0.10.15-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 42.3.0
-  source: https://github.com/logseq/logseq/releases/download/2.0.2/Logseq-darwin-arm64-2.0.2.dmg
-  found_in: Logseq-darwin-arm64-2.0.2.dmg
-  checked: '2026-12-03'
-  checked_for: 42.3.0@2.0.2
-we_checked: cd4496790314
+  electron: 42.11.16
+  source: https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg
+  found_in: Logseq-darwin-arm64-2.0.3.dmg
+  checked: '2026-12-04'
+  checked_for: 42.11.16@2.0.3
+we_checked: f2cad59d07c0
