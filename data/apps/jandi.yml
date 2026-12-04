@@ -14,3 +14,13 @@ evidence:
   source: https://cdn.jandi.com/jandi-pc/download/JANDI-arm64.dmg
   found_in: JANDI-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.3
+  source: https://cdn.jandi.com/jandi-pc/download/JANDI-arm64.dmg
+  found_in: JANDI-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 21.4.3@
+we_checked: a7b45937decf

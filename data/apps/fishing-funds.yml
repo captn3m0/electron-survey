@@ -29,7 +29,7 @@ downloads:
 - name: latest.yml
   url: https://github.com/1zilc/fishing-funds/releases/download/v8.8.0/latest.yml
 electron: 40.0.0
-method: src-pnpm-lock
+method: which-electron-rg
 aur:
 - fishing-funds-bin
 - fishing-funds-git
@@ -37,11 +37,10 @@ homebrew: fishing-funds
 name: Fishing Funds
 electron_src: https://github.com/1zilc/fishing-funds/archive/refs/tags/v8.8.0.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3A1zilc%2Ffishing-funds+path%3Apnpm-lock.yaml+electron&type=code
-  found_in: pnpm-lock.yaml
-  signal: electron pinned in pnpm-lock.yaml
-  reconstructed: true
+  kind: binary
+  source: https://github.com/1zilc/fishing-funds/releases/download/v8.8.0/Fishing-Funds-8.8.0-arm64.dmg
+  found_in: Fishing-Funds-8.8.0-arm64.dmg
+  signal: which-electron rg signal
 brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
@@ -66,3 +65,13 @@ prefer_reason: no usable cask; the AUR -bin package (fishing-funds-bin) repackag
   the vendor binary
 aur_bin_versions:
   fishing-funds-bin: 8.8.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/1zilc/fishing-funds/releases/download/v8.8.0/Fishing-Funds-8.8.0-arm64.dmg
+  found_in: Fishing-Funds-8.8.0-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 40.0.0@v8.8.0
+we_checked: b2ccf406760d

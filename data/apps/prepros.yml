@@ -23,8 +23,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://downloads.prepros.io/v7/7.39.0/Prepros-Mac-7.39.0.zip
-  found_in: Prepros-Mac-7.39.0.zip
+  source: https://downloads.prepros.io/v7/7.40.8/Prepros-Mac-7.40.8.zip
+  found_in: Prepros-Mac-7.40.8.zip
   signal: which-electron rg signal
 aur_bin_versions:
   prepros-bin: 7.40.6-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.1.0
+  source: https://downloads.prepros.io/v7/7.40.8/Prepros-Mac-7.40.8.zip
+  found_in: Prepros-Mac-7.40.8.zip
+  checked: '2026-12-04'
+  checked_for: 25.1.0@
+we_checked: 8b6c58a9c199

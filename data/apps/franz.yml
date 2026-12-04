@@ -32,7 +32,7 @@ electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.0/Franz-arm64.dmg
+  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.1/Franz-arm64.dmg
   found_in: Franz-arm64.dmg
   signal: which-electron rg signal
 homepage: true
@@ -50,8 +50,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.0/Franz-arm64.dmg
+  source: https://github.com/meetfranz/franz-6/releases/download/v6.12.1/Franz-arm64.dmg
   found_in: Franz-arm64.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   checked_for: 44.10.0@
-we_checked: 0101be8add51
+we_checked: 781c1d02588e

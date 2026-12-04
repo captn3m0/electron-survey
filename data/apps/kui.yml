@@ -37,7 +37,7 @@ homebrew_deprecation_reason: discontinued
 last_commit: '2025-07-12'
 evidence:
   kind: binary
-  source: https://github.com/kubernetes-retired/kui/releases/download/v13.1.4/Kui-darwin-arm64.tar.bz2
+  source: https://github.com/kubernetes-sigs/kui/releases/download/v13.1.4/Kui-darwin-arm64.tar.bz2
   found_in: Kui-darwin-arm64.tar.bz2
   signal: which-electron rg signal
 homebrew_disabled: true
@@ -46,3 +46,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/kubernetes-sigs/kui
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.2.1
+  source: https://github.com/kubernetes-sigs/kui/releases/download/v13.1.4/Kui-darwin-arm64.tar.bz2
+  found_in: Kui-darwin-arm64.tar.bz2
+  checked: '2026-12-04'
+  checked_for: 22.2.1@v13.1.4
+we_checked: c6476d2cfcd5

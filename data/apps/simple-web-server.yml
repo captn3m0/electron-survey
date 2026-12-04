@@ -68,8 +68,8 @@ latest: v1.2.17
 src: https://github.com/terreng/simple-web-server/archive/refs/tags/v1.2.17.zip
 evidence:
   kind: binary
-  source: https://github.com/terreng/simple-web-server/releases/download/v1.2.17/Simple-Web-Server-Linux-1.2.17-amd64.deb
-  found_in: Simple-Web-Server-Linux-1.2.17-amd64.deb
+  source: https://github.com/terreng/simple-web-server/releases/download/v1.2.17/Simple-Web-Server-macOS-1.2.17-arm64.dmg
+  found_in: Simple-Web-Server-macOS-1.2.17-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-07-20'
@@ -88,3 +88,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   simple-web-server-bin: 1.2.17-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.2.2
+  source: https://github.com/terreng/simple-web-server/releases/download/v1.2.17/Simple-Web-Server-macOS-1.2.17-arm64.dmg
+  found_in: Simple-Web-Server-macOS-1.2.17-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 38.2.2@v1.2.17
+we_checked: 308655031bc3

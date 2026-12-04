@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   calmly-writer-bin: 3.0.9-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.1.1
+  source: https://www.calmlywriter.com/releases/Calmly%20Writer-2.0.66-arm64.dmg
+  found_in: Calmly%20Writer-2.0.66-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 34.1.1@
+we_checked: 589b43dd8275

@@ -26,3 +26,13 @@ homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.3.1
+  source: https://tetr.io/about/desktop/builds/10/TETR.IO%20Setup%20arm64.dmg
+  found_in: TETR.IO%20Setup%20arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 37.3.1@
+we_checked: 24899d4fe2fb

@@ -25,3 +25,13 @@ evidence:
   signal: which-electron rg signal
 aur_bin_versions:
   buckets-bin: 0.80.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.7
+  source: https://github.com/buckets/application/releases/download/v0.80.0/Buckets-arm64-0.80.0.dmg
+  found_in: Buckets-arm64-0.80.0.dmg
+  checked: '2026-12-04'
+  checked_for: 26.6.7@
+we_checked: a2322e678323

@@ -34,3 +34,13 @@ evidence:
   source: https://github.com/czytelny/backlog/releases/download/v1.8.0/Backlog-darwin-x64.zip
   found_in: Backlog-darwin-x64.zip
   signal: which-electron version_file signal (3 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 2.0.6
+  source: https://github.com/czytelny/backlog/releases/download/v1.8.0/Backlog-darwin-x64.zip
+  found_in: Backlog-darwin-x64.zip
+  checked: '2026-12-04'
+  checked_for: 2.0.6@v1.8.0
+we_checked: 005b75652a0c

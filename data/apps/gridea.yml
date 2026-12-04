@@ -50,10 +50,20 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/getgridea/gridea/releases/download/v0.9.3/Gridea-0.9.3.AppImage
-  found_in: Gridea-0.9.3.AppImage
+  source: https://github.com/getgridea/gridea/releases/download/v0.9.3/Gridea-0.9.3.dmg
+  found_in: Gridea-0.9.3.dmg
   signal: which-electron fingerprint signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   gridea-bin: 0.9.3-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 7.3.3
+  source: https://github.com/getgridea/gridea/releases/download/v0.9.3/Gridea-0.9.3.dmg
+  found_in: Gridea-0.9.3.dmg
+  checked: '2026-12-04'
+  checked_for: 7.3.3@v0.9.3
+we_checked: d062698aae3d

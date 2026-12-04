@@ -8,12 +8,22 @@ downloads:
   name: sejda-desktop_7.9.3_arm64.dmg
   version: 7.9.3
 name: Sejda PDF Desktop
-electron: 37.3.1
+electron: 43.8.10
 method: which-electron-rg
 aur_votes: 10
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://downloads.sejda-cdn.com/sejda-desktop_7.9.3_arm64.dmg
-  found_in: sejda-desktop_7.9.3_arm64.dmg
+  source: https://downloads.sejda-cdn.com/sejda-desktop_7.10.2_arm64.dmg
+  found_in: sejda-desktop_7.10.2_arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.10
+  source: https://downloads.sejda-cdn.com/sejda-desktop_7.10.2_arm64.dmg
+  found_in: sejda-desktop_7.10.2_arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 43.8.10@
+we_checked: 8b1fa815c081

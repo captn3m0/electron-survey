@@ -21,7 +21,7 @@ downloads:
   url: https://github.com/mapache-soft/renamer-7-releases/releases/download/v7.4.0/Renamer-Setup-7.4.0.exe
 - name: Renamer-Setup-7.4.0.exe.blockmap
   url: https://github.com/mapache-soft/renamer-7-releases/releases/download/v7.4.0/Renamer-Setup-7.4.0.exe.blockmap
-electron: 42.5.0
+electron: 45.1.0
 method: which-electron-rg
 latest: v7.4.0
 src: https://github.com/incbee/renamer-7-releases/archive/refs/tags/v7.4.0.zip
@@ -29,6 +29,16 @@ brew_installs: 100
 last_commit: '2026-11-02'
 evidence:
   kind: binary
-  source: https://github.com/mapache-soft/renamer-7-releases/releases/download/v7.3.2/Renamer-7.3.2-universal-mac.zip
-  found_in: Renamer-7.3.2-universal-mac.zip
+  source: https://github.com/incbee/renamer-7-releases/releases/download/v7.4.0/Renamer-7.4.0-universal-mac.zip
+  found_in: Renamer-7.4.0-universal-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.1.0
+  source: https://github.com/incbee/renamer-7-releases/releases/download/v7.4.0/Renamer-7.4.0-universal-mac.zip
+  found_in: Renamer-7.4.0-universal-mac.zip
+  checked: '2026-12-04'
+  checked_for: 45.1.0@v7.4.0
+we_checked: acc1b067b4f5

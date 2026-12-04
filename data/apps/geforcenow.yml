@@ -6,7 +6,7 @@ aur:
 - geforcenow-electron
 additionalAUR:
 - geforcenow-electron-bin
-electron: 39.8.5
+electron: 45.0.0
 method: which-electron-rg
 latest: v3.1.1
 src: https://github.com/hmlendea/gfn-electron/archive/refs/tags/v3.1.1.zip
@@ -24,9 +24,19 @@ downloads:
 - name: latest-linux.yml
   url: https://github.com/hmlendea/gfn-electron/releases/download/v3.1.1/latest-linux.yml
 aur_votes: 10
-last_commit: '2026-11-15'
+last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/hmlendea/gfn-electron/releases/download/v3.0.1/geforcenow-electron_3.0.1_linux.AppImage
-  found_in: geforcenow-electron_3.0.1_linux.AppImage
+  source: https://github.com/hmlendea/gfn-electron/releases/download/v3.1.1/geforcenow-electron_3.1.1_linux_arm64.AppImage
+  found_in: geforcenow-electron_3.1.1_linux_arm64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.0.0
+  source: https://github.com/hmlendea/gfn-electron/releases/download/v3.1.1/geforcenow-electron_3.1.1_linux_arm64.AppImage
+  found_in: geforcenow-electron_3.1.1_linux_arm64.AppImage
+  checked: '2026-12-04'
+  checked_for: 45.0.0@v3.1.1
+we_checked: 34a7346f6a54

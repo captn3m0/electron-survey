@@ -14,12 +14,22 @@ downloads:
 - url: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/arm64/Voiden-darwin-arm64-2.2.2.zip
   name: Voiden-darwin-arm64-2.2.2.zip
   version: 2.2.2
-electron: 39.8.8
+electron: 44.9.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/arm64/Voiden-darwin-arm64-2.2.2.zip
-  found_in: Voiden-darwin-arm64-2.2.2.zip
+  source: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/arm64/Voiden-darwin-arm64-2.4.1.zip
+  found_in: Voiden-darwin-arm64-2.4.1.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.9.3
+  source: https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/arm64/Voiden-darwin-arm64-2.4.1.zip
+  found_in: Voiden-darwin-arm64-2.4.1.zip
+  checked: '2026-12-04'
+  checked_for: 44.9.3@
+we_checked: ad9e4cf5d3fa

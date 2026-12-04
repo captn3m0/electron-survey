@@ -11,3 +11,18 @@ name: CatLight
 electron: 19.0.8
 method: which-electron-rg
 brew_installs: 10
+evidence:
+  kind: binary
+  source: https://download.catlight.io/rel/mac/release/CatLightSetup-3.10.1.dmg
+  found_in: CatLightSetup-3.10.1.dmg
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.0.8
+  source: https://download.catlight.io/rel/mac/release/CatLightSetup-3.10.1.dmg
+  found_in: CatLightSetup-3.10.1.dmg
+  checked: '2026-12-04'
+  checked_for: 19.0.8@
+we_checked: 2b1469aa26b3

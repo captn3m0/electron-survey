@@ -7,7 +7,7 @@ aur:
 additionalAUR:
 - pear-desktop-noads-git
 - pear-desktop-git
-electron: 42.5.0
+electron: 45.3.2
 method: which-electron-rg
 latest: v3.12.1
 src: https://github.com/pear-devs/pear-desktop/archive/refs/tags/v3.12.1.zip
@@ -64,6 +64,16 @@ aur_votes: 10
 last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/pear-devs/pear-desktop/releases/download/v3.12.0/youtube-music-3.12.0.aarch64.rpm
-  found_in: youtube-music-3.12.0.aarch64.rpm
+  source: https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music-3.12.1.aarch64.rpm
+  found_in: youtube-music-3.12.1.aarch64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://github.com/pear-devs/pear-desktop/releases/download/v3.12.1/youtube-music-3.12.1.aarch64.rpm
+  found_in: youtube-music-3.12.1.aarch64.rpm
+  checked: '2026-12-04'
+  checked_for: 45.3.2@v3.12.1
+we_checked: 2a12cfb7558a

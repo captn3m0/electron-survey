@@ -18,6 +18,16 @@ aur_votes: 10
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://update.send-anywhere.com/osx_downloads/SendAnywhere_1783999839.dmg
-  found_in: SendAnywhere_1783999839.dmg
+  source: https://update.send-anywhere.com/osx_downloads/SendAnywhere_1796173552.dmg
+  found_in: SendAnywhere_1796173552.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.3.0
+  source: https://update.send-anywhere.com/osx_downloads/SendAnywhere_1796173552.dmg
+  found_in: SendAnywhere_1796173552.dmg
+  checked: '2026-12-04'
+  checked_for: 41.3.0@
+we_checked: 6c6b4e9893ba

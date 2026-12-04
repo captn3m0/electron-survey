@@ -24,6 +24,16 @@ brew_installs: 10
 last_commit: '2026-10-08'
 evidence:
   kind: binary
-  source: https://github.com/nimblenote/nimblenote/releases/download/v3.2.2/nimblenote-3.2.2.zip
-  found_in: nimblenote-3.2.2.zip
+  source: https://github.com/nimblenote/nimblenote/releases/download/v3.2.2/nimblenote-3.2.2.dmg
+  found_in: nimblenote-3.2.2.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://github.com/nimblenote/nimblenote/releases/download/v3.2.2/nimblenote-3.2.2.dmg
+  found_in: nimblenote-3.2.2.dmg
+  checked: '2026-12-04'
+  checked_for: 19.1.9@v3.2.2
+we_checked: e722650b5aff

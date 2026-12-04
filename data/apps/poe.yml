@@ -23,3 +23,13 @@ brew_installs: 100
 prefer: homebrew
 prefer_reason: cask poe ships the vendor's own macOS build, so its binary shows the
   Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.4
+  source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.45.zip
+  found_in: 1.1.45.zip
+  checked: '2026-12-04'
+  checked_for: 37.2.4@
+we_checked: 452af09c959f

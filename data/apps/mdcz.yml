@@ -32,6 +32,6 @@ evidence:
   source: https://github.com/ShotHeadman/mdcz/releases/download/v0.11.0/MDCz-0.11.0.AppImage
   found_in: MDCz-0.11.0.AppImage
   signal: which-electron rg signal
-last_commit: '2026-11-30'
+last_commit: '2026-12-03'
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

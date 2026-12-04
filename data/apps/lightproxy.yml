@@ -27,3 +27,12 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2023-03-06'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.1.5
+  source: https://github.com/alibaba/lightproxy/releases/download/v1.1.41/LightProxy-1.1.41.dmg
+  found_in: LightProxy-1.1.41.dmg
+  checked: '2026-12-04'
+  checked_for: 10.1.5@v1.1.41

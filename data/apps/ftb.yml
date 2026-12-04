@@ -3,7 +3,7 @@ name: Ftb
 website: https://feed-the-beast.com/ftb-app
 aur:
 - ftb-app
-electron: 39.6.1
+electron: 39.8.10
 method: which-electron-rg
 homebrew: feed-the-beast
 downloads:
@@ -13,9 +13,19 @@ downloads:
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://piston.feed-the-beast.com/app/ftb-app-macos-1.30.0-arm64.dmg
-  found_in: ftb-app-macos-1.30.0-arm64.dmg
+  source: https://piston.feed-the-beast.com/app/ftb-app-macos-1.30.3-arm64.dmg
+  found_in: ftb-app-macos-1.30.3-arm64.dmg
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask feed-the-beast ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://piston.feed-the-beast.com/app/ftb-app-macos-1.30.3-arm64.dmg
+  found_in: ftb-app-macos-1.30.3-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 39.8.10@
+we_checked: 0c626db3a3c3

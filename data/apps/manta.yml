@@ -50,3 +50,13 @@ evidence:
   source: https://github.com/hql287/Manta/releases/download/v1.1.4/Manta-1.1.4-x86_64.AppImage
   found_in: Manta-1.1.4-x86_64.AppImage
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.7.10
+  source: https://github.com/hql287/Manta/releases/download/v1.1.4/Manta-1.1.4-x86_64.AppImage
+  found_in: Manta-1.1.4-x86_64.AppImage
+  checked: '2026-12-04'
+  checked_for: 1.7.10@v1.1.4
+we_checked: fba31f7f24b8

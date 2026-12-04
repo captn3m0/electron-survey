@@ -30,3 +30,13 @@ unmaintained_checked: '2026-08-28'
 prefer: homebrew
 prefer_reason: cask datasette-desktop ships the vendor's own macOS build, so its binary
   shows the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.1.3
+  source: https://github.com/simonw/datasette-app/releases/download/0.2.3/Datasette.app.zip
+  found_in: Datasette.app.zip
+  checked: '2026-12-04'
+  checked_for: 20.1.3@0.2.3
+we_checked: 7927b9be868e

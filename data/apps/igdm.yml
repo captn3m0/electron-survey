@@ -44,7 +44,7 @@ downloads:
 - name: latest.yml
   url: https://github.com/igdmapps/igdm/releases/download/v3.0.4/latest.yml
 electron: 10.4.2
-method: which-electron-rg
+method: which-electron-fingerprint
 latest: v3.0.4
 src: https://github.com/igdmapps/igdm/archive/refs/tags/v3.0.4.zip
 aur_votes: 1
@@ -54,8 +54,18 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2025-10-03'
 evidence:
   kind: binary
-  source: https://github.com/igdmapps/igdm/releases/download/v3.0.4/IGdm_3.0.4_amd64.deb
-  found_in: IGdm_3.0.4_amd64.deb
-  signal: which-electron rg signal
+  source: https://github.com/ifedapoolarewaju/igdm/releases/download/v3.0.4/IGdm-3.0.4.dmg
+  found_in: IGdm-3.0.4.dmg
+  signal: which-electron fingerprint signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.4.2
+  source: https://github.com/ifedapoolarewaju/igdm/releases/download/v3.0.4/IGdm-3.0.4.dmg
+  found_in: IGdm-3.0.4.dmg
+  checked: '2026-12-04'
+  checked_for: 10.4.2@v3.0.4
+we_checked: ffb3320ee646

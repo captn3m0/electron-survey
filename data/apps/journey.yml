@@ -35,8 +35,8 @@ brew_installs: 100
 last_commit: '2021-01-18'
 evidence:
   kind: binary
-  source: https://github.com/2-App-Studio/journey-releases/releases/download/v2.14.6/journey-2.14.6-full-ia32.nupkg
-  found_in: journey-2.14.6-full-ia32.nupkg
+  source: https://github.com/2-App-Studio/journey-releases/releases/download/v2.14.6/Journey-darwin-2.14.6.zip
+  found_in: Journey-darwin-2.14.6.zip
   signal: which-electron fingerprint signal (2 signals agreed)
 emudhra:
   status: missing
@@ -45,5 +45,6 @@ emudhra:
   electron: 6.1.7
   source: https://github.com/2-App-Studio/journey-releases/releases/download/v2.14.6/Journey-darwin-2.14.6.zip
   found_in: Journey-darwin-2.14.6.zip
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   checked_for: 6.1.7@v2.14.6
+we_checked: 43ef1a5087db

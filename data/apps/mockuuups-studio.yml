@@ -19,3 +19,13 @@ evidence:
   source: https://binaries.mockuuups.com/Mockuuups%20Studio-3.7.0-arm64-mac.zip
   found_in: Mockuuups%20Studio-3.7.0-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.2.1
+  source: https://binaries.mockuuups.com/Mockuuups%20Studio-3.7.0-arm64-mac.zip
+  found_in: Mockuuups%20Studio-3.7.0-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 13.2.1@
+we_checked: 1e1ec89af691

@@ -55,8 +55,8 @@ latest: v0.11.0
 src: https://github.com/cerebroapp/cerebro/archive/refs/tags/v0.11.0.zip
 evidence:
   kind: binary
-  source: https://github.com/cerebroapp/cerebro/releases/download/v0.11.0/Cerebro-0.11.0.AppImage
-  found_in: Cerebro-0.11.0.AppImage
+  source: https://github.com/cerebroapp/cerebro/releases/download/v0.11.0/cerebro-0.11.0.dmg
+  found_in: cerebro-0.11.0.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 10
@@ -76,3 +76,13 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   cerebro-bin: 0.11.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.2.0
+  source: https://github.com/cerebroapp/cerebro/releases/download/v0.11.0/cerebro-0.11.0.dmg
+  found_in: cerebro-0.11.0.dmg
+  checked: '2026-12-04'
+  checked_for: 20.2.0@v0.11.0
+we_checked: 67b30fde51a2

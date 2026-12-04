@@ -48,16 +48,25 @@ downloads:
 latest: v5.0.1
 src: https://github.com/felixrieseberg/windows95/archive/refs/tags/v5.0.1.zip
 electron: 41.2.0
-method: src-package-lock
+method: which-electron-rg
 electron_src: https://github.com/felixrieseberg/windows95/archive/refs/tags/v5.0.1.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Afelixrieseberg%2Fwindows95+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/felixrieseberg/windows95/releases/download/v5.0.1/windows95-darwin-arm64-5.0.1.zip
+  found_in: windows95-darwin-arm64-5.0.1.zip
+  signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-09-11'
 prefer: homebrew
 prefer_reason: cask windows95 ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.2.0
+  source: https://github.com/felixrieseberg/windows95/releases/download/v5.0.1/windows95-darwin-arm64-5.0.1.zip
+  found_in: windows95-darwin-arm64-5.0.1.zip
+  checked: '2026-12-04'
+  checked_for: 41.2.0@v5.0.1
+we_checked: 0ce19dcaf7ed

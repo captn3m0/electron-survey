@@ -17,7 +17,7 @@ downloads:
   name: SPlayer-4.9.4.dmg
   version: 4.9.4
 aur_votes: 1
-brew_installs: 10
+brew_installs: 100
 aur_downloads:
 - url: https://github.com/imsyy/SPlayer/releases/download/v3.1.1/splayer-3.1.1-aarch64.rpm
   name: splayer-3.1.1-aarch64.rpm
@@ -34,3 +34,13 @@ evidence:
   signal: which-electron rg signal
 aur_bin_versions:
   splayer-bin: 3.1.1-1
+we_checked: 838ed6f70acb
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 7.3.3
+  source: https://github.com/chiflix/splayerx/releases/download/4.9.4/SPlayer-4.9.4.dmg
+  found_in: SPlayer-4.9.4.dmg
+  checked: '2026-12-04'
+  checked_for: 41.7.1@

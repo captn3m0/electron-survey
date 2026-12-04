@@ -10,11 +10,21 @@ downloads:
 - url: https://app-updates.godspeedapp.com/1.9.19%2FGodspeed.zip
   name: 1.9.19%2FGodspeed.zip
   version: 1.9.19
-electron: 37.10.3
+electron: 43.0.0
 method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://app-updates.godspeedapp.com/1.9.19%2FGodspeed.zip
-  found_in: 1.9.19%2FGodspeed.zip
+  source: https://app-updates.godspeedapp.com/1.9.24%2FGodspeed.zip
+  found_in: 1.9.24%2FGodspeed.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.0.0
+  source: https://app-updates.godspeedapp.com/1.9.24%2FGodspeed.zip
+  found_in: 1.9.24%2FGodspeed.zip
+  checked: '2026-12-04'
+  checked_for: 43.0.0@
+we_checked: df15b52e1486

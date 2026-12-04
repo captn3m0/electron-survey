@@ -39,3 +39,13 @@ homebrew_disabled: true
 homebrew_disable_reason: unreachable
 aur_bin_versions:
   tencent-docs-bin: 3.10.29-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.2.5
+  source: https://desktop.docs.qq.com/Installer/30001/3.10.1/TencentDocs-arm64.dmg
+  found_in: TencentDocs-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 32.2.5@
+we_checked: 855459198ad6

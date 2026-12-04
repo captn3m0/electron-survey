@@ -11,11 +11,21 @@ downloads:
 - url: https://static.mypikpak.com/mac/PikPak-v2.2.1.2340-arm64.zip
   name: PikPak-v2.2.1.2340-arm64.zip
   version: 2.2.1.2340
-electron: 42.4.0
+electron: 43.8.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://static.mypikpak.com/mac/PikPak-v2.2.1.2340-arm64.zip
-  found_in: PikPak-v2.2.1.2340-arm64.zip
+  source: https://static.mypikpak.com/mac/PikPak-v2.7.2.2492-arm64.zip
+  found_in: PikPak-v2.7.2.2492-arm64.zip
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.6
+  source: https://static.mypikpak.com/mac/PikPak-v2.7.2.2492-arm64.zip
+  found_in: PikPak-v2.7.2.2492-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 43.8.6@
+we_checked: d7f12a1500fe

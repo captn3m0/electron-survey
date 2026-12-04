@@ -28,5 +28,6 @@ emudhra:
   electron: 30.0.4
   source: https://github.com/inkle/inky/releases/download/0.15.2/inky.dmg
   found_in: inky.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   checked_for: 30.0.4@
+we_checked: dd7220d7b99d

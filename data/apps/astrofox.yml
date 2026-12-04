@@ -9,7 +9,7 @@ packages:
   os: macos
 additionalAUR:
 - astrofox-bin
-electron: 16.0.7
+electron: 39.8.10
 method: which-electron-rg
 homebrew: astrofox
 downloads:
@@ -21,6 +21,16 @@ aur_votes: 1
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://files.astrofox.io/download/Astrofox-1.4.0.dmg
-  found_in: Astrofox-1.4.0.dmg
+  source: https://github.com/astrofox-io/astrofox/releases/download/v2.0.0/Astrofox-mac-arm64.dmg
+  found_in: Astrofox-mac-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://github.com/astrofox-io/astrofox/releases/download/v2.0.0/Astrofox-mac-arm64.dmg
+  found_in: Astrofox-mac-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 39.8.10@
+we_checked: 6f04fad8bd75

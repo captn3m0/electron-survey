@@ -42,3 +42,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/L-U-M-E-N/lumen-desktop
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.0
+  source: https://github.com/L-U-M-E-N/lumen-desktop/releases/download/1.2.2/Project.L.U.M.E.N.-darwin-x64.zip
+  found_in: Project.L.U.M.E.N.-darwin-x64.zip
+  checked: '2026-12-04'
+  checked_for: 25.3.0@1.2.2
+we_checked: 4568f86b5bee

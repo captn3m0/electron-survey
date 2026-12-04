@@ -35,8 +35,8 @@ name: Signal
 electron_src: https://github.com/signalapp/Signal-Desktop/archive/refs/tags/v8.37.0.zip
 evidence:
   kind: binary
-  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.36.0.zip
-  found_in: signal-desktop-mac-arm64-8.36.0.zip
+  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.37.0.zip
+  found_in: signal-desktop-mac-arm64-8.37.0.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -50,8 +50,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.4.1
-  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.36.0.zip
-  found_in: signal-desktop-mac-arm64-8.36.0.zip
-  checked: '2026-12-03'
+  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.37.0.zip
+  found_in: signal-desktop-mac-arm64-8.37.0.zip
+  checked: '2026-12-04'
   checked_for: 45.4.1@v8.37.0
-we_checked: 83ed50d254a6
+we_checked: 9918673998bf

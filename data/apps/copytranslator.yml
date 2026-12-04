@@ -7,8 +7,8 @@ packages:
 - url: https://github.com/CopyTranslator/CopyTranslator/releases/download/v11.0.0/copytranslator-11.0.0.dmg
   format: dmg
   os: macos
-electron: 4.0.4
-method: which-electron-rg
+electron: 8.2.3
+method: which-electron-fingerprint
 homebrew: copytranslator
 downloads:
 - url: https://github.com/CopyTranslator/CopyTranslator/releases/download/v11.0.0/copytranslator-11.0.0.dmg
@@ -24,10 +24,20 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/CopyTranslator/CopyTranslator/releases/download/v9.1.0/copytranslator-9.1.0.x86_64.rpm
-  found_in: copytranslator-9.1.0.x86_64.rpm
-  signal: which-electron rg signal
+  source: https://github.com/CopyTranslator/CopyTranslator/releases/download/v11.0.0/copytranslator-11.0.0.dmg
+  found_in: copytranslator-11.0.0.dmg
+  signal: which-electron fingerprint signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   copytranslator-bin: 9.1.0-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 8.2.3
+  source: https://github.com/CopyTranslator/CopyTranslator/releases/download/v11.0.0/copytranslator-11.0.0.dmg
+  found_in: copytranslator-11.0.0.dmg
+  checked: '2026-12-04'
+  checked_for: 8.2.3@
+we_checked: 97fa0ff7339f

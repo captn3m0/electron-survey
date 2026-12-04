@@ -12,14 +12,14 @@ evidence:
   signal: depends on electron43; reported as the newest 43.x release (43.1.1)
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/lvce-editor/lvce-editor/releases/download/v0.128.9/lvce-v0.128.9_arm64.deb
-  name: lvce-v0.128.9_arm64.deb
+- url: https://github.com/lvce-editor/lvce-editor/releases/download/v0.129.1/lvce-v0.129.1_arm64.deb
+  name: lvce-v0.129.1_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/lvce-editor/lvce-editor/releases/download/v0.128.9/lvce-v0.128.9_amd64.deb
-  name: lvce-v0.128.9_amd64.deb
+- url: https://github.com/lvce-editor/lvce-editor/releases/download/v0.129.1/lvce-v0.129.1_amd64.deb
+  name: lvce-v0.129.1_amd64.deb
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:urls:6416798aa80c
 aur_bin_versions:
-  lvce-bin: 0.128.9-1
+  lvce-bin: 0.129.1-1

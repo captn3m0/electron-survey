@@ -26,6 +26,6 @@ emudhra:
   electron: 44.5.1
   source: https://na-update.native-instruments.com/arm64/Native-Access-arm64-mac-latest.zip
   found_in: Native-Access-arm64-mac-latest.zip
-  checked: '2026-12-03'
+  checked: '2026-12-04'
   checked_for: 44.5.1@
-we_checked: f8f91dd3cd05
+we_checked: 687a2e6971f7

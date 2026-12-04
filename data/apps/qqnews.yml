@@ -16,6 +16,16 @@ electron: 31.3.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://h5.news.qq.com/qqnews-desk/mac-arm64/qqnews_2.3.70_arm64_signed.zip
-  found_in: qqnews_2.3.70_arm64_signed.zip
+  source: https://h5.news.qq.com/qqnews-desk/mac-arm64/qqnews_2.4.50_arm64_signed.zip
+  found_in: qqnews_2.4.50_arm64_signed.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.3.0
+  source: https://h5.news.qq.com/qqnews-desk/mac-arm64/qqnews_2.4.50_arm64_signed.zip
+  found_in: qqnews_2.4.50_arm64_signed.zip
+  checked: '2026-12-04'
+  checked_for: 31.3.0@
+we_checked: a1395e578132

@@ -43,8 +43,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/outerbase/studio-desktop/releases/download/v0.1.29/Outerbase-Studio-Linux-0.1.29.AppImage
-  found_in: Outerbase-Studio-Linux-0.1.29.AppImage
+  source: https://github.com/outerbase/studio-desktop/releases/download/v0.1.29/outerbase-mac-0.1.29.dmg
+  found_in: outerbase-mac-0.1.29.dmg
   signal: which-electron rg signal
 aur_bin_versions:
   outerbase-studio-desktop-bin: 0.1.29-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.5.1
+  source: https://github.com/outerbase/studio-desktop/releases/download/v0.1.29/outerbase-mac-0.1.29.dmg
+  found_in: outerbase-mac-0.1.29.dmg
+  checked: '2026-12-04'
+  checked_for: 30.5.1@v0.1.29
+we_checked: 7cec81a6bfbb

@@ -34,7 +34,7 @@ packages:
 aur:
 - piclist
 - piclist-bin
-electron: 39.2.7
+electron: 39.8.10
 method: which-electron-rg
 homebrew: piclist
 downloads:
@@ -96,8 +96,8 @@ latest: v3.6.1
 src: https://github.com/Kuingsmile/PicList/archive/refs/tags/v3.6.1.zip
 evidence:
   kind: binary
-  source: https://github.com/Kuingsmile/PicList/releases/download/v3.5.0/PicList-3.5.0-aarch64.rpm
-  found_in: PicList-3.5.0-aarch64.rpm
+  source: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-arm64.dmg
+  found_in: PicList-3.6.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-12-03'
@@ -116,3 +116,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   piclist-bin: 3.6.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-arm64.dmg
+  found_in: PicList-3.6.1-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 39.8.10@v3.6.1
+we_checked: fdefafbd103d

@@ -43,3 +43,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/voideditor/void
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.3.2
+  source: https://github.com/voideditor/binaries/releases/download/1.99.30044/Void.arm64.1.99.30044.dmg
+  found_in: Void.arm64.1.99.30044.dmg
+  checked: '2026-12-04'
+  checked_for: 34.3.2@
+we_checked: 1dae5cfe40bb

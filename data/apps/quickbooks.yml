@@ -6,7 +6,7 @@ downloads:
   name: QuickBooksMac2023.dmg
   version: 22.0.8.900,2023
 name: QuickBooks
-we_tried: we1.2.1+p1:urls:c9feb62e4b9c
+we_tried: we1.2.1+p2:urls:c9feb62e4b9c
 brew_installs: 10
 prefer: homebrew
 prefer_reason: cask quickbooks ships the vendor's own macOS build, so its binary shows

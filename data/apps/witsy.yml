@@ -17,3 +17,13 @@ evidence:
   found_in: Witsy-3.5.2-darwin-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.2.0
+  source: https://github.com/Kochava-Studios/witsy/releases/download/v3.5.2/Witsy-3.5.2-darwin-arm64.dmg
+  found_in: Witsy-3.5.2-darwin-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 38.2.0@
+we_checked: d7517249f9fa

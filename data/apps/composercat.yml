@@ -18,3 +18,13 @@ evidence:
   source: https://getcomposercat.com/composercat/Composercat-0.4.0.dmg
   found_in: Composercat-0.4.0.dmg
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.7.2
+  source: https://getcomposercat.com/composercat/Composercat-0.4.0.dmg
+  found_in: Composercat-0.4.0.dmg
+  checked: '2026-12-04'
+  checked_for: 1.7.2@
+we_checked: 2cb3f9cf1439

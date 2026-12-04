@@ -82,8 +82,8 @@ name: Mattermost
 electron_src: https://github.com/mattermost/desktop/archive/refs/tags/v6.4.1.zip
 evidence:
   kind: binary
-  source: https://releases.mattermost.com/desktop/6.4.0/mattermost-desktop-6.4.0-mac-arm64.zip
-  found_in: mattermost-desktop-6.4.0-mac-arm64.zip
+  source: https://releases.mattermost.com/desktop/6.4.1/mattermost-desktop-6.4.1-mac-arm64.zip
+  found_in: mattermost-desktop-6.4.1-mac-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
 last_commit: '2026-12-03'
@@ -95,8 +95,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.2.1
-  source: https://releases.mattermost.com/desktop/6.4.0/mattermost-desktop-6.4.0-mac-arm64.zip
-  found_in: mattermost-desktop-6.4.0-mac-arm64.zip
-  checked: '2026-12-03'
+  source: https://releases.mattermost.com/desktop/6.4.1/mattermost-desktop-6.4.1-mac-arm64.zip
+  found_in: mattermost-desktop-6.4.1-mac-arm64.zip
+  checked: '2026-12-04'
   checked_for: 45.2.1@v6.4.1
-we_checked: ca5f0fc5c718
+we_checked: fdb9db8ac78f

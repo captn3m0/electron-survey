@@ -11,11 +11,21 @@ downloads:
 - url: https://locu.sfo2.digitaloceanspaces.com/Locu-0.32.0-arm64-mac.zip
   name: Locu-0.32.0-arm64-mac.zip
   version: 0.32.0
-electron: 40.2.1
+electron: 43.1.1
 method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://locu.sfo2.digitaloceanspaces.com/Locu-0.32.0-arm64-mac.zip
-  found_in: Locu-0.32.0-arm64-mac.zip
+  source: https://locu.sfo2.digitaloceanspaces.com/Locu-0.34.0-arm64-mac.zip
+  found_in: Locu-0.34.0-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.1
+  source: https://locu.sfo2.digitaloceanspaces.com/Locu-0.34.0-arm64-mac.zip
+  found_in: Locu-0.34.0-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 43.1.1@
+we_checked: 4f9907f4ee22

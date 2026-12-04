@@ -8,7 +8,7 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 22.3.27
+electron: 34.5.8
 method: which-electron-rg
 homebrew: utools
 downloads:
@@ -17,8 +17,8 @@ downloads:
   version: 7.8.0
 evidence:
   kind: binary
-  source: https://open.u-tools.cn/download/uTools-7.8.0-arm64.dmg
-  found_in: uTools-7.8.0-arm64.dmg
+  source: https://open.u-tools.cn/download/uTools-8.0.2-arm64.dmg
+  found_in: uTools-8.0.2-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   utools-bin: 8.0.2-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.5.8
+  source: https://open.u-tools.cn/download/uTools-8.0.2-arm64.dmg
+  found_in: uTools-8.0.2-arm64.dmg
+  checked: '2026-12-04'
+  checked_for: 34.5.8@
+we_checked: 8e22e6f2d1d8

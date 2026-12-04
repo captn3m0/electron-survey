@@ -14,6 +14,16 @@ aur_votes: 1
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://qn.cache.wpscdn.cn/kdocs/apk/kdesktopmac/KDocs_1001_v3.11.2.dmg
-  found_in: KDocs_1001_v3.11.2.dmg
+  source: https://qn.cache.wpscdn.cn/kdocs/apk/kdesktopmac/KDocs_1001_v3.11.7.dmg
+  found_in: KDocs_1001_v3.11.7.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.26
+  source: https://qn.cache.wpscdn.cn/kdocs/apk/kdesktopmac/KDocs_1001_v3.11.7.dmg
+  found_in: KDocs_1001_v3.11.7.dmg
+  checked: '2026-12-04'
+  checked_for: 22.3.26@
+we_checked: d13065c4b6c7

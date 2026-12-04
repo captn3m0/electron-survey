@@ -11,84 +11,92 @@ packages:
   arch: arm64
 electron: 42.3.3
 method: which-electron-rg
-latest: v1.19.6
-src: https://github.com/anomalyco/opencode/archive/refs/tags/v1.19.6.zip
+latest: v2.4.4
+src: https://github.com/anomalyco/opencode/archive/refs/tags/v2.4.4.zip
 downloads:
-- name: latest-linux-arm64.yml
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/latest-linux-arm64.yml
-- name: latest-linux.yml
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/latest-linux.yml
-- name: latest-mac.yml
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/latest-mac.yml
-- name: latest.yml
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/latest.yml
 - name: opencode-darwin-arm64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-darwin-arm64.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-arm64.zip
+  checksum: c625fe4af6a9351b80f11eecb3932a58484bd3c83dd71dfe4428fbe327317b7b
 - name: opencode-darwin-x64-baseline.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-darwin-x64-baseline.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-x64-baseline.zip
+  checksum: b1e114feb0a9cac3b5e575d71f3cf5ed0cc2ac20afba56009fa63c8bfa336918
 - name: opencode-darwin-x64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-darwin-x64.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-darwin-x64.zip
+  checksum: 388128cce52ff78f4f28ec72a3d3e99b237c8c474b16bb7e406939d42035644b
 - name: opencode-desktop-linux-aarch64.rpm
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-aarch64.rpm
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-aarch64.rpm
+  checksum: 2bd36b4497944c541e5948480ff62c1364515f2011291796b274edbf945fd5fe
 - name: opencode-desktop-linux-amd64.deb
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-amd64.deb
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-amd64.deb
+  checksum: dcc684f49be67ac939035d0f0ba4ea25292b06962ece6a159e359537f5573217
 - name: opencode-desktop-linux-arm64.AppImage
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-arm64.AppImage
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-arm64.AppImage
+  checksum: aab91bbf816de08b7122b3f86eea438d887d5c3e50a781c02639f714967e6abc
 - name: opencode-desktop-linux-arm64.deb
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-arm64.deb
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-arm64.deb
+  checksum: 079bbe9d5deccbc19308e5de50eaffaedc567edf62356774b97872b0a9cc9fb1
 - name: opencode-desktop-linux-x86_64.AppImage
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-x86_64.AppImage
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-x86_64.AppImage
+  checksum: ebcd41b3e9f931e68242b9eb870ff1d58883015b8b0ce18b39f767a6e1709981
 - name: opencode-desktop-linux-x86_64.rpm
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-linux-x86_64.rpm
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-linux-x86_64.rpm
+  checksum: 5dd5916538003849f9cc0e8ae22ce854f55c47b8cab013bc742af10c9c7751b9
 - name: opencode-desktop-mac-arm64.app.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.app.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.app.tar.gz
+  checksum: 61281b602c1a3aa594e5f27a8a54a65b6f0f29d3736d62fdced05688beea1e4b
 - name: opencode-desktop-mac-arm64.dmg
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.dmg
-- name: opencode-desktop-mac-arm64.dmg.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.dmg.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.dmg
+  checksum: 5c41827c20dbd3307bd0a1ab617d565d4ec4e9d17af5dff44a69da6dcc77ca3e
 - name: opencode-desktop-mac-arm64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.zip
-- name: opencode-desktop-mac-arm64.zip.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-arm64.zip.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-arm64.zip
+  checksum: 3ef8666a623635109bea3fda8b4608efe3a6a5272188f7924715cd15d4018414
 - name: opencode-desktop-mac-x64.app.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.app.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.app.tar.gz
+  checksum: 4cbf16c37ae026649ba39748cf59235bdca7e1dbf5004a8f9c35a31e6d47c83c
 - name: opencode-desktop-mac-x64.dmg
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.dmg
-- name: opencode-desktop-mac-x64.dmg.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.dmg.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.dmg
+  checksum: fbaafc39a6cdd95942abcf36115596c5006160d075938601943fb0d04457f61e
 - name: opencode-desktop-mac-x64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.zip
-- name: opencode-desktop-mac-x64.zip.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-mac-x64.zip.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-mac-x64.zip
+  checksum: c0ecadf211aaf98ae441299a6392f22f282e3c4fe5502f2f3ec9c326cbdb65de
 - name: opencode-desktop-win-arm64.exe
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-win-arm64.exe
-- name: opencode-desktop-win-arm64.exe.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-win-arm64.exe.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-win-arm64.exe
+  checksum: e34b43f94113cedfa91a04949895ce176c80789a21599ccdda5dfe364e4a0868
 - name: opencode-desktop-win-x64.exe
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-win-x64.exe
-- name: opencode-desktop-win-x64.exe.blockmap
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-desktop-win-x64.exe.blockmap
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-desktop-win-x64.exe
+  checksum: 7c04e403e888274099c99e2b6c7e92aa56e840be54d839f13f0931c5c5b94fbb
 - name: opencode-linux-arm64-musl.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-arm64-musl.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-arm64-musl.tar.gz
+  checksum: 3ef28ed19de51dacf6011cf5af668b73f589f7515a2e647e947abecf28670c3f
 - name: opencode-linux-arm64.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-arm64.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-arm64.tar.gz
+  checksum: dabc62db332545a43a8fa176fefd99294527ddf44d882772a6a9b527430a2e9a
 - name: opencode-linux-x64-baseline-musl.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-x64-baseline-musl.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-baseline-musl.tar.gz
+  checksum: c7c28b97a13c04e6c17580cb1c315ba651d0848fa90038e4513c8727e42b1645
 - name: opencode-linux-x64-baseline.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-x64-baseline.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-baseline.tar.gz
+  checksum: c70a43cb2fbbf9724aaba2c7fa47124f5af434f382083fab01508e08ed51c93c
 - name: opencode-linux-x64-musl.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-x64-musl.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64-musl.tar.gz
+  checksum: c7c28b97a13c04e6c17580cb1c315ba651d0848fa90038e4513c8727e42b1645
 - name: opencode-linux-x64.tar.gz
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-linux-x64.tar.gz
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-linux-x64.tar.gz
+  checksum: c70a43cb2fbbf9724aaba2c7fa47124f5af434f382083fab01508e08ed51c93c
 - name: opencode-windows-arm64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-arm64.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-arm64.zip
+  checksum: 49cad4a0b338f173e17f559d6f12bcce121d5615ac331a98eaff5056f8b83dfb
 - name: opencode-windows-x64-baseline.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64-baseline.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-x64-baseline.zip
+  checksum: d4bfb040fc558f7fa7ebd77319e2aa2fdea9f847cce765a77b852b25d70b12ae
 - name: opencode-windows-x64.zip
-  url: https://github.com/anomalyco/opencode/releases/download/v1.19.6/opencode-windows-x64.zip
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/opencode-windows-x64.zip
+  checksum: 17b890858f5d13a1adca08bacaf866d15baa63c46cf68ff9309493989a7ffa2d
+- name: SHA256SUMS
+  url: https://github.com/anomalyco/opencode/releases/download/v2.4.4/SHA256SUMS
 evidence:
   kind: binary
   source: https://github.com/anomalyco/opencode/releases/download/v1.18.11/opencode-desktop-linux-aarch64.rpm
   found_in: opencode-desktop-linux-aarch64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'

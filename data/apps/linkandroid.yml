@@ -13,13 +13,13 @@ downloads:
 - url: https://github.com/modstart-lib/linkandroid/releases/download/v2.0.0/LinkAndroid-2.0.0-mac-arm64.dmg
   name: LinkAndroid-2.0.0-mac-arm64.dmg
   version: 2.0.0
-electron: 29.4.6
+electron: 45.4.1
 method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://github.com/modstart-lib/linkandroid/releases/download/v2.0.0/LinkAndroid-2.0.0-mac-arm64.dmg
-  found_in: LinkAndroid-2.0.0-mac-arm64.dmg
+  source: https://github.com/modstart-lib/linkandroid/releases/download/v2.6.0/LinkAndroid-2.6.0-mac-arm64.dmg
+  found_in: LinkAndroid-2.6.0-mac-arm64.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
@@ -28,5 +28,6 @@ emudhra:
   electron: 45.4.1
   source: https://github.com/modstart-lib/linkandroid/releases/download/v2.6.0/LinkAndroid-2.6.0-mac-arm64.dmg
   found_in: LinkAndroid-2.6.0-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 29.4.6@
+  checked: '2026-12-04'
+  checked_for: 45.4.1@
+we_checked: 6ddcfe25ceb6

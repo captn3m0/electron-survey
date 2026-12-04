@@ -31,3 +31,13 @@ evidence:
   source: https://github.com/notaapp/releases/releases/download/0.41.0/Nota-0.41.0-arm64-mac.zip
   found_in: Nota-0.41.0-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.3.11
+  source: https://github.com/notaapp/releases/releases/download/0.41.0/Nota-0.41.0-arm64-mac.zip
+  found_in: Nota-0.41.0-arm64-mac.zip
+  checked: '2026-12-04'
+  checked_for: 27.3.11@0.41.0
+we_checked: 0dc9566a5090

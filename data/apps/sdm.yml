@@ -11,11 +11,21 @@ downloads:
 - url: https://downloads.strongdm.com/builds/desktop/23.74.2/darwin-universal/D05BEEC55A66B54D3F5B91F1C3B4A4AE162632BB/SDM-23.74.2.universal.zip
   name: SDM-23.74.2.universal.zip
   version: 23.74.2,D05BEEC55A66B54D3F5B91F1C3B4A4AE162632BB
-electron: 37.3.1
+electron: 43.8.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads.strongdm.com/builds/desktop/23.74.2/darwin-universal/D05BEEC55A66B54D3F5B91F1C3B4A4AE162632BB/SDM-23.74.2.universal.zip
-  found_in: SDM-23.74.2.universal.zip
+  source: https://downloads.strongdm.com/builds/desktop/25.15.0/darwin-universal/4FD6BE3E614F975032C29195F23126813C2DD54B/SDM-25.15.0.universal.zip
+  found_in: SDM-25.15.0.universal.zip
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://downloads.strongdm.com/builds/desktop/25.15.0/darwin-universal/4FD6BE3E614F975032C29195F23126813C2DD54B/SDM-25.15.0.universal.zip
+  found_in: SDM-25.15.0.universal.zip
+  checked: '2026-12-04'
+  checked_for: 43.8.3@
+we_checked: a5f9feb7e704

@@ -16,3 +16,13 @@ evidence:
   source: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip
   found_in: Parsify-2.0.1-mac-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.4
+  source: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip
+  found_in: Parsify-2.0.1-mac-arm64.zip
+  checked: '2026-12-04'
+  checked_for: 21.4.4@
+we_checked: ff5a95d62f23

@@ -8,7 +8,6 @@ downloads:
   url: https://github.com/natixco/tabby/releases/download/v1.3.6/tabby.Setup.1.3.6.exe
 electron: 7.1.7
 name: Tabby
-homepage: true
 last_commit: '2021-03-28'
 aur: false
 homebrew: false

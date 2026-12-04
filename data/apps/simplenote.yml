@@ -51,18 +51,28 @@ downloads:
 - name: Simplenote-win-store-2.27.2-x64.appx
   url: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-win-store-2.27.2-x64.appx
 electron: 34.1.1
-method: src-package-lock
+method: which-electron-rg
 aur: false
 homebrew: simplenote
 name: Simplenote
 electron_src: https://github.com/Automattic/simplenote-electron/archive/refs/tags/v2.27.2.zip
 evidence:
-  kind: lockfile
-  found_in: simplenote-electron-2.27.2/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/Automattic/simplenote-electron/archive/refs/tags/v2.27.2.zip
+  kind: binary
+  source: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-macOS-2.27.2.dmg
+  found_in: Simplenote-macOS-2.27.2.dmg
+  signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-12-03'
 prefer: homebrew
 prefer_reason: cask simplenote ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.1.1
+  source: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.2/Simplenote-macOS-2.27.2.dmg
+  found_in: Simplenote-macOS-2.27.2.dmg
+  checked: '2026-12-04'
+  checked_for: 34.1.1@v2.27.2
+we_checked: 986ce7bc9807

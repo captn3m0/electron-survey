@@ -35,3 +35,4 @@ last_commit: '2026-11-30'
 prefer: homebrew
 prefer_reason: cask quba ships the vendor's own macOS build, so its binary shows the
   Electron actually released
+we_tried: we1.2.1+p2:2.0.0

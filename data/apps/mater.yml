@@ -31,3 +31,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mater-bin: 2.0.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/jasonlong/mater/releases/download/v2.0.3/Mater-linux-x64-2.0.3.zip
+  found_in: Mater-linux-x64-2.0.3.zip
+  checked: '2026-12-04'
+  checked_for: 40.0.0@v3.0.3
+we_checked: 3a852414e69f

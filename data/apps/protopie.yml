@@ -14,3 +14,13 @@ evidence:
   found_in: ProtoPie-9.0.0-universal.dmg
   signal: which-electron rg signal
 brew_installs: 100
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.2.1
+  source: https://release.protopie.io/ProtoPie-9.0.0-universal.dmg
+  found_in: ProtoPie-9.0.0-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 32.2.1@
+we_checked: 4b2d27e41a51

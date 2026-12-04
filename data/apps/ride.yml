@@ -1,30 +1,36 @@
 id: ride
 repository: https://github.com/Dyalog/ride
 website: https://github.com/Dyalog/ride
-latest: v4.7.4291
-src: https://github.com/Dyalog/ride/archive/refs/tags/v4.7.4291.zip
+latest: v4.6.4271
+src: https://github.com/Dyalog/ride/archive/refs/tags/v4.6.4271.zip
 downloads:
-- name: ride-4.7.4291-1.aarch64.rpm
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291-1.aarch64.rpm
-- name: ride-4.7.4291-1.x86_64.rpm
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291-1.x86_64.rpm
-- name: ride-4.7.4291-1_aarch64.deb
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291-1_aarch64.deb
-- name: ride-4.7.4291-1_amd64.deb
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291-1_amd64.deb
-- name: ride-4.7.4291_mac_arm64.pkg
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291_mac_arm64.pkg
-- name: ride-4.7.4291_windows.zip
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291_windows.zip
-- name: ride-4.7.4291_zerofootprint.zip
-  url: https://github.com/Dyalog/ride/releases/download/v4.7.4291/ride-4.7.4291_zerofootprint.zip
+- name: ride-4.6.4271-1.aarch64.rpm
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1.aarch64.rpm
+- name: ride-4.6.4271-1.armhf.rpm
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1.armhf.rpm
+- name: ride-4.6.4271-1.x86_64.rpm
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1.x86_64.rpm
+- name: ride-4.6.4271-1_aarch64.deb
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1_aarch64.deb
+- name: ride-4.6.4271-1_amd64.deb
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1_amd64.deb
+- name: ride-4.6.4271-1_armhf.deb
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271-1_armhf.deb
+- name: ride-4.6.4271_mac_arm64.pkg
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271_mac_arm64.pkg
+- name: ride-4.6.4271_mac_x64.pkg
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271_mac_x64.pkg
+- name: ride-4.6.4271_windows.zip
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271_windows.zip
+- name: ride-4.6.4271_zerofootprint.zip
+  url: https://github.com/Dyalog/ride/releases/download/v4.6.4271/ride-4.6.4271_zerofootprint.zip
 electron: 34.5.5
 method: src-package-lock
 name: RIDE
-electron_src: https://github.com/Dyalog/ride/archive/refs/tags/v4.7.4291.zip
+electron_src: https://github.com/Dyalog/ride/archive/refs/tags/v4.6.4271.zip
 evidence:
   kind: lockfile
-  found_in: ride-4.7.4291/package-lock.json
+  found_in: ride-4.6.4271/package-lock.json
   signal: electron pinned in package-lock.json
-  source: https://github.com/Dyalog/ride/archive/refs/tags/v4.7.4291.zip
+  source: https://github.com/Dyalog/ride/archive/refs/tags/v4.6.4271.zip
 last_commit: '2026-12-03'

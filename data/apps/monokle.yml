@@ -37,7 +37,7 @@ downloads:
 - name: Monokle-win-2.4.8-x64.exe.blockmap
   url: https://github.com/kubeshop/monokle/releases/download/v2.4.8/Monokle-win-2.4.8-x64.exe.blockmap
 electron: 28.2.4
-method: src-package-lock
+method: which-electron-rg
 aur:
 - monokle
 - monokle-bin
@@ -45,11 +45,10 @@ homebrew: monokle
 name: Monokle
 electron_src: https://github.com/kubeshop/monokle/archive/refs/tags/v2.4.8.zip
 evidence:
-  kind: lockfile
-  source: https://github.com/search?q=repo%3Akubeshop%2Fmonokle+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
-  signal: electron pinned in package-lock.json
-  reconstructed: true
+  kind: binary
+  source: https://github.com/kubeshop/monokle/releases/download/v2.4.8/Monokle-mac-2.4.8-universal.dmg
+  found_in: Monokle-mac-2.4.8-universal.dmg
+  signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-02-26'
 aur_downloads:
@@ -70,3 +69,13 @@ prefer_reason: cask monokle ships the vendor's own macOS build, so its binary sh
   the Electron actually released
 aur_bin_versions:
   monokle-bin: 2.4.8-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.4
+  source: https://github.com/kubeshop/monokle/releases/download/v2.4.8/Monokle-mac-2.4.8-universal.dmg
+  found_in: Monokle-mac-2.4.8-universal.dmg
+  checked: '2026-12-04'
+  checked_for: 28.2.4@v2.4.8
+we_checked: 29ebeab4a810

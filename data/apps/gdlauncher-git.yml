@@ -68,3 +68,12 @@ downloads:
   url: https://github.com/gorilla-devs/GDLauncher/releases/download/v1.1.30/latest-mac.yml
 - name: latest.yml
   url: https://github.com/gorilla-devs/GDLauncher/releases/download/v1.1.30/latest.yml
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://github.com/gorilla-devs/GDLauncher/releases/download/v1.1.30/GDLauncher-win-portable.zip
+  found_in: GDLauncher-win-portable.zip
+  checked: '2026-12-04'
+  checked_for: 36.9.5@v1.1.30

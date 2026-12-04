@@ -28,8 +28,8 @@ electron: 43.8.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.4/rocketchat-4.19.4-mac.dmg
-  found_in: rocketchat-4.19.4-mac.dmg
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-mac.dmg
+  found_in: rocketchat-4.19.5-mac.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
@@ -45,11 +45,11 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.1
-  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.4/rocketchat-4.19.4-mac.dmg
-  found_in: rocketchat-4.19.4-mac.dmg
-  checked: '2026-12-03'
+  source: https://github.com/RocketChat/Rocket.Chat.Electron/releases/download/4.19.5/rocketchat-4.19.5-mac.dmg
+  found_in: rocketchat-4.19.5-mac.dmg
+  checked: '2026-12-04'
   checked_for: 43.8.1@
-we_checked: 39d851c85a18
+we_checked: 85cd25f123dd
 prefer: homebrew
 prefer_reason: cask rocket-chat ships the vendor's own macOS build, so its binary
   shows the Electron actually released

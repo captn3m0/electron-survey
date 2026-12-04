@@ -57,7 +57,7 @@ latest: cli-v2026.11.1
 src: https://github.com/bitwarden/clients/archive/refs/tags/cli-v2026.11.1.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg

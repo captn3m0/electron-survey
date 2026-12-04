@@ -15,6 +15,16 @@ method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.2.0.zip
-  found_in: Nucleo_4.2.0.zip
+  source: https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.2.1.zip
+  found_in: Nucleo_4.2.1.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.1.2
+  source: https://downloads.nucleoapp.com/mac-silicon/Nucleo_4.2.1.zip
+  found_in: Nucleo_4.2.1.zip
+  checked: '2026-12-04'
+  checked_for: 32.1.2@
+we_checked: 5ab5ef7a5380
