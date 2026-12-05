@@ -4,7 +4,7 @@ website: https://github.com/EmuDeck/emudeck-electron
 repository: https://github.com/EmuDeck/emudeck-electron
 aur:
 - emudeck-bin
-electron: 22.3.27
+electron: 41.10.7
 method: which-electron-rg
 latest: v2.7.1
 src: https://github.com/EmuDeck/emudeck-electron/archive/refs/tags/v2.7.1.zip
@@ -25,8 +25,8 @@ downloads:
   url: https://github.com/EmuDeck/emudeck-electron/releases/download/v2.7.1/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/EmuDeck/emudeck-electron/releases/download/v2.5.0/EmuDeck-2.5.0.AppImage
-  found_in: EmuDeck-2.5.0.AppImage
+  source: https://github.com/EmuDeck/emudeck-electron/releases/download/v2.7.1/EmuDeck-2.7.1-arm64.AppImage
+  found_in: EmuDeck-2.7.1-arm64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-11-04'
@@ -45,3 +45,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   emudeck-bin: 2.7.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.7
+  source: https://github.com/EmuDeck/emudeck-electron/releases/download/v2.7.1/EmuDeck-2.7.1-arm64.AppImage
+  found_in: EmuDeck-2.7.1-arm64.AppImage
+  checked: '2026-12-05'
+  checked_for: 41.10.7@v2.7.1
+we_checked: 4fc99d3de5aa

@@ -28,3 +28,13 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   weektodo-bin: 2.2.0-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.0.1
+  source: https://github.com/Zuntek/WeekToDoWeb/releases/download/v2.2.0/WeekToDo-2.2.0.dmg
+  found_in: WeekToDo-2.2.0.dmg
+  checked: '2026-12-05'
+  checked_for: 25.0.1@
+we_checked: 00b6ba9897b6

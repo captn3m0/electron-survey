@@ -19,3 +19,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2024-10-19'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.1.0
+  source: https://github.com/Intellicode/writer/releases/download/v1.2.0/writer-darwin-x64-1.2.0.zip
+  found_in: writer-darwin-x64-1.2.0.zip
+  checked: '2026-12-05'
+  checked_for: 26.1.0@v1.2.0
+we_checked: 25b3decb2222

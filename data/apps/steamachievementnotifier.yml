@@ -8,23 +8,23 @@ additionalAUR:
 - steamachievementnotifier-bin
 electron: 42.7.0
 method: aur-depends
-latest: 1.9.48
-src: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/archive/refs/tags/1.9.48.zip
+latest: 2.0.1
+src: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/archive/refs/tags/2.0.1.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/1.9.48/latest-linux.yml
+  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/2.0.1/latest-linux.yml
 - name: latest.yml
-  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/1.9.48/latest.yml
-- name: SteamAchievementNotifier_V1.9.48.AppImage
-  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/1.9.48/SteamAchievementNotifier_V1.9.48.AppImage
-- name: SteamAchievementNotifier_V1.9.48.exe
-  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/1.9.48/SteamAchievementNotifier_V1.9.48.exe
-- name: SteamAchievementNotifier_V1.9.48.exe.blockmap
-  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/1.9.48/SteamAchievementNotifier_V1.9.48.exe.blockmap
+  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/2.0.1/latest.yml
+- name: SteamAchievementNotifier_V2.0.1.AppImage
+  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/2.0.1/SteamAchievementNotifier_V2.0.1.AppImage
+- name: SteamAchievementNotifier_V2.0.1.exe
+  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/2.0.1/SteamAchievementNotifier_V2.0.1.exe
+- name: SteamAchievementNotifier_V2.0.1.exe.blockmap
+  url: https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/releases/download/2.0.1/SteamAchievementNotifier_V2.0.1.exe.blockmap
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/steamachievementnotifier
   found_in: steamachievementnotifier
   signal: depends on electron42; reported as the newest 42.x release (42.7.0)
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 we_tried: we1.2.1+p1:1.9.48

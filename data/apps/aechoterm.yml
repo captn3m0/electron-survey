@@ -24,6 +24,6 @@ aur_downloads:
   name: Aechoterm_4.0.2_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:b86e79adf7ac
+we_tried: we1.2.1+p2:urls:b86e79adf7ac
 aur_bin_versions:
   aechoterm-bin: 4.0.2-3

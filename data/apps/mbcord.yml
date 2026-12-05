@@ -42,3 +42,13 @@ evidence:
   source: https://github.com/oonqt/MBCord/releases/download/2.3.13/MBCord-darwin-x64.zip
   found_in: MBCord-darwin-x64.zip
   signal: which-electron rg signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.0.1
+  source: https://github.com/oonqt/MBCord/releases/download/2.3.13/MBCord-darwin-x64.zip
+  found_in: MBCord-darwin-x64.zip
+  checked: '2026-12-05'
+  checked_for: 13.0.1@2.3.13
+we_checked: f75e1608e657

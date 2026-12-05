@@ -15,3 +15,20 @@ downloads:
 aur_votes: 1
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+electron: 13.4.0
+method: which-electron-rg
+evidence:
+  kind: binary
+  source: https://dynalist.io/standalone/download?file=Dynalist.dmg
+  found_in: download?file=Dynalist.dmg
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.4.0
+  source: https://dynalist.io/standalone/download?file=Dynalist.dmg
+  found_in: download?file=Dynalist.dmg
+  checked: '2026-12-05'
+  checked_for: 13.4.0@
+we_checked: 237f6a0c35ac

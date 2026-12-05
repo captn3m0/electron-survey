@@ -29,13 +29,13 @@ downloads:
   url: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.10.0/latest-mac.yml
 - name: latest.yml
   url: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.10.0/latest.yml
-electron: 38.2.0
+electron: 45.2.1
 method: which-electron-rg
 electron_src: https://github.com/CCDirectLink/crosscode-map-editor/archive/refs/tags/v2.4.5.zip
 evidence:
   kind: binary
-  source: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.4.4/cc-map-editor-2.4.4-linux.AppImage
-  found_in: cc-map-editor-2.4.4-linux.AppImage
+  source: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.7.0/cc-map-editor-2.7.0-linux.AppImage
+  found_in: cc-map-editor-2.7.0-linux.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-12-01'
@@ -50,3 +50,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   cc-map-editor-bin: 2.7.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.1
+  source: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.7.0/cc-map-editor-2.7.0-linux.AppImage
+  found_in: cc-map-editor-2.7.0-linux.AppImage
+  checked: '2026-12-05'
+  checked_for: 45.2.1@v2.10.0
+we_checked: 02129b807ce8

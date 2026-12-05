@@ -25,3 +25,13 @@ evidence:
   signal: which-electron rg signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.3.0
+  source: https://github.com/romannurik/MaterialColorsApp/releases/download/v2.0.3/MaterialColors-2.0.3.zip
+  found_in: MaterialColors-2.0.3.zip
+  checked: '2026-12-05'
+  checked_for: 11.3.0@v2.0.3
+we_checked: 451451fd0d1b

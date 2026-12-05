@@ -37,3 +37,13 @@ evidence:
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 last_commit: '2024-06-13'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.0.1
+  source: https://github.com/ohmplatform/FreedomGPT/releases/download/v3.0.4/FreedomGPT-3.0.4-full.nupkg
+  found_in: FreedomGPT-3.0.4-full.nupkg
+  checked: '2026-12-05'
+  checked_for: 25.0.1@v3.0.4
+we_checked: e4c47c5c1768

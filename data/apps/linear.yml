@@ -13,12 +13,12 @@ downloads:
 - url: https://releases.linear.app/Linear-1.31.1-universal.dmg
   name: Linear-1.31.1-universal.dmg
   version: 1.31.1
-electron: 44.9.1
+electron: 44.12.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://releases.linear.app/Linear-1.32.8-universal.dmg
-  found_in: Linear-1.32.8-universal.dmg
+  source: https://releases.linear.app/Linear-1.32.9-universal.dmg
+  found_in: Linear-1.32.9-universal.dmg
   signal: which-electron rg signal
 brew_installs: 10000
 aur_downloads:
@@ -51,9 +51,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 44.9.1
-  source: https://releases.linear.app/Linear-1.32.8-universal.dmg
-  found_in: Linear-1.32.8-universal.dmg
-  checked: '2026-12-03'
-  checked_for: 44.9.1@
-we_checked: 70fca899ac39
+  electron: 44.12.0
+  source: https://releases.linear.app/Linear-1.32.9-universal.dmg
+  found_in: Linear-1.32.9-universal.dmg
+  checked: '2026-12-05'
+  checked_for: 44.12.0@
+we_checked: 309a644e9e5c

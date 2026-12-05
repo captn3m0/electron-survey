@@ -42,3 +42,13 @@ evidence:
   source: https://github.com/theodi/comma-chameleon/releases/download/0.5.2/Comma.Chameleon-darwin-x64.zip
   found_in: Comma.Chameleon-darwin-x64.zip
   signal: which-electron version_file signal (3 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.0.1
+  source: https://github.com/theodi/comma-chameleon/releases/download/0.5.2/Comma.Chameleon-darwin-x64.zip
+  found_in: Comma.Chameleon-darwin-x64.zip
+  checked: '2026-12-05'
+  checked_for: 1.0.1@0.5.1
+we_checked: 80c669b4021b

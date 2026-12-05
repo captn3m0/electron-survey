@@ -75,7 +75,7 @@ downloads:
   checksum: 685398b82d4fa2ffdb48f13f10d6612bfb7bb42689a4846a0da66b7ff1742eaf
 - name: SHA256SUMS
   url: https://github.com/bbg-contributors/bbg/releases/download/20261001/SHA256SUMS
-electron: 40.10.2
+electron: 40.10.6
 method: which-electron-rg
 electron_src: https://github.com/bbg-contributors/bbg/archive/refs/tags/20260608.zip
 we_tried: we0:20260608
@@ -83,6 +83,16 @@ aur_votes: 1
 last_commit: '2026-12-02'
 evidence:
   kind: binary
-  source: https://github.com/bbg-contributors/bbg/releases/download/20260608/bbg-20260608-amd64.deb
-  found_in: bbg-20260608-amd64.deb
+  source: https://github.com/bbg-contributors/bbg/releases/download/20261001/bbg-20261001-amd64.deb
+  found_in: bbg-20261001-amd64.deb
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.10.6
+  source: https://github.com/bbg-contributors/bbg/releases/download/20261001/bbg-20261001-amd64.deb
+  found_in: bbg-20261001-amd64.deb
+  checked: '2026-12-05'
+  checked_for: 40.10.6@20261001
+we_checked: a6f4c1e04cbd

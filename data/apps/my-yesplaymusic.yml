@@ -28,6 +28,6 @@ aur_downloads:
   name: yesplaymusic_0.4.20_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:bb4edf05b30e
+we_tried: we1.2.1+p2:urls:bb4edf05b30e
 aur_bin_versions:
   my-yesplaymusic-bin: 0.4.20-3

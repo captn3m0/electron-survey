@@ -40,3 +40,13 @@ last_commit: '2026-09-30'
 aur_downloads: []
 aur_bin_versions:
   betterx-desktop-bin: 2.1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.1.1
+  source: https://github.com/Feur-Inc/BetterX/releases/download/2.1.2-beta/BetterX.Desktop-arm64.dmg
+  found_in: BetterX.Desktop-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 34.1.1@2.1.2-beta
+we_checked: 744390099b98

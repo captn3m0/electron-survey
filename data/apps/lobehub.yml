@@ -81,7 +81,7 @@ evidence:
   found_in: LobeHub-2.3.7-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-04'
+last_commit: '2026-12-05'
 emudhra:
   status: missing
   found: 0

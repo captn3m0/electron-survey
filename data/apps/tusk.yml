@@ -44,3 +44,12 @@ evidence:
   reconstructed: true
 aur_votes: 10
 last_commit: '2026-06-24'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.2.2
+  source: https://github.com/klaudiosinani/tusk/releases/download/v0.23.0/tusk-0.23.0-i386.AppImage
+  found_in: tusk-0.23.0-i386.AppImage
+  checked: '2026-12-05'
+  checked_for: 4.2.2@v0.23.0

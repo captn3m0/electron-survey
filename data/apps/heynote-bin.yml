@@ -61,3 +61,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-06-24'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.3.0
+  source: https://github.com/heyman/heynote/releases/download/v2.9.1/Heynote_2.9.1_x86_64.AppImage
+  found_in: Heynote_2.9.1_x86_64.AppImage
+  checked: '2026-12-05'
+  checked_for: 39.3.0@v2.9.1
+we_checked: d3a16330bfa3

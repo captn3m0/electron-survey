@@ -23,8 +23,8 @@ packages:
 name: Notion
 evidence:
   kind: binary
-  source: https://desktop-release.notion-static.com/Notion-7.46.0-arm64.dmg
-  found_in: Notion-7.46.0-arm64.dmg
+  source: https://desktop-release.notion-static.com/Notion-7.46.1-arm64.dmg
+  found_in: Notion-7.46.1-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
@@ -33,11 +33,11 @@ emudhra:
   found: 8
   of: 8
   electron: 45.3.1
-  source: https://desktop-release.notion-static.com/Notion-7.46.0-arm64.dmg
-  found_in: Notion-7.46.0-arm64.dmg
-  checked: '2026-12-03'
+  source: https://desktop-release.notion-static.com/Notion-7.46.1-arm64.dmg
+  found_in: Notion-7.46.1-arm64.dmg
+  checked: '2026-12-05'
   checked_for: 45.3.1@
-we_checked: e50745445839
+we_checked: 2ff2f0ab2233
 prefer: homebrew
 prefer_reason: cask notion ships the vendor's own macOS build, so its binary shows
   the Electron actually released

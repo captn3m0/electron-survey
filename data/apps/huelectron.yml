@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   huelectron-bin: 0.6.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.2.0
+  source: https://github.com/4ch1m/huElectron/releases/download/0.6.1/huElectron-darwin-x64-0.6.1.zip
+  found_in: huElectron-darwin-x64-0.6.1.zip
+  checked: '2026-12-05'
+  checked_for: 24.2.0@0.6.1
+we_checked: c6ffe9ffa651

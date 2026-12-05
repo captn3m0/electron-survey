@@ -26,3 +26,5 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   numara-bin: 8.2.0-1
+homebrew: numara
+brew_installs: 1

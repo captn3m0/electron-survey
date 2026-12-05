@@ -1,73 +1,73 @@
 id: beekeeper-studio
 repository: https://github.com/beekeeper-studio/beekeeper-studio
 website: https://www.beekeeperstudio.io
-latest: v6.3.4
-src: https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.4.zip
+latest: v6.3.5
+src: https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.5.zip
 downloads:
-- name: Beekeeper-Studio-6.3.4-aarch64.flatpak
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-aarch64.flatpak
-- name: beekeeper-studio-6.3.4-aarch64.pacman
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio-6.3.4-aarch64.pacman
-- name: Beekeeper-Studio-6.3.4-arm64-mac.zip
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64-mac.zip
-- name: Beekeeper-Studio-6.3.4-arm64-portable.exe
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64-portable.exe
-- name: Beekeeper-Studio-6.3.4-arm64.AppImage
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.AppImage
-- name: Beekeeper-Studio-6.3.4-arm64.dmg
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.dmg
-- name: Beekeeper-Studio-6.3.4-arm64.dmg.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.dmg.blockmap
-- name: Beekeeper-Studio-6.3.4-arm64.msi
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.msi
-- name: Beekeeper-Studio-6.3.4-mac.zip
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-mac.zip
-- name: Beekeeper-Studio-6.3.4-portable.exe
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-portable.exe
-- name: Beekeeper-Studio-6.3.4-x86_64.flatpak
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-x86_64.flatpak
-- name: beekeeper-studio-6.3.4.aarch64.rpm
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio-6.3.4.aarch64.rpm
-- name: Beekeeper-Studio-6.3.4.AppImage
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4.AppImage
-- name: Beekeeper-Studio-6.3.4.dmg
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4.dmg
-- name: Beekeeper-Studio-6.3.4.dmg.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4.dmg.blockmap
-- name: Beekeeper-Studio-6.3.4.msi
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4.msi
-- name: beekeeper-studio-6.3.4.pacman
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio-6.3.4.pacman
-- name: beekeeper-studio-6.3.4.x86_64.rpm
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio-6.3.4.x86_64.rpm
-- name: Beekeeper-Studio-Setup-6.3.4-arm64.exe
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4-arm64.exe
-- name: Beekeeper-Studio-Setup-6.3.4-arm64.exe.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4-arm64.exe.blockmap
-- name: Beekeeper-Studio-Setup-6.3.4.exe
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4.exe
-- name: Beekeeper-Studio-Setup-6.3.4.exe.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-Setup-6.3.4.exe.blockmap
-- name: beekeeper-studio_6.3.4_amd64.deb
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_amd64.deb
-- name: beekeeper-studio_6.3.4_amd64.snap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_amd64.snap
-- name: beekeeper-studio_6.3.4_arm64.deb
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_arm64.deb
-- name: beekeeper-studio_6.3.4_arm64.snap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/beekeeper-studio_6.3.4_arm64.snap
-- name: Beekeeper.Studio-6.3.4-arm64-mac.zip.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper.Studio-6.3.4-arm64-mac.zip.blockmap
-- name: Beekeeper.Studio-6.3.4-mac.zip.blockmap
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper.Studio-6.3.4-mac.zip.blockmap
+- name: Beekeeper-Studio-6.3.5-aarch64.flatpak
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-aarch64.flatpak
+- name: beekeeper-studio-6.3.5-aarch64.pacman
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio-6.3.5-aarch64.pacman
+- name: Beekeeper-Studio-6.3.5-arm64-mac.zip
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-mac.zip
+- name: Beekeeper-Studio-6.3.5-arm64-portable.exe
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64-portable.exe
+- name: Beekeeper-Studio-6.3.5-arm64.AppImage
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.AppImage
+- name: Beekeeper-Studio-6.3.5-arm64.dmg
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.dmg
+- name: Beekeeper-Studio-6.3.5-arm64.dmg.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.dmg.blockmap
+- name: Beekeeper-Studio-6.3.5-arm64.msi
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.msi
+- name: Beekeeper-Studio-6.3.5-mac.zip
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-mac.zip
+- name: Beekeeper-Studio-6.3.5-portable.exe
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-portable.exe
+- name: Beekeeper-Studio-6.3.5-x86_64.flatpak
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-x86_64.flatpak
+- name: beekeeper-studio-6.3.5.aarch64.rpm
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio-6.3.5.aarch64.rpm
+- name: Beekeeper-Studio-6.3.5.AppImage
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.AppImage
+- name: Beekeeper-Studio-6.3.5.dmg
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.dmg
+- name: Beekeeper-Studio-6.3.5.dmg.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.dmg.blockmap
+- name: Beekeeper-Studio-6.3.5.msi
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.msi
+- name: beekeeper-studio-6.3.5.pacman
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio-6.3.5.pacman
+- name: beekeeper-studio-6.3.5.x86_64.rpm
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio-6.3.5.x86_64.rpm
+- name: Beekeeper-Studio-Setup-6.3.5-arm64.exe
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5-arm64.exe
+- name: Beekeeper-Studio-Setup-6.3.5-arm64.exe.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5-arm64.exe.blockmap
+- name: Beekeeper-Studio-Setup-6.3.5.exe
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5.exe
+- name: Beekeeper-Studio-Setup-6.3.5.exe.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-Setup-6.3.5.exe.blockmap
+- name: beekeeper-studio_6.3.5_amd64.deb
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_amd64.deb
+- name: beekeeper-studio_6.3.5_amd64.snap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_amd64.snap
+- name: beekeeper-studio_6.3.5_arm64.deb
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_arm64.deb
+- name: beekeeper-studio_6.3.5_arm64.snap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/beekeeper-studio_6.3.5_arm64.snap
+- name: Beekeeper.Studio-6.3.5-arm64-mac.zip.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper.Studio-6.3.5-arm64-mac.zip.blockmap
+- name: Beekeeper.Studio-6.3.5-mac.zip.blockmap
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper.Studio-6.3.5-mac.zip.blockmap
 - name: latest-linux-arm64.yml
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/latest-linux-arm64.yml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/latest-linux.yml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/latest-mac.yml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/latest.yml
+  url: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/latest.yml
 electron: 44.9.1
 method: which-electron-rg
 aur:
@@ -83,8 +83,8 @@ packages:
 electron_src: https://github.com/beekeeper-studio/beekeeper-studio/archive/refs/tags/v6.3.4.zip
 evidence:
   kind: binary
-  source: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.dmg
-  found_in: Beekeeper-Studio-6.3.4-arm64.dmg
+  source: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.dmg
+  found_in: Beekeeper-Studio-6.3.5-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
@@ -98,8 +98,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.9.1
-  source: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.dmg
-  found_in: Beekeeper-Studio-6.3.4-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 44.9.1@v6.3.4
-we_checked: f89affa711ab
+  source: https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5-arm64.dmg
+  found_in: Beekeeper-Studio-6.3.5-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 44.9.1@v6.3.5
+we_checked: b5389d6939d3

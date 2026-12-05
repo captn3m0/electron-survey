@@ -4,7 +4,7 @@ website: https://github.com/Milkshiift/GoofCord
 repository: https://github.com/Milkshiift/GoofCord
 aur:
 - goofcord-bin
-electron: 44.5.1
+electron: 45.6.0
 method: which-electron-rg
 latest: v2.3.2
 src: https://github.com/Milkshiift/GoofCord/archive/refs/tags/v2.3.2.zip
@@ -40,32 +40,32 @@ downloads:
 aur_votes: 10
 last_commit: '2026-12-02'
 aur_downloads:
-- url: https://raw.githubusercontent.com/Milkshiift/GoofCord/v2.3.1/LICENSE
+- url: https://raw.githubusercontent.com/Milkshiift/GoofCord/v2.3.2/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
-  name: GoofCord-2.3.1-linux-aarch64.rpm
+- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-arm64.deb
+  name: GoofCord-2.3.2-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-x86_64.rpm
-  name: GoofCord-2.3.1-linux-x86_64.rpm
+- url: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-amd64.deb
+  name: GoofCord-2.3.2-linux-amd64.deb
   arch: x86_64
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
-  found_in: GoofCord-2.3.1-linux-aarch64.rpm
+  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-aarch64.rpm
+  found_in: GoofCord-2.3.2-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
-  goofcord-bin: 2.3.1-1
+  goofcord-bin: 2.3.2-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 44.5.1
-  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.1/GoofCord-2.3.1-linux-aarch64.rpm
-  found_in: GoofCord-2.3.1-linux-aarch64.rpm
-  checked: '2026-12-04'
-  checked_for: 44.5.1@v2.3.2
-we_checked: 643f45bfa778
+  electron: 45.6.0
+  source: https://github.com/Milkshiift/GoofCord/releases/download/v2.3.2/GoofCord-2.3.2-linux-aarch64.rpm
+  found_in: GoofCord-2.3.2-linux-aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 45.6.0@v2.3.2
+we_checked: 9e094459c4cd

@@ -24,63 +24,63 @@ name: Standard Notes
 homepage: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-11-30'
+last_commit: '2026-12-05'
 downloads:
-- name: standard-notes-3.203.0-linux-arm64.deb
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-arm64.deb
-  checksum: b530123621789f9b39d3ca75234dc34851a3cc8e2b168bf41efe863bc01e0e70
-- name: standard-notes-3.203.0-mac-x64.zip
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.zip
-  checksum: 75f184e78530e55b18854a312a4746dd71d11fc3128aece47c4ce332db47f150
-- name: standard-notes-3.203.0-linux-arm64.AppImage
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-arm64.AppImage
-  checksum: f7ee0b38dc27f0610ee7d8b673945d0b2605bbd0272f44e103436080be3dc11e
-- name: standard-notes-3.203.0-mac-arm64.dmg
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg
-  checksum: 971c37bb0d49db78eeace2a4e4951721749ed4c5290a619c4816e111f8013cc8
-- name: latest-mac.yml
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest-mac.yml
-  checksum: 861235b3f170046591894f3066ebeb1b03ff7a3c17d6a4bc013cc3012cf9002d
-- name: standard-notes-3.203.0-linux-x86_64.AppImage
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-x86_64.AppImage
-  checksum: fca8dca9f2bcf870efdb29032f4bae13c83f12b730d82a90a390cb2be8759d4a
-- name: standard-notes-3.203.0-linux-amd64.snap
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-amd64.snap
-  checksum: fcf5160446a945501f0335a1973be7a3a34067c54613769ebe197cf5493375b9
-- name: latest-linux-arm64.yml
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest-linux-arm64.yml
-  checksum: bbabf05f1c1d82b2eb4a301cc49a7853d2975a488fdb2c9931b6488a358a411f
-- name: standard-notes-3.203.0-mac-x64.dmg.blockmap
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.dmg.blockmap
-  checksum: b978168afd411128d7130a1bf07940b9b3f6a6a4f1e6e930e0892496113281d5
-- name: standard-notes-3.203.0-mac-x64.dmg
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.dmg
-  checksum: 29a2b995505564450c64c72c8efd0ba823d7cf9a11287a6b752d6851c73b8e39
-- name: standard-notes-3.203.0-mac-arm64.dmg.blockmap
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg.blockmap
-  checksum: 42c395833ac2c8ccf144d1f44f8279ab973bc5c69e6c40d896529dcd1af11779
-- name: standard-notes-3.203.0-mac-x64.zip.blockmap
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.zip.blockmap
-  checksum: abb1ede91561e1761db01e92c1e5fc4d970634ee83abc9af686c2380561e74ed
 - name: builder-debug.yml
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/builder-debug.yml
   checksum: 57229230b0da4c165f90e79baf5fa6102486c1fba8aef56edd93b3f89da97107
-- name: standard-notes-3.203.0-mac-arm64.zip
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip
-  checksum: 207024ec4742c76d24057fc44989a3a2f64e22b08df85fcf6ecf1d9ac1094ed6
+- name: latest-linux-arm64.yml
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest-linux-arm64.yml
+  checksum: bbabf05f1c1d82b2eb4a301cc49a7853d2975a488fdb2c9931b6488a358a411f
 - name: latest-linux.yml
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest-linux.yml
   checksum: 0af735b890e598126fdd5e2134423d0e21a7ba740c76993334db69b8cf7a339b
+- name: latest-mac.yml
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest-mac.yml
+  checksum: 861235b3f170046591894f3066ebeb1b03ff7a3c17d6a4bc013cc3012cf9002d
+- name: latest.yml
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest.yml
 - name: SHA256SUMS
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/SHA256SUMS
-- name: standard-notes-3.203.0-mac-arm64.zip.blockmap
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip.blockmap
-  checksum: 6a79733837247f9fb2e6543067ceef37cf61fa9d834757740eb520b3ca857daa
 - name: standard-notes-3.203.0-linux-amd64.deb
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-amd64.deb
   checksum: 1df9d72c8f414824f7cec1ca0a0adcd69ca3ae102459e94d0b82461f45ba5b19
-- name: latest.yml
-  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/latest.yml
+- name: standard-notes-3.203.0-linux-amd64.snap
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-amd64.snap
+  checksum: fcf5160446a945501f0335a1973be7a3a34067c54613769ebe197cf5493375b9
+- name: standard-notes-3.203.0-linux-arm64.AppImage
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-arm64.AppImage
+  checksum: f7ee0b38dc27f0610ee7d8b673945d0b2605bbd0272f44e103436080be3dc11e
+- name: standard-notes-3.203.0-linux-arm64.deb
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-arm64.deb
+  checksum: b530123621789f9b39d3ca75234dc34851a3cc8e2b168bf41efe863bc01e0e70
+- name: standard-notes-3.203.0-linux-x86_64.AppImage
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-linux-x86_64.AppImage
+  checksum: fca8dca9f2bcf870efdb29032f4bae13c83f12b730d82a90a390cb2be8759d4a
+- name: standard-notes-3.203.0-mac-arm64.dmg
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg
+  checksum: 971c37bb0d49db78eeace2a4e4951721749ed4c5290a619c4816e111f8013cc8
+- name: standard-notes-3.203.0-mac-arm64.dmg.blockmap
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.dmg.blockmap
+  checksum: 42c395833ac2c8ccf144d1f44f8279ab973bc5c69e6c40d896529dcd1af11779
+- name: standard-notes-3.203.0-mac-arm64.zip
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip
+  checksum: 207024ec4742c76d24057fc44989a3a2f64e22b08df85fcf6ecf1d9ac1094ed6
+- name: standard-notes-3.203.0-mac-arm64.zip.blockmap
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip.blockmap
+  checksum: 6a79733837247f9fb2e6543067ceef37cf61fa9d834757740eb520b3ca857daa
+- name: standard-notes-3.203.0-mac-x64.dmg
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.dmg
+  checksum: 29a2b995505564450c64c72c8efd0ba823d7cf9a11287a6b752d6851c73b8e39
+- name: standard-notes-3.203.0-mac-x64.dmg.blockmap
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.dmg.blockmap
+  checksum: b978168afd411128d7130a1bf07940b9b3f6a6a4f1e6e930e0892496113281d5
+- name: standard-notes-3.203.0-mac-x64.zip
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.zip
+  checksum: 75f184e78530e55b18854a312a4746dd71d11fc3128aece47c4ce332db47f150
+- name: standard-notes-3.203.0-mac-x64.zip.blockmap
+  url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-mac-x64.zip.blockmap
+  checksum: abb1ede91561e1761db01e92c1e5fc4d970634ee83abc9af686c2380561e74ed
 - name: standard-notes-3.203.0-win-ia32.exe
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/standard-notes-3.203.0-win-ia32.exe
 - name: standard-notes-3.203.0-win-ia32.exe.blockmap
@@ -111,9 +111,9 @@ emudhra:
   electron: 35.2.0
   source: https://github.com/standardnotes/app/releases/download/%40standardnotes%2Fdesktop%403.203.0/standard-notes-3.203.0-mac-arm64.zip
   found_in: standard-notes-3.203.0-mac-arm64.zip
-  checked: '2026-12-03'
+  checked: '2026-12-05'
   checked_for: 35.2.0@@standardnotes/desktop@3.203.0
-we_checked: 18bc7b523d58
+we_checked: 50b123de874f
 prefer: homebrew
 prefer_reason: cask standard-notes ships the vendor's own macOS build, so its binary
   shows the Electron actually released

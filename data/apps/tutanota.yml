@@ -30,7 +30,7 @@ homepage: true
 aur_votes: 100
 brew_installs: 1000
 aur_downloads:
-- url: https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-373.261126.0/tutanota-desktop-linux.AppImage
+- url: https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-375.261202.1/tutanota-desktop-linux.AppImage
   name: tutanota-desktop-linux.AppImage
   arch: any
   source: aur-bin
@@ -38,12 +38,12 @@ aur_downloads:
   name: linux-sig.bin
   arch: any
   source: aur-bin
-- url: https://github.com/tutao/tutanota/raw/tutanota-desktop-release-373.261126.0/tutao-pub.pem
+- url: https://github.com/tutao/tutanota/raw/tutanota-desktop-release-375.261202.1/tutao-pub.pem
   name: tutao-pub.pem
   arch: any
   source: aur-bin
 aur_bin_versions:
-  tutanota-desktop-bin: 373.261126.0-1
+  tutanota-desktop-bin: 375.261202.1-1
 emudhra:
   status: blocked
   found: 8
@@ -51,6 +51,6 @@ emudhra:
   electron: 45.4.1
   source: https://app.tuta.com/desktop/tutanota-desktop-mac.dmg
   found_in: tutanota-desktop-mac.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-05'
   checked_for: 45.4.1@
-we_checked: b127d7a4a5ee
+we_checked: 619cb00cfaca

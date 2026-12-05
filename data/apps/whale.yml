@@ -47,3 +47,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.0.1
+  source: https://github.com/1000ch/whale/releases/download/v3.0.0/Whale-3.0.0-arm64.dmg
+  found_in: Whale-3.0.0-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 42.0.1@v3.0.0

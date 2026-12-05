@@ -4,7 +4,7 @@ website: https://github.com/asivery/ElectronWMD
 repository: https://github.com/asivery/ElectronWMD
 aur:
 - electronwmd-bin
-electron: 31.7.7
+electron: 44.4.5
 method: which-electron-rg
 latest: v0.5.3-1.6.1
 src: https://github.com/asivery/ElectronWMD/archive/refs/tags/v0.5.3-1.6.1.zip
@@ -23,8 +23,8 @@ downloads:
   url: https://github.com/asivery/ElectronWMD/releases/download/v0.5.3-1.6.1/electronwmd-0.5.3-1.6.1-win_x64.exe
 evidence:
   kind: binary
-  source: https://github.com/asivery/ElectronWMD/releases/download/v0.5.2-1.5.3/electronwmd-0.5.2-1.5.3-linux_x86_64.AppImage
-  found_in: electronwmd-0.5.2-1.5.3-linux_x86_64.AppImage
+  source: https://github.com/asivery/ElectronWMD/releases/download/v0.5.3-1.6.1/electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
+  found_in: electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-10-13'
@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   electronwmd-bin: 0.5.3_1.6.1-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.5
+  source: https://github.com/asivery/ElectronWMD/releases/download/v0.5.3-1.6.1/electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
+  found_in: electronwmd-0.5.3-1.6.1-linux_x86_64.AppImage
+  checked: '2026-12-05'
+  checked_for: 44.4.5@v0.5.3-1.6.1
+we_checked: 8a2cc16f03cb

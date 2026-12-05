@@ -52,8 +52,8 @@ brew_installs: 10
 last_commit: '2026-11-29'
 evidence:
   kind: binary
-  source: https://github.com/alagrede/znote-app/releases/download/v4.3.2/znote-4.3.2-arm64.AppImage
-  found_in: znote-4.3.2-arm64.AppImage
+  source: https://github.com/alagrede/znote-app/releases/download/v4.11.0/znote-4.11.0-arm64.dmg
+  found_in: znote-4.11.0-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
 - url: https://znote.io/cgu.html
@@ -70,3 +70,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   znote-bin: 4.11.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.5
+  source: https://github.com/alagrede/znote-app/releases/download/v4.11.0/znote-4.11.0-arm64.dmg
+  found_in: znote-4.11.0-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 36.9.5@v4.11.0
+we_checked: 54b9dd3fb5da

@@ -3,12 +3,12 @@ name: Godot Launcher
 website: https://godotlauncher.org/
 aur:
 - godot-launcher-bin
-electron: 41.7.1
+electron: 43.8.5
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/godotlauncher/launcher/releases/download/v1.10.1/Godot_Launcher-1.10.1-linux_aarch64.rpm
-  found_in: Godot_Launcher-1.10.1-linux_aarch64.rpm
+  source: https://github.com/godotlauncher/launcher/releases/download/v1.14.0/Godot_Launcher-1.14.0-linux_aarch64.rpm
+  found_in: Godot_Launcher-1.14.0-linux_aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
 - url: https://raw.githubusercontent.com/godotlauncher/launcher/v1.14.0/LICENSE.txt
@@ -26,3 +26,13 @@ aur_downloads:
 aur_votes: 1
 aur_bin_versions:
   godot-launcher-bin: 1.14.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.5
+  source: https://github.com/godotlauncher/launcher/releases/download/v1.14.0/Godot_Launcher-1.14.0-linux_aarch64.rpm
+  found_in: Godot_Launcher-1.14.0-linux_aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 43.8.5@
+we_checked: 7c1e7fe1dc8c

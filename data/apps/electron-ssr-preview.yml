@@ -46,3 +46,13 @@ evidence:
   signal: which-electron fingerprint signal (2 signals agreed)
 aur_votes: 1
 last_commit: '2020-06-05'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.8.8
+  source: https://github.com/shadowsocksrr/electron-ssr/releases/download/v0.2.7/electron-ssr-0.2.7.AppImage
+  found_in: electron-ssr-0.2.7.AppImage
+  checked: '2026-12-05'
+  checked_for: 1.8.8@v0.2.7
+we_checked: e3ed83f16e7d

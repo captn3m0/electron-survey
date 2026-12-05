@@ -5,7 +5,7 @@ repository: https://github.com/liuhq/moyurd
 aur:
 - moyurd
 electron: 38.1.2
-method: which-electron-asar-manifest
+method: which-electron-rg
 latest: v1.1.1
 src: https://github.com/liuhq/moyurd/archive/refs/tags/v1.1.1.zip
 downloads:
@@ -35,9 +35,19 @@ downloads:
 - name: moyurd_1.1.1_amd64.deb.sha256
   url: https://github.com/liuhq/moyurd/releases/download/v1.1.1/moyurd_1.1.1_amd64.deb.sha256
 evidence:
-  kind: manifest
-  source: https://github.com/liuhq/moyurd/releases/download/v1.1.1/moyurd-asar-linux-x64-1.1.1.zip
-  found_in: app.asar (packed package.json)
-  signal: electron version read from a package.json packed inside the app's asar archive
+  kind: binary
+  source: https://github.com/liuhq/moyurd/releases/download/v1.1.1/moyurd_1.1.1_amd64.deb
+  found_in: moyurd_1.1.1_amd64.deb
+  signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2025-11-17'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.1.2
+  source: https://github.com/liuhq/moyurd/releases/download/v1.1.1/moyurd_1.1.1_amd64.deb
+  found_in: moyurd_1.1.1_amd64.deb
+  checked: '2026-12-05'
+  checked_for: 38.1.2@v1.1.1
+we_checked: f6d385b77819

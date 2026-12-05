@@ -20,3 +20,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-12-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.3.1
+  source: https://github.com/onset/lameta/releases/download/v2.3.17/lameta-mac-2.3.17.dmg
+  found_in: lameta-mac-2.3.17.dmg
+  checked: '2026-12-05'
+  checked_for: 21.3.1@v2.3.17
+we_checked: 386416c57060

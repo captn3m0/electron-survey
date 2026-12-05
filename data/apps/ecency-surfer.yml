@@ -20,6 +20,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:14b724eefd46
+we_tried: we1.2.1+p2:urls:14b724eefd46
 aur_bin_versions:
   ecency-surfer-bin: 3.0.35-9

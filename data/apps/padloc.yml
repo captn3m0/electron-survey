@@ -135,10 +135,10 @@ method: which-electron-rg
 latest: v4.3.0
 src: https://github.com/padloc/padloc/archive/refs/tags/v4.3.0.zip
 brew_installs: 100
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 aur_downloads:
-- url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_tauri_amd64.deb
-  name: padloc_4.3.0_linux_tauri_amd64.deb
+- url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_linux_tauri_amd64.deb
+  name: padloc_4.4.0_linux_tauri_amd64.deb
   arch: any
   source: aur-bin
 evidence:
@@ -147,7 +147,7 @@ evidence:
   found_in: padloc_4.3.0_macos_electron_arm64.dmg
   signal: which-electron rg signal
 aur_bin_versions:
-  padloc-bin: 4.3.0-8
+  padloc-bin: 4.4.0-1
 emudhra:
   status: missing
   found: 0
@@ -155,6 +155,6 @@ emudhra:
   electron: 19.0.5
   source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg
   found_in: padloc_4.3.0_macos_electron_arm64.dmg
-  checked: '2026-12-04'
+  checked: '2026-12-05'
   checked_for: 19.0.5@v4.3.0
-we_checked: 54f3e0c33afa
+we_checked: 554d85e8615a

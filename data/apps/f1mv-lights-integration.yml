@@ -18,3 +18,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   f1mv-lights-integration-bin: 3.4.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.2.1
+  source: https://github.com/JustJoostNL/F1MV-Lights-Integration/releases/download/v3.4.2/F1MV-Lights-Integration-3.4.2.AppImage
+  found_in: F1MV-Lights-Integration-3.4.2.AppImage
+  checked: '2026-12-05'
+  checked_for: 41.2.1@
+we_checked: 9db181a99c99

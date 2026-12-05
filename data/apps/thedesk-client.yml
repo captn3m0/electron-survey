@@ -3,7 +3,7 @@ name: Thedesk Client
 website: https://thedesk.top/
 aur:
 - thedesk-client-bin
-electron: 37.7.1
+electron: 44.3.0
 method: which-electron-rg
 homebrew: thedesk
 downloads:
@@ -13,8 +13,8 @@ downloads:
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://github.com/cutls/thedesk-next/releases/download/v25.4.0/TheDesk-25.4.0-universal.dmg
-  found_in: TheDesk-25.4.0-universal.dmg
+  source: https://github.com/cutls/thedesk-next/releases/download/v25.6.2/TheDesk-25.6.2-arm64.dmg
+  found_in: TheDesk-25.6.2-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/cutls/TheDesk/releases/download/v24.2.1/thedesk_24.2.1_amd64.deb
@@ -23,3 +23,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   thedesk-client-bin: 24.2.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.3.0
+  source: https://github.com/cutls/thedesk-next/releases/download/v25.6.2/TheDesk-25.6.2-arm64.dmg
+  found_in: TheDesk-25.6.2-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 44.3.0@
+we_checked: af723d5b937e

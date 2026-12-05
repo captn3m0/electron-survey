@@ -39,3 +39,12 @@ unmaintained_reason: No commits or releases since 2022-03-23 (only v1.0.0 ever s
   not archived but stale.
 unmaintained_source: https://github.com/paologiua/tilde
 unmaintained_checked: '2026-08-28'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.1.5
+  source: https://github.com/paologiua/tilde/releases/download/v1.0.0/tilde-podcast-1.0.0.x86_64.rpm
+  found_in: tilde-podcast-1.0.0.x86_64.rpm
+  checked: '2026-12-05'
+  checked_for: 10.1.5@v1.0.0

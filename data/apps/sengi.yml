@@ -38,8 +38,18 @@ homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-11-17'
 evidence:
   kind: binary
-  source: https://github.com/NicolasConstant/sengi-electron/releases/download/v1.8.0/Sengi-1.8.0-linux.AppImage
-  found_in: Sengi-1.8.0-linux.AppImage
+  source: https://github.com/NicolasConstant/sengi-electron/releases/download/v1.8.0/Sengi-1.8.0-mac.dmg
+  found_in: Sengi-1.8.0-mac.dmg
   signal: which-electron rg signal
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.13
+  source: https://github.com/NicolasConstant/sengi-electron/releases/download/v1.8.0/Sengi-1.8.0-mac.dmg
+  found_in: Sengi-1.8.0-mac.dmg
+  checked: '2026-12-05'
+  checked_for: 23.3.13@1.9.1
+we_checked: 16d9435f4317

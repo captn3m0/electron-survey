@@ -28,3 +28,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   elecap-bin: 2.23.5-2
+we_checked: ec4d882c060e

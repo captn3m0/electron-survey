@@ -21,3 +21,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2025-07-17'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.3.2
+  source: https://github.com/kumakichi/Deepl-linux-electron/releases/download/v1.6.1/Deepl-Linux-Electron-1.6.1.AppImage
+  found_in: Deepl-Linux-Electron-1.6.1.AppImage
+  checked: '2026-12-05'
+  checked_for: 33.3.2@v1.6.1
+we_checked: 087e89e9d10e

@@ -28,7 +28,7 @@ evidence:
 homepage: true
 aur_votes: 100
 brew_installs: 100
-last_commit: '2026-12-04'
+last_commit: '2026-12-05'
 we_tried: we1.2.1+p1:v26.22.0
 aur_downloads:
 - url: https://github.com/itchio/itch/archive/refs/tags/v26.13.0.tar.gz

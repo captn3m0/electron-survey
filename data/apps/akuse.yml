@@ -40,3 +40,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/akuse-app/Akuse
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/akuse-app/akuse/releases/download/1.10.1/linux-akuse-1.10.1.AppImage
+  found_in: linux-akuse-1.10.1.AppImage
+  checked: '2026-12-05'
+  checked_for: 26.6.10@1.10.1
+we_checked: e84d47b3a912

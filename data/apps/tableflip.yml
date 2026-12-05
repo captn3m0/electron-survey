@@ -10,7 +10,7 @@ downloads:
 - url: https://update.christiantietze.de/tableflip/v1/TableFlip-v1.7.0.zip
   name: TableFlip-v1.7.0.zip
   version: 1.7.0
-we_tried: we1.2.1+p1:urls:e86a61caed7c
+we_tried: we1.2.1+p2:urls:834d2bc05647
 brew_installs: 10
 prefer: homebrew
 prefer_reason: cask tableflip ships the vendor's own macOS build, so its binary shows

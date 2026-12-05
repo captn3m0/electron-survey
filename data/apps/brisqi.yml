@@ -17,3 +17,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   brisqi-bin: 0.22.2-1
+we_tried: we1.2.1+p2:urls:9400bc248105
