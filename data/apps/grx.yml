@@ -3,11 +3,11 @@ name: Grx
 website: https://grx.electronicloud.app/
 aur:
 - grx-bin
-electron: 41.7.0
+electron: 43.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/hpcreery/GRX/releases/download/v4.4.0/grx-arm64.deb
+  source: https://github.com/hpcreery/GRX/releases/download/v4.4.4/grx-arm64.deb
   found_in: grx-arm64.deb
   signal: which-electron rg signal
 aur_votes: 1
@@ -22,3 +22,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   grx-bin: 4.4.4-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.4.1
+  source: https://github.com/hpcreery/GRX/releases/download/v4.4.4/grx-arm64.deb
+  found_in: grx-arm64.deb
+  checked: '2026-12-05'
+  checked_for: 43.4.1@
+we_checked: 465426c5eb3a

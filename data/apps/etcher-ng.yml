@@ -41,3 +41,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   etcher-ng-bin: 1.19.17-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.1
+  source: https://github.com/Alex313031/etcher-ng/releases/download/v1.19.17/etcher-ng_1.19.17_x64.rpm
+  found_in: etcher-ng_1.19.17_x64.rpm
+  checked: '2026-12-05'
+  checked_for: 28.3.1@v1.19.17R2
+we_checked: 634543a08999

@@ -5,13 +5,13 @@ aur:
 - local-llama-bin
 additionalAUR:
 - local-llama-git
-electron: 31.7.7
-method: aur-depends
+electron: 31.4.0
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/local-llama-bin
-  found_in: local-llama-bin
-  signal: depends on electron31; reported as the newest 31.x release (31.7.7)
+  kind: binary
+  source: https://github.com/tib0/local-llama/releases/download/1.0.2/Linux.local-llama.deb
+  found_in: Linux.local-llama.deb
+  signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
 - url: https://github.com/tib0/local-llama/releases/download/1.0.2/Linux.local-llama.deb
@@ -21,3 +21,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:urls:a153e0120df7
 aur_bin_versions:
   local-llama-bin: 1.0.2-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.4.0
+  source: https://github.com/tib0/local-llama/releases/download/1.0.2/Linux.local-llama.deb
+  found_in: Linux.local-llama.deb
+  checked: '2026-12-05'
+  checked_for: 31.4.0@
+we_checked: 22c3f85a334f

@@ -42,3 +42,13 @@ evidence:
   source: https://github.com/MrMYHuang/cbetar2/releases/download/v24.0.0/cbetar2_24.0.0_linux_aarch64.rpm
   found_in: cbetar2_24.0.0_linux_aarch64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.6.1
+  source: https://github.com/MrMYHuang/cbetar2/releases/download/v24.0.0/cbetar2_24.0.0_linux_aarch64.rpm
+  found_in: cbetar2_24.0.0_linux_aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 40.6.1@v24.0.0
+we_checked: 792260ffb67b

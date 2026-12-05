@@ -20,28 +20,34 @@ electron: 43.0.0
 method: which-electron-rg
 homebrew: sabaki
 downloads:
-- name: sabaki-v0.60.0-linux-arm64.AppImage
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-linux-arm64.AppImage
-  checksum: ceb8eb4c67385f8275822f35ece3879ae7164bf00ae21e411e6828901f49c467
-- name: sabaki-v0.60.0-linux-x64.AppImage
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-linux-x64.AppImage
-  checksum: 51105f5308b4f563ffd9284e17508fe2a52a3662457ed8a0c3f23308d4a026ff
-- name: sabaki-v0.60.0-mac-arm64.dmg
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-arm64.dmg
-  checksum: b088788113a84748d75f63067efb99a98e95e0229dfb03d565295c70c524ed50
-- name: sabaki-v0.60.0-mac-x64.dmg
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-x64.dmg
-  checksum: c44b9f253351e84d91b40cfd51257d12fc6772980791fbdf42e253f7f17ca992
-- name: sabaki-v0.60.0-win-x64-portable.exe
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-win-x64-portable.exe
-  checksum: 67a9169cdf8c4e283f6670511a743884bfe334800d27f84583abd22624d29ab4
-- name: sabaki-v0.60.0-win-x64-setup.exe
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-win-x64-setup.exe
-  checksum: a0c2c42a40a4d9f353cddc64ed654f399df19bb1325edd23e4f9f9d20c6fb083
+- name: sabaki-v0.60.3-linux-aarch64-beta.flatpak
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-aarch64-beta.flatpak
+  checksum: 60a521d2e484517e55e1f1097876bc2ce47ee3ded9ab9fa04e3874fef9354431
+- name: sabaki-v0.60.3-linux-arm64.AppImage
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-arm64.AppImage
+  checksum: 584f92ba3304ba1a9af2a08f7ef3ccbbbc1b0417a5882a2684826ad4b0391a73
+- name: sabaki-v0.60.3-linux-x64.AppImage
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-x64.AppImage
+  checksum: 73d4371ee31a7f98a311e69f859b9c926d3f5d993451a143f4b535030b86e7c2
+- name: sabaki-v0.60.3-linux-x86_64-beta.flatpak
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-x86_64-beta.flatpak
+  checksum: 0642f36a866829d0ac0776a62579f81521c5556a6004f9832578f8eb6782c3f8
+- name: sabaki-v0.60.3-mac-arm64.dmg
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-arm64.dmg
+  checksum: ab36bc11fd971bedb704f56d6880d29d91c6edd052c6b0e1f180df3e67788d98
+- name: sabaki-v0.60.3-mac-x64.dmg
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-x64.dmg
+  checksum: 80a1c16c45f1ede28a30a846e001ed35657ed0be6f1aaaedf13060beb5d2d524
+- name: sabaki-v0.60.3-win-x64-portable.exe
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-win-x64-portable.exe
+  checksum: c4b34ff36a46a726044a1815119dfa40d0e4722729f5909efb25f15096922a5f
+- name: sabaki-v0.60.3-win-x64-setup.exe
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-win-x64-setup.exe
+  checksum: 9a022086b217b006bfb45a26452e6d8c71651f1d07d7465be51115dde5a474bb
 - name: SHA256SUMS
-  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/SHA256SUMS
-latest: v0.60.0
-src: https://github.com/SabakiHQ/Sabaki/archive/refs/tags/v0.60.0.zip
+  url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/SHA256SUMS
+latest: v0.60.3
+src: https://github.com/SabakiHQ/Sabaki/archive/refs/tags/v0.60.3.zip
 evidence:
   kind: binary
   source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-arm64.dmg
@@ -49,7 +55,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-02'
+last_commit: '2026-12-05'
 aur_downloads:
 - url: https://raw.githubusercontent.com/SabakiHQ/Sabaki/v0.60.0/LICENSE.md
   name: LICENSE.md
@@ -72,6 +78,6 @@ emudhra:
   electron: 43.0.0
   source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-arm64.dmg
   found_in: sabaki-v0.60.0-mac-arm64.dmg
-  checked: '2026-12-04'
-  checked_for: 43.0.0@v0.60.0
-we_checked: c757923c83e3
+  checked: '2026-12-05'
+  checked_for: 43.0.0@v0.60.3
+we_checked: aacb77b4546c

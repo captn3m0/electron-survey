@@ -23,14 +23,14 @@ downloads:
   url: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-mac-x64.dmg
 - name: DeezerDiscordRPC-win-x64.exe
   url: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-win-x64.exe
-electron: 45.1.0
-method: src-range-guess
+electron: 45.0.0
+method: which-electron-rg
 electron_src: https://github.com/JustYuuto/deezer-discord-rpc/archive/refs/tags/1.5.1.zip
 evidence:
-  kind: manifest
-  found_in: deezer-discord-rpc-1.5.1/package.json
-  signal: no lockfile; range "^45.0.0" resolved to its highest known match
-  source: https://github.com/JustYuuto/deezer-discord-rpc/archive/refs/tags/1.5.1.zip
+  kind: binary
+  source: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-x86_64.rpm
+  found_in: DeezerDiscordRPC-linux-x86_64.rpm
+  signal: which-electron rg signal
 last_commit: '2026-12-02'
 aur_downloads:
 - url: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-amd64.deb
@@ -41,3 +41,13 @@ we_tried: we1.2.1+p1:1.5.1
 aur_votes: 1
 aur_bin_versions:
   deezer-discord-rpc-bin: 1.5.1-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.0.0
+  source: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-x86_64.rpm
+  found_in: DeezerDiscordRPC-linux-x86_64.rpm
+  checked: '2026-12-05'
+  checked_for: 45.0.0@1.5.1
+we_checked: 4278a2868496

@@ -32,3 +32,13 @@ evidence:
   signal: which-electron rg signal
 aur_bin_versions:
   csbooks-bin: 9.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.8
+  source: https://github.com/caesiumstudio/csBooks-updates/releases/download/latest/csBooks-9.0.0.x86_64.rpm
+  found_in: csBooks-9.0.0.x86_64.rpm
+  checked: '2026-12-05'
+  checked_for: 25.9.8@latest
+we_checked: b23d36c5e455

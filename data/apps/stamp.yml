@@ -13,7 +13,17 @@ method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://fym-app-production.s3.nl-ams.scw.cloud/FreeYourMusic-9.22.1.dmg
-  found_in: FreeYourMusic-9.22.1.dmg
+  source: https://fym-app-production.s3.nl-ams.scw.cloud/FreeYourMusic-10.4.0.dmg
+  found_in: FreeYourMusic-10.4.0.dmg
   signal: which-electron rg signal
 aur_votes: 1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.3
+  source: https://fym-app-production.s3.nl-ams.scw.cloud/FreeYourMusic-10.4.0.dmg
+  found_in: FreeYourMusic-10.4.0.dmg
+  checked: '2026-12-05'
+  checked_for: 39.2.3@
+we_checked: e4c23385b56e

@@ -122,3 +122,12 @@ evidence:
 homepage: true
 aur_votes: 10
 last_commit: '2026-12-03'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.0.0
+  source: https://github.com/marktext/marktext/releases/download/v0.24.0/marktext-linux-0.24.0.rpm
+  found_in: marktext-linux-0.24.0.rpm
+  checked: '2026-12-05'
+  checked_for: 45.0.0@v0.24.0

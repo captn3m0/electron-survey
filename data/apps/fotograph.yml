@@ -16,6 +16,6 @@ aur_downloads:
   name: Fotograph_1.0.0_amd64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:b22bbe45efa9
+we_tried: we1.2.1+p2:urls:b22bbe45efa9
 aur_bin_versions:
   fotograph-bin: 0.1.0_alpha-12

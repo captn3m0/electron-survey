@@ -27,8 +27,8 @@ name: ElectroCRUD
 electron_src: https://github.com/garrylachman/ElectroCRUD/archive/refs/tags/v3.0.19.zip
 evidence:
   kind: binary
-  source: https://github.com/garrylachman/ElectroCRUD/releases/download/v3.1.0-develop.1/ElectroCRUD-v3.1.0-develop.1-linux-x64.rpm
-  found_in: ElectroCRUD-v3.1.0-develop.1-linux-x64.rpm
+  source: https://github.com/garrylachman/ElectroCRUD/releases/download/v3.0.19/ElectroCRUD-v3.0.19-mac-x64.dmg
+  found_in: ElectroCRUD-v3.0.19-mac-x64.dmg
   signal: which-electron rg signal
 brew_installs: 1
 homebrew_deprecated: true
@@ -39,3 +39,13 @@ homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 aur_bin_versions:
   electrocrud-bin: 3.1.0_develop.1-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.10
+  source: https://github.com/garrylachman/ElectroCRUD/releases/download/v3.0.19/ElectroCRUD-v3.0.19-mac-x64.dmg
+  found_in: ElectroCRUD-v3.0.19-mac-x64.dmg
+  checked: '2026-12-05'
+  checked_for: 22.3.10@v3.0.19
+we_checked: bad97fd3a1be

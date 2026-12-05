@@ -39,3 +39,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   masayloblockly-bin: 2.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.3.1
+  source: https://github.com/agomezgar/masayloBlockly/releases/download/v2.0.0/masayloblockly-2.0.0.AppImage
+  found_in: masayloblockly-2.0.0.AppImage
+  checked: '2026-12-05'
+  checked_for: 33.3.1@v2.0.0
+we_checked: 17ede904ca36

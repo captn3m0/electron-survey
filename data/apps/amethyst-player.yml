@@ -24,6 +24,6 @@ aur_downloads:
   name: amethyst_2.1.8_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:ae2aee4a9ea1
+we_tried: we1.2.1+p2:urls:ae2aee4a9ea1
 aur_bin_versions:
   amethyst-player-bin: 2.1.8-2

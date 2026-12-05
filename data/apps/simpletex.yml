@@ -21,3 +21,13 @@ evidence:
   source: https://update.simpletex.net/publish/electron/darwin/SimpleTex-0.2.12-arm64.dmg
   found_in: SimpleTex-0.2.12-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.0
+  source: https://update.simpletex.net/publish/electron/darwin/SimpleTex-0.2.12-arm64.dmg
+  found_in: SimpleTex-0.2.12-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 22.0.0@
+we_checked: fec66d87a200

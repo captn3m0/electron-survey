@@ -24,3 +24,13 @@ evidence:
   signal: which-electron version_file signal (3 signals agreed)
 aur_votes: 1
 last_commit: '2026-09-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 3.0.10
+  source: https://github.com/NaoTu/DesktopNaotu/releases/download/v3.2.3/DesktopNaotu-darwin-x64.zip
+  found_in: DesktopNaotu-darwin-x64.zip
+  checked: '2026-12-05'
+  checked_for: 3.0.10@v3.2.3
+we_checked: 9e32d43db09d

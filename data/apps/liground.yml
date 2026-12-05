@@ -18,3 +18,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   liground-bin: 0.6.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.8
+  source: https://github.com/ml-research/liground/releases/download/0.6.0/liground-0.6.0.AppImage
+  found_in: liground-0.6.0.AppImage
+  checked: '2026-12-05'
+  checked_for: 25.9.8@
+we_checked: 25f013e9653f

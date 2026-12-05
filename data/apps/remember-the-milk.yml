@@ -22,3 +22,13 @@ evidence:
   source: https://www.rememberthemilk.com/download/mac/RememberTheMilk-1.7.1-arm64.zip
   found_in: RememberTheMilk-1.7.1-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.2
+  source: https://www.rememberthemilk.com/download/mac/RememberTheMilk-1.7.1-arm64.zip
+  found_in: RememberTheMilk-1.7.1-arm64.zip
+  checked: '2026-12-05'
+  checked_for: 39.2.2@
+we_checked: fee409542d94

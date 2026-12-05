@@ -94,3 +94,12 @@ homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.2.0
+  source: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.14.2/TidGi-darwin-arm64-0.14.2.zip
+  found_in: TidGi-darwin-arm64-0.14.2.zip
+  checked: '2026-12-05'
+  checked_for: 43.2.0@v0.14.4

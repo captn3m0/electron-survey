@@ -15,8 +15,8 @@ electron: 42.11.17
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.46.10.zip
-  found_in: Framer-2026.46.10.zip
+  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.48.1.zip
+  found_in: Framer-2026.48.1.zip
   signal: which-electron rg signal
 brew_installs: 100
 emudhra:
@@ -24,8 +24,8 @@ emudhra:
   found: 8
   of: 8
   electron: 42.11.17
-  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.46.10.zip
-  found_in: Framer-2026.46.10.zip
-  checked: '2026-12-03'
+  source: https://updates.framer.com/electron/darwin/arm64/Framer-2026.48.1.zip
+  found_in: Framer-2026.48.1.zip
+  checked: '2026-12-05'
   checked_for: 42.11.17@
-we_checked: 81f04fa062f4
+we_checked: e3d50b32b4b9

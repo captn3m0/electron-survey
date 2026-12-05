@@ -18,3 +18,13 @@ evidence:
   source: https://theta360-statics.s3.amazonaws.com/app/viewer/SphericalViewerUpdate/RICOH%20THETA.3.21.0.app.zip
   found_in: RICOH%20THETA.3.21.0.app.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 17.4.11
+  source: https://theta360-statics.s3.amazonaws.com/app/viewer/SphericalViewerUpdate/RICOH%20THETA.3.21.0.app.zip
+  found_in: RICOH%20THETA.3.21.0.app.zip
+  checked: '2026-12-05'
+  checked_for: 17.4.11@
+we_checked: 8095f4b845d0

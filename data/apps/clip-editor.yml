@@ -33,3 +33,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   clip-editor-bin: 0.2.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.2.1
+  source: https://github.com/sn0w12/clip-editor/releases/download/v0.2.7/clip-editor-0.2.7-1.x86_64.rpm
+  found_in: clip-editor-0.2.7-1.x86_64.rpm
+  checked: '2026-12-05'
+  checked_for: 36.2.1@v0.5.0
+we_checked: 0e44320ace90

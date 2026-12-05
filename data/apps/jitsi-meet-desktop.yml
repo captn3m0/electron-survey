@@ -22,7 +22,7 @@ packages:
 - url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.7.0/jitsi-meet.dmg
   format: dmg
   os: macos
-electron: 41.1.0
+electron: 43.8.3
 method: which-electron-rg
 latest: v2026.10.0
 src: https://github.com/jitsi/jitsi-meet-electron/archive/refs/tags/v2026.10.0.zip
@@ -61,6 +61,16 @@ aur:
 aur_votes: 1
 evidence:
   kind: binary
-  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.4.0/jitsi-meet-x86_64.AppImage
-  found_in: jitsi-meet-x86_64.AppImage
+  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet-arm64.AppImage
+  found_in: jitsi-meet-arm64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet-arm64.AppImage
+  found_in: jitsi-meet-arm64.AppImage
+  checked: '2026-12-05'
+  checked_for: 43.8.3@v2026.10.0
+we_checked: e8b77df033ff

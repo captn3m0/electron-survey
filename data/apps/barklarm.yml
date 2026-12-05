@@ -37,9 +37,9 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-12-02'
 aur_downloads:
-- url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.1/Barklarm_4.1.1_amd64.deb
-  name: Barklarm_4.1.1_amd64.deb
+- url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.2/Barklarm_4.1.2_amd64.deb
+  name: Barklarm_4.1.2_amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  barklarm-bin: 4.1.1-1
+  barklarm-bin: 4.1.2-1

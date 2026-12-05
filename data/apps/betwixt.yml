@@ -42,3 +42,13 @@ evidence:
   source: https://github.com/kdzwinel/betwixt/releases/download/1.6.1/Betwixt-darwin-x64.zip
   found_in: Betwixt-darwin-x64.zip
   signal: which-electron version_file signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.36.12
+  source: https://github.com/kdzwinel/betwixt/releases/download/1.6.1/Betwixt-darwin-x64.zip
+  found_in: Betwixt-darwin-x64.zip
+  checked: '2026-12-05'
+  checked_for: 0.36.12@1.6.1
+we_checked: d4def7726465

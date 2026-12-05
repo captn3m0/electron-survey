@@ -11,7 +11,7 @@ packages:
   arch: arm64
 brew_installs: 1000
 we_tried: we1.2.1+p1:v20.1.0
-last_commit: '2026-12-03'
+last_commit: '2026-12-05'
 latest: v20.2.0
 src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
 downloads:

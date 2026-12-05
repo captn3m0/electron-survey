@@ -5,13 +5,13 @@ aur:
 - ai-browser-bin
 additionalAUR:
 - ai-browser-git
-electron: 42.7.0
-method: aur-depends
+electron: 44.4.5
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/ai-browser-bin
-  found_in: ai-browser-bin
-  signal: depends on electron42; reported as the newest 42.x release (42.7.0)
+  kind: binary
+  source: https://github.com/Jun-Murakami/AI-Browser/releases/download/v1.7.1/ai-browser-1.7.1_linux_amd64.deb
+  found_in: ai-browser-1.7.1_linux_amd64.deb
+  signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
 - url: https://github.com/Jun-Murakami/AI-Browser/releases/download/v1.7.1/ai-browser-1.7.1_linux_amd64.deb
@@ -25,3 +25,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:urls:ebc52d019941
 aur_bin_versions:
   ai-browser-bin: 1.7.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.5
+  source: https://github.com/Jun-Murakami/AI-Browser/releases/download/v1.7.1/ai-browser-1.7.1_linux_amd64.deb
+  found_in: ai-browser-1.7.1_linux_amd64.deb
+  checked: '2026-12-05'
+  checked_for: 44.4.5@
+we_checked: cdb29febe906

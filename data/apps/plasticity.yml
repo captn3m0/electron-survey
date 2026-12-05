@@ -21,36 +21,36 @@ packages:
   arch: x64
 homebrew: plasticity
 downloads:
-- name: Plasticity-26.2.12-1.x86_64.rpm
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-26.2.12-1.x86_64.rpm
-- name: Plasticity-26.2.12.Setup.exe
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-26.2.12.Setup.exe
-- name: Plasticity-darwin-arm64-26.2.12.zip
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-darwin-arm64-26.2.12.zip
-- name: Plasticity-darwin-x64-26.2.12.zip
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-darwin-x64-26.2.12.zip
+- name: Plasticity-26.2.13-1.x86_64.rpm
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-26.2.13-1.x86_64.rpm
+- name: Plasticity-26.2.13.Setup.exe
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-26.2.13.Setup.exe
+- name: Plasticity-darwin-arm64-26.2.13.zip
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-darwin-arm64-26.2.13.zip
+- name: Plasticity-darwin-x64-26.2.13.zip
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-darwin-x64-26.2.13.zip
 - name: Plasticity.msi
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity.msi
-- name: plasticity_26.2.12_amd64.deb
-  url: https://github.com/nkallen/plasticity/releases/download/v26.2.12/plasticity_26.2.12_amd64.deb
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity.msi
+- name: plasticity_26.2.13_amd64.deb
+  url: https://github.com/nkallen/plasticity/releases/download/v26.2.13/plasticity_26.2.13_amd64.deb
 electron: 42.11.8
 method: which-electron-rg
-latest: v26.2.12
-src: https://github.com/nkallen/plasticity/archive/refs/tags/v26.2.12.zip
+latest: v26.2.13
+src: https://github.com/nkallen/plasticity/archive/refs/tags/v26.2.13.zip
 brew_installs: 100
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 evidence:
   kind: binary
-  source: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-darwin-arm64-26.2.12.zip
-  found_in: Plasticity-darwin-arm64-26.2.12.zip
+  source: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-darwin-arm64-26.2.13.zip
+  found_in: Plasticity-darwin-arm64-26.2.13.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 42.11.8
-  source: https://github.com/nkallen/plasticity/releases/download/v26.2.12/Plasticity-darwin-arm64-26.2.12.zip
-  found_in: Plasticity-darwin-arm64-26.2.12.zip
-  checked: '2026-12-04'
-  checked_for: 42.11.8@v26.2.12
-we_checked: b2414e7803a8
+  source: https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-darwin-arm64-26.2.13.zip
+  found_in: Plasticity-darwin-arm64-26.2.13.zip
+  checked: '2026-12-05'
+  checked_for: 42.11.8@v26.2.13
+we_checked: 43ae468a53f5

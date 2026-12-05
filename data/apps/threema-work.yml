@@ -19,3 +19,13 @@ evidence:
   source: https://releases.threema.ch/web-electron/v1/release/Threema-Work-Latest.dmg
   found_in: Threema-Work-Latest.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.4.0
+  source: https://releases.threema.ch/web-electron/v1/release/Threema-Work-Latest.dmg
+  found_in: Threema-Work-Latest.dmg
+  checked: '2026-12-05'
+  checked_for: 37.4.0@
+we_checked: 6f45d3850617

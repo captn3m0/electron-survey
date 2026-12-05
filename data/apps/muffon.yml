@@ -30,7 +30,7 @@ packages:
 aur:
 - muffon-bin
 - muffon-git
-electron: 39.2.7
+electron: 44.4.5
 method: which-electron-rg
 latest: v2.5.0
 src: https://github.com/staniel359/muffon/archive/refs/tags/v2.5.0.zip
@@ -90,8 +90,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/staniel359/muffon/releases/download/v2.4.0/muffon-2.4.0-linux-aarch64.rpm
-  found_in: muffon-2.4.0-linux-aarch64.rpm
+  source: https://github.com/staniel359/muffon/releases/download/v2.5.0/muffon-2.5.0-linux-aarch64.rpm
+  found_in: muffon-2.5.0-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
   muffon-bin: 2.5.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.5
+  source: https://github.com/staniel359/muffon/releases/download/v2.5.0/muffon-2.5.0-linux-aarch64.rpm
+  found_in: muffon-2.5.0-linux-aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 44.4.5@v2.5.0
+we_checked: c19dbf655b49

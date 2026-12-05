@@ -1,48 +1,48 @@
 id: mediachips
 repository: https://github.com/fupdec/mediaChips
 website: https://mediachips.app
-latest: v3.0.0
-src: https://github.com/fupdec/mediaChips/archive/refs/tags/v3.0.0.zip
+latest: v3.2.0
+src: https://github.com/fupdec/mediaChips/archive/refs/tags/v3.2.0.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/latest-linux.yml
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/latest-mac.yml
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/latest.yml
-- name: MediaChips.v3.0.0.Linux.AppImage
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Linux.AppImage
-  checksum: c4bd9af72ffadb1d47f38a5fb76f791775da02a68d4fcabc30d97c7c309ffb8f
-- name: MediaChips.v3.0.0.Mac.arm64.dmg
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.arm64.dmg
-  checksum: 58d7e1403a956f49482c51a7b6b25ad018559bbc5aed58f1f20effd81ad9eef9
-- name: MediaChips.v3.0.0.Mac.arm64.dmg.blockmap
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.arm64.dmg.blockmap
-- name: MediaChips.v3.0.0.Mac.arm64.zip
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.arm64.zip
-  checksum: 11049bd9682ef71a9b70a4d9e65c84f16239a8b919ab24c706b41ee7641ec58a
-- name: MediaChips.v3.0.0.Mac.arm64.zip.blockmap
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.arm64.zip.blockmap
-- name: MediaChips.v3.0.0.Mac.x64.dmg
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.x64.dmg
-  checksum: 4e3a33e54234afdeb5703ce23aa679c61c8395f01647e6fcd4bbb0f30693d7bb
-- name: MediaChips.v3.0.0.Mac.x64.dmg.blockmap
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.x64.dmg.blockmap
-- name: MediaChips.v3.0.0.Mac.x64.zip
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.x64.zip
-  checksum: aa6f1ef4d4cde4b9e266729d5ca8bb64d0367fa5c299451b90b7272fbe8d1bd8
-- name: MediaChips.v3.0.0.Mac.x64.zip.blockmap
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Mac.x64.zip.blockmap
-- name: MediaChips.v3.0.0.Windows.Installer.exe
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Windows.Installer.exe
-  checksum: 243b986bbfa0da24c8aa4620d7edc80039a5746cd4f74d3976908206e4a4d9c4
-- name: MediaChips.v3.0.0.Windows.Installer.exe.blockmap
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Windows.Installer.exe.blockmap
-- name: MediaChips.v3.0.0.Windows.Portable.exe
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Windows.Portable.exe
-  checksum: 2f3c0ee0a4a5658c0bac3dca01fdc63d0b89a1d16cb0daa8f01e33f760718cd1
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/latest.yml
+- name: MediaChips.v3.2.0.Linux.AppImage
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Linux.AppImage
+  checksum: e4ff48a7c2f45397f57eadc2764303c9b8c997477e0fc13cd8561c3faffe4396
+- name: MediaChips.v3.2.0.Mac.arm64.dmg
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.arm64.dmg
+  checksum: f911559a1c24cc9729a6382cef7c93ac138a62b8add22f855a1b6735f6ad880d
+- name: MediaChips.v3.2.0.Mac.arm64.dmg.blockmap
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.arm64.dmg.blockmap
+- name: MediaChips.v3.2.0.Mac.arm64.zip
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.arm64.zip
+  checksum: 640f95d477231156834d653360d261c776c56a5e4c66548df217a5dab740caa5
+- name: MediaChips.v3.2.0.Mac.arm64.zip.blockmap
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.arm64.zip.blockmap
+- name: MediaChips.v3.2.0.Mac.x64.dmg
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.x64.dmg
+  checksum: 0cc3269ec54262eb80f5c06f33cbf0d921a17949dfdfae185cefa182ed47ede3
+- name: MediaChips.v3.2.0.Mac.x64.dmg.blockmap
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.x64.dmg.blockmap
+- name: MediaChips.v3.2.0.Mac.x64.zip
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.x64.zip
+  checksum: 5325a8bbb28caa62c10181078d2077765433b6ccbdf41aab35f016cf76c329aa
+- name: MediaChips.v3.2.0.Mac.x64.zip.blockmap
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Mac.x64.zip.blockmap
+- name: MediaChips.v3.2.0.Windows.Installer.exe
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Windows.Installer.exe
+  checksum: d1d0b293a734c47c7d95bb5ca5a47f20798bfc9065f33308109ba5604e10b57f
+- name: MediaChips.v3.2.0.Windows.Installer.exe.blockmap
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Windows.Installer.exe.blockmap
+- name: MediaChips.v3.2.0.Windows.Portable.exe
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/MediaChips.v3.2.0.Windows.Portable.exe
+  checksum: c20f096e845c71a72536ceb088343d3f681c5454c38edb5cf00f9cd88ad82686
 - name: SHA256SUMS.txt
-  url: https://github.com/fupdec/MediaChips/releases/download/v3.0.0/SHA256SUMS.txt
+  url: https://github.com/fupdec/MediaChips/releases/download/v3.2.0/SHA256SUMS.txt
 electron: 42.5.0
 method: which-electron-rg
 aur:
@@ -54,7 +54,7 @@ evidence:
   source: https://github.com/fupdec/mediaChips/releases/download/v1.3.4/MediaChips.v1.3.4.Linux.AppImage
   found_in: MediaChips.v1.3.4.Linux.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 aur_downloads:
 - url: https://github.com/fupdec/mediaChips/releases/download/v3.0.0/MediaChips.v3.0.0.Linux.AppImage
   name: MediaChips.v3.0.0.Linux.AppImage

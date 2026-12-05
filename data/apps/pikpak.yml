@@ -15,8 +15,8 @@ electron: 43.8.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://static.mypikpak.com/mac/PikPak-v2.7.2.2492-arm64.zip
-  found_in: PikPak-v2.7.2.2492-arm64.zip
+  source: https://static.mypikpak.com/mac/PikPak-v2.7.3.2497-arm64.zip
+  found_in: PikPak-v2.7.3.2497-arm64.zip
   signal: which-electron rg signal
 brew_installs: 100
 emudhra:
@@ -24,8 +24,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.6
-  source: https://static.mypikpak.com/mac/PikPak-v2.7.2.2492-arm64.zip
-  found_in: PikPak-v2.7.2.2492-arm64.zip
-  checked: '2026-12-04'
+  source: https://static.mypikpak.com/mac/PikPak-v2.7.3.2497-arm64.zip
+  found_in: PikPak-v2.7.3.2497-arm64.zip
+  checked: '2026-12-05'
   checked_for: 43.8.6@
-we_checked: d7f12a1500fe
+we_checked: 657c46970b6d

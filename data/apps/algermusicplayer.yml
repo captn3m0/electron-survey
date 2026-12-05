@@ -22,3 +22,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   algermusicplayer-bin: 5.1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.3
+  source: https://github.com/algerkong/AlgerMusicPlayer/releases/download/v5.1.0/AlgerMusicPlayer-5.1.0-linux-aarch64.rpm
+  found_in: AlgerMusicPlayer-5.1.0-linux-aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 40.8.3@
+we_checked: a98319e79463

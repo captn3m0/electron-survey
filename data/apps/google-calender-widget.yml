@@ -37,3 +37,13 @@ evidence:
 aur_votes: 1
 last_commit: '2026-11-18'
 we_tried: we1.2.1+p1:1.1.6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.8.6
+  source: https://github.com/p32929/google-calender-widget/releases/download/v1.1.7/google-calender-widget-1.1.7.AppImage
+  found_in: google-calender-widget-1.1.7.AppImage
+  checked: '2026-12-05'
+  checked_for: 38.8.6@v1.1.7
+we_checked: 40a74e493221

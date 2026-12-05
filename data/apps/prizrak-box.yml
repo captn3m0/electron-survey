@@ -56,7 +56,7 @@ evidence:
   source: https://github.com/legiz-ru/Prizrak-Box/releases/download/v1.0.20/linux-amd64.rpm
   found_in: linux-amd64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-01'
+last_commit: '2026-12-04'
 aur_downloads:
 - url: https://github.com/legiz-ru/Prizrak-Box/releases/download/v2.0.0/linux-arm64-aur.tar.zst
   name: linux-arm64-aur.tar.zst

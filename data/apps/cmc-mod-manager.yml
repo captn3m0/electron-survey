@@ -18,3 +18,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   cmc-mod-manager-bin: 3.3.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.0
+  source: https://github.com/Inferno214221/cmc-mod-manager/releases/download/v3.3.0/cmc-mod-manager-linux.rpm
+  found_in: cmc-mod-manager-linux.rpm
+  checked: '2026-12-05'
+  checked_for: 30.0.0@
+we_checked: 9d3a34fad849

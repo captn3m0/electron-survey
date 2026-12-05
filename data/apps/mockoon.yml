@@ -15,66 +15,66 @@ packages:
 aur_votes: 1
 brew_installs: 1000
 aur_downloads:
-- url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.amd64.deb
-  name: mockoon-9.10.0.amd64.deb
+- url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.amd64.deb
+  name: mockoon-9.11.0.amd64.deb
   arch: x86_64
   source: aur-bin
-- url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.arm64.deb
-  name: mockoon-9.10.0.arm64.deb
+- url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.arm64.deb
+  name: mockoon-9.11.0.arm64.deb
   arch: aarch64
   source: aur-bin
 we_tried: we1.2.1+p1:v9.5.0
-last_commit: '2026-12-03'
-latest: v9.10.0
-src: https://github.com/mockoon/mockoon/archive/refs/tags/v9.10.0.zip
+last_commit: '2026-12-04'
+latest: v9.11.0
+src: https://github.com/mockoon/mockoon/archive/refs/tags/v9.11.0.zip
 downloads:
-- name: mockoon-9.10.0.amd64.deb
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.amd64.deb
-- name: mockoon-9.10.0.amd64.snap
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.amd64.snap
-- name: mockoon-9.10.0.arm64.AppImage
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.arm64.AppImage
-- name: mockoon-9.10.0.arm64.deb
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.arm64.deb
-- name: mockoon-9.10.0.x86_64.AppImage
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.x86_64.AppImage
-- name: mockoon-9.10.0.x86_64.rpm
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-9.10.0.x86_64.rpm
-- name: mockoon-app-v9.10.0-sbom.spdx.json
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon-app-v9.10.0-sbom.spdx.json
-- name: mockoon.9.10.0.appx
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.9.10.0.appx
-- name: mockoon.portable.9.10.0.exe
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.portable.9.10.0.exe
-- name: mockoon.setup.9.10.0.arm64.dmg
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.arm64.dmg
-- name: mockoon.setup.9.10.0.exe
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.exe
-- name: mockoon.setup.9.10.0.universal.dmg
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.universal.dmg
-- name: mockoon.setup.9.10.0.x64.dmg
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.x64.dmg
-- name: web-app-dist-v9.10.0.zip
-  url: https://github.com/mockoon/mockoon/releases/download/v9.10.0/web-app-dist-v9.10.0.zip
+- name: mockoon-9.11.0.amd64.deb
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.amd64.deb
+- name: mockoon-9.11.0.amd64.snap
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.amd64.snap
+- name: mockoon-9.11.0.arm64.AppImage
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.arm64.AppImage
+- name: mockoon-9.11.0.arm64.deb
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.arm64.deb
+- name: mockoon-9.11.0.x86_64.AppImage
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.x86_64.AppImage
+- name: mockoon-9.11.0.x86_64.rpm
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-9.11.0.x86_64.rpm
+- name: mockoon-app-v9.11.0-sbom.spdx.json
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon-app-v9.11.0-sbom.spdx.json
+- name: mockoon.9.11.0.appx
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.9.11.0.appx
+- name: mockoon.portable.9.11.0.exe
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.portable.9.11.0.exe
+- name: mockoon.setup.9.11.0.arm64.dmg
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.arm64.dmg
+- name: mockoon.setup.9.11.0.exe
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.exe
+- name: mockoon.setup.9.11.0.universal.dmg
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.universal.dmg
+- name: mockoon.setup.9.11.0.x64.dmg
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.x64.dmg
+- name: web-app-dist-v9.11.0.zip
+  url: https://github.com/mockoon/mockoon/releases/download/v9.11.0/web-app-dist-v9.11.0.zip
 aur_bin_versions:
-  mockoon-bin: 9.10.0-1
-electron: 45.1.0
+  mockoon-bin: 9.11.0-1
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.arm64.dmg
-  found_in: mockoon.setup.9.10.0.arm64.dmg
+  source: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.arm64.dmg
+  found_in: mockoon.setup.9.11.0.arm64.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.1.0
-  source: https://github.com/mockoon/mockoon/releases/download/v9.10.0/mockoon.setup.9.10.0.arm64.dmg
-  found_in: mockoon.setup.9.10.0.arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 45.1.0@v9.10.0
-we_checked: b84b3da26a84
+  electron: 45.5.0
+  source: https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.arm64.dmg
+  found_in: mockoon.setup.9.11.0.arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 45.5.0@v9.11.0
+we_checked: e0e488f6fae7
 prefer: homebrew
 prefer_reason: cask mockoon ships the vendor's own macOS build, so its binary shows
   the Electron actually released

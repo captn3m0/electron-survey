@@ -47,3 +47,12 @@ unmaintained_checked: '2026-11-28'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 7.2.4
+  source: https://github.com/mjmlio/mjml-app/releases/download/v3.0.4/mjml-app-3.0.4-mac.dmg
+  found_in: mjml-app-3.0.4-mac.dmg
+  checked: '2026-12-05'
+  checked_for: 7.2.4@v3.1.0-beta

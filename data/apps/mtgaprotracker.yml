@@ -25,3 +25,13 @@ evidence:
   source: https://github.com/Razviar/mtgap/releases/download/v2.1.35/mtgaprotracker.dmg
   found_in: mtgaprotracker.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.2.2
+  source: https://github.com/Razviar/mtgap/releases/download/v2.1.35/mtgaprotracker.dmg
+  found_in: mtgaprotracker.dmg
+  checked: '2026-12-05'
+  checked_for: 13.2.2@
+we_checked: 3ebba7fcb442

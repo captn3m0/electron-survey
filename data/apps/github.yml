@@ -19,7 +19,7 @@ downloads:
   version: 3.6.3-931da4a1
 evidence:
   kind: binary
-  source: https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktop-arm64.zip
+  source: https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-arm64.zip
   found_in: GitHubDesktop-arm64.zip
   signal: which-electron rg signal
 homepage: true
@@ -66,8 +66,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.2
-  source: https://desktop.githubusercontent.com/releases/3.7.1-534cde99/GitHubDesktop-arm64.zip
+  source: https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-arm64.zip
   found_in: GitHubDesktop-arm64.zip
-  checked: '2026-12-03'
+  checked: '2026-12-05'
   checked_for: 44.11.2@
-we_checked: 6951a6c32b3f
+we_checked: 3daa7c1a4197

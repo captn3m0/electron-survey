@@ -17,9 +17,19 @@ method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://releases.routine.co/routine/osx-arm64/Routine-1.1.2.zip
-  found_in: Routine-1.1.2.zip
+  source: https://releases.routine.co/routine/osx-arm64/Routine-3.1.0.zip
+  found_in: Routine-3.1.0.zip
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask routine ships the vendor's own macOS build, so its binary shows
   the Electron actually released
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.0
+  source: https://releases.routine.co/routine/osx-arm64/Routine-3.1.0.zip
+  found_in: Routine-3.1.0.zip
+  checked: '2026-12-05'
+  checked_for: 37.2.0@
+we_checked: 0ba6c0136297

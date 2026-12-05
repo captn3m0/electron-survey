@@ -11,7 +11,7 @@ packages:
 additionalAUR:
 - bilibili-deb-bin
 - bilibili-linux-git
-electron: 43.1.1
+electron: 45.5.0
 method: which-electron-rg
 latest: v1.21.0-1
 src: https://github.com/msojocs/bilibili-linux/archive/refs/tags/v1.21.0-1.zip
@@ -51,8 +51,18 @@ downloads:
 we_tried: we0:v1.17.9-1
 evidence:
   kind: binary
-  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.17.9-2/bilibili-1.17.9.aarch64.rpm
-  found_in: bilibili-1.17.9.aarch64.rpm
+  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.0-1/bilibili-1.21.0.aarch64.rpm
+  found_in: bilibili-1.21.0.aarch64.rpm
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-11-27'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.0-1/bilibili-1.21.0.aarch64.rpm
+  found_in: bilibili-1.21.0.aarch64.rpm
+  checked: '2026-12-05'
+  checked_for: 45.5.0@v1.21.0-1
+we_checked: eda805b66fb0

@@ -23,52 +23,56 @@ aur:
 - deepchat
 homebrew: deepchat
 downloads:
-- name: DeepChat-1.1.4-linux-arm64.AppImage
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-linux-arm64.AppImage
-- name: DeepChat-1.1.4-linux-arm64.tar.gz
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-linux-arm64.tar.gz
-- name: DeepChat-1.1.4-linux-x64.tar.gz
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-linux-x64.tar.gz
-- name: DeepChat-1.1.4-linux-x86_64.AppImage
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-linux-x86_64.AppImage
-- name: DeepChat-1.1.4-mac-arm64.dmg
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-arm64.dmg
-- name: DeepChat-1.1.4-mac-arm64.zip
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-arm64.zip
-- name: DeepChat-1.1.4-mac-arm64.zip.blockmap
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-arm64.zip.blockmap
-- name: DeepChat-1.1.4-mac-x64.dmg
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-x64.dmg
-- name: DeepChat-1.1.4-mac-x64.zip
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-x64.zip
-- name: DeepChat-1.1.4-mac-x64.zip.blockmap
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-x64.zip.blockmap
-- name: DeepChat-1.1.4-windows-arm64.exe
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-windows-arm64.exe
-- name: DeepChat-1.1.4-windows-arm64.exe.blockmap
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-windows-arm64.exe.blockmap
-- name: DeepChat-1.1.4-windows-x64.exe
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-windows-x64.exe
-- name: DeepChat-1.1.4-windows-x64.exe.blockmap
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-windows-x64.exe.blockmap
+- name: DeepChat-1.1.5-linux-amd64.deb
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-amd64.deb
+- name: DeepChat-1.1.5-linux-arm64.AppImage
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-arm64.AppImage
+- name: DeepChat-1.1.5-linux-arm64.deb
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-arm64.deb
+- name: DeepChat-1.1.5-linux-arm64.tar.gz
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-arm64.tar.gz
+- name: DeepChat-1.1.5-linux-x64.tar.gz
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-x64.tar.gz
+- name: DeepChat-1.1.5-linux-x86_64.AppImage
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-linux-x86_64.AppImage
+- name: DeepChat-1.1.5-mac-arm64.dmg
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.dmg
+- name: DeepChat-1.1.5-mac-arm64.zip
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.zip
+- name: DeepChat-1.1.5-mac-arm64.zip.blockmap
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.zip.blockmap
+- name: DeepChat-1.1.5-mac-x64.dmg
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-x64.dmg
+- name: DeepChat-1.1.5-mac-x64.zip
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-x64.zip
+- name: DeepChat-1.1.5-mac-x64.zip.blockmap
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-x64.zip.blockmap
+- name: DeepChat-1.1.5-windows-arm64.exe
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-arm64.exe
+- name: DeepChat-1.1.5-windows-arm64.exe.blockmap
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-arm64.exe.blockmap
+- name: DeepChat-1.1.5-windows-x64.exe
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-x64.exe
+- name: DeepChat-1.1.5-windows-x64.exe.blockmap
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-windows-x64.exe.blockmap
 - name: latest-linux-arm64.yml
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/latest-linux-arm64.yml
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/latest-linux.yml
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/latest-mac.yml
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/latest.yml
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/latest.yml
 - name: release-index.json
-  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/release-index.json
+  url: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/release-index.json
 electron: 43.8.3
 method: which-electron-rg
-latest: v1.1.4
-src: https://github.com/ThinkInAIXYZ/deepchat/archive/refs/tags/v1.1.4.zip
+latest: v1.1.5
+src: https://github.com/ThinkInAIXYZ/deepchat/archive/refs/tags/v1.1.5.zip
 evidence:
   kind: binary
-  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-arm64.dmg
-  found_in: DeepChat-1.1.4-mac-arm64.dmg
+  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.dmg
+  found_in: DeepChat-1.1.5-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-12-04'
@@ -77,8 +81,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.3
-  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.4/DeepChat-1.1.4-mac-arm64.dmg
-  found_in: DeepChat-1.1.4-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 43.8.3@v1.1.4
-we_checked: 930493ccfe35
+  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.dmg
+  found_in: DeepChat-1.1.5-mac-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 43.8.3@v1.1.5
+we_checked: 82d14e9cd9e2

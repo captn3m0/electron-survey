@@ -15,7 +15,7 @@ downloads:
 electron: 38.8.6
 method: src-range-guess
 electron_src: https://github.com/feng-yifan/Netease-Cloud-Music-Web-Player/archive/refs/tags/1.6.2.zip
-we_tried: we1.2.1+p1:1.6.2
+we_tried: we1.2.1+p2:1.6.2
 evidence:
   kind: manifest
   found_in: Netease-Cloud-Music-Web-Player-1.6.2/package.json

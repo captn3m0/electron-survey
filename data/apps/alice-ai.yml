@@ -45,3 +45,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   alice-ai-app-bin: 1.4.4-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/pmbstyle/Alice/releases/download/v1.4.4/Alice-AI-App-Linux-1.4.4.AppImage
+  found_in: Alice-AI-App-Linux-1.4.4.AppImage
+  checked: '2026-12-05'
+  checked_for: 28.3.3@v1.5.0
+we_checked: da1007e868f3

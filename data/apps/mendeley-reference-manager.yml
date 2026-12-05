@@ -12,21 +12,21 @@ downloads:
 - url: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.148.0-universal.dmg
   name: mendeley-reference-manager-2.148.0-universal.dmg
   version: 2.148.0
-electron: 40.6.1
+electron: 43.8.4
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.151.0-universal.dmg
-  found_in: mendeley-reference-manager-2.151.0-universal.dmg
+  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-universal.dmg
+  found_in: mendeley-reference-manager-2.153.0-universal.dmg
   signal: which-electron rg signal
 brew_installs: 100
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.6.1
-  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.151.0-universal.dmg
-  found_in: mendeley-reference-manager-2.151.0-universal.dmg
-  checked: '2026-12-04'
-  checked_for: 40.6.1@
-we_checked: c435a65f3a38
+  electron: 43.8.4
+  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-universal.dmg
+  found_in: mendeley-reference-manager-2.153.0-universal.dmg
+  checked: '2026-12-05'
+  checked_for: 43.8.4@
+we_checked: f2b64e4259a9

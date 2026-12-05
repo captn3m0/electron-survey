@@ -19,3 +19,13 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2023-01-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.1.1
+  source: https://github.com/zzy-ac/electronic-wechat/releases/download/v2.3.2-1/electronic-wechat_2.3.2_amd64.deb
+  found_in: electronic-wechat_2.3.2_amd64.deb
+  checked: '2026-12-05'
+  checked_for: 1.1.1@v2.3.2-1
+we_checked: 6361d867b808

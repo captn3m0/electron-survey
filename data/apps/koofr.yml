@@ -15,3 +15,4 @@ prefer_reason: no usable cask; the AUR -bin package (koofr-desktop-bin) repackag
   the vendor binary
 aur_bin_versions:
   koofr-desktop-bin: 41a82e7-1
+we_tried: we1.2.1+p2:urls:b76c513f1c91

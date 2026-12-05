@@ -17,8 +17,8 @@ downloads:
   version: 0.1.107
 evidence:
   kind: binary
-  source: https://get.wiz.cn/x/wiznote-desktop-0.1.107-linux-arm64.AppImage
-  found_in: wiznote-desktop-0.1.107-linux-arm64.AppImage
+  source: https://get.wiz.cn/x/wiznote-desktop-0.1.107-mac-arm64.dmg
+  found_in: wiznote-desktop-0.1.107-mac-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 10
@@ -37,3 +37,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   wiznote-desktop-bin: 0.1.107-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.0.7
+  source: https://get.wiz.cn/x/wiznote-desktop-0.1.107-mac-arm64.dmg
+  found_in: wiznote-desktop-0.1.107-mac-arm64.dmg
+  checked: '2026-12-05'
+  checked_for: 16.0.7@
+we_checked: 359a6cef1500

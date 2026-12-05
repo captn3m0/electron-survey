@@ -33,3 +33,13 @@ evidence:
   source: https://github.com/leanote/desktop-app/releases/download/v2.7.0/leanote-desktop-linux-ia32-v2.7.0.zip
   found_in: leanote-desktop-linux-ia32-v2.7.0.zip
   signal: which-electron rg signal (3 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.0.2
+  source: https://github.com/leanote/desktop-app/releases/download/v2.7.0/leanote-desktop-linux-ia32-v2.7.0.zip
+  found_in: leanote-desktop-linux-ia32-v2.7.0.zip
+  checked: '2026-12-05'
+  checked_for: 12.0.2@v2.7.0
+we_checked: f8d222028d4b

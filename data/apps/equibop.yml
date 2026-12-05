@@ -11,73 +11,73 @@ packages:
 additionalAUR:
 - equibop-bin
 - equibop-git
-electron: 45.3.2
+electron: 45.6.1
 method: which-electron-rg
-latest: v3.3.4
-src: https://github.com/Equicord/Equibop/archive/refs/tags/v3.3.4.zip
+latest: v3.3.6
+src: https://github.com/Equicord/Equibop/archive/refs/tags/v3.3.6.zip
 downloads:
-- name: Equibop-3.3.4-arm64-win.zip
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-arm64-win.zip
-- name: Equibop-3.3.4-arm64.AppImage
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-arm64.AppImage
-- name: equibop-3.3.4-arm64.tar.gz
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop-3.3.4-arm64.tar.gz
-- name: Equibop-3.3.4-universal-mac.zip
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal-mac.zip
-- name: Equibop-3.3.4-universal-mac.zip.blockmap
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal-mac.zip.blockmap
-- name: Equibop-3.3.4-universal.dmg
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal.dmg
-- name: Equibop-3.3.4-universal.dmg.blockmap
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal.dmg.blockmap
-- name: Equibop-3.3.4-win.zip
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-win.zip
-- name: equibop-3.3.4.aarch64.rpm
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop-3.3.4.aarch64.rpm
-- name: Equibop-3.3.4.AppImage
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4.AppImage
-- name: equibop-3.3.4.tar.gz
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop-3.3.4.tar.gz
-- name: equibop-3.3.4.x86_64.rpm
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop-3.3.4.x86_64.rpm
-- name: Equibop-Setup-3.3.4.exe
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-Setup-3.3.4.exe
-- name: Equibop-Setup-3.3.4.exe.blockmap
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-Setup-3.3.4.exe.blockmap
-- name: equibop_3.3.4_amd64.deb
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop_3.3.4_amd64.deb
-- name: equibop_3.3.4_arm64.deb
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/equibop_3.3.4_arm64.deb
+- name: Equibop-3.3.6-arm64-win.zip
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-arm64-win.zip
+- name: Equibop-3.3.6-arm64.AppImage
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-arm64.AppImage
+- name: equibop-3.3.6-arm64.tar.gz
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop-3.3.6-arm64.tar.gz
+- name: Equibop-3.3.6-universal-mac.zip
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal-mac.zip
+- name: Equibop-3.3.6-universal-mac.zip.blockmap
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal-mac.zip.blockmap
+- name: Equibop-3.3.6-universal.dmg
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal.dmg
+- name: Equibop-3.3.6-universal.dmg.blockmap
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal.dmg.blockmap
+- name: Equibop-3.3.6-win.zip
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-win.zip
+- name: equibop-3.3.6.aarch64.rpm
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop-3.3.6.aarch64.rpm
+- name: Equibop-3.3.6.AppImage
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6.AppImage
+- name: equibop-3.3.6.tar.gz
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop-3.3.6.tar.gz
+- name: equibop-3.3.6.x86_64.rpm
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop-3.3.6.x86_64.rpm
+- name: Equibop-Setup-3.3.6.exe
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-Setup-3.3.6.exe
+- name: Equibop-Setup-3.3.6.exe.blockmap
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-Setup-3.3.6.exe.blockmap
+- name: equibop_3.3.6_amd64.deb
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop_3.3.6_amd64.deb
+- name: equibop_3.3.6_arm64.deb
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/equibop_3.3.6_arm64.deb
 - name: latest-linux-arm64.yml
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/latest-linux-arm64.yml
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/latest-linux.yml
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/latest-mac.yml
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/latest.yml
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/latest.yml
 - name: node_modules-arm64.tar.gz
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/node_modules-arm64.tar.gz
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/node_modules-arm64.tar.gz
 - name: node_modules-x64.tar.gz
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/node_modules-x64.tar.gz
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/node_modules-x64.tar.gz
 - name: org.equicord.equibop.metainfo.xml
-  url: https://github.com/Equicord/Equibop/releases/download/v3.3.4/org.equicord.equibop.metainfo.xml
+  url: https://github.com/Equicord/Equibop/releases/download/v3.3.6/org.equicord.equibop.metainfo.xml
 homebrew: equibop
 evidence:
   kind: binary
-  source: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal.dmg
-  found_in: Equibop-3.3.4-universal.dmg
+  source: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal.dmg
+  found_in: Equibop-3.3.6-universal.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-03'
+last_commit: '2026-12-04'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.3.2
-  source: https://github.com/Equicord/Equibop/releases/download/v3.3.4/Equibop-3.3.4-universal.dmg
-  found_in: Equibop-3.3.4-universal.dmg
-  checked: '2026-12-03'
-  checked_for: 45.3.2@v3.3.4
-we_checked: 4fe9ae6de779
+  electron: 45.6.1
+  source: https://github.com/Equicord/Equibop/releases/download/v3.3.6/Equibop-3.3.6-universal.dmg
+  found_in: Equibop-3.3.6-universal.dmg
+  checked: '2026-12-05'
+  checked_for: 45.6.1@v3.3.6
+we_checked: e319bfd055d6

@@ -29,3 +29,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   gameclock-bin: 2.7.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.4.6
+  source: https://github.com/Didiloy/GameClock/releases/download/v2.7.0/GameClock-2.7.0.AppImage
+  found_in: GameClock-2.7.0.AppImage
+  checked: '2026-12-05'
+  checked_for: 29.4.6@v2.7.0
+we_checked: 81106cc28b32
