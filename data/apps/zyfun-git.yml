@@ -57,3 +57,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   zyfun-bin: 3.4.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.4.0
+  source: https://github.com/Hiram-Wong/zyfun/releases/download/v3.4.7/zyfun-linux-3.4.7-aarch64.rpm
+  found_in: zyfun-linux-3.4.7-aarch64.rpm
+  checked: '2026-12-07'
+  checked_for: 41.4.0@v3.4.7
+we_checked: 1d76aedd65c7

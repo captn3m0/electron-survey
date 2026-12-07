@@ -15,6 +15,6 @@ aur_downloads:
   name: boats-animator-0.13.0-linux.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:fc280a19b5b9
+we_tried: we1.2.1+p2:urls:fc280a19b5b9
 aur_bin_versions:
   boats-animator-bin: 0.13.0-11

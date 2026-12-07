@@ -23,3 +23,13 @@ evidence:
   source: https://github.com/mistweaverco/bananas/releases/download/v0.0.22/bananas_universal.dmg
   found_in: bananas_universal.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.6
+  source: https://github.com/mistweaverco/bananas/releases/download/v0.0.22/bananas_universal.dmg
+  found_in: bananas_universal.dmg
+  checked: '2026-12-07'
+  checked_for: 31.7.6@
+we_checked: e65e731fddc4

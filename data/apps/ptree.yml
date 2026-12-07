@@ -18,3 +18,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ptree-bin: 2.3.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/smariel/PTree/releases/download/v2.3.1/PTree-linux.zip
+  found_in: PTree-linux.zip
+  checked: '2026-12-07'
+  checked_for: 11.5.0@
+we_checked: ba7db88193ec

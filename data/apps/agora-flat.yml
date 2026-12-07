@@ -15,7 +15,7 @@ evidence:
   found_in: pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
   reconstructed: true
-last_commit: '2026-12-01'
+last_commit: '2026-12-05'
 aur_downloads:
 - url: https://flat-storage.oss-accelerate.aliyuncs.com/versions/latest/stable/win/Flat-x64-2.2.3.exe
   name: Flat-x64-2.2.3.exe
@@ -25,6 +25,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v2.3.6
+we_tried: we1.2.1+p2:v2.3.6
 aur_bin_versions:
   flat-bin: 2.2.3-1

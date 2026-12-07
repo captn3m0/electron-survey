@@ -15,6 +15,6 @@ aur_downloads:
   name: BasicBlackjack_v0.5.5.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:a5fa7f0e6d88
+we_tried: we1.2.1+p2:urls:a5fa7f0e6d88
 aur_bin_versions:
   basic-blackjack-bin: 0.5.5-1

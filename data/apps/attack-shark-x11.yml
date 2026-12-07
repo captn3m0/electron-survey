@@ -21,3 +21,13 @@ downloads:
   url: https://github.com/dressedinblack5/attack-shark-x11-electron/releases/download/v1.4.3/attack-shark-x11-1.4.3.AppImage
 - name: attack-shark-x11-1.4.3.deb
   url: https://github.com/dressedinblack5/attack-shark-x11-electron/releases/download/v1.4.3/attack-shark-x11-1.4.3.deb
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.3.0
+  source: https://github.com/dressedinblack5/attack-shark-x11-electron/releases/download/v1.4.3/attack-shark-x11-1.4.3.AppImage
+  found_in: attack-shark-x11-1.4.3.AppImage
+  checked: '2026-12-07'
+  checked_for: 43.3.0@v1.4.3
+we_checked: 2745df7dc85e

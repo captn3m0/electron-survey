@@ -27,3 +27,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   albumate-bin: 0.1.0-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.0
+  source: https://github.com/wladimiiir/albumate/releases/download/0.1.0/albumate-0.1.0.AppImage
+  found_in: albumate-0.1.0.AppImage
+  checked: '2026-12-07'
+  checked_for: 31.7.0@0.1.0
+we_checked: cf7b5757ac2f

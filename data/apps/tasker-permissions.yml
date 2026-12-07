@@ -24,3 +24,13 @@ evidence:
   signal: which-electron fingerprint signal
 aur_votes: 1
 last_commit: '2025-12-18'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/joaomgcd/Tasker-Permissions/releases/download/v0.2.0/com.joaomgcd.taskerpermissions-0.2.0.AppImage
+  found_in: com.joaomgcd.taskerpermissions-0.2.0.AppImage
+  checked: '2026-12-07'
+  checked_for: 13.6.9@v0.2.0
+we_checked: 71845032e502

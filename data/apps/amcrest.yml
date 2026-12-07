@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   amcrest-desktop-bin: 1.0.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 14.2.9
+  source: https://github.com/mikepruett3/amcrest-desktop/releases/download/v1.0.1/amcrest-desktop-1.0.1-1.x86_64.rpm
+  found_in: amcrest-desktop-1.0.1-1.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 14.2.9@v1.0.1
+we_checked: 5bec2eff9abb

@@ -37,3 +37,13 @@ evidence:
   found_in: aihub-1.8.9.AppImage
   signal: which-electron rg signal
 last_commit: '2025-02-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.9
+  source: https://github.com/classfang/AIHub/releases/download/v1.8.9/aihub-1.8.9.AppImage
+  found_in: aihub-1.8.9.AppImage
+  checked: '2026-12-07'
+  checked_for: 30.0.9@v1.8.9
+we_checked: 8de8f2fb0371

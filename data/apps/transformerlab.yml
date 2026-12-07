@@ -26,3 +26,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   transformerlab-bin: 0.27.8-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/transformerlab/transformerlab-app/releases/download/v0.27.8/Transformer-Lab-0.27.8-arm64.AppImage
+  found_in: Transformer-Lab-0.27.8-arm64.AppImage
+  checked: '2026-12-07'
+  checked_for: 26.6.10@
+we_checked: 891d674d65c6

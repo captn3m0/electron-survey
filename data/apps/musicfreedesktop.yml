@@ -21,30 +21,45 @@ packages:
   arch: x64
 electron: 25.3.0
 method: which-electron-rg
-latest: v1.0.0
-src: https://github.com/maotoumao/MusicFreeDesktop/archive/refs/tags/v1.0.0.zip
+latest: v1.0.1
+src: https://github.com/maotoumao/MusicFreeDesktop/archive/refs/tags/v1.0.1.zip
 downloads:
-- name: MusicFree-1.0.0-darwin-arm64.dmg
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-darwin-arm64.dmg
-- name: MusicFree-1.0.0-darwin-x64.dmg
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-darwin-x64.dmg
-- name: MusicFree-1.0.0-linux-amd64.deb
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-amd64.deb
-- name: MusicFree-1.0.0-linux-amd64.rpm
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-amd64.rpm
-- name: MusicFree-1.0.0-linux-arm64.deb
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-arm64.deb
-- name: MusicFree-1.0.0-linux-arm64.rpm
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-linux-arm64.rpm
-- name: MusicFree-1.0.0-win32-x64-legacy-portable.zip
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-win32-x64-legacy-portable.zip
-- name: MusicFree-1.0.0-win32-x64-legacy-setup.exe
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-win32-x64-legacy-setup.exe
-- name: MusicFree-1.0.0-win32-x64-portable.zip
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-win32-x64-portable.zip
-- name: MusicFree-1.0.0-win32-x64-setup.exe
-  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.0/MusicFree-1.0.0-win32-x64-setup.exe
-last_commit: '2026-12-04'
+- name: MusicFree-1.0.1-darwin-arm64.dmg
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-darwin-arm64.dmg
+  checksum: 98aa90972411c453d32ae77057e3d974ffc886f30e3bff754dd6c8cb1e22acf9
+- name: MusicFree-1.0.1-darwin-x64-legacy.dmg
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-darwin-x64-legacy.dmg
+  checksum: 9ab071908d4d20bba73728250b8e18378b7180772bc550d27e47ae6231e3162c
+- name: MusicFree-1.0.1-darwin-x64.dmg
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-darwin-x64.dmg
+  checksum: caed9e227e8fb793e1a77ea98d44479eec9acefa37cb52bd573386b9e35d6be6
+- name: MusicFree-1.0.1-linux-amd64.deb
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-linux-amd64.deb
+  checksum: 76650e05de10ed8fe0cb283fbf609b98641a2907b1ba3f2bce949c0d8e556430
+- name: MusicFree-1.0.1-linux-amd64.rpm
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-linux-amd64.rpm
+  checksum: 7be27018bfc27e1b2142db0167e7daaac75a9cf2caeae882852a79f24ed38295
+- name: MusicFree-1.0.1-linux-arm64.deb
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-linux-arm64.deb
+  checksum: 6fdbc711c1642d4cd6f948cc1330cb690d9df5e0d6b7f7df7611c73d2e6ab2c0
+- name: MusicFree-1.0.1-linux-arm64.rpm
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-linux-arm64.rpm
+  checksum: e89ab794a8196a697cbdb92a8452e66d2f35e027a50cdcdc1ebe5cb50b9cc8aa
+- name: MusicFree-1.0.1-win32-x64-legacy-portable.zip
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-legacy-portable.zip
+  checksum: b2bb1f0e25b1c9443180677d9467e89c4771ba9daec1ffc4e4c24da3f5701a30
+- name: MusicFree-1.0.1-win32-x64-legacy-setup.exe
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-legacy-setup.exe
+  checksum: cadc74ef58c2cca02b4d54dc03d16db0c7e682627624c03846c3d6abe3072d51
+- name: MusicFree-1.0.1-win32-x64-portable.zip
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-portable.zip
+  checksum: dacd5a32cdece53f06a81f84127198a8d9f70398a639921dd1f43ce2941331bb
+- name: MusicFree-1.0.1-win32-x64-setup.exe
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/MusicFree-1.0.1-win32-x64-setup.exe
+  checksum: 1bc03d916ee10a0849fb38ea36aebac71907c0b671fc182d1adbfbfb17351baf
+- name: SHA256SUMS.txt
+  url: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v1.0.1/SHA256SUMS.txt
+last_commit: '2026-12-07'
 evidence:
   kind: binary
   source: https://github.com/maotoumao/MusicFreeDesktop/releases/download/v0.0.8/MusicFree-0.0.8-darwin-arm64.dmg

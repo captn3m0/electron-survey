@@ -41,6 +41,6 @@ name: mStream
 electron: 29.1.4
 method: which-electron-rg
 aur_votes: 1
-last_commit: '2026-12-04'
+last_commit: '2026-12-07'
 we_tried: we1.2.1+p1:v6.35.0
 we_checked: 5e6d5b6a4d10

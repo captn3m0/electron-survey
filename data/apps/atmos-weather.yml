@@ -23,6 +23,6 @@ aur_downloads:
   name: atmos-weather_3.1.1_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:21337669b2ee
+we_tried: we1.2.1+p2:urls:32a68971a43e
 aur_bin_versions:
   atmos-weather-bin: 3.1.1-1

@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   aniship-bin: 0.0.4.2-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.2.8
+  source: https://github.com/progzone122/AniShip/releases/download/v0.0.4.2night/setup-0.0.4-2.AppImage
+  found_in: setup-0.0.4-2.AppImage
+  checked: '2026-12-07'
+  checked_for: 16.2.8@
+we_checked: dd251aa36254

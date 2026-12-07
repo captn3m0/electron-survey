@@ -26,3 +26,4 @@ evidence:
   signal: which-electron fingerprint signal (2 signals agreed)
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+we_checked: 31e18e8df632

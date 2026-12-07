@@ -54,3 +54,13 @@ evidence:
   source: https://github.com/dice2o/BingGPT/releases/download/v0.3.7/BingGPT-0.3.7-linux-arm64.deb
   found_in: BingGPT-0.3.7-linux-arm64.deb
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.4.0
+  source: https://github.com/dice2o/BingGPT/releases/download/v0.3.7/BingGPT-0.3.7-linux-arm64.deb
+  found_in: BingGPT-0.3.7-linux-arm64.deb
+  checked: '2026-12-07'
+  checked_for: 24.4.0@v0.3.7
+we_checked: 27fa6ca09f0a

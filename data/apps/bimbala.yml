@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bimbala-desktop-bin: 1.0.5-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.3
+  source: https://github.com/Bimbalacom/Desktop/releases/download/v1.0.5/bimbala-desktop-1.0.5-1.x86_64.rpm
+  found_in: bimbala-desktop-1.0.5-1.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 30.0.3@
+we_checked: a8e3c1a5c230

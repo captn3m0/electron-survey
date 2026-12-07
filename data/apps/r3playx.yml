@@ -49,3 +49,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   r3playx-bin: 2.8.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/Sherlockouo/music/releases/download/v2.8.0/R3PLAYX-2.8.0-linux-x86_64.AppImage
+  found_in: R3PLAYX-2.8.0-linux-x86_64.AppImage
+  checked: '2026-12-07'
+  checked_for: 28.3.3@v2.8.0
+we_checked: df86c2e3af53

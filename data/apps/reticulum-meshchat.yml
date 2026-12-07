@@ -22,3 +22,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   reticulum-meshchat-bin: 2.4.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.3.1
+  source: https://github.com/liamcottle/reticulum-meshchat/releases/download/v2.4.0/ReticulumMeshChat-v2.4.0-linux.AppImage
+  found_in: ReticulumMeshChat-v2.4.0-linux.AppImage
+  checked: '2026-12-07'
+  checked_for: 30.3.1@
+we_checked: 6b1495eb3254

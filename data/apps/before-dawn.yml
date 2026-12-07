@@ -49,3 +49,13 @@ evidence:
   found_in: Before-Dawn-0.37.0-mac.zip
   signal: which-electron rg signal
 last_commit: '2026-12-02'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.3
+  source: https://github.com/muffinista/before-dawn/releases/download/v0.37.0/Before-Dawn-0.37.0-mac.zip
+  found_in: Before-Dawn-0.37.0-mac.zip
+  checked: '2026-12-07'
+  checked_for: 37.2.3@v0.37.0
+we_checked: 7097ada68088

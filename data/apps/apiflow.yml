@@ -23,6 +23,6 @@ aur_downloads:
   name: ApiFlow_0.9.85_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:fa0f664ff7e3
+we_tried: we1.2.1+p2:urls:32b80586ecbc
 aur_bin_versions:
   apiflow-bin: 0.9.85-1

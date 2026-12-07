@@ -4,7 +4,7 @@ website: https://github.com/TheLindaProjectInc/Altitude
 repository: https://github.com/TheLindaProjectInc/Altitude
 aur:
 - altitude-metrix-wallet-bin
-electron: 33.0.2
+electron: 43.3.0
 method: which-electron-rg
 latest: 4.0.0
 src: https://github.com/TheLindaProjectInc/Altitude/archive/refs/tags/4.0.0.zip
@@ -32,7 +32,7 @@ downloads:
 we_tried: we0:3.4.2
 evidence:
   kind: binary
-  source: https://github.com/TheLindaProjectInc/Altitude/releases/download/3.4.2/Altitude-Metrix-Wallet-linux-x64.AppImage
+  source: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-linux-x64.AppImage
   found_in: Altitude-Metrix-Wallet-linux-x64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-01'
@@ -43,3 +43,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   altitude-metrix-wallet-bin: 4.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.3.0
+  source: https://github.com/TheLindaProjectInc/Altitude/releases/download/4.0.0/Altitude-Metrix-Wallet-linux-x64.AppImage
+  found_in: Altitude-Metrix-Wallet-linux-x64.AppImage
+  checked: '2026-12-07'
+  checked_for: 43.3.0@4.0.0
+we_checked: cdc4294d07a3

@@ -41,3 +41,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   arctis-monitor-bin: 0.0.14-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.2.1
+  source: https://github.com/richrace/arctis-monitor/releases/download/v0.0.14/arctis-monitor-0.0.14-1.x86_64.rpm
+  found_in: arctis-monitor-0.0.14-1.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 31.2.1@v0.0.15
+we_checked: d55a3d808fe7

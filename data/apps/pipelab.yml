@@ -7,8 +7,8 @@ electron: 32.1.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/CynToolkit/pipelab/releases/download/v1.42.2/Pipelab-linux-x64-1.42.2.zip
-  found_in: Pipelab-linux-x64-1.42.2.zip
+  source: https://github.com/CynToolkit/pipelab/releases/download/v1.42.3/Pipelab-linux-x64-1.42.3.zip
+  found_in: Pipelab-linux-x64-1.42.3.zip
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 aur_downloads:
@@ -22,3 +22,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   pipelab-bin: 1.42.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.1.2
+  source: https://github.com/CynToolkit/pipelab/releases/download/v1.42.3/Pipelab-linux-x64-1.42.3.zip
+  found_in: Pipelab-linux-x64-1.42.3.zip
+  checked: '2026-12-07'
+  checked_for: 32.1.2@
+we_checked: f9d46794d781

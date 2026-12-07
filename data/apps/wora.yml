@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   wora-bin: 0.3.6-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.2.1
+  source: https://github.com/playwora/wora/releases/download/v0.3.6/Wora.v0.3.6.AppImage
+  found_in: Wora.v0.3.6.AppImage
+  checked: '2026-12-07'
+  checked_for: 31.2.1@
+we_checked: 22fae3f1bcf3

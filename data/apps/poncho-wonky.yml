@@ -4,7 +4,7 @@ website: https://github.com/soapdog/patchwork
 repository: https://github.com/soapdog/patchwork
 aur:
 - poncho-wonky
-electron: 41.2.0
+electron: 44.7.0
 method: which-electron-rg
 latest: v5.7.2
 src: https://github.com/soapdog/patchwork/archive/refs/tags/v5.7.2.zip
@@ -43,8 +43,18 @@ downloads:
   url: https://github.com/soapdog/patchwork/releases/download/v5.7.2/Poncho.Wonky-5.7.2.dmg.blockmap
 evidence:
   kind: binary
-  source: https://github.com/soapdog/patchwork/releases/download/v5.4.0/ponchowonky-5.4.0-arm64.tar.gz
-  found_in: ponchowonky-5.4.0-arm64.tar.gz
+  source: https://github.com/soapdog/patchwork/releases/download/v5.7.2/ponchowonky-5.7.2-linux-x86_64.AppImage
+  found_in: ponchowonky-5.7.2-linux-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-11-25'
 aur_votes: 1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.7.0
+  source: https://github.com/soapdog/patchwork/releases/download/v5.7.2/ponchowonky-5.7.2-linux-x86_64.AppImage
+  found_in: ponchowonky-5.7.2-linux-x86_64.AppImage
+  checked: '2026-12-07'
+  checked_for: 44.7.0@v5.7.2
+we_checked: 8ea5db2483cf

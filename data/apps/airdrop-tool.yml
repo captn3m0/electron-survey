@@ -37,3 +37,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/BTS-CM/airdrop_tool
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.3
+  source: https://github.com/BTS-CM/airdrop_tool/releases/download/v0.3.31/airdrop_tool.dmg
+  found_in: airdrop_tool.dmg
+  checked: '2026-12-07'
+  checked_for: 26.6.3@v0.3.31
+we_checked: 074c48cf675d

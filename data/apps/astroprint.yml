@@ -19,3 +19,13 @@ evidence:
   source: https://releases.astroprint.com/astroprint-0.3.1-x86_64.AppImage
   found_in: astroprint-0.3.1-x86_64.AppImage
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 5.0.1
+  source: https://releases.astroprint.com/astroprint-0.3.1-x86_64.AppImage
+  found_in: astroprint-0.3.1-x86_64.AppImage
+  checked: '2026-12-07'
+  checked_for: 5.0.1@
+we_checked: f9a170f6ed2a

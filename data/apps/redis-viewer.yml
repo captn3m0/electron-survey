@@ -49,6 +49,6 @@ aur_downloads:
   name: RedisViewer_3.4.1_linux_amd64_bin.tar.gz
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:v3.4.1
+we_tried: we1.2.1+p2:v3.4.1
 aur_bin_versions:
   redis-viewer-bin: 3.4.1-1

@@ -29,3 +29,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   netsend-bin: 2.0.5-12
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.3
+  source: https://github.com/williamnie/netSend/releases/download/v2.0.5.5/NetSend-2.0.5.dmg
+  found_in: NetSend-2.0.5.dmg
+  checked: '2026-12-07'
+  checked_for: 21.4.3@v2.0.5.5
+we_checked: 8dae0c4db3ab

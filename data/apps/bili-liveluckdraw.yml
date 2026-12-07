@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bili-liveluckdraw-bin: 1.0.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.5.0
+  source: https://github.com/grtsinry43/Bili-LiveLuckDraw/releases/download/v1.0.5/Bili-LiveLuckDraw-Linux-v1.0.5.AppImage
+  found_in: Bili-LiveLuckDraw-Linux-v1.0.5.AppImage
+  checked: '2026-12-07'
+  checked_for: 35.5.0@v1.0.5
+we_checked: db5398fca8d8

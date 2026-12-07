@@ -39,3 +39,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   vscodius-bin: 1.98.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.2.0
+  source: https://github.com/RubisetCie/vscodius/releases/download/v1.98.2/codius-1.98.2-amd64.deb
+  found_in: codius-1.98.2-amd64.deb
+  checked: '2026-12-07'
+  checked_for: 34.2.0@v1.98.2
+we_checked: c96b8ba23ee1

@@ -32,3 +32,13 @@ evidence:
   source: https://github.com/BilibiliVideoDownload/BilibiliVideoDownload/releases/download/v3.3.3/BilibiliVideoDownload-3.3.3.AppImage
   found_in: BilibiliVideoDownload-3.3.3.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.2.8
+  source: https://github.com/BilibiliVideoDownload/BilibiliVideoDownload/releases/download/v3.3.3/BilibiliVideoDownload-3.3.3.AppImage
+  found_in: BilibiliVideoDownload-3.3.3.AppImage
+  checked: '2026-12-07'
+  checked_for: 16.2.8@v3.3.3
+we_checked: f29a927c35c0

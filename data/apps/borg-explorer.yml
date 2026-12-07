@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   borg-explorer-bin: 0.0.9-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.0
+  source: https://github.com/Netruk44/borg-repository-explorer/releases/download/v0.0.9/Borg.Explorer-linux-x64-0.0.9.zip
+  found_in: Borg.Explorer-linux-x64-0.0.9.zip
+  checked: '2026-12-07'
+  checked_for: 22.0.0@
+we_checked: ac4b13b9294d

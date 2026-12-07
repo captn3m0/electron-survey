@@ -43,3 +43,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nostr-relay-tray-bin: 2.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/CodyTseng/nostr-relay-tray/releases/download/v2.0.0/nostr-relay-tray-2.0.0.AppImage
+  found_in: nostr-relay-tray-2.0.0.AppImage
+  checked: '2026-12-07'
+  checked_for: 28.3.3@v2.0.0
+we_checked: b5bb4cec46ed

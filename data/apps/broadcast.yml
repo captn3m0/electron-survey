@@ -47,3 +47,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   broadcast-bin: 1.0.5-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.7.0
+  source: https://github.com/Mobiz-Advanced-Technologies/Broadcast/releases/download/v1.0.5/broadcast-1.0.5.x86_64.rpm
+  found_in: broadcast-1.0.5.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 25.7.0@v1.0.5
+we_checked: d08f70117d24

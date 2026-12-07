@@ -74,3 +74,12 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   antares-sql-bin: 0.7.35-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.8
+  source: https://github.com/antares-sql/antares/releases/download/v0.7.35/Antares-0.7.35-linux_arm64.AppImage
+  found_in: Antares-0.7.35-linux_arm64.AppImage
+  checked: '2026-12-07'
+  checked_for: 30.0.8@v0.7.35

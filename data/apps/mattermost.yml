@@ -86,7 +86,7 @@ evidence:
   found_in: mattermost-desktop-6.4.1-mac-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-04'
+last_commit: '2026-12-06'
 prefer: homebrew
 prefer_reason: cask mattermost ships the vendor's own macOS build, so its binary shows
   the Electron actually released

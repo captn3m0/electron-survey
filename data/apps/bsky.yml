@@ -68,3 +68,13 @@ prefer_reason: no usable cask; the AUR -bin package (bsky-electron-bin) repackag
   the vendor binary
 aur_bin_versions:
   bsky-electron-bin: 0.6.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.4.1
+  source: https://github.com/CaffeeLake/bsky-electron/releases/download/v0.6.0/bsky-electron_v0.6.0_linux_x86_64.rpm
+  found_in: bsky-electron_v0.6.0_linux_x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 42.4.1@v0.6.0
+we_checked: 5f20f0022494

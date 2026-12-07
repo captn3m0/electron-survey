@@ -31,3 +31,12 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2024-01-15'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://github.com/Alex313031/Apple-Music-Electron/releases/download/v3.1.1/apple-music_3.1.1_x64.AppImage
+  found_in: apple-music_3.1.1_x64.AppImage
+  checked: '2026-12-07'
+  checked_for: 19.1.9+wvcus@v3.1.1

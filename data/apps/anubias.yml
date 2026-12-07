@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   anubias-bin: 1.0.0_beta1-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.1.9
+  source: https://anubias.app/dl/Anubias-1.0.0-beta1.AppImage
+  found_in: Anubias-1.0.0-beta1.AppImage
+  checked: '2026-12-07'
+  checked_for: 13.1.9@
+we_checked: c205ced6ca09

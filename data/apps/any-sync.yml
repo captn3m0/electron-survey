@@ -16,7 +16,17 @@ downloads:
 we_tried: we0:v1.6.0
 evidence:
   kind: binary
-  source: https://github.com/easyhutu/any-sync-gui/releases/download/v1.6.0/Lan.-darwin-x64-1.2.0.zip
-  found_in: Lan.-darwin-x64-1.2.0.zip
+  source: https://github.com/easyhutu/any-sync-gui/releases/download/v1.8.0/LanSync-darwin-arm64-1.8.0.zip
+  found_in: LanSync-darwin-arm64-1.8.0.zip
   signal: which-electron rg signal
 last_commit: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.2
+  source: https://github.com/easyhutu/any-sync-gui/releases/download/v1.8.0/LanSync-darwin-arm64-1.8.0.zip
+  found_in: LanSync-darwin-arm64-1.8.0.zip
+  checked: '2026-12-07'
+  checked_for: 25.3.2@v1.8.0
+we_checked: bb5873f74b29

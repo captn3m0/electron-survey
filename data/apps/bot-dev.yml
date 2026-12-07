@@ -22,3 +22,13 @@ evidence:
   found_in: bot.dev-0.2.0-full.nupkg
   signal: which-electron rg signal
 last_commit: '2023-11-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.1.4
+  source: https://github.com/juaneth/bot.dev/releases/download/v0.2.0/bot.dev-0.2.0-full.nupkg
+  found_in: bot.dev-0.2.0-full.nupkg
+  checked: '2026-12-07'
+  checked_for: 23.1.4@v0.2.0
+we_checked: 8432e5efaa64

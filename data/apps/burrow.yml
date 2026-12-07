@@ -3,12 +3,12 @@ name: Burrow
 website: https://www.brandonfowler.me/burrow/
 aur:
 - burrow-bin
-electron: 36.2.0
+electron: 44.4.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/BrandonXLF/burrow/releases/download/v1.9.0/burrow-1.9.0.x86_64.rpm
-  found_in: burrow-1.9.0.x86_64.rpm
+  source: https://github.com/BrandonXLF/burrow/releases/download/v1.11.0/burrow-1.11.0.x86_64.rpm
+  found_in: burrow-1.11.0.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/BrandonXLF/burrow/releases/download/v1.11.0/burrow-1.11.0.x86_64.rpm
@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   burrow-bin: 1.11.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/BrandonXLF/burrow/releases/download/v1.11.0/burrow-1.11.0.x86_64.rpm
+  found_in: burrow-1.11.0.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 44.4.3@
+we_checked: d2c484e5072c

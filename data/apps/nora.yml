@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nora-bin: 3.1.0_stable-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.0.3
+  source: https://github.com/Sandakan/Nora/releases/download/v3.1.0-stable/Nora.v3.1.0-stable-linux-x86_64.rpm
+  found_in: Nora.v3.1.0-stable-linux-x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 35.0.3@
+we_checked: 885a7b9dae8c

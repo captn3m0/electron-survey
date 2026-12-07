@@ -3,13 +3,13 @@ name: Backend AI
 website: https://www.backend.ai/
 aur:
 - backend-ai-desktop-bin
-electron: 39.8.10
-method: which-electron-version_file
+electron: 41.10.7
+method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.7.3/backend.ai-desktop-26.7.3-linux-arm64.zip
-  found_in: backend.ai-desktop-26.7.3-linux-arm64.zip
-  signal: which-electron version_file signal
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
+  found_in: backend.ai-desktop-26.9.9-linux-arm64.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
   name: backend.ai-desktop-26.9.9-linux-arm64.deb
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   backend-ai-desktop-bin: 26.9.9-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.7
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
+  found_in: backend.ai-desktop-26.9.9-linux-arm64.deb
+  checked: '2026-12-07'
+  checked_for: 41.10.7@
+we_checked: fc79d8bc68b5

@@ -35,3 +35,13 @@ evidence:
   found_in: AingDesk-mac-1.2.4-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-06-04'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.7
+  source: https://github.com/aingdesk/AingDesk/releases/download/v1.2.4/AingDesk-mac-1.2.4-arm64.dmg
+  found_in: AingDesk-mac-1.2.4-arm64.dmg
+  checked: '2026-12-07'
+  checked_for: 31.7.7@v1.2.4
+we_checked: 51f7da8b134f
