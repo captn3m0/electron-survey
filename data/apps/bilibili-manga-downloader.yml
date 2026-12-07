@@ -41,3 +41,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/MOMOYATW/bilibili_manga_downloader
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.4
+  source: https://github.com/MOMOYATW/bilibili_manga_downloader/releases/download/v3.2.2/bilibili-manga-downloader_3.2.2_linux_amd64.tar.gz
+  found_in: bilibili-manga-downloader_3.2.2_linux_amd64.tar.gz
+  checked: '2026-12-07'
+  checked_for: 21.4.4@v3.2.2
+we_checked: b3f60295fc14

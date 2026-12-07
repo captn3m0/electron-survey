@@ -3,12 +3,12 @@ name: Text Diff View
 website: https://sandbox.saino.me/text-diff-view/
 aur:
 - text-diff-view-bin
-electron: 41.1.1
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/kaishuu0123/text-diff-view/releases/download/v1.8.1/text-diff-view-1.8.1.AppImage
-  found_in: text-diff-view-1.8.1.AppImage
+  source: https://github.com/kaishuu0123/text-diff-view/releases/download/v1.11.4/text-diff-view-1.11.4.AppImage
+  found_in: text-diff-view-1.11.4.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
@@ -22,3 +22,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   text-diff-view-bin: 1.11.4-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/kaishuu0123/text-diff-view/releases/download/v1.11.4/text-diff-view-1.11.4.AppImage
+  found_in: text-diff-view-1.11.4.AppImage
+  checked: '2026-12-07'
+  checked_for: 45.5.0@
+we_checked: 588fb1653429

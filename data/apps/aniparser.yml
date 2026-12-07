@@ -27,3 +27,13 @@ evidence:
   found_in: aniparser-0.4.1.AppImage
   signal: which-electron rg signal
 last_commit: '2026-10-22'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.7.5
+  source: https://github.com/Sinedka/aniparser/releases/download/v0.4.1/aniparser-0.4.1.AppImage
+  found_in: aniparser-0.4.1.AppImage
+  checked: '2026-12-07'
+  checked_for: 35.7.5@v0.4.1
+we_checked: 4ebfc2edcaa1

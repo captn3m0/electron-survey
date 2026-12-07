@@ -3,13 +3,13 @@ name: Alphabiz
 website: https://alpha.biz/
 aur:
 - alphabiz-bin
-electron: 21.4.4
-method: aur-depends
+electron: 21.3.3
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/alphabiz-bin
-  found_in: alphabiz-bin
-  signal: depends on electron21; reported as the newest 21.x release (21.4.4)
+  kind: binary
+  source: https://github.com/tanshuai/alphabiz/releases/download/0.3.3/alphabiz-0.3.3.deb
+  found_in: alphabiz-0.3.3.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/tanshuai/alphabiz/releases/download/0.3.3/alphabiz-0.3.3.deb
   name: alphabiz-0.3.3.deb
@@ -18,3 +18,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:urls:976d5c5b44e7
 aur_bin_versions:
   alphabiz-bin: 0.3.3-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.3.3
+  source: https://github.com/tanshuai/alphabiz/releases/download/0.3.3/alphabiz-0.3.3.deb
+  found_in: alphabiz-0.3.3.deb
+  checked: '2026-12-07'
+  checked_for: 21.3.3@
+we_checked: cf95a7574260

@@ -26,3 +26,13 @@ evidence:
   found_in: agendapp-1.5.0-macos-arm64.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2026-04-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://github.com/johan-perso/agendapp/releases/download/1.5.0/agendapp-1.5.0-macos-arm64.zip
+  found_in: agendapp-1.5.0-macos-arm64.zip
+  checked: '2026-12-07'
+  checked_for: 39.2.7@1.5.0
+we_checked: 9fd8b01e3166

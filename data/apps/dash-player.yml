@@ -13,13 +13,13 @@ evidence:
   found_in: dash-player-6.0.1-1.x86_64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.23.0/dashplayer_6.23.0_amd64.deb
-  name: dashplayer_6.23.0_amd64.deb
+- url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/dashplayer_6.28.0_amd64.deb
+  name: dashplayer_6.28.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v6.23.0/LICENSE
+- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v6.28.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  dash-player-bin: 6.23.0-1
+  dash-player-bin: 6.28.0-1

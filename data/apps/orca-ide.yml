@@ -11,18 +11,19 @@ evidence:
   found_in: orca-ide-1.4.152.aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/stablyai/orca/v1.4.289/LICENSE
+- url: https://raw.githubusercontent.com/stablyai/orca/v1.4.293/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/stablyai/orca/releases/download/v1.4.289/orca-ide_1.4.289_arm64.deb
-  name: orca-ide_1.4.289_arm64.deb
+- url: https://github.com/stablyai/orca/releases/download/v1.4.293/orca-ide_1.4.293_arm64.deb
+  name: orca-ide_1.4.293_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/stablyai/orca/releases/download/v1.4.289/orca-ide_1.4.289_amd64.deb
-  name: orca-ide_1.4.289_amd64.deb
+- url: https://github.com/stablyai/orca/releases/download/v1.4.293/orca-ide_1.4.293_amd64.deb
+  name: orca-ide_1.4.293_amd64.deb
   arch: x86_64
   source: aur-bin
 aur_votes: 1
 aur_bin_versions:
-  orca-ide-bin: 1.4.289-1
+  orca-ide-bin: 1.4.293-1
+we_checked: 437db651b24f

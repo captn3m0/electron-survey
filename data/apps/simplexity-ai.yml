@@ -21,8 +21,18 @@ downloads:
   url: https://github.com/inulute/simplexity-ai-app/releases/download/v5.2.0/Simplexity.AI-Setup-5.2.0.exe
 evidence:
   kind: binary
-  source: https://github.com/inulute/simplexity-ai-app/releases/download/v5.0.0/Simplexity-AI-5.0.0-Linux.AppImage
-  found_in: Simplexity-AI-5.0.0-Linux.AppImage
+  source: https://github.com/inulute/simplexity-ai-app/releases/download/v5.2.0/Simplexity.AI-5.2.0.AppImage
+  found_in: Simplexity.AI-5.2.0.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-08-16'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.0.2
+  source: https://github.com/inulute/simplexity-ai-app/releases/download/v5.2.0/Simplexity.AI-5.2.0.AppImage
+  found_in: Simplexity.AI-5.2.0.AppImage
+  checked: '2026-12-07'
+  checked_for: 33.0.2@v5.2.0
+we_checked: 0f5f005be152

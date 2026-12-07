@@ -58,3 +58,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/bepass-org/oblivion-desktop
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.1.1
+  source: https://github.com/bepass-org/oblivion-desktop/releases/download/v3.11.0/oblivion-desktop-linux-aarch64.rpm
+  found_in: oblivion-desktop-linux-aarch64.rpm
+  checked: '2026-12-07'
+  checked_for: 39.1.1@v3.11.0
+we_checked: baf35821a0f2

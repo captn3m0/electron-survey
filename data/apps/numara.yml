@@ -3,12 +3,12 @@ name: Numara
 website: https://numara.io/
 aur:
 - numara-bin
-electron: 43.2.0
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/bornova/numara-calculator/releases/download/v7.4.2/Numara-7.4.2-aarch64.rpm
-  found_in: Numara-7.4.2-aarch64.rpm
+  source: https://github.com/bornova/numara-calculator/releases/download/v8.2.0/Numara-8.2.0-arm64.dmg
+  found_in: Numara-8.2.0-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
@@ -27,4 +27,14 @@ aur_downloads:
 aur_bin_versions:
   numara-bin: 8.2.0-1
 homebrew: numara
-brew_installs: 1
+brew_installs: 10
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/bornova/numara-calculator/releases/download/v8.2.0/Numara-8.2.0-arm64.dmg
+  found_in: Numara-8.2.0-arm64.dmg
+  checked: '2026-12-07'
+  checked_for: 45.5.0@
+we_checked: 547c88bb212a

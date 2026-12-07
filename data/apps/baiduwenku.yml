@@ -4,12 +4,12 @@ website: https://wenku.baidu.com
 aur:
 - baiduwenku-bin
 electron: 22.3.27
-method: aur-depends
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/baiduwenku-bin
-  found_in: baiduwenku-bin
-  signal: depends on electron22; reported as the newest 22.x release (22.3.27)
+  kind: binary
+  source: https://github.com/kota-rina3/hokeshi/releases/download/BaiduWenku-3.4.3/com.wenku.baidu.uos_3.4.3_arm64.deb
+  found_in: com.wenku.baidu.uos_3.4.3_arm64.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://edu-wenku.bdimg.com/v1/pc/protocols/help24-new.htm
   name: help24-new.htm
@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   baiduwenku-bin: 3.4.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.27
+  source: https://github.com/kota-rina3/hokeshi/releases/download/BaiduWenku-3.4.3/com.wenku.baidu.uos_3.4.3_arm64.deb
+  found_in: com.wenku.baidu.uos_3.4.3_arm64.deb
+  checked: '2026-12-07'
+  checked_for: 22.3.27@
+we_checked: c1f8dcb1db99

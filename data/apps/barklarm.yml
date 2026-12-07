@@ -35,7 +35,7 @@ evidence:
   source: https://github.com/Barklarm/barklarm-app/releases/download/v2.4.8/barklarm-2.4.8-1.x86_64.rpm
   found_in: barklarm-2.4.8-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-02'
+last_commit: '2026-12-05'
 aur_downloads:
 - url: https://github.com/alvarolorentedev/barklarm-app/releases/download/v4.1.2/Barklarm_4.1.2_amd64.deb
   name: Barklarm_4.1.2_amd64.deb

@@ -43,3 +43,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   youtube-dl-gui-bin: 3.2.1-1
+we_tried: we1.2.1+p2:v2.5.6

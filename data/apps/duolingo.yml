@@ -18,7 +18,7 @@ evidence:
   source: https://github.com/hmlendea/dl-desktop/releases/download/v4.2.0/dl-desktop_4.2.0_linux.zip
   found_in: dl-desktop_4.2.0_linux.zip
   signal: which-electron rg signal
-last_commit: '2026-11-02'
+last_commit: '2026-12-05'
 aur_downloads:
 - url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_arm64.zip
   name: dl-desktop_4.3.2_linux_arm64.zip

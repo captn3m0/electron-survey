@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:83a519421001
+we_tried: we1.2.1+p2:urls:b64431ebaa2c
 aur_bin_versions:
   aesir-wallet-bin: 1.0.11-1

@@ -9,8 +9,8 @@ electron: 37.3.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.15.2/BeyondAllReason-0.15.2.AppImage
-  found_in: BeyondAllReason-0.15.2.AppImage
+  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.17.2/BeyondAllReason-0.17.2.AppImage
+  found_in: BeyondAllReason-0.17.2.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.17.2/BeyondAllReason-0.17.2.AppImage
@@ -59,3 +59,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bar-lobby-bin: 0.17.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.3.1
+  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.17.2/BeyondAllReason-0.17.2.AppImage
+  found_in: BeyondAllReason-0.17.2.AppImage
+  checked: '2026-12-07'
+  checked_for: 37.3.1@
+we_checked: 82c3ec93408e

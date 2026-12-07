@@ -28,3 +28,4 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (zcode-bin) repackages the vendor
   binary
+we_checked: c6f2f9586a45

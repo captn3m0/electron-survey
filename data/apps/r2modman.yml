@@ -35,6 +35,16 @@ aur_votes: 1
 last_commit: '2026-12-03'
 evidence:
   kind: binary
-  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.18/r2modman-3.2.18.x86_64.rpm
-  found_in: r2modman-3.2.18.x86_64.rpm
+  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.21/r2modman-3.2.21.x86_64.rpm
+  found_in: r2modman-3.2.21.x86_64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.8.6
+  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.21/r2modman-3.2.21.x86_64.rpm
+  found_in: r2modman-3.2.21.x86_64.rpm
+  checked: '2026-12-07'
+  checked_for: 38.8.6@v3.2.21
+we_checked: f96f9f37ed25

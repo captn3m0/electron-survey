@@ -17,19 +17,19 @@ downloads:
   version: 0.1.110
 evidence:
   kind: binary
-  source: https://github.com/getpaseo/paseo/releases/download/v0.19.1/Paseo-0.19.1-arm64.dmg
-  found_in: Paseo-0.19.1-arm64.dmg
+  source: https://github.com/getpaseo/paseo/releases/download/v0.19.3/Paseo-0.19.3-arm64.dmg
+  found_in: Paseo-0.19.3-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
-brew_installs: 1000
+brew_installs: 10000
 homepage: true
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 44.2.0
-  source: https://github.com/getpaseo/paseo/releases/download/v0.19.1/Paseo-0.19.1-arm64.dmg
-  found_in: Paseo-0.19.1-arm64.dmg
-  checked: '2026-12-04'
+  source: https://github.com/getpaseo/paseo/releases/download/v0.19.3/Paseo-0.19.3-arm64.dmg
+  found_in: Paseo-0.19.3-arm64.dmg
+  checked: '2026-12-07'
   checked_for: 44.2.0@
-we_checked: c286ab46fb92
+we_checked: 9f3a7ab9cd25

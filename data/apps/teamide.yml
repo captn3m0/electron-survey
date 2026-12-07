@@ -67,3 +67,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   teamide-bin: 2.6.38-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.1
+  source: https://github.com/team-ide/teamide/releases/download/v2.6.38/TeamIDE-linux-2.6.38.AppImage
+  found_in: TeamIDE-linux-2.6.38.AppImage
+  checked: '2026-12-07'
+  checked_for: 22.0.1@v2.6.38
+we_checked: 6589c709fe8a

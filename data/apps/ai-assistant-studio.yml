@@ -22,6 +22,6 @@ aur_downloads:
   name: ai-assistant-studio_1.3.1_amd64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v2.1.0
+we_tried: we1.2.1+p2:v2.1.0
 aur_bin_versions:
   ai-assistant-studio-bin: 1.3.1-1

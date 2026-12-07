@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   autographa-bin: 2.4.0-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.0.1
+  source: https://github.com/friendsofagape/autographa/releases/download/v2.4.0/autographa-editor-2.4.0.dmg
+  found_in: autographa-editor-2.4.0.dmg
+  checked: '2026-12-07'
+  checked_for: 21.0.1@v2.4.0
+we_checked: 6a3cff23300e

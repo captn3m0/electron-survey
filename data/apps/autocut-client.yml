@@ -20,3 +20,13 @@ evidence:
   found_in: autocut-client_v0.1.12.dmg
   signal: which-electron rg signal
 last_commit: '2024-10-23'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.4
+  source: https://github.com/zcf0508/autocut-client/releases/download/v0.1.12/autocut-client_v0.1.12.dmg
+  found_in: autocut-client_v0.1.12.dmg
+  checked: '2026-12-07'
+  checked_for: 21.4.4@v0.1.12
+we_checked: ec519e6a48e3

@@ -45,3 +45,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   rotion-bin: 1.0.10-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.0
+  source: https://github.com/ssisaias/rotion/releases/download/v1.0.10/rotion-1.0.10.AppImage
+  found_in: rotion-1.0.10.AppImage
+  checked: '2026-12-07'
+  checked_for: 25.9.0@v1.0.10
+we_checked: bd66942c6939

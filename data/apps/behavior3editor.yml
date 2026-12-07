@@ -16,7 +16,17 @@ downloads:
 we_tried: we0:v1.8.2
 evidence:
   kind: binary
-  source: https://github.com/zhandouxiaojiji/behavior3editor/releases/download/v1.8.2/behavior3editor_1.8.2.dmg
+  source: https://github.com/xcoding1024/behavior3editor/releases/download/v1.8.2/behavior3editor_1.8.2.dmg
   found_in: behavior3editor_1.8.2.dmg
   signal: which-electron rg signal
 last_commit: '2026-08-20'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.4.2
+  source: https://github.com/xcoding1024/behavior3editor/releases/download/v1.8.2/behavior3editor_1.8.2.dmg
+  found_in: behavior3editor_1.8.2.dmg
+  checked: '2026-12-07'
+  checked_for: 33.4.2@v1.8.2
+we_checked: 955c6f2da5e5

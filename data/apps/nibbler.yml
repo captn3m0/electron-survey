@@ -20,3 +20,13 @@ evidence:
   source: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-linux.zip
   found_in: nibbler-2.5.8-linux.zip
   signal: which-electron version_file signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 9.4.4
+  source: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-linux.zip
+  found_in: nibbler-2.5.8-linux.zip
+  checked: '2026-12-07'
+  checked_for: 9.4.4@v2.5.8
+we_checked: 8e101b97677e

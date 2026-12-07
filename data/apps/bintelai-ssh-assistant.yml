@@ -20,3 +20,4 @@ evidence:
   found_in: bintelai-ssh-assistant-2.0.0.dmg
   signal: which-electron rg signal
 last_commit: '2026-08-27'
+we_checked: 50f76b5a9ffa

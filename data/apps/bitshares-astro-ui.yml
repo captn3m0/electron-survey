@@ -4,8 +4,8 @@ website: https://github.com/BTS-CM/astro-ui
 repository: https://github.com/BTS-CM/astro-ui
 aur:
 - bitshares-astro-ui-bin
-electron: 40.10.6
-method: aur-depends
+electron: 44.4.1
+method: which-electron-rg
 latest: v0.6.30
 src: https://github.com/BTS-CM/astro-ui/archive/refs/tags/v0.6.30.zip
 downloads:
@@ -34,3 +34,18 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitshares-astro-ui-bin: 0.6.30-1
+evidence:
+  kind: binary
+  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.30/BTSAstroUI.AppImage
+  found_in: BTSAstroUI.AppImage
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.1
+  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.30/BTSAstroUI.AppImage
+  found_in: BTSAstroUI.AppImage
+  checked: '2026-12-07'
+  checked_for: 44.4.1@v0.6.30
+we_checked: b9e95938a51c

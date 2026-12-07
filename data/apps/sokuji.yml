@@ -4,65 +4,75 @@ website: https://github.com/kizuna-ai-lab/sokuji
 repository: https://github.com/kizuna-ai-lab/sokuji
 aur:
 - sokuji-bin
-electron: 40.10.6
-method: aur-depends
-latest: v0.53.1
-src: https://github.com/kizuna-ai-lab/sokuji/archive/refs/tags/v0.53.1.zip
+electron: 44.11.5
+method: which-electron-rg
+latest: v0.54.0
+src: https://github.com/kizuna-ai-lab/sokuji/archive/refs/tags/v0.54.0.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/latest-linux-arm64.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/latest-linux.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/latest-mac.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/latest.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/latest.yml
 - name: RELEASES
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/RELEASES
-- name: Sokuji-0.53.1-arm64-mac.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-arm64-mac.zip
-- name: Sokuji-0.53.1-arm64-mac.zip.blockmap
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-arm64-mac.zip.blockmap
-- name: Sokuji-0.53.1-arm64.AppImage
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-arm64.AppImage
-- name: Sokuji-0.53.1-arm64.pkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-arm64.pkg
-- name: Sokuji-0.53.1-full.nupkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-full.nupkg
-- name: Sokuji-0.53.1-mac.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-mac.zip
-- name: Sokuji-0.53.1-mac.zip.blockmap
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-mac.zip.blockmap
-- name: Sokuji-0.53.1-store-installer.exe
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-store-installer.exe
-- name: Sokuji-0.53.1-x64.pkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-x64.pkg
-- name: Sokuji-0.53.1-x86_64.AppImage
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1-x86_64.AppImage
-- name: Sokuji-0.53.1.Setup.exe
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/Sokuji-0.53.1.Setup.exe
-- name: sokuji-extension-0.53.1.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/sokuji-extension-0.53.1.zip
-- name: sokuji_0.53.1_amd64.deb
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/sokuji_0.53.1_amd64.deb
-- name: sokuji_0.53.1_arm64.deb
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/sokuji_0.53.1_arm64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/RELEASES
+- name: Sokuji-0.54.0-arm64-mac.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64-mac.zip
+- name: Sokuji-0.54.0-arm64-mac.zip.blockmap
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64-mac.zip.blockmap
+- name: Sokuji-0.54.0-arm64.AppImage
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64.AppImage
+- name: Sokuji-0.54.0-arm64.pkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64.pkg
+- name: Sokuji-0.54.0-full.nupkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-full.nupkg
+- name: Sokuji-0.54.0-mac.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-mac.zip
+- name: Sokuji-0.54.0-mac.zip.blockmap
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-mac.zip.blockmap
+- name: Sokuji-0.54.0-store-installer.exe
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-store-installer.exe
+- name: Sokuji-0.54.0-x64.pkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-x64.pkg
+- name: Sokuji-0.54.0-x86_64.AppImage
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-x86_64.AppImage
+- name: Sokuji-0.54.0.Setup.exe
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0.Setup.exe
+- name: sokuji-extension-0.54.0.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/sokuji-extension-0.54.0.zip
+- name: sokuji_0.54.0_amd64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/sokuji_0.54.0_amd64.deb
+- name: sokuji_0.54.0_arm64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/sokuji_0.54.0_arm64.deb
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/sokuji-bin
-  found_in: sokuji-bin
-  signal: depends on electron40; reported as the newest 40.x release (40.10.6)
+  kind: binary
+  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64.AppImage
+  found_in: Sokuji-0.54.0-arm64.AppImage
+  signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-04'
+last_commit: '2026-12-07'
 aur_downloads:
-- url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/sokuji_0.53.1_arm64.deb
-  name: sokuji_0.53.1_arm64.deb
+- url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/sokuji_0.54.0_arm64.deb
+  name: sokuji_0.54.0_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.53.1/sokuji_0.53.1_amd64.deb
-  name: sokuji_0.53.1_amd64.deb
+- url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/sokuji_0.54.0_amd64.deb
+  name: sokuji_0.54.0_amd64.deb
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p1:v0.52.0
 aur_bin_versions:
-  sokuji-bin: 0.53.1-1
+  sokuji-bin: 0.54.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.5
+  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.54.0/Sokuji-0.54.0-arm64.AppImage
+  found_in: Sokuji-0.54.0-arm64.AppImage
+  checked: '2026-12-07'
+  checked_for: 44.11.5@v0.54.0
+we_checked: 70ce2d5fcbd3

@@ -127,7 +127,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-02'
+last_commit: '2026-12-05'
 homepage: true
 emudhra:
   status: blocked

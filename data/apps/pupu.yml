@@ -6,8 +6,8 @@ aur:
 - pupu-bin
 additionalAUR:
 - pupu-git
-electron: 40.10.6
-method: aur-depends
+electron: 43.8.3
+method: which-electron-rg
 latest: v0.2.0
 src: https://github.com/haoxiang-xu/PuPu/archive/refs/tags/v0.2.0.zip
 downloads:
@@ -44,12 +44,12 @@ downloads:
 - name: windows-signing-evidence.v1.json
   url: https://github.com/haoxiang-xu/PuPu/releases/download/v0.2.0/windows-signing-evidence.v1.json
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/pupu-bin
-  found_in: pupu-bin
-  signal: depends on electron40; reported as the newest 40.x release (40.10.6)
+  kind: binary
+  source: https://github.com/haoxiang-xu/PuPu/releases/download/v0.2.0/PuPu-0.2.0-linux-x64.AppImage
+  found_in: PuPu-0.2.0-linux-x64.AppImage
+  signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-05'
+last_commit: '2026-12-07'
 aur_downloads:
 - url: https://github.com/haoxiang-xu/PuPu/releases/download/v0.2.0/PuPu-0.2.0-linux-x64.deb
   name: PuPu-0.2.0-linux-x64.deb
@@ -62,3 +62,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:v0.2.0
 aur_bin_versions:
   pupu-bin: 0.2.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://github.com/haoxiang-xu/PuPu/releases/download/v0.2.0/PuPu-0.2.0-linux-x64.AppImage
+  found_in: PuPu-0.2.0-linux-x64.AppImage
+  checked: '2026-12-07'
+  checked_for: 43.8.3@v0.2.0
+we_checked: f0c4035235f2

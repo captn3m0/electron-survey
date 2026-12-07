@@ -24,3 +24,13 @@ evidence:
   source: https://github.com/ssbc/patchbay/releases/download/v8.1.0/patchbay-Linux-8.1.0-x86_64.AppImage
   found_in: patchbay-Linux-8.1.0-x86_64.AppImage
   signal: which-electron version_file signal (4 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.2.6
+  source: https://github.com/ssbc/patchbay/releases/download/v8.1.0/patchbay-Linux-8.1.0-x86_64.AppImage
+  found_in: patchbay-Linux-8.1.0-x86_64.AppImage
+  checked: '2026-12-07'
+  checked_for: 4.2.6@v8.1.0
+we_checked: d265600091ea

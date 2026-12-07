@@ -4,29 +4,29 @@ latest: v1.0.80
 src: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v1.0.80.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/latest-linux.yml
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/latest-mac.yml
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/latest.yml
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/latest.yml
 - name: Raven-1.0.80_portable.exe
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-1.0.80_portable.exe
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-1.0.80_portable.exe
 - name: Raven-Reader-1.0.80-arm64.dmg
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80-arm64.dmg
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80-arm64.dmg
 - name: Raven-Reader-1.0.80-arm64.dmg.blockmap
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80-arm64.dmg.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80-arm64.dmg.blockmap
 - name: Raven-Reader-1.0.80.AppImage
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.AppImage
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.AppImage
 - name: Raven-Reader-1.0.80.dmg
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.dmg
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.dmg
 - name: Raven-Reader-1.0.80.dmg.blockmap
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.dmg.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-1.0.80.dmg.blockmap
 - name: Raven-Reader-Setup-1.0.80.exe
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-Setup-1.0.80.exe
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-Setup-1.0.80.exe
 - name: Raven-Reader-Setup-1.0.80.exe.blockmap
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/Raven-Reader-Setup-1.0.80.exe.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/Raven-Reader-Setup-1.0.80.exe.blockmap
 - name: raven-reader_1.0.80_amd64.snap
-  url: https://github.com/hello-efficiency-inc/raven-reader/releases/download/v1.0.80/raven-reader_1.0.80_amd64.snap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v1.0.80/raven-reader_1.0.80_amd64.snap
 electron: 19.1.2
 method: src-yarn-lock
 aur:
@@ -42,7 +42,7 @@ evidence:
   reconstructed: true
 aur_votes: 1
 brew_installs: 10
-last_commit: '2023-09-28'
+last_commit: '2026-12-07'
 website: https://ravenreader.app/
 unmaintained: true
 unmaintained_reason: Upstream repo archived

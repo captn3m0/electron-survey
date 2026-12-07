@@ -16,7 +16,7 @@ aur:
 - sabaki-bin
 - sabaki-electron
 - sabaki-git
-electron: 43.0.0
+electron: 43.9.1
 method: which-electron-rg
 homebrew: sabaki
 downloads:
@@ -50,12 +50,12 @@ latest: v0.60.3
 src: https://github.com/SabakiHQ/Sabaki/archive/refs/tags/v0.60.3.zip
 evidence:
   kind: binary
-  source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-arm64.dmg
-  found_in: sabaki-v0.60.0-mac-arm64.dmg
+  source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-arm64.dmg
+  found_in: sabaki-v0.60.3-mac-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-05'
+last_commit: '2026-12-06'
 aur_downloads:
 - url: https://raw.githubusercontent.com/SabakiHQ/Sabaki/v0.60.0/LICENSE.md
   name: LICENSE.md
@@ -72,12 +72,12 @@ aur_downloads:
 aur_bin_versions:
   sabaki-bin: 0.60.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 43.0.0
-  source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-mac-arm64.dmg
-  found_in: sabaki-v0.60.0-mac-arm64.dmg
-  checked: '2026-12-05'
-  checked_for: 43.0.0@v0.60.3
-we_checked: aacb77b4546c
+  electron: 43.9.1
+  source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-arm64.dmg
+  found_in: sabaki-v0.60.3-mac-arm64.dmg
+  checked: '2026-12-07'
+  checked_for: 43.9.1@v0.60.3
+we_checked: dddf8cdb120d

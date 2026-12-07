@@ -67,3 +67,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   binggpt-ee-bin: 0.4.8-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.2
+  source: https://github.com/fangkehou-team/BingGPT_Enhanced_Editon/releases/download/v0.4.8/BingGPT-Linux-aarch64-0.4.8.rpm
+  found_in: BingGPT-Linux-aarch64-0.4.8.rpm
+  checked: '2026-12-07'
+  checked_for: 26.6.2@v0.4.8
+we_checked: d58c05c9ad84

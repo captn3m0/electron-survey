@@ -34,7 +34,7 @@ packages:
 aur:
 - turbowarp-desktop-bin
 - turbowarp-desktop-git
-electron: 42.2.0
+electron: 43.8.4
 method: which-electron-rg
 latest: v1.17.1
 src: https://github.com/TurboWarp/desktop/archive/refs/tags/v1.17.1.zip
@@ -86,8 +86,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/TurboWarp/desktop/releases/download/v1.16.0/TurboWarp-linux-arm64-1.16.0.AppImage
-  found_in: TurboWarp-linux-arm64-1.16.0.AppImage
+  source: https://github.com/TurboWarp/desktop/releases/download/v1.17.1/TurboWarp-linux-arm64-1.17.1.AppImage
+  found_in: TurboWarp-linux-arm64-1.17.1.AppImage
   signal: which-electron rg signal
 aur_bin_versions:
   turbowarp-desktop-bin: 1.17.1-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/TurboWarp/desktop/releases/download/v1.17.1/TurboWarp-linux-arm64-1.17.1.AppImage
+  found_in: TurboWarp-linux-arm64-1.17.1.AppImage
+  checked: '2026-12-07'
+  checked_for: 43.8.4@v1.17.1
+we_checked: fefd3bc7f6e3

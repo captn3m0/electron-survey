@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   stealthplane-bin: 1.1.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.5
+  source: https://github.com/mahdi991613487/StealthPlane/releases/download/v1.1.0/stealthplane-linux-x64.zip
+  found_in: stealthplane-linux-x64.zip
+  checked: '2026-12-07'
+  checked_for: 29.1.5@v1.1.0
+we_checked: 33ea3b1524e4

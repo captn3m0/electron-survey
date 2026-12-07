@@ -5,7 +5,7 @@ repository: https://github.com/Victiniiiii/TaratorMusic
 aur:
 - taratormusic-bin
 electron: 40.10.6
-method: aur-depends
+method: which-electron-rg
 latest: 1.9.9
 src: https://github.com/Victiniiiii/TaratorMusic/archive/refs/tags/1.9.9.zip
 downloads:
@@ -22,10 +22,10 @@ downloads:
 - name: TaratorMusic.exe
   url: https://github.com/TaratorMusic/TaratorMusic/releases/download/1.9.9/TaratorMusic.exe
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/taratormusic-bin
-  found_in: taratormusic-bin
-  signal: depends on electron40; reported as the newest 40.x release (40.10.6)
+  kind: binary
+  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
+  found_in: TaratorMusic.AppImage
+  signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-12-03'
 aur_downloads:
@@ -35,3 +35,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   taratormusic-bin: 1.9.9-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.10.6
+  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
+  found_in: TaratorMusic.AppImage
+  checked: '2026-12-07'
+  checked_for: 40.10.6@1.9.9
+we_checked: f1acd94723b1

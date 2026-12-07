@@ -37,7 +37,17 @@ downloads:
 we_tried: we0:v1.5.27
 evidence:
   kind: binary
-  source: https://github.com/AnthonyGress/Android-Toolkit/releases/download/v1.5.27/Android-Toolkit-arm64.AppImage
+  source: https://github.com/AnthonyGress/Android-Toolkit/releases/download/v1.5.29/Android-Toolkit-arm64.AppImage
   found_in: Android-Toolkit-arm64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-04'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.8
+  source: https://github.com/AnthonyGress/Android-Toolkit/releases/download/v1.5.29/Android-Toolkit-arm64.AppImage
+  found_in: Android-Toolkit-arm64.AppImage
+  checked: '2026-12-07'
+  checked_for: 25.9.8@v1.5.29
+we_checked: ba3530d5ac0c

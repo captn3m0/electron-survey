@@ -13,8 +13,18 @@ electron: 36.9.5
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://openstagecontrol.ammd.net/packages/open-stage-control_1.30.4_linux-x64.zip
-  found_in: open-stage-control_1.30.4_linux-x64.zip
+  source: https://openstagecontrol.ammd.net/packages/open-stage-control_1.31.1_linux-x64.zip
+  found_in: open-stage-control_1.31.1_linux-x64.zip
   signal: which-electron rg signal (2 signals agreed)
 aur_bin_versions:
   open-stage-control-bin: 1.31.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.5
+  source: https://openstagecontrol.ammd.net/packages/open-stage-control_1.31.1_linux-x64.zip
+  found_in: open-stage-control_1.31.1_linux-x64.zip
+  checked: '2026-12-07'
+  checked_for: 36.9.5@
+we_checked: 2523c873a107

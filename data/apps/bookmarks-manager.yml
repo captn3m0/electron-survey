@@ -49,3 +49,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bookmarks-manager-bin: 0.1.2-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 15.3.0
+  source: https://github.com/Hunlongyu/bookmarks-manager/releases/download/v0.1.2/Bookmark-Manager-0.1.2.AppImage
+  found_in: Bookmark-Manager-0.1.2.AppImage
+  checked: '2026-12-07'
+  checked_for: 15.3.0@v0.1.2
+we_checked: 457a19e4f9c5

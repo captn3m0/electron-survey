@@ -46,7 +46,7 @@ evidence:
   found_in: ezra-bible-app_centos9-1.20.0.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-11-29'
+last_commit: '2026-12-06'
 emudhra:
   status: missing
   found: 0

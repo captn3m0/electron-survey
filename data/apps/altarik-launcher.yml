@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   altarik-launcher-bin: 2.3.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.0
+  source: https://github.com/AltarikMC/Launcher/releases/download/2.3.3/Altarik.Launcher-linux-x64-2.3.3.zip
+  found_in: Altarik.Launcher-linux-x64-2.3.3.zip
+  checked: '2026-12-07'
+  checked_for: 40.8.0@
+we_checked: 6300fa0ea942

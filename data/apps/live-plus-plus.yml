@@ -24,7 +24,7 @@ evidence:
   source: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.10/live++-2.3.10.AppImage
   found_in: live++-2.3.10.AppImage
   signal: which-electron rg signal
-last_commit: '2026-11-01'
+last_commit: '2026-12-05'
 aur_downloads:
 - url: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.12/live-plus-plus-2.3.12.AppImage
   name: live-plus-plus-2.3.12.AppImage

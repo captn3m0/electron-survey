@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:78bf75e48f4c
+we_tried: we1.2.1+p2:urls:78bf75e48f4c
 aur_bin_versions:
   aniflix-bin: 0.0.1-13

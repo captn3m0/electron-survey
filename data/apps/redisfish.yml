@@ -43,3 +43,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/Kuari/RedisFish
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/Kuari/RedisFish/releases/download/v1.0.2/RedisFish-1.0.2.AppImage
+  found_in: RedisFish-1.0.2.AppImage
+  checked: '2026-12-07'
+  checked_for: 13.6.9@v1.0.2
+we_checked: b238f6e2d5b2

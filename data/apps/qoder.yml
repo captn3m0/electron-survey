@@ -28,7 +28,7 @@ downloads:
   source: homebrew
   version: 0.4.11
 aur_bin_versions:
-  qoder-bin: 0.5.17-1
+  qoder-bin: 0.6.2-1
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (qoder-bin) repackages the vendor
   binary

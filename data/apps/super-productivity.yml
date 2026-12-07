@@ -11,59 +11,59 @@ packages:
   arch: arm64
 brew_installs: 1000
 we_tried: we1.2.1+p1:v20.1.0
-last_commit: '2026-12-05'
-latest: v20.2.0
-src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
+last_commit: '2026-12-06'
+latest: v20.3.2
+src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.3.2.zip
 downloads:
 - name: app-play-release.apk
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/app-play-release.apk
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/app-play-release.apk
 - name: latest-linux.yml
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/latest-linux.yml
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/latest-mac.yml
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/latest.yml
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/latest.yml
 - name: Super-Productivity-Setup-arm64.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-arm64.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-arm64.exe
 - name: Super-Productivity-Setup-x64.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup-x64.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup-x64.exe
 - name: Super-Productivity-Setup.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup.exe
 - name: Super-Productivity-Setup.exe.blockmap
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/Super-Productivity-Setup.exe.blockmap
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/Super-Productivity-Setup.exe.blockmap
 - name: super-productivity.mcpb
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/super-productivity.mcpb
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/super-productivity.mcpb
 - name: superProductivity-amd64.deb
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-amd64.deb
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-amd64.deb
 - name: superProductivity-amd64.snap
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-amd64.snap
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-amd64.snap
 - name: superProductivity-arm64.dmg
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg
 - name: superProductivity-arm64.dmg.blockmap
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg.blockmap
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg.blockmap
 - name: superProductivity-arm64.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.exe
 - name: superProductivity-universal.dmg
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-universal.dmg
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-universal.dmg
 - name: superProductivity-universal.dmg.blockmap
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-universal.dmg.blockmap
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-universal.dmg.blockmap
 - name: superProductivity-x64.dmg
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x64.dmg
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x64.dmg
 - name: superProductivity-x64.dmg.blockmap
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x64.dmg.blockmap
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x64.dmg.blockmap
 - name: superProductivity-x64.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x64.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x64.exe
 - name: superProductivity-x86_64.AppImage
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.AppImage
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.AppImage
 - name: superProductivity-x86_64.rpm
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-x86_64.rpm
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-x86_64.rpm
 - name: superProductivity.exe
-  url: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity.exe
+  url: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity.exe
 electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg
   found_in: superProductivity-arm64.dmg
   signal: which-electron rg signal
 electron_src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
@@ -77,8 +77,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/super-productivity/super-productivity/releases/download/v20.2.0/superProductivity-arm64.dmg
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg
   found_in: superProductivity-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 44.10.0@v20.2.0
-we_checked: 4e68d26d030d
+  checked: '2026-12-07'
+  checked_for: 44.10.0@v20.3.2
+we_checked: c59ec6b4255e

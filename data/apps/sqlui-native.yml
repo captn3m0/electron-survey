@@ -44,6 +44,6 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v6.3.0
+we_tried: we1.2.1+p2:v6.3.0
 aur_bin_versions:
   sqlui-native-bin: 3.1.9-1

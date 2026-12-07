@@ -27,3 +27,13 @@ homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.1.0
+  source: https://github.com/WeakAuras/WeakAuras-Companion/releases/download/v5.3.1/WeakAuras-Companion-5.3.1-mac-universal.dmg
+  found_in: WeakAuras-Companion-5.3.1-mac-universal.dmg
+  checked: '2026-12-07'
+  checked_for: 40.1.0@
+we_checked: 8d43846b1409

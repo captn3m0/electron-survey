@@ -63,7 +63,7 @@ downloads:
   url: https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-x86_64.rpm
 evidence:
   kind: binary
-  source: https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.2.7/solidtime-aarch64.rpm
+  source: https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-aarch64.rpm
   found_in: solidtime-aarch64.rpm
   signal: which-electron rg signal
 aur_votes: 1
@@ -83,3 +83,13 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (solidtime-bin) repackages the
   vendor binary
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.2.0
+  source: https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-aarch64.rpm
+  found_in: solidtime-aarch64.rpm
+  checked: '2026-12-07'
+  checked_for: 41.2.0@v0.3.2
+we_checked: fd828cee3a41
