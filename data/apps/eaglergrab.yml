@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   eaglergrab-bin: 1.4.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.1.0
+  source: https://github.com/Stoppedwumm-Studios/eaglerGrab/releases/download/v1.4.2/release-linux.AppImage
+  found_in: release-linux.AppImage
+  checked: '2026-12-08'
+  checked_for: 41.1.0@
+we_checked: a615e21a0c76

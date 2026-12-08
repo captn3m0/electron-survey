@@ -23,20 +23,20 @@ evidence:
 aur_votes: 1
 brew_installs: 100
 aur_downloads:
-- url: https://raw.githubusercontent.com/moeru-ai/airi/v0.15.5/LICENSE
+- url: https://raw.githubusercontent.com/moeru-ai/airi/v0.16.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/moeru-ai/airi/releases/download/v0.15.5/AIRI-0.15.5-linux-aarch64.pacman
-  name: AIRI-0.15.5-linux-aarch64.pacman
+- url: https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0-linux-aarch64.pacman
+  name: AIRI-0.16.0-linux-aarch64.pacman
   arch: aarch64
   source: aur-bin
-- url: https://github.com/moeru-ai/airi/releases/download/v0.15.5/AIRI-0.15.5-linux-x64.pacman
-  name: AIRI-0.15.5-linux-x64.pacman
+- url: https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0-linux-x64.pacman
+  name: AIRI-0.16.0-linux-x64.pacman
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  airi-bin: 0.15.5-2
+  airi-bin: 0.16.0-1
 emudhra:
   status: blocked
   found: 8

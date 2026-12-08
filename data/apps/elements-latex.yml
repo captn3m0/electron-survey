@@ -17,3 +17,13 @@ evidence:
   found_in: elements-latex-0.0.3-mac.zip.dmg
   signal: which-electron rg signal
 last_commit: '2023-06-30'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.2.3
+  source: https://github.com/agroudiev/Elements-LaTeX/releases/download/v0.0.3-stable/elements-latex-0.0.3-mac.zip.dmg
+  found_in: elements-latex-0.0.3-mac.zip.dmg
+  checked: '2026-12-08'
+  checked_for: 18.2.3@v0.0.3-stable
+we_checked: deec7c354634

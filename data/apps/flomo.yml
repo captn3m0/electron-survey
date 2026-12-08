@@ -21,6 +21,6 @@ aur_downloads:
   name: ''
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:432c0cb37892
+we_tried: we1.2.1+p2:urls:eba0a68906e6
 aur_bin_versions:
   flomo-bin: 5.26.111-1

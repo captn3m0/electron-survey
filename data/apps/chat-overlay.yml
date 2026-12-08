@@ -4,7 +4,7 @@ website: https://github.com/laplace-live/chat-overlay
 repository: https://github.com/laplace-live/chat-overlay
 aur:
 - chat-overlay-bin
-electron: 42.3.0
+electron: 45.5.0
 method: which-electron-rg
 latest: v1.2.5
 src: https://github.com/laplace-live/chat-overlay/archive/refs/tags/v1.2.5.zip
@@ -25,10 +25,10 @@ downloads:
   url: https://github.com/laplace-live/chat-overlay/releases/download/v1.2.5/RELEASES.json
 evidence:
   kind: binary
-  source: https://github.com/laplace-live/chat-overlay/releases/download/v1.1.0/chat-overlay-1.1.0-1.x86_64.rpm
-  found_in: chat-overlay-1.1.0-1.x86_64.rpm
+  source: https://github.com/laplace-live/chat-overlay/releases/download/v1.2.5/chat-overlay-1.2.5-1.x86_64.rpm
+  found_in: chat-overlay-1.2.5-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-03'
+last_commit: '2026-12-07'
 aur_downloads:
 - url: https://github.com/laplace-live/chat-overlay/releases/download/v1.2.5/chat-overlay_1.2.5_amd64.deb
   name: chat-overlay_1.2.5_amd64.deb
@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chat-overlay-bin: 1.2.5-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/laplace-live/chat-overlay/releases/download/v1.2.5/chat-overlay-1.2.5-1.x86_64.rpm
+  found_in: chat-overlay-1.2.5-1.x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 45.5.0@v1.2.5
+we_checked: 6fa839901589

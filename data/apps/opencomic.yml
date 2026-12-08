@@ -1,65 +1,65 @@
 id: opencomic
 repository: https://github.com/ollm/OpenComic
 website: https://github.com/ollm/OpenComic
-latest: v2.0.0
-src: https://github.com/ollm/OpenComic/archive/refs/tags/v2.0.0.zip
+latest: v2.0.1
+src: https://github.com/ollm/OpenComic/archive/refs/tags/v2.0.1.zip
 downloads:
-- name: OpenComic-2.0.0-aarch64.flatpak
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-aarch64.flatpak
-- name: OpenComic-2.0.0-arm64-mac.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64-mac.7z
-- name: opencomic-2.0.0-arm64.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0-arm64.7z
-- name: OpenComic-2.0.0-arm64.AppImage
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64.AppImage
-- name: OpenComic-2.0.0-arm64.AppImage.zsync
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64.AppImage.zsync
-- name: OpenComic-2.0.0-arm64.dmg
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64.dmg
-- name: OpenComic-2.0.0-arm64.pkg
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64.pkg
-- name: opencomic-2.0.0-arm64.tar.gz
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0-arm64.tar.gz
-- name: OpenComic-2.0.0-mac.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-mac.7z
-- name: OpenComic-2.0.0-x86_64.flatpak
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-x86_64.flatpak
-- name: opencomic-2.0.0.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0.7z
-- name: opencomic-2.0.0.aarch64.rpm
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0.aarch64.rpm
-- name: OpenComic-2.0.0.AppImage
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0.AppImage
-- name: OpenComic-2.0.0.AppImage.zsync
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0.AppImage.zsync
-- name: OpenComic-2.0.0.dmg
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0.dmg
-- name: OpenComic-2.0.0.pkg
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0.pkg
-- name: opencomic-2.0.0.tar.gz
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0.tar.gz
-- name: opencomic-2.0.0.x86_64.rpm
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-2.0.0.x86_64.rpm
-- name: OpenComic-Folder-Portable-2.0.0.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-Folder-Portable-2.0.0.7z
-- name: opencomic-folder-portable-linux-2.0.0-arm64.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-folder-portable-linux-2.0.0-arm64.7z
-- name: opencomic-folder-portable-linux-2.0.0.7z
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic-folder-portable-linux-2.0.0.7z
-- name: OpenComic.Folder.Portable.2.0.0.exe
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic.Folder.Portable.2.0.0.exe
-- name: OpenComic.Portable.2.0.0.exe
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic.Portable.2.0.0.exe
-- name: OpenComic.Setup.2.0.0.arm64.exe
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic.Setup.2.0.0.arm64.exe
-- name: OpenComic.Setup.2.0.0.exe
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic.Setup.2.0.0.exe
-- name: opencomic_2.0.0_amd64.deb
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic_2.0.0_amd64.deb
-- name: opencomic_2.0.0_amd64.snap
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic_2.0.0_amd64.snap
-- name: opencomic_2.0.0_arm64.deb
-  url: https://github.com/ollm/OpenComic/releases/download/v2.0.0/opencomic_2.0.0_arm64.deb
+- name: OpenComic-2.0.1-aarch64.flatpak
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-aarch64.flatpak
+- name: OpenComic-2.0.1-arm64-mac.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64-mac.7z
+- name: opencomic-2.0.1-arm64.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1-arm64.7z
+- name: OpenComic-2.0.1-arm64.AppImage
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64.AppImage
+- name: OpenComic-2.0.1-arm64.AppImage.zsync
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64.AppImage.zsync
+- name: OpenComic-2.0.1-arm64.dmg
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64.dmg
+- name: OpenComic-2.0.1-arm64.pkg
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-arm64.pkg
+- name: opencomic-2.0.1-arm64.tar.gz
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1-arm64.tar.gz
+- name: OpenComic-2.0.1-mac.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-mac.7z
+- name: OpenComic-2.0.1-x86_64.flatpak
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1-x86_64.flatpak
+- name: opencomic-2.0.1.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1.7z
+- name: opencomic-2.0.1.aarch64.rpm
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1.aarch64.rpm
+- name: OpenComic-2.0.1.AppImage
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.AppImage
+- name: OpenComic-2.0.1.AppImage.zsync
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.AppImage.zsync
+- name: OpenComic-2.0.1.dmg
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.dmg
+- name: OpenComic-2.0.1.pkg
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.pkg
+- name: opencomic-2.0.1.tar.gz
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1.tar.gz
+- name: opencomic-2.0.1.x86_64.rpm
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-2.0.1.x86_64.rpm
+- name: OpenComic-Folder-Portable-2.0.1.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-Folder-Portable-2.0.1.7z
+- name: opencomic-folder-portable-linux-2.0.1-arm64.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-folder-portable-linux-2.0.1-arm64.7z
+- name: opencomic-folder-portable-linux-2.0.1.7z
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic-folder-portable-linux-2.0.1.7z
+- name: OpenComic.Folder.Portable.2.0.1.exe
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Folder.Portable.2.0.1.exe
+- name: OpenComic.Portable.2.0.1.exe
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Portable.2.0.1.exe
+- name: OpenComic.Setup.2.0.1.arm64.exe
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Setup.2.0.1.arm64.exe
+- name: OpenComic.Setup.2.0.1.exe
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic.Setup.2.0.1.exe
+- name: opencomic_2.0.1_amd64.deb
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic_2.0.1_amd64.deb
+- name: opencomic_2.0.1_amd64.snap
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic_2.0.1_amd64.snap
+- name: opencomic_2.0.1_arm64.deb
+  url: https://github.com/ollm/OpenComic/releases/download/v2.0.1/opencomic_2.0.1_arm64.deb
 electron: 45.3.0
 method: which-electron-rg
 aur:
@@ -74,7 +74,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-06'
+last_commit: '2026-12-07'
 prefer: homebrew
 prefer_reason: cask opencomic ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -85,6 +85,6 @@ emudhra:
   electron: 45.3.0
   source: https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0-arm64.dmg
   found_in: OpenComic-2.0.0-arm64.dmg
-  checked: '2026-12-04'
-  checked_for: 45.3.0@v2.0.0
-we_checked: 476517147b54
+  checked: '2026-12-08'
+  checked_for: 45.3.0@v2.0.1
+we_checked: 185025af346b

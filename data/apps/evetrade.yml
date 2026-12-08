@@ -17,3 +17,13 @@ evidence:
   source: https://github.com/awhipp/evetrade/releases/download/1.0b/EVE-Trade-Standalone-win32-x64.zip
   found_in: EVE-Trade-Standalone-win32-x64.zip
   signal: which-electron version_file signal (3 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 5.1.0
+  source: https://github.com/awhipp/evetrade/releases/download/1.0b/EVE-Trade-Standalone-win32-x64.zip
+  found_in: EVE-Trade-Standalone-win32-x64.zip
+  checked: '2026-12-08'
+  checked_for: 5.1.0@1.0b
+we_checked: 61134713546d

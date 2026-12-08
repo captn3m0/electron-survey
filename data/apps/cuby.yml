@@ -17,3 +17,13 @@ evidence:
   found_in: cuby-win32-x64.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2025-05-20'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.3.0
+  source: https://github.com/Cuby-Project/Cuby-Client/releases/download/release/cuby-win32-x64.zip
+  found_in: cuby-win32-x64.zip
+  checked: '2026-12-08'
+  checked_for: 26.3.0@release
+we_checked: fdb810eca897

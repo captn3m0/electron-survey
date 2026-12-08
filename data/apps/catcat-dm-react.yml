@@ -21,3 +21,13 @@ evidence:
   found_in: CatCatDM-2.0.1-win.7z
   signal: which-electron rg signal
 last_commit: '2026-03-12'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.11
+  source: https://github.com/kokolokksk/catcat-dm-react/releases/download/v2.0.1/CatCatDM-2.0.1-win.7z
+  found_in: CatCatDM-2.0.1-win.7z
+  checked: '2026-12-08'
+  checked_for: 23.3.11@v2.0.1
+we_checked: 7bcbebeeb81c

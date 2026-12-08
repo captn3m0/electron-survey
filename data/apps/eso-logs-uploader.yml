@@ -42,3 +42,13 @@ evidence:
   signal: which-electron rg signal
 aur_bin_versions:
   eso-logs-uploader-bin: 6.0.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 15.5.7
+  source: https://github.com/RPGLogs/Uploaders-esologs/releases/download/v6.0.2/ESO-Logs-Uploader-6.0.2.AppImage
+  found_in: ESO-Logs-Uploader-6.0.2.AppImage
+  checked: '2026-12-08'
+  checked_for: 15.5.7@v9.3.65
+we_checked: e372e24ea062

@@ -42,3 +42,13 @@ evidence:
   found_in: Colanode-0.4.7-full.nupkg
   signal: which-electron rg signal
 last_commit: '2026-04-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.5
+  source: https://github.com/colanode/colanode/releases/download/v0.4.7/Colanode-0.4.7-full.nupkg
+  found_in: Colanode-0.4.7-full.nupkg
+  checked: '2026-12-08'
+  checked_for: 40.8.5@v0.4.7
+we_checked: 2a079c9e9ce7

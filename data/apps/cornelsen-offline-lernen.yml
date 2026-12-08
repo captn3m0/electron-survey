@@ -8,12 +8,22 @@ aur_downloads:
   name: win
   arch: any
   source: aur-bin
-electron: 37.10.3
-method: aur-depends
+electron: 44.0.0
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/cornelsen-offline-lernen-bin
-  found_in: cornelsen-offline-lernen-bin
-  signal: depends on electron37; reported as the newest 37.x release (37.10.3)
+  kind: binary
+  source: https://ebook.cornelsen.de/uma20/public/v2/uma/offline/win
+  found_in: win
+  signal: which-electron rg signal (2 signals agreed)
 aur_bin_versions:
   cornelsen-offline-lernen-bin: 44.0.0-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.0.0
+  source: https://ebook.cornelsen.de/uma20/public/v2/uma/offline/win
+  found_in: win
+  checked: '2026-12-08'
+  checked_for: 44.0.0@
+we_checked: a66ec269b174

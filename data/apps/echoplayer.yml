@@ -74,3 +74,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   echoplayer-bin: 1.4.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.4
+  source: https://github.com/mkdir700/EchoPlayer/releases/download/v1.4.1/EchoPlayer-1.4.1-arm64.AppImage
+  found_in: EchoPlayer-1.4.1-arm64.AppImage
+  checked: '2026-12-08'
+  checked_for: 37.2.4@v1.4.1
+we_checked: 42facb9ba174

@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   dhis2-downloader-bin: 0.6.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.6.1
+  source: https://github.com/worldbank/DHIS2-Downloader/releases/download/v0.6.3/dhis2-downloader-0.6.3.AppImage
+  found_in: dhis2-downloader-0.6.3.AppImage
+  checked: '2026-12-08'
+  checked_for: 40.6.1@v0.6.3
+we_checked: 6e59ed03806c

@@ -23,3 +23,13 @@ evidence:
   found_in: flexplayer-1.0.0-full.nupkg
   signal: which-electron rg signal
 last_commit: '2024-05-11'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.2.3
+  source: https://github.com/ricmsd/flexplayer/releases/download/v1.0.0/flexplayer-1.0.0-full.nupkg
+  found_in: flexplayer-1.0.0-full.nupkg
+  checked: '2026-12-08'
+  checked_for: 26.2.3@v1.0.0
+we_checked: b70e6c140aa8

@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   darkorbit-client-bin: 2.8.0-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/kaiserdj/Darkorbit-client/releases/download/v2.8.0/DarkOrbit-Client-2.8.0.AppImage
+  found_in: DarkOrbit-Client-2.8.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 11.5.0@v2.8.0
+we_checked: b2b62eeff5c6

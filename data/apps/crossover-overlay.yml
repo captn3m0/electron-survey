@@ -4,36 +4,40 @@ website: https://github.com/lacymorrow/crossover
 repository: https://github.com/lacymorrow/crossover
 aur:
 - crossover-overlay-bin
-latest: v3.4.13
-src: https://github.com/lacymorrow/crossover/archive/refs/tags/v3.4.13.zip
+latest: v3.4.14
+src: https://github.com/lacymorrow/crossover/archive/refs/tags/v3.4.14.zip
 downloads:
-- name: CrossOver-3.4.13-amd64.deb
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-amd64.deb
-- name: CrossOver-3.4.13-universal.dmg
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-universal.dmg
-- name: CrossOver-3.4.13-universal.zip
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-universal.zip
-- name: CrossOver-3.4.13-x64.pacman
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-x64.pacman
-- name: CrossOver-3.4.13-x86_64.AppImage
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-x86_64.AppImage
-- name: CrossOver-3.4.13.exe
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13.exe
-- name: CrossOver-3.4.13.exe.blockmap
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13.exe.blockmap
-- name: CrossOver-Portable-3.4.13.exe
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-Portable-3.4.13.exe
+- name: CrossOver-3.4.14-amd64.deb
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-amd64.deb
+- name: CrossOver-3.4.14-universal.dmg
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-universal.dmg
+- name: CrossOver-3.4.14-universal.dmg.blockmap
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-universal.dmg.blockmap
+- name: CrossOver-3.4.14-universal.zip
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-universal.zip
+- name: CrossOver-3.4.14-universal.zip.blockmap
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-universal.zip.blockmap
+- name: CrossOver-3.4.14-x64.pacman
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-x64.pacman
+- name: CrossOver-3.4.14-x86_64.AppImage
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-x86_64.AppImage
+- name: CrossOver-3.4.14.exe
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14.exe
+- name: CrossOver-3.4.14.exe.blockmap
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14.exe.blockmap
+- name: CrossOver-Portable-3.4.14.exe
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-Portable-3.4.14.exe
 - name: latest-linux.yml
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/latest-linux.yml
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/latest-mac.yml
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/latest.yml
+  url: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/latest.yml
 electron: 14.2.9
 method: which-electron-rg
 electron_src: https://github.com/lacymorrow/crossover/archive/refs/tags/v3.4.1.zip
 aur_votes: 1
-last_commit: '2026-12-05'
+last_commit: '2026-12-07'
 aur_downloads:
 - url: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-amd64.deb
   name: CrossOver-3.4.13-amd64.deb
@@ -41,8 +45,8 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-x86_64.AppImage
-  found_in: CrossOver-3.4.13-x86_64.AppImage
+  source: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-x86_64.AppImage
+  found_in: CrossOver-3.4.14-x86_64.AppImage
   signal: which-electron rg signal
 aur_bin_versions:
   crossover-overlay-bin: 3.4.13-1
@@ -51,8 +55,8 @@ emudhra:
   found: 0
   of: 8
   electron: 14.2.9
-  source: https://github.com/lacymorrow/crossover/releases/download/v3.4.13/CrossOver-3.4.13-x86_64.AppImage
-  found_in: CrossOver-3.4.13-x86_64.AppImage
-  checked: '2026-12-05'
-  checked_for: 14.2.9@v3.4.13
-we_checked: 3fd78f42ac57
+  source: https://github.com/lacymorrow/crossover/releases/download/v3.4.14/CrossOver-3.4.14-x86_64.AppImage
+  found_in: CrossOver-3.4.14-x86_64.AppImage
+  checked: '2026-12-08'
+  checked_for: 14.2.9@v3.4.14
+we_checked: 9ad5d0f66904

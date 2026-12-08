@@ -25,8 +25,8 @@ downloads:
   url: https://github.com/vincentdchan/CubyText/releases/download/0.0.4/cubytext_0.0.4_amd64.deb
 evidence:
   kind: binary
-  source: https://github.com/vincentdchan/CubyText/releases/download/0.0.4/CubyText-0.0.4-darwin-arm64.zip
-  found_in: CubyText-0.0.4-darwin-arm64.zip
+  source: https://github.com/vincentdchan/CubyText/releases/download/0.0.4/cubytext_0.0.4_amd64.deb
+  found_in: cubytext_0.0.4_amd64.deb
   signal: which-electron rg signal
 last_commit: '2022-10-11'
 aur_downloads:
@@ -40,3 +40,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   cubytext-bin: 0.0.4-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.0.10
+  source: https://github.com/vincentdchan/CubyText/releases/download/0.0.4/cubytext_0.0.4_amd64.deb
+  found_in: cubytext_0.0.4_amd64.deb
+  checked: '2026-12-08'
+  checked_for: 19.0.10@0.0.4
+we_checked: a8bf229d3930

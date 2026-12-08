@@ -19,3 +19,13 @@ evidence:
   found_in: linux_v0.1.1.tar.gz
   signal: which-electron rg signal
 last_commit: '2024-04-09'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.7
+  source: https://github.com/CMOISDEAD/doomguy/releases/download/v0.1.1/linux_v0.1.1.tar.gz
+  found_in: linux_v0.1.1.tar.gz
+  checked: '2026-12-08'
+  checked_for: 28.2.7@v0.1.1
+we_checked: 66bc031ee39c

@@ -4,7 +4,7 @@ website: https://github.com/Jelosus2/DatasetEditor
 repository: https://github.com/Jelosus2/DatasetEditor
 aur:
 - dataset-editor
-electron: 39.2.7
+electron: 44.4.3
 method: which-electron-rg
 latest: v1.1.0
 src: https://github.com/Jelosus2/DatasetEditor/archive/refs/tags/v1.1.0.zip
@@ -27,7 +27,17 @@ downloads:
   url: https://github.com/Jelosus2/DatasetEditor/releases/download/v1.1.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/Jelosus2/DatasetEditor/releases/download/v1.0.1/Dataset-Editor-1.0.1-x86_64.rpm
-  found_in: Dataset-Editor-1.0.1-x86_64.rpm
+  source: https://github.com/Jelosus2/DatasetEditor/releases/download/v1.1.0/Dataset-Editor-1.1.0-x86_64.rpm
+  found_in: Dataset-Editor-1.1.0-x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-09-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/Jelosus2/DatasetEditor/releases/download/v1.1.0/Dataset-Editor-1.1.0-x86_64.rpm
+  found_in: Dataset-Editor-1.1.0-x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 44.4.3@v1.1.0
+we_checked: 9d8e8a1e1ebd

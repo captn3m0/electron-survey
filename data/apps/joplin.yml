@@ -79,7 +79,7 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
-last_commit: '2026-12-06'
+last_commit: '2026-12-07'
 emudhra:
   status: blocked
   found: 8

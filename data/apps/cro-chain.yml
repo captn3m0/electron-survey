@@ -37,3 +37,13 @@ evidence:
   found_in: Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
   signal: which-electron rg signal
 last_commit: '2024-07-31'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://github.com/crypto-com/chain-desktop-wallet/releases/download/v1.5.1/Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
+  found_in: Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
+  checked: '2026-12-08'
+  checked_for: 19.1.9@v1.5.1
+we_checked: 86046cd0c6c7

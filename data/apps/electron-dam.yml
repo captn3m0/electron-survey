@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   electron-dam-bin: 1.1.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://github.com/simeonradivoev/electron-dam/releases/download/1.1.1/electron-dam.linux.1.1.1.AppImage
+  found_in: electron-dam.linux.1.1.1.AppImage
+  checked: '2026-12-08'
+  checked_for: 39.2.7@1.1.1
+we_checked: 7c8ec11d4141

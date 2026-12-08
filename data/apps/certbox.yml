@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   certbox-bin: 1.9.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.2.1
+  source: https://github.com/tls-inspector/certbox/releases/download/1.9.3/certbox-1.9.3-1.aarch64.rpm
+  found_in: certbox-1.9.3-1.aarch64.rpm
+  checked: '2026-12-08'
+  checked_for: 36.2.1@
+we_checked: ed934f10d865

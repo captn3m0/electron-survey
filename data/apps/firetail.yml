@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   firetail-bin: 1.0.1-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.3.0
+  source: https://github.com/kawuchuu/firetail/releases/download/v1.0.1/firetail-1.0.1-full.nupkg
+  found_in: firetail-1.0.1-full.nupkg
+  checked: '2026-12-08'
+  checked_for: 41.3.0@v1.0.1
+we_checked: 0b1f98f47a5e

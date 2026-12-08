@@ -4,7 +4,7 @@ website: https://github.com/Alex313031/caprine-ng
 repository: https://github.com/Alex313031/caprine-ng
 aur:
 - caprine-ng-git
-electron: 22.3.27
+electron: 44.11.5
 method: which-electron-rg
 latest: v2.61.3
 src: https://github.com/Alex313031/caprine-ng/archive/refs/tags/v2.61.3.zip
@@ -31,7 +31,17 @@ downloads:
   url: https://github.com/Alex313031/caprine-ng/releases/download/v2.61.3/Caprine_Setup_2.61.3_x86.exe
 evidence:
   kind: binary
-  source: https://github.com/Alex313031/caprine-ng/releases/download/v2.60.3/caprine_2.60.3_x64.rpm
-  found_in: caprine_2.60.3_x64.rpm
+  source: https://github.com/Alex313031/caprine-ng/releases/download/v2.61.3/Caprine_2.61.3_linux_x64.rpm
+  found_in: Caprine_2.61.3_linux_x64.rpm
   signal: which-electron rg signal
 last_commit: '2026-11-28'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.11.5
+  source: https://github.com/Alex313031/caprine-ng/releases/download/v2.61.3/Caprine_2.61.3_linux_x64.rpm
+  found_in: Caprine_2.61.3_linux_x64.rpm
+  checked: '2026-12-08'
+  checked_for: 44.11.5@v2.61.3
+we_checked: c47b4ca02a92

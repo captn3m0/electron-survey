@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   electron-calculator-bin: 1.1.2-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.27
+  source: https://github.com/Alex313031/electron-calculator/releases/download/1.1.2/electron-calculator_1.1.2_x64.AppImage
+  found_in: electron-calculator_1.1.2_x64.AppImage
+  checked: '2026-12-08'
+  checked_for: 22.3.27@1.1.2
+we_checked: 8bb936fafd97

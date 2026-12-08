@@ -25,39 +25,17 @@ aur:
 - bitwarden-bin
 homebrew: bitwarden
 downloads:
-- name: bitwarden-cli-2026.11.1-npm-build.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bitwarden-cli-2026.11.1-npm-build.zip
-- name: bitwarden-cli.2026.11.1.nupkg
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bitwarden-cli.2026.11.1.nupkg
-- name: bw-bit-linux-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-linux-2026.11.1.zip
-- name: bw-bit-linux-arm64-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-linux-arm64-2026.11.1.zip
-- name: bw-bit-macos-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-macos-2026.11.1.zip
-- name: bw-bit-macos-arm64-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-macos-arm64-2026.11.1.zip
-- name: bw-bit-windows-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-windows-2026.11.1.zip
-- name: bw-oss-linux-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-linux-2026.11.1.zip
-- name: bw-oss-linux-arm64-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-linux-arm64-2026.11.1.zip
-- name: bw-oss-macos-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-macos-2026.11.1.zip
-- name: bw-oss-macos-arm64-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-macos-arm64-2026.11.1.zip
-- name: bw-oss-windows-2026.11.1.zip
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-oss-windows-2026.11.1.zip
-- name: bw_2026.11.1_amd64.snap
-  url: https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw_2026.11.1_amd64.snap
+- name: web-2026.11.1-selfhosted-COMMERCIAL.zip
+  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.1/web-2026.11.1-selfhosted-COMMERCIAL.zip
+- name: web-2026.11.1-selfhosted-open-source.zip
+  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.1/web-2026.11.1-selfhosted-open-source.zip
 electron: 43.8.6
 method: which-electron-rg
-latest: cli-v2026.11.1
-src: https://github.com/bitwarden/clients/archive/refs/tags/cli-v2026.11.1.zip
+latest: web-v2026.11.1
+src: https://github.com/bitwarden/clients/archive/refs/tags/web-v2026.11.1.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-07'
+last_commit: '2026-12-08'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
@@ -78,7 +56,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitwarden-bin: 2026.11.0-2
-we_checked: 2d49f4292c55
+we_checked: 5254c638c115
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -90,5 +68,5 @@ emudhra:
   electron: 43.8.6
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
   found_in: bit-Bitwarden-2026.11.0-universal.dmg
-  checked: '2026-12-03'
-  checked_for: 43.8.6@cli-v2026.11.1
+  checked: '2026-12-08'
+  checked_for: 43.8.6@web-v2026.11.1

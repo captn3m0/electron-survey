@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   coinstac-desktop-app-bin: 6.9.8-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.3.15
+  source: https://github.com/trendscenter/coinstac/releases/download/v6.9.8/COINSTAC-6.9.8-linux.AppImage
+  found_in: COINSTAC-6.9.8-linux.AppImage
+  checked: '2026-12-08'
+  checked_for: 18.3.15@v6.9.8
+we_checked: 6856b1f595f8

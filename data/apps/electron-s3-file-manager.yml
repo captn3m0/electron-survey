@@ -19,3 +19,13 @@ evidence:
   found_in: Electron.S3.File.Manager-0.2.0.dmg
   signal: which-electron rg signal
 last_commit: '2025-03-04'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.3.8
+  source: https://github.com/kelp404/electron-s3-file-manager/releases/download/v0.2.0/Electron.S3.File.Manager-0.2.0.dmg
+  found_in: Electron.S3.File.Manager-0.2.0.dmg
+  checked: '2026-12-08'
+  checked_for: 20.3.8@v0.2.0
+we_checked: 3b898ee199d0

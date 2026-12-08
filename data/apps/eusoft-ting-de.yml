@@ -19,6 +19,6 @@ aur_downloads:
   name: privacy
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:dc28bb8229ce
+we_tried: we1.2.1+p2:urls:356c46a6021e
 aur_bin_versions:
   eusoft-ting-de-bin: 26.9.1-1

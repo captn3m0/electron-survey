@@ -23,7 +23,17 @@ downloads:
   url: https://github.com/w3ti/Fina/releases/download/v18.6.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/britors/Fina/releases/download/v18.0.1/fina-18.0.1.x86_64.rpm
-  found_in: fina-18.0.1.x86_64.rpm
+  source: https://github.com/w3ti/Fina/releases/download/v18.6.0/fina-18.6.0.x86_64.rpm
+  found_in: fina-18.6.0.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-10-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.5.8
+  source: https://github.com/w3ti/Fina/releases/download/v18.6.0/fina-18.6.0.x86_64.rpm
+  found_in: fina-18.6.0.x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 34.5.8@v18.6.0
+we_checked: 84c0e7411cca

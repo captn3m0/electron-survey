@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chain-desktop-wallet-bin: 1.5.1-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.9
+  source: https://github.com/crypto-com/chain-desktop-wallet/releases/download/v1.5.1/Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
+  found_in: Crypto.com-DeFi-Desktop-Wallet-1.5.1.AppImage
+  checked: '2026-12-08'
+  checked_for: 19.1.9@
+we_checked: 19b987315620

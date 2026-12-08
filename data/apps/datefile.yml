@@ -17,3 +17,13 @@ evidence:
   found_in: DateFile-win32-x64.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2023-06-14'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.0.1
+  source: https://github.com/kna40/DateFile/releases/download/v0.1.0/DateFile-win32-x64.zip
+  found_in: DateFile-win32-x64.zip
+  checked: '2026-12-08'
+  checked_for: 25.0.1@v0.1.0
+we_checked: e920ea875b0f

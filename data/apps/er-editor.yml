@@ -4,7 +4,7 @@ website: https://github.com/ForwardFeed/er-editor
 repository: https://github.com/ForwardFeed/er-editor
 aur:
 - er-editor-git
-electron: 28.3.3
+electron: 45.2.3
 method: which-electron-rg
 latest: v0.8.0
 src: https://github.com/ForwardFeed/er-editor/archive/refs/tags/v0.8.0.zip
@@ -13,7 +13,17 @@ downloads:
   url: https://github.com/ForwardFeed/er-editor/releases/download/v0.8.0/er-editor.zip
 evidence:
   kind: binary
-  source: https://github.com/ForwardFeed/er-editor/releases/download/v0.7.1/er-editor.zip
+  source: https://github.com/ForwardFeed/er-editor/releases/download/v0.8.0/er-editor.zip
   found_in: er-editor.zip
   signal: which-electron rg signal
 last_commit: '2026-11-08'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/ForwardFeed/er-editor/releases/download/v0.8.0/er-editor.zip
+  found_in: er-editor.zip
+  checked: '2026-12-08'
+  checked_for: 45.2.3@v0.8.0
+we_checked: 161eaf6cd761

@@ -19,3 +19,13 @@ evidence:
   found_in: calt-0.1.2-win.zip
   signal: which-electron rg signal
 last_commit: '2025-01-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.6.0
+  source: https://github.com/CyrusCKF/translator/releases/download/v0.1.2/calt-0.1.2-win.zip
+  found_in: calt-0.1.2-win.zip
+  checked: '2026-12-08'
+  checked_for: 31.6.0@v0.1.2
+we_checked: 3aa48c59263a

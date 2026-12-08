@@ -11,9 +11,9 @@ evidence:
   found_in: Image.MetaHub-0.18.0.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.0/Image.MetaHub-0.24.0.AppImage
-  name: Image.MetaHub-0.24.0.AppImage
+- url: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/Image.MetaHub-0.24.1.AppImage
+  name: Image.MetaHub-0.24.1.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  image-metahub-bin: 0.24.0-1
+  image-metahub-bin: 0.24.1-1

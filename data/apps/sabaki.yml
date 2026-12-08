@@ -57,20 +57,20 @@ aur_votes: 10
 brew_installs: 100
 last_commit: '2026-12-06'
 aur_downloads:
-- url: https://raw.githubusercontent.com/SabakiHQ/Sabaki/v0.60.0/LICENSE.md
+- url: https://raw.githubusercontent.com/SabakiHQ/Sabaki/v0.60.3/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
-- url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-linux-arm64.AppImage
-  name: sabaki-v0.60.0-linux-arm64.AppImage
+- url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-arm64.AppImage
+  name: sabaki-v0.60.3-linux-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.0/sabaki-v0.60.0-linux-x64.AppImage
-  name: sabaki-v0.60.0-linux-x64.AppImage
+- url: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-linux-x64.AppImage
+  name: sabaki-v0.60.3-linux-x64.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  sabaki-bin: 0.60.0-1
+  sabaki-bin: 0.60.3-1
 emudhra:
   status: blocked
   found: 8
@@ -78,6 +78,6 @@ emudhra:
   electron: 43.9.1
   source: https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-arm64.dmg
   found_in: sabaki-v0.60.3-mac-arm64.dmg
-  checked: '2026-12-07'
+  checked: '2026-12-08'
   checked_for: 43.9.1@v0.60.3
-we_checked: dddf8cdb120d
+we_checked: 602f8588275b

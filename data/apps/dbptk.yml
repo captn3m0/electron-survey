@@ -25,14 +25,24 @@ downloads:
   url: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/keeps/dbptk-desktop/releases/download/v4.0.0/dbptk-desktop-4.0.0-linux-x86_64.AppImage
-  found_in: dbptk-desktop-4.0.0-linux-x86_64.AppImage
+  source: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/dbptk-desktop-4.4.0-linux-x86_64.AppImage
+  found_in: dbptk-desktop-4.4.0-linux-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-04'
 aur_downloads:
-- url: https://github.com/keeps/dbptk-desktop/releases/download/v4.3.1/dbptk-desktop-4.3.1-linux-x86_64.AppImage
-  name: dbptk-desktop-4.3.1-linux-x86_64.AppImage
+- url: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/dbptk-desktop-4.4.0-linux-x86_64.AppImage
+  name: dbptk-desktop-4.4.0-linux-x86_64.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  dbptk-desktop-bin: 4.3.1-1
+  dbptk-desktop-bin: 4.4.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.5.8
+  source: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/dbptk-desktop-4.4.0-linux-x86_64.AppImage
+  found_in: dbptk-desktop-4.4.0-linux-x86_64.AppImage
+  checked: '2026-12-08'
+  checked_for: 34.5.8@v4.4.0
+we_checked: 1ef026052858

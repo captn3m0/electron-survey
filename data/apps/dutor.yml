@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   dutor-bin: 0.1.0-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.0
+  source: https://github.com/yubaoquan/dutor/releases/download/0.1.0/dutor_0.1.0_amd64.deb
+  found_in: dutor_0.1.0_amd64.deb
+  checked: '2026-12-08'
+  checked_for: 28.2.0@0.1.0
+we_checked: 9ea97848c1d1

@@ -12,14 +12,14 @@ evidence:
   signal: depends on electron38; reported as the newest 38.x release (38.8.6)
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/nexmoe/VidBee/releases/download/v2.5.0/vidbee_2.5.0_amd64.deb
-  name: vidbee_2.5.0_amd64.deb
+- url: https://github.com/nexmoe/VidBee/releases/download/v2.6.0/vidbee_2.6.0_amd64.deb
+  name: vidbee_2.6.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/nexmoe/VidBee/v2.5.0/LICENSE
+- url: https://raw.githubusercontent.com/nexmoe/VidBee/v2.6.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p2:urls:cb2f1814baf2
+we_tried: we1.2.1+p2:urls:a45a54ff6b5c
 aur_bin_versions:
-  vidbee-bin: 2.5.0-1
+  vidbee-bin: 2.6.0-1

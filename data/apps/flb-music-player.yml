@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   flb-music-player-bin: 1.2.1-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.5.1
+  source: https://github.com/FLB-Music/FLB-Music-Player/releases/download/v1.2.1/FLB-Music-1.2.1.AppImage
+  found_in: FLB-Music-1.2.1.AppImage
+  checked: '2026-12-08'
+  checked_for: 13.5.1@
+we_checked: b1fbe3ff5901

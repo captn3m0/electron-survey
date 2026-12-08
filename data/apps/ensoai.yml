@@ -43,7 +43,17 @@ downloads:
   url: https://github.com/J3n5en/EnsoAI/releases/download/v0.2.45/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/J3n5en/EnsoAI/releases/download/v0.2.44/EnsoAI-0.2.44.AppImage
-  found_in: EnsoAI-0.2.44.AppImage
+  source: https://github.com/J3n5en/EnsoAI/releases/download/v0.2.45/EnsoAI-0.2.45.AppImage
+  found_in: EnsoAI-0.2.45.AppImage
   signal: which-electron rg signal
 last_commit: '2026-09-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://github.com/J3n5en/EnsoAI/releases/download/v0.2.45/EnsoAI-0.2.45.AppImage
+  found_in: EnsoAI-0.2.45.AppImage
+  checked: '2026-12-08'
+  checked_for: 39.2.7@v0.2.45
+we_checked: ef72fdf409e6

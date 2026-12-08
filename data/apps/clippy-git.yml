@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   clippy-bin: 0.4.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.1.4
+  source: https://github.com/felixrieseberg/clippy/releases/download/v0.4.3/Clippy-0.4.3-1.x86_64.rpm
+  found_in: Clippy-0.4.3-1.x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 35.1.4@v0.4.3
+we_checked: 9f7d84288fb1

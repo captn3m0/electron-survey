@@ -4,7 +4,7 @@ website: https://github.com/hmlendea/dl-desktop
 repository: https://github.com/hmlendea/dl-desktop
 aur:
 - duolingo-desktop-bin
-electron: 40.8.0
+electron: 42.11.16
 method: which-electron-rg
 latest: v4.3.2
 src: https://github.com/hmlendea/dl-desktop/archive/refs/tags/v4.3.2.zip
@@ -15,8 +15,8 @@ downloads:
   url: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_x64.zip
 evidence:
   kind: binary
-  source: https://github.com/hmlendea/dl-desktop/releases/download/v4.2.0/dl-desktop_4.2.0_linux.zip
-  found_in: dl-desktop_4.2.0_linux.zip
+  source: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_arm64.zip
+  found_in: dl-desktop_4.3.2_linux_arm64.zip
   signal: which-electron rg signal
 last_commit: '2026-12-05'
 aur_downloads:
@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   duolingo-desktop-bin: 4.3.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.16
+  source: https://github.com/hmlendea/dl-desktop/releases/download/v4.3.2/dl-desktop_4.3.2_linux_arm64.zip
+  found_in: dl-desktop_4.3.2_linux_arm64.zip
+  checked: '2026-12-08'
+  checked_for: 42.11.16@v4.3.2
+we_checked: ad12a85f8502

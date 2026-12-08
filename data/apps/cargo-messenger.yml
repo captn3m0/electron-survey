@@ -16,3 +16,13 @@ evidence:
   source: https://cargo-messenger-desktop-app-releases.ams3.digitaloceanspaces.com/CargoMessenger-1.0.22.dmg
   found_in: CargoMessenger-1.0.22.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://cargo-messenger-desktop-app-releases.ams3.digitaloceanspaces.com/CargoMessenger-1.0.22.dmg
+  found_in: CargoMessenger-1.0.22.dmg
+  checked: '2026-12-08'
+  checked_for: 11.5.0@
+we_checked: 9f20416c3bd1

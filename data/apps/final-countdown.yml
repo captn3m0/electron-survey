@@ -16,3 +16,13 @@ evidence:
   found_in: FinalCountdown.zip
   signal: which-electron version_file signal (2 signals agreed)
 last_commit: '2023-08-21'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 7.3.2
+  source: https://github.com/hunterphillips/countdown/releases/download/2.0.0/FinalCountdown.zip
+  found_in: FinalCountdown.zip
+  checked: '2026-12-08'
+  checked_for: 7.3.2@2.0.0
+we_checked: edf9db17e2b1

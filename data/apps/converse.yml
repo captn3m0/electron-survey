@@ -17,3 +17,13 @@ evidence:
   found_in: Converse.app.zip
   signal: which-electron rg signal
 last_commit: '2025-09-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/louisdecharson/converse/releases/download/v0.2.3/Converse.app.zip
+  found_in: Converse.app.zip
+  checked: '2026-12-08'
+  checked_for: 33.2.1@v0.2.3
+we_checked: c4e24aad3d67

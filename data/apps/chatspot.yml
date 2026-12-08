@@ -54,3 +54,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chatspot-bin: 0.0.6-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.1
+  source: https://github.com/gusye1234/chat-spot/releases/download/v0.0.6/ChatSpot-0.0.6.AppImage
+  found_in: ChatSpot-0.0.6.AppImage
+  checked: '2026-12-08'
+  checked_for: 26.6.1@v0.0.6
+we_checked: ad937c00a399
