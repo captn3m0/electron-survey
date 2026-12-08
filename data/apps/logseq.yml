@@ -111,16 +111,16 @@ aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-12-07'
 aur_downloads:
-- url: https://github.com/logseq/logseq/releases/download/0.10.15/Logseq-linux-arm64-0.10.15.zip
-  name: Logseq-linux-arm64-0.10.15.zip
+- url: https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-arm64-2.0.4.AppImage
+  name: Logseq-linux-arm64-2.0.4.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/logseq/logseq/releases/download/0.10.15/Logseq-linux-x64-0.10.15.zip
-  name: Logseq-linux-x64-0.10.15.zip
+- url: https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-linux-x86_64-2.0.4.AppImage
+  name: Logseq-linux-x86_64-2.0.4.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  logseq-desktop-electron-bin: 0.10.15-1
+  logseq-desktop-electron-bin: 2.0.4-1
 emudhra:
   status: blocked
   found: 8
@@ -128,6 +128,6 @@ emudhra:
   electron: 42.11.16
   source: https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-arm64-2.0.4.dmg
   found_in: Logseq-darwin-arm64-2.0.4.dmg
-  checked: '2026-12-05'
+  checked: '2026-12-08'
   checked_for: 42.11.16@2.0.4
-we_checked: c7a1e60287c1
+we_checked: 9dc7d13d880e

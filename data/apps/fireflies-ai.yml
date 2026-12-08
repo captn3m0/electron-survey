@@ -6,3 +6,20 @@ packages:
   format: dmg
   os: macos
   arch: arm64
+electron: 43.8.12
+method: which-electron-rg
+evidence:
+  kind: binary
+  source: https://m.fireflies.ai/desktop/releases/download?platform=macos&arch=arm64
+  found_in: download?platform=macos&arch=arm64
+  signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.12
+  source: https://m.fireflies.ai/desktop/releases/download?platform=macos&arch=arm64
+  found_in: download?platform=macos&arch=arm64
+  checked: '2026-12-08'
+  checked_for: 43.8.12@
+we_checked: 8dea9fe225b0

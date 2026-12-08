@@ -15,6 +15,6 @@ aur_downloads:
   name: Recovery.Utility.Ubuntu.x86-64.zip
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:a6b631ca92f0
+we_tried: we1.2.1+p2:urls:a6b631ca92f0
 aur_bin_versions:
   fireblocks-recovery-utility-bin: 1.7.0-1

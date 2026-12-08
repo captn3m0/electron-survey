@@ -31,3 +31,13 @@ evidence:
   found_in: dilidili-1.0.10-arm64-mac.zip
   signal: which-electron rg signal
 last_commit: '2024-05-26'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.8
+  source: https://github.com/Darcrandex/dilidili/releases/download/v1.0.10/dilidili-1.0.10-arm64-mac.zip
+  found_in: dilidili-1.0.10-arm64-mac.zip
+  checked: '2026-12-08'
+  checked_for: 30.0.8@v1.0.10
+we_checked: add14d560df7

@@ -37,3 +37,13 @@ evidence:
   found_in: cutrail-0.13.0.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-07-21'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://github.com/sabinmarcu/cutrail/releases/download/v0.13.0/cutrail-0.13.0.x86_64.rpm
+  found_in: cutrail-0.13.0.x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 37.10.3@v0.13.0
+we_checked: d2208b815913

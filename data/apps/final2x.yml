@@ -22,3 +22,13 @@ evidence:
   source: https://github.com/EutropicAI/Final2x/releases/download/v4.0.0/Final2x-linux-pip-x64-AppImage.AppImage
   found_in: Final2x-linux-pip-x64-AppImage.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.3.11
+  source: https://github.com/EutropicAI/Final2x/releases/download/v4.0.0/Final2x-linux-pip-x64-AppImage.AppImage
+  found_in: Final2x-linux-pip-x64-AppImage.AppImage
+  checked: '2026-12-08'
+  checked_for: 27.3.11@
+we_checked: 517ce45b1af8

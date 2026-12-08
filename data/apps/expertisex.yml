@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   expertisex-bin: 3.3.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.5.1
+  source: https://github.com/Adivise/ExpertiseX/releases/download/v3.3.0/expertisex-3.3.0.rpm
+  found_in: expertisex-3.3.0.rpm
+  checked: '2026-12-08'
+  checked_for: 35.5.1@
+we_checked: e8e53f115fad

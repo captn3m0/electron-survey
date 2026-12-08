@@ -3,31 +3,31 @@ name: Backend AI
 website: https://www.backend.ai/
 aur:
 - backend-ai-desktop-bin
-electron: 41.10.7
+electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
-  found_in: backend.ai-desktop-26.9.9-linux-arm64.deb
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.0/backend.ai-desktop-26.10.0-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.0-linux-arm64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
-  name: backend.ai-desktop-26.9.9-linux-arm64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.0/backend.ai-desktop-26.10.0-linux-arm64.deb
+  name: backend.ai-desktop-26.10.0-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-x64.deb
-  name: backend.ai-desktop-26.9.9-linux-x64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.0/backend.ai-desktop-26.10.0-linux-x64.deb
+  name: backend.ai-desktop-26.10.0-linux-x64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  backend-ai-desktop-bin: 26.9.9-1
+  backend-ai-desktop-bin: 26.10.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 41.10.7
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.9.9/backend.ai-desktop-26.9.9-linux-arm64.deb
-  found_in: backend.ai-desktop-26.9.9-linux-arm64.deb
-  checked: '2026-12-07'
-  checked_for: 41.10.7@
-we_checked: fc79d8bc68b5
+  electron: 44.10.0
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.0/backend.ai-desktop-26.10.0-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.0-linux-arm64.deb
+  checked: '2026-12-08'
+  checked_for: 44.10.0@
+we_checked: 0aae5cba3ba6

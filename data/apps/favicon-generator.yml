@@ -19,3 +19,13 @@ evidence:
   found_in: favicon-generator-macos-0.1.1.dmg
   signal: which-electron rg signal
 last_commit: '2023-06-21'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 14.2.9
+  source: https://github.com/anthonypauwels/favicon-generator/releases/download/0.1.1/favicon-generator-macos-0.1.1.dmg
+  found_in: favicon-generator-macos-0.1.1.dmg
+  checked: '2026-12-08'
+  checked_for: 14.2.9@0.1.1
+we_checked: b855aff9e2f5

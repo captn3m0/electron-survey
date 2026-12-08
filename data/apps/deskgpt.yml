@@ -30,3 +30,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/0x11c11e/DeskGPT
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.1.0
+  source: https://github.com/0x11c11e/DeskGPT/releases/download/v1.0.0/deskgpt-1.0.0.AppImage
+  found_in: deskgpt-1.0.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 26.1.0@v1.0.0
+we_checked: f41bf368c681

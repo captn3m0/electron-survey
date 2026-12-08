@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   casterr-bin: 2.0.0-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.0.0
+  source: https://github.com/sbondCo/Casterr/releases/download/v2.0.0/Casterr-2.0.0.AppImage
+  found_in: Casterr-2.0.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 28.0.0@
+we_checked: 39d6cd9bc861

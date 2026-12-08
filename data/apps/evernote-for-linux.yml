@@ -28,3 +28,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   evernote-for-linux-bin: 10.60.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 19.1.8
+  source: https://github.com/search5/Evernote-for-Linux/releases/download/v10.60.4-linux-ddl-ga-stable/evernote-client-10.60.4-stable-fedora35.amd64.rpm
+  found_in: evernote-client-10.60.4-stable-fedora35.amd64.rpm
+  checked: '2026-12-08'
+  checked_for: 19.1.8@v10.60.4-linux-ddl-ga-stable
+we_checked: 3a306d5390f9

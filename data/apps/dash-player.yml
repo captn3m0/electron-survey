@@ -5,12 +5,12 @@ aur:
 - dash-player-bin
 additionalAUR:
 - dash-player-git
-electron: 39.2.7
+electron: 45.2.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.0.1/dash-player-6.0.1-1.x86_64.rpm
-  found_in: dash-player-6.0.1-1.x86_64.rpm
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/dashplayer_6.28.0_amd64.deb
+  found_in: dashplayer_6.28.0_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/dashplayer_6.28.0_amd64.deb
@@ -23,3 +23,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   dash-player-bin: 6.28.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.28.0/dashplayer_6.28.0_amd64.deb
+  found_in: dashplayer_6.28.0_amd64.deb
+  checked: '2026-12-08'
+  checked_for: 45.2.3@
+we_checked: baca1ff11c7f

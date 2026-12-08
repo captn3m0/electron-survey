@@ -35,3 +35,13 @@ evidence:
   found_in: Devdocs-5.2.0.AppImage
   signal: which-electron rg signal
 last_commit: '2024-06-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.1.1
+  source: https://github.com/gengjiawen/electron-devdocs/releases/download/v5.2.0/Devdocs-5.2.0.AppImage
+  found_in: Devdocs-5.2.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 11.1.1@v5.2.0
+we_checked: d7d2f58009ae

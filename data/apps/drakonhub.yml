@@ -4,7 +4,7 @@ website: https://github.com/stepan-mitkin/drakonhub_desktop
 repository: https://github.com/stepan-mitkin/drakonhub_desktop
 aur:
 - drakonhub-bin
-electron: 32.1.2
+electron: 44.4.3
 method: which-electron-rg
 latest: v2026.10.22mac
 src: https://github.com/stepan-mitkin/drakonhub_desktop/archive/refs/tags/v2026.10.22mac.zip
@@ -13,8 +13,8 @@ downloads:
   url: https://github.com/stepan-mitkin/drakonhub_desktop/releases/download/v2026.10.22mac/DrakonHub-2026.10.22-arm64.dmg
 evidence:
   kind: binary
-  source: https://github.com/stepan-mitkin/drakonhub_desktop/releases/download/v2026.06.14/drakonhub-2026.06.14-1.x86_64.rpm
-  found_in: drakonhub-2026.06.14-1.x86_64.rpm
+  source: https://github.com/stepan-mitkin/drakonhub_desktop/releases/download/v2026.10.22/drakonhub-2026.10.22-1.x86_64.rpm
+  found_in: drakonhub-2026.10.22-1.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-11-11'
 aur_downloads:
@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   drakonhub-bin: 2026.10.22-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.3
+  source: https://github.com/stepan-mitkin/drakonhub_desktop/releases/download/v2026.10.22/drakonhub-2026.10.22-1.x86_64.rpm
+  found_in: drakonhub-2026.10.22-1.x86_64.rpm
+  checked: '2026-12-08'
+  checked_for: 44.4.3@v2026.10.22mac
+we_checked: 60a8f95ceb43

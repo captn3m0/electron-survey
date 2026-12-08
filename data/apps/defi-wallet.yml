@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   defi-wallet-bin: 4.2.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.3.8
+  source: https://github.com/DeFiCh/defichain-app/releases/download/v4.2.5/DeFi-Wallet-4.2.5.AppImage
+  found_in: DeFi-Wallet-4.2.5.AppImage
+  checked: '2026-12-08'
+  checked_for: 27.3.8@
+we_checked: cd9e0ca9e49e

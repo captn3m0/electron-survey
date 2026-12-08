@@ -4,7 +4,7 @@ website: https://github.com/yuma-shintani/chunksize-checker
 repository: https://github.com/yuma-shintani/chunksize-checker
 aur:
 - chunksize-checker-git
-electron: 31.7.7
+electron: 38.0.0
 method: which-electron-rg
 latest: v0.0.5
 src: https://github.com/yuma-shintani/chunksize-checker/archive/refs/tags/v0.0.5.zip
@@ -25,7 +25,17 @@ downloads:
   url: https://github.com/yuma-shintani/chunksize-checker/releases/download/v0.0.5/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/yuma-shintani/chunksize-checker/releases/download/v0.0.4/Chunk-Size-Checker-0.0.4-win.zip
-  found_in: Chunk-Size-Checker-0.0.4-win.zip
+  source: https://github.com/yuma-shintani/chunksize-checker/releases/download/v0.0.5/Chunk-Size-Checker-0.0.5-win.zip
+  found_in: Chunk-Size-Checker-0.0.5-win.zip
   signal: which-electron rg signal
 last_commit: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.0.0
+  source: https://github.com/yuma-shintani/chunksize-checker/releases/download/v0.0.5/Chunk-Size-Checker-0.0.5-win.zip
+  found_in: Chunk-Size-Checker-0.0.5-win.zip
+  checked: '2026-12-08'
+  checked_for: 38.0.0@v0.0.5
+we_checked: da3f9279d466

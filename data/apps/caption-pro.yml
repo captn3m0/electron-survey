@@ -19,3 +19,13 @@ evidence:
   source: https://caption-pro-releases.s3-eu-west-1.amazonaws.com/Caption-Pro-arm64-9.0.3.dmg
   found_in: Caption-Pro-arm64-9.0.3.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.7.1
+  source: https://caption-pro-releases.s3-eu-west-1.amazonaws.com/Caption-Pro-arm64-9.0.3.dmg
+  found_in: Caption-Pro-arm64-9.0.3.dmg
+  checked: '2026-12-08'
+  checked_for: 37.7.1@
+we_checked: 9ab7947d82e0

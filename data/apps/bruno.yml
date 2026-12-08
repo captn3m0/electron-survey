@@ -105,18 +105,18 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-12-05'
+last_commit: '2026-12-07'
 aur_downloads:
-- url: https://github.com/usebruno/bruno/releases/download/v4.3.0/bruno_4.3.0_amd64_linux.deb
-  name: bruno_4.3.0_amd64_linux.deb
+- url: https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_amd64_linux.deb
+  name: bruno_4.4.0_amd64_linux.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/usebruno/bruno/v4.3.0/license.md
+- url: https://raw.githubusercontent.com/usebruno/bruno/v4.4.0/license.md
   name: license.md
   arch: any
   source: aur-bin
 aur_bin_versions:
-  bruno-bin: 4.3.0-1
+  bruno-bin: 4.4.0-1
 emudhra:
   status: blocked
   found: 8
@@ -124,6 +124,6 @@ emudhra:
   electron: 43.8.4
   source: https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_arm64_mac.dmg
   found_in: bruno_4.4.0_arm64_mac.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-08'
   checked_for: 43.8.4@v4.4.0
-we_checked: 2986d8e205c2
+we_checked: af2e2402787d

@@ -17,8 +17,8 @@ downloads:
   url: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.37.0/phoenix-v1.37.0-win-x64.exe
 evidence:
   kind: binary
-  source: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.35.0/phoenix-v1.35.0-mac-x64.dmg
-  found_in: phoenix-v1.35.0-mac-x64.dmg
+  source: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.37.0/phoenix-v1.37.0-mac-x64.dmg
+  found_in: phoenix-v1.37.0-mac-x64.dmg
   signal: which-electron rg signal
 last_commit: '2026-11-05'
 aur_downloads:
@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   dragonrealms-phoenix-bin: 1.37.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.2.0
+  source: https://github.com/dragonrealms-phoenix/phoenix/releases/download/v1.37.0/phoenix-v1.37.0-mac-x64.dmg
+  found_in: phoenix-v1.37.0-mac-x64.dmg
+  checked: '2026-12-08'
+  checked_for: 34.2.0@v1.37.0
+we_checked: 6bb00ef2f485

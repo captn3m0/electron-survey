@@ -22,3 +22,13 @@ evidence:
   signal: which-electron version_file signal (3 signals agreed)
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.37.8
+  source: https://github.com/datazenit/datazenit-releases/releases/download/v1.1.0/linux32.tar.gz
+  found_in: linux32.tar.gz
+  checked: '2026-12-08'
+  checked_for: 0.37.8@v1.1.0
+we_checked: 0b1f32e4e528

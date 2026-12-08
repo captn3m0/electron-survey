@@ -43,3 +43,13 @@ evidence:
   source: https://github.com/LapsTimeOFF/DigiFlag_F1MV/releases/download/v2.8.4/DigiFlag-F1MV-2.8.4-linux-x86_64.AppImage
   found_in: DigiFlag-F1MV-2.8.4-linux-x86_64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.4.0
+  source: https://github.com/LapsTimeOFF/DigiFlag_F1MV/releases/download/v2.8.4/DigiFlag-F1MV-2.8.4-linux-x86_64.AppImage
+  found_in: DigiFlag-F1MV-2.8.4-linux-x86_64.AppImage
+  checked: '2026-12-08'
+  checked_for: 38.4.0@v2.8.4
+we_checked: c5b37a5fb175

@@ -37,3 +37,13 @@ evidence:
   source: https://github.com/rivafarabi/deckboard/releases/download/v3.2.0/Deckboard-3.2.0.AppImage
   found_in: Deckboard-3.2.0.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.6
+  source: https://github.com/rivafarabi/deckboard/releases/download/v3.2.0/Deckboard-3.2.0.AppImage
+  found_in: Deckboard-3.2.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 29.1.6@v3.2.0
+we_checked: 60dc52590046

@@ -15,3 +15,13 @@ evidence:
   source: https://github.com/monsterkodi/clippo/releases/download/v1.40.0/clippo-1.40.0.dmg
   found_in: clippo-1.40.0.dmg
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 2.0.8
+  source: https://github.com/monsterkodi/clippo/releases/download/v1.40.0/clippo-1.40.0.dmg
+  found_in: clippo-1.40.0.dmg
+  checked: '2026-12-08'
+  checked_for: 2.0.8@v1.40.0
+we_checked: 0883612f0e9c

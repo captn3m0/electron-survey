@@ -3,11 +3,11 @@ name: Chirpity
 website: https://chirpity.mattkirkland.co.uk/
 aur:
 - chirpity-bin
-electron: 39.8.10
+electron: 43.8.4
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v5.15.0/Chirpity-x86_64.AppImage
+  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.3.1/Chirpity-x86_64.AppImage
   found_in: Chirpity-x86_64.AppImage
   signal: which-electron rg signal
 aur_downloads:
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chirpity-bin: 6.3.1-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.3.1/Chirpity-x86_64.AppImage
+  found_in: Chirpity-x86_64.AppImage
+  checked: '2026-12-08'
+  checked_for: 43.8.4@
+we_checked: 4d12099f3bd0

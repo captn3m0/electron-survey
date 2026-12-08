@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chrolog-bin: 1.8.3-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.1
+  source: https://github.com/Lukylix/Chrolog-Legacy/releases/download/v1.8.3/chrolog-1.8.3-linux.zip
+  found_in: chrolog-1.8.3-linux.zip
+  checked: '2026-12-08'
+  checked_for: 28.2.1@v1.8.3
+we_checked: 38d57b2a159f

@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ctool-electron-bin: 2.3.0-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.1.0
+  source: https://github.com/baiy/Ctool/releases/download/v2.3.0/ctool_electron_linux_x64.tar.gz
+  found_in: ctool_electron_linux_x64.tar.gz
+  checked: '2026-12-08'
+  checked_for: 26.1.0@
+we_checked: c819f6971400

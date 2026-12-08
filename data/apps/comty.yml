@@ -22,3 +22,4 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-12-05'
 we_tried: we1.2.1+p1:rel-261106_1
+we_checked: 423b5751a7f3

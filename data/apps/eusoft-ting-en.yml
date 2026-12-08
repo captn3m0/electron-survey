@@ -15,6 +15,6 @@ aur_downloads:
   name: ting_en.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:beddd4cf1408
+we_tried: we1.2.1+p2:urls:94c72f52ccc7
 aur_bin_versions:
   eusoft-ting-en-bin: 26.9.1-1

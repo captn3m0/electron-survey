@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   distributionz-bin: 1.1.4-12
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.2.0
+  source: https://github.com/TheDome/DistributionZ/releases/download/1.1.4/DistributionZ-1.1.4.AppImage
+  found_in: DistributionZ-1.1.4.AppImage
+  checked: '2026-12-08'
+  checked_for: 21.2.0@1.1.4
+we_checked: 10c31539e123

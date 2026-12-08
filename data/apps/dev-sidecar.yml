@@ -4,7 +4,7 @@ website: https://github.com/docmirror/dev-sidecar
 repository: https://github.com/docmirror/dev-sidecar
 aur:
 - dev-sidecar-git
-electron: 41.3.0
+electron: 42.11.18
 method: which-electron-rg
 latest: v2.3.5
 src: https://github.com/docmirror/dev-sidecar/archive/refs/tags/v2.3.5.zip
@@ -81,7 +81,17 @@ downloads:
   url: https://github.com/docmirror/dev-sidecar/releases/download/v2.3.5/update-win-x64-2.3.5.zip
 evidence:
   kind: binary
-  source: https://github.com/docmirror/dev-sidecar/releases/download/v2.2.0/DevSidecar-2.2.0-linux-arm64.rpm
-  found_in: DevSidecar-2.2.0-linux-arm64.rpm
+  source: https://github.com/docmirror/dev-sidecar/releases/download/v2.3.5/DevSidecar-2.3.5-linux-arm64.rpm
+  found_in: DevSidecar-2.3.5-linux-arm64.rpm
   signal: which-electron rg signal
 last_commit: '2026-11-08'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.18
+  source: https://github.com/docmirror/dev-sidecar/releases/download/v2.3.5/DevSidecar-2.3.5-linux-arm64.rpm
+  found_in: DevSidecar-2.3.5-linux-arm64.rpm
+  checked: '2026-12-08'
+  checked_for: 42.11.18@v2.3.5
+we_checked: 062805e4edb7

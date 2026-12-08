@@ -6,8 +6,8 @@ aur:
 - dialogcraft
 additionalAUR:
 - dialogcraft-bin
-electron: 25.9.8
-method: aur-depends
+electron: 25.3.1
+method: which-electron-rg
 latest: v1.1.0
 src: https://github.com/Hayden2018/dialogcraft/archive/refs/tags/v1.1.0.zip
 downloads:
@@ -16,9 +16,19 @@ downloads:
 - name: dialogcraft_1.1.0_amd64.deb
   url: https://github.com/Hayden2018/dialogcraft/releases/download/v1.1.0/dialogcraft_1.1.0_amd64.deb
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/dialogcraft
-  found_in: dialogcraft
-  signal: depends on electron25; reported as the newest 25.x release (25.9.8)
+  kind: binary
+  source: https://github.com/Hayden2018/dialogcraft/releases/download/v1.1.0/dialogcraft_1.1.0_amd64.deb
+  found_in: dialogcraft_1.1.0_amd64.deb
+  signal: which-electron rg signal
 last_commit: '2026-08-30'
 we_tried: we1.2.1+p1:v1.1.0
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.1
+  source: https://github.com/Hayden2018/dialogcraft/releases/download/v1.1.0/dialogcraft_1.1.0_amd64.deb
+  found_in: dialogcraft_1.1.0_amd64.deb
+  checked: '2026-12-08'
+  checked_for: 25.3.1@v1.1.0
+we_checked: 62f7ecfb745f

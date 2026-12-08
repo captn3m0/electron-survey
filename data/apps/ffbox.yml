@@ -32,3 +32,13 @@ evidence:
   found_in: Linux_x86-64_FFBox_5.4.AppImage
   signal: which-electron rg signal
 last_commit: '2026-10-04'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.8.8
+  source: https://github.com/ttqftech/FFBox/releases/download/v5.4/Linux_x86-64_FFBox_5.4.AppImage
+  found_in: Linux_x86-64_FFBox_5.4.AppImage
+  checked: '2026-12-08'
+  checked_for: 24.8.8@v5.4
+we_checked: 7c707db08ed2

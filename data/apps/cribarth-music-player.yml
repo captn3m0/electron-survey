@@ -30,6 +30,6 @@ aur_downloads:
   name: cribarth-music-player_1.2.1_amd64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v1.2.1
+we_tried: we1.2.1+p2:v1.2.1
 aur_bin_versions:
   cribarth-music-player-bin: 1.2.1-1

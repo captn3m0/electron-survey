@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   colony-player-bin: 1.4.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/SynthKittenDev/Colony-Player/releases/download/v1.4.0/Colony.Player-1.4.0.AppImage
+  found_in: Colony.Player-1.4.0.AppImage
+  checked: '2026-12-08'
+  checked_for: 11.5.0@v1.4.0
+we_checked: a9a8ca0de3b2

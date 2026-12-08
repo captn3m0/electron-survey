@@ -29,46 +29,46 @@ packages:
   arch: x64
 homebrew: balenaetcher
 downloads:
-- name: balena-etcher-2.1.9-1.x86_64.rpm
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balena-etcher-2.1.9-1.x86_64.rpm
-  checksum: 7921555a7e3bdd7a2d020574d237a0aade2a112d9132ceb53af1f703abd9212d
-- name: balena-etcher_2.1.9_amd64.deb
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balena-etcher_2.1.9_amd64.deb
-  checksum: 7e0d0e0986e5d0f3d9c03a4c0004f9891235150e0da99fa0bc332d8c03f1a4c0
-- name: balenaEtcher-2.1.9-arm64.dmg
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9-arm64.dmg
-  checksum: 44baa43cc425e6e236a7e6fc405fe9562e4955ddedc6e6f27e22d6e5905759fe
-- name: balenaEtcher-2.1.9-x64.dmg
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9-x64.dmg
-  checksum: 1e896b335987afda8a2b97d92a4113e18a3cf3f52a46b9ce86ec5f4d8aecc884
-- name: balenaEtcher-2.1.9.Setup.exe
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9.Setup.exe
-- name: balenaEtcher-darwin-arm64-2.1.9.zip
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-darwin-arm64-2.1.9.zip
-  checksum: defa9743ec1a3f8728cc12933870239a5a457f83dfd9812c46aa01c4c4652200
-- name: balenaEtcher-darwin-x64-2.1.9.zip
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-darwin-x64-2.1.9.zip
-  checksum: 0298a1a450d9ce81b0eed41b18d9a4bd6ca5111a1283c2143871bc8b5ae04510
-- name: balenaEtcher-linux-x64-2.1.9.zip
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-linux-x64-2.1.9.zip
-  checksum: 21ac9eb72a3f4d737623f85fc5ddd4073febb08b40e601b8051e99634da4fb09
-- name: balenaEtcher-win32-x64-2.1.9.zip
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-win32-x64-2.1.9.zip
-  checksum: b87cf10ea10efe03346a057d4a549cc0e57874618fd4ebc030b4de8d97c4b94b
+- name: balena-etcher-2.1.12-1.x86_64.rpm
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm
+  checksum: 4a842aee3d1130a85da4c893d2e298c5e00ab10b4b078222965e7a0dccdcabd0
+- name: balena-etcher_2.1.12_amd64.deb
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher_2.1.12_amd64.deb
+  checksum: 1210dd4c708746e1760575f0c65cfa600bc435a759471165eda8c36e308b4629
+- name: Etcher-2.1.12-arm64.dmg
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg
+  checksum: 93e01f2fc970e8f6d6fd3a5eded7c3e3bf102a31514476868a9dd72113691ebf
+- name: Etcher-2.1.12-x64.dmg
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg
+  checksum: f3b5c747450109a90482262349600f92196f9961f8f1554ca0112e8697caf043
+- name: Etcher-2.1.12.Setup.exe
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe
+- name: Etcher-darwin-arm64-2.1.12.zip
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-darwin-arm64-2.1.12.zip
+  checksum: 30c106ba545e63580599e0ab5cc8392f83fff6a5365ada78f812e2ee425ca100
+- name: Etcher-darwin-x64-2.1.12.zip
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-darwin-x64-2.1.12.zip
+  checksum: 7a12532e47acf2b44c6d9bff9011470233c5eb0ea1be0aa82351bfe2106f31ce
+- name: Etcher-linux-x64-2.1.12.zip
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-linux-x64-2.1.12.zip
+  checksum: 6062c6e50e7716d602506fa0568557e2c66d97f839a0f0c80b7b1dc4891ad7db
+- name: Etcher-win32-x64-2.1.12.zip
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-win32-x64-2.1.12.zip
+  checksum: 97c7f1b4cd1892d804e6e12cc833d35f1fddce114459ae3cf652e80461621738
 - name: npm-sbom.json
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/npm-sbom.json
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/npm-sbom.json
 - name: SHA256SUMS.Darwin.arm64.txt
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/SHA256SUMS.Darwin.arm64.txt
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Darwin.arm64.txt
 - name: SHA256SUMS.Darwin.x64.txt
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/SHA256SUMS.Darwin.x64.txt
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Darwin.x64.txt
 - name: SHA256SUMS.Linux.x64.txt
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/SHA256SUMS.Linux.x64.txt
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Linux.x64.txt
 - name: SHA256SUMS.Windows.x64.txt
-  url: https://github.com/balena-io/etcher/releases/download/v2.1.9/SHA256SUMS.Windows.x64.txt
+  url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Windows.x64.txt
 electron: 37.2.4
 method: which-electron-rg
-latest: v2.1.9
-src: https://github.com/balena-io/etcher/archive/refs/tags/v2.1.9.zip
+latest: v2.1.12
+src: https://github.com/balena-io/etcher/archive/refs/tags/v2.1.12.zip
 evidence:
   kind: binary
   source: https://github.com/balena-io/etcher/releases/download/v2.1.6/balena-etcher-2.1.6-1.x86_64.rpm
@@ -76,8 +76,8 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-04'
-we_checked: c672a116473c
+last_commit: '2026-12-07'
+we_checked: 7637bf489ae2
 emudhra:
   status: blocked
   found: 8
@@ -85,5 +85,5 @@ emudhra:
   electron: 4.0.4
   source: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9-arm64.dmg
   found_in: balenaEtcher-2.1.9-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 37.2.4@v2.1.9
+  checked: '2026-12-08'
+  checked_for: 37.2.4@v2.1.12

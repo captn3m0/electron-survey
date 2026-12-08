@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   etherealengine-control-center-bin: 0.4.6-4
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.13
+  source: https://github.com/EtherealEngine/etherealengine-control-center/releases/download/v0.4.6/Ethereal-Engine-Control-Center-0.4.6.AppImage
+  found_in: Ethereal-Engine-Control-Center-0.4.6.AppImage
+  checked: '2026-12-08'
+  checked_for: 23.3.13@
+we_checked: 0dcbe8250faa

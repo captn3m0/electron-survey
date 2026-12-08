@@ -22,3 +22,13 @@ evidence:
   source: https://flowpaper.com/publisher_builds/FlowPaper_Desktop_Publisher-arm64.dmg
   found_in: FlowPaper_Desktop_Publisher-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.3
+  source: https://flowpaper.com/publisher_builds/FlowPaper_Desktop_Publisher-arm64.dmg
+  found_in: FlowPaper_Desktop_Publisher-arm64.dmg
+  checked: '2026-12-08'
+  checked_for: 36.9.3@
+we_checked: 1a50c2df658c

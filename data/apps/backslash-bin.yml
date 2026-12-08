@@ -6,29 +6,29 @@ aur:
 - backslash
 additionalAUR:
 - backslash-bin
-latest: v0.7.0
-src: https://github.com/backslash-app/backslash/archive/refs/tags/v0.7.0.zip
+latest: v0.8.2
+src: https://github.com/backslash-app/backslash/archive/refs/tags/v0.8.2.zip
 downloads:
-- name: backslash-0.7.0-1.aarch64.rpm
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash-0.7.0-1.aarch64.rpm
-  checksum: a63ee5f9f33ef502f5157cc89aceb7b4aa88e725a05ff6082c16b2e4a47df81a
-- name: backslash-0.7.0-1.x86_64.rpm
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash-0.7.0-1.x86_64.rpm
-  checksum: 0691c8d6bbfbb35d91104d00c7dd2a624535852baaf0780b767b583c5dda6cbf
-- name: backslash-0.7.0-aarch64-linux.tar.gz
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash-0.7.0-aarch64-linux.tar.gz
-  checksum: 9dbf7d518b8cf597aaa95772a480769f54fb957391ac89daeb8f604f6326d1a1
-- name: backslash-0.7.0-x86_64-linux.tar.gz
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash-0.7.0-x86_64-linux.tar.gz
-  checksum: 615cf05eedd3bdb9559ec06d2b26b5bcab1d6c251fa8c54c3a3d60334a4cba34
-- name: backslash_0.7.0_amd64.deb
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash_0.7.0_amd64.deb
-  checksum: 3a788beda7ac896cfffeed250b2d807ef972502d7b998ee5833e0482bd20b13d
-- name: backslash_0.7.0_arm64.deb
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/backslash_0.7.0_arm64.deb
-  checksum: 761c5ce161cb3287273a7e8ef23b11c3fc5e12c9d9ebe12db19097ec48c2efe4
+- name: backslash-0.8.2-1.aarch64.rpm
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash-0.8.2-1.aarch64.rpm
+  checksum: 13b2035e20d54695e00fbe287710405e1e1e2f9147fdbcb1b128f12ef69ed0bc
+- name: backslash-0.8.2-1.x86_64.rpm
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash-0.8.2-1.x86_64.rpm
+  checksum: 341814fa2e086d70744b1e2f0be21a1be08494aed1f338a8475e8ef17c7dad7f
+- name: backslash-0.8.2-aarch64-linux.tar.gz
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash-0.8.2-aarch64-linux.tar.gz
+  checksum: a5387119a6b6fe78f09a7dbe1d253484bacea320985a8669ecf46cb69386f75d
+- name: backslash-0.8.2-x86_64-linux.tar.gz
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash-0.8.2-x86_64-linux.tar.gz
+  checksum: ecb81f972c93319053e803a731d9b27e00e43b5dc4e20cacdca1056e3a969cf4
+- name: backslash_0.8.2_amd64.deb
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash_0.8.2_amd64.deb
+  checksum: 41ef686ee0232f2d35be0a61cf8bcda41b8c152591ab9587590d4fd04669ad0f
+- name: backslash_0.8.2_arm64.deb
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/backslash_0.8.2_arm64.deb
+  checksum: efa91981b279aef31c779353ffc2264edda185670ca3df4e7402af9f26e843aa
 - name: SHA256SUMS
-  url: https://github.com/backslash-app/backslash/releases/download/v0.7.0/SHA256SUMS
+  url: https://github.com/backslash-app/backslash/releases/download/v0.8.2/SHA256SUMS
 electron: 33.4.11
 method: src-yarn-lock
 electron_src: https://github.com/backslash-app/backslash/archive/refs/tags/v0.2.2.zip
@@ -38,5 +38,5 @@ evidence:
   found_in: yarn.lock
   signal: electron pinned in yarn.lock
   reconstructed: true
-last_commit: '2026-11-03'
+last_commit: '2026-12-07'
 aur_votes: 1

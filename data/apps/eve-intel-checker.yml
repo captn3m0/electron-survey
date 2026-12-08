@@ -26,3 +26,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   eve-intel-checker-bin: 1.0.12-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.2.0
+  source: https://github.com/SebastienDuruz/Eve-Intel-Checker/releases/download/v1.0.12/EveIntelChecker-1.0.12.AppImage
+  found_in: EveIntelChecker-1.0.12.AppImage
+  checked: '2026-12-08'
+  checked_for: 23.2.0@v1.0.12
+we_checked: dc64f8610983

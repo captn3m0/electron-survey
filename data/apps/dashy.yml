@@ -16,3 +16,13 @@ evidence:
   source: https://buildserver.futureglobe.de/Dashy/DashySetup.dmg
   found_in: DashySetup.dmg
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 5.0.1
+  source: https://buildserver.futureglobe.de/Dashy/DashySetup.dmg
+  found_in: DashySetup.dmg
+  checked: '2026-12-08'
+  checked_for: 5.0.1@
+we_checked: 1ab441337d5c

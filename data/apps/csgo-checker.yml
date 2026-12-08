@@ -33,3 +33,13 @@ evidence:
   found_in: csgo-checker_x64-1.4.4.tar.gz
   signal: which-electron rg signal
 last_commit: '2025-07-23'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.5.0
+  source: https://github.com/dumbasPL/csgo-checker/releases/download/v1.4.4/csgo-checker_x64-1.4.4.tar.gz
+  found_in: csgo-checker_x64-1.4.4.tar.gz
+  checked: '2026-12-08'
+  checked_for: 25.5.0@v1.4.4
+we_checked: 3c028729343d

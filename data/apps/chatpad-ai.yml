@@ -3,13 +3,13 @@ name: Chatpad AI
 website: https://chatpad.ai/
 aur:
 - chatpad-ai-bin
-electron: 25.9.8
-method: aur-depends
+electron: 5.0.6
+method: which-electron-fingerprint
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/chatpad-ai-bin
-  found_in: chatpad-ai-bin
-  signal: depends on electron25; reported as the newest 25.x release (25.9.8)
+  kind: binary
+  source: https://dl.todesktop.com/230313oyppkw40a
+  found_in: 230313oyppkw40a
+  signal: which-electron fingerprint signal
 aur_downloads:
 - url: https://dl.todesktop.com/230313oyppkw40a
   name: 230313oyppkw40a
@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   chatpad-ai-bin: 1.4.0-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 5.0.6
+  source: https://dl.todesktop.com/230313oyppkw40a
+  found_in: 230313oyppkw40a
+  checked: '2026-12-08'
+  checked_for: 5.0.6@
+we_checked: 2a35dfdc2c2e

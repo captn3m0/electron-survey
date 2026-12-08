@@ -32,3 +32,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/maxgfr/desktop-notifier
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.3
+  source: https://github.com/maxgfr/desktop-notifier/releases/download/0.0.8/Desktop.Notifier-0.0.7.AppImage
+  found_in: Desktop.Notifier-0.0.7.AppImage
+  checked: '2026-12-08'
+  checked_for: 23.3.3@0.0.8
+we_checked: 9e7d91f6a376

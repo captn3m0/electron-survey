@@ -21,6 +21,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:10ae296f56ff
+we_tried: we1.2.1+p2:urls:10ae296f56ff
 aur_bin_versions:
   copyman-bin: 0.3.4-1

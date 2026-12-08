@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   embertune-bin: 0.9.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.7.4
+  source: https://github.com/DylanAkp/EmberTune/releases/download/v0.9.3/EmberTune-0.9.3.AppImage
+  found_in: EmberTune-0.9.3.AppImage
+  checked: '2026-12-08'
+  checked_for: 35.7.4@v0.9.3
+we_checked: 13e20ced1fef

@@ -25,3 +25,13 @@ evidence:
   source: https://github.com/Yamazaki93/DarkJ-Release/releases/download/v0.1.1/DarkJ-0.1.1-mac.zip
   found_in: DarkJ-0.1.1-mac.zip
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 2.0.5
+  source: https://github.com/Yamazaki93/DarkJ-Release/releases/download/v0.1.1/DarkJ-0.1.1-mac.zip
+  found_in: DarkJ-0.1.1-mac.zip
+  checked: '2026-12-08'
+  checked_for: 2.0.5@v0.1.1
+we_checked: 18e68cd0cff7

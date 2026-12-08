@@ -100,7 +100,7 @@ evidence:
   found_in: PicList-3.6.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-06'
+last_commit: '2026-12-08'
 aur_downloads:
 - url: https://raw.githubusercontent.com/Kuingsmile/PicList/v3.6.1/LICENSE
   name: LICENSE

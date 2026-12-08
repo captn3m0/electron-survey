@@ -30,3 +30,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/raluvy95/FelidaBrowser
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.4.0
+  source: https://github.com/raluvy95/FelidaBrowser/releases/download/v0.2.4/Felida.Browser-0.2.4.AppImage
+  found_in: Felida.Browser-0.2.4.AppImage
+  checked: '2026-12-08'
+  checked_for: 24.4.0@v0.2.4
+we_checked: 6f3fcba72869

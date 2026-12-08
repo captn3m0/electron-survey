@@ -135,19 +135,19 @@ latest: v6.3.6
 src: https://github.com/electerm/electerm/archive/refs/tags/v6.3.6.zip
 evidence:
   kind: binary
-  source: https://mirror.electerm.org/https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg
-  found_in: electerm-6.2.8-mac-arm64.dmg
+  source: https://mirror.electerm.org/https://github.com/electerm/electerm/releases/download/v6.3.6/electerm-6.3.6-mac-arm64.dmg
+  found_in: electerm-6.3.6-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-07'
+last_commit: '2026-12-08'
 aur_votes: 1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.11.5
-  source: https://mirror.electerm.org/https://github.com/electerm/electerm/releases/download/v6.2.8/electerm-6.2.8-mac-arm64.dmg
-  found_in: electerm-6.2.8-mac-arm64.dmg
-  checked: '2026-12-07'
+  source: https://mirror.electerm.org/https://github.com/electerm/electerm/releases/download/v6.3.6/electerm-6.3.6-mac-arm64.dmg
+  found_in: electerm-6.3.6-mac-arm64.dmg
+  checked: '2026-12-08'
   checked_for: 44.11.5@v6.3.6
-we_checked: ccb00e613cf4
+we_checked: 0dd7356766c4

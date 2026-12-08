@@ -18,7 +18,7 @@ evidence:
   source: https://downloads.strongdm.com/builds/desktop/25.15.0/darwin-universal/4FD6BE3E614F975032C29195F23126813C2DD54B/SDM-25.15.0.universal.zip
   found_in: SDM-25.15.0.universal.zip
   signal: which-electron rg signal
-brew_installs: 100
+brew_installs: 1000
 emudhra:
   status: blocked
   found: 8

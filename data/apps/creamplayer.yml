@@ -17,3 +17,13 @@ evidence:
   found_in: creamplayer-win32-x64.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2026-04-27'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/Beadd/Creamplayer/releases/download/v5.2.2/creamplayer-win32-x64.zip
+  found_in: creamplayer-win32-x64.zip
+  checked: '2026-12-08'
+  checked_for: 33.2.1@v5.2.2
+we_checked: 244cf762cc97

@@ -4,12 +4,12 @@ website: https://www.fei-dao.com
 aur:
 - feidao-bin
 electron: 13.6.9
-method: aur-depends
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/feidao-bin
-  found_in: feidao-bin
-  signal: depends on electron13; reported as the newest 13.x release (13.6.9)
+  kind: binary
+  source: https://oss.fei-dao.com/resources/application/linux/feidao_latest.AppImage
+  found_in: feidao_latest.AppImage
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://oss.fei-dao.com/resources/application/linux/feidao_latest.AppImage
   name: feidao_latest.AppImage
@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   feidao-bin: 1.0.0-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://oss.fei-dao.com/resources/application/linux/feidao_latest.AppImage
+  found_in: feidao_latest.AppImage
+  checked: '2026-12-08'
+  checked_for: 13.6.9@
+we_checked: 5b180841f998

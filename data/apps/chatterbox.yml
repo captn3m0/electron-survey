@@ -17,3 +17,13 @@ evidence:
   found_in: Chatterbox-Windows.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2025-06-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.1.5
+  source: https://github.com/ashtonrbox/Chatterbox/releases/download/v1.1.2/Chatterbox-Windows.zip
+  found_in: Chatterbox-Windows.zip
+  checked: '2026-12-08'
+  checked_for: 35.1.5@v1.1.2
+we_checked: 648e4aa519a2

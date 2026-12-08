@@ -13,65 +13,53 @@ packages:
   arch: x64
 homebrew: gather
 downloads:
-- name: Gather-1.43.3-arm64-mac.zip
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip
-- name: Gather-1.43.3-arm64-mac.zip.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip.blockmap
-- name: Gather-1.43.3-arm64.dmg
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64.dmg
-- name: Gather-1.43.3-arm64.dmg.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64.dmg.blockmap
-- name: Gather-1.43.3-mac.zip
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-mac.zip
-- name: Gather-1.43.3-mac.zip.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-mac.zip.blockmap
-- name: Gather-1.43.3-Setup.exe
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-Setup.exe
-- name: Gather-1.43.3-Setup.exe.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-Setup.exe.blockmap
-- name: Gather-1.43.3-universal-mac.zip
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-universal-mac.zip
-- name: Gather-1.43.3-universal-mac.zip.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-universal-mac.zip.blockmap
-- name: Gather-1.43.3-universal.dmg
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-universal.dmg
-- name: Gather-1.43.3-universal.dmg.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-universal.dmg.blockmap
-- name: Gather-1.43.3.dmg
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3.dmg
-- name: Gather-1.43.3.dmg.blockmap
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3.dmg.blockmap
+- name: Gather-1.44.2-arm64-mac.zip
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-arm64-mac.zip
+- name: Gather-1.44.2-arm64-mac.zip.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-arm64-mac.zip.blockmap
+- name: Gather-1.44.2-arm64.dmg
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-arm64.dmg
+- name: Gather-1.44.2-arm64.dmg.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-arm64.dmg.blockmap
+- name: Gather-1.44.2-mac.zip
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-mac.zip
+- name: Gather-1.44.2-mac.zip.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-mac.zip.blockmap
+- name: Gather-1.44.2-Setup.exe
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-Setup.exe
+- name: Gather-1.44.2-Setup.exe.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-Setup.exe.blockmap
+- name: Gather-1.44.2-universal-mac.zip
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-universal-mac.zip
+- name: Gather-1.44.2-universal-mac.zip.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-universal-mac.zip.blockmap
+- name: Gather-1.44.2-universal.dmg
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-universal.dmg
+- name: Gather-1.44.2-universal.dmg.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-universal.dmg.blockmap
+- name: Gather-1.44.2.dmg
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2.dmg
+- name: Gather-1.44.2.dmg.blockmap
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2.dmg.blockmap
 - name: latest-mac.yml
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest-mac.yml
-- name: latest-mac.yml-backup-2026-11-25T23.05.15.030Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest-mac.yml-backup-2026-11-25T23.05.15.030Z
-- name: latest-mac.yml-backup-2026-11-27T16.30.13.747Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest-mac.yml-backup-2026-11-27T16.30.13.747Z
-- name: latest-mac.yml-backup-2026-11-28T05.25.12.950Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest-mac.yml-backup-2026-11-28T05.25.12.950Z
-- name: latest-mac.yml-backup-2026-11-28T18.06.47.667Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest-mac.yml-backup-2026-11-28T18.06.47.667Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest-mac.yml
+- name: latest-mac.yml-backup-2026-12-07T19.34.33.907Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest-mac.yml-backup-2026-12-07T19.34.33.907Z
 - name: latest.yml
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml
-- name: latest.yml-backup-2026-11-25T23.05.15.018Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-25T23.05.15.018Z
-- name: latest.yml-backup-2026-11-27T16.30.13.727Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-27T16.30.13.727Z
-- name: latest.yml-backup-2026-11-28T05.25.12.952Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-28T05.25.12.952Z
-- name: latest.yml-backup-2026-11-28T18.06.47.670Z
-  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/latest.yml-backup-2026-11-28T18.06.47.670Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml
+- name: latest.yml-backup-2026-12-07T19.34.33.903Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml-backup-2026-12-07T19.34.33.903Z
 electron: 45.3.3
 method: which-electron-rg
-latest: v1.43.3
-src: https://github.com/gathertown/gather-town-desktop-releases/archive/refs/tags/v1.43.3.zip
+latest: v1.44.2
+src: https://github.com/gathertown/gather-town-desktop-releases/archive/refs/tags/v1.44.2.zip
 evidence:
   kind: binary
   source: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip
   found_in: Gather-1.43.3-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-11-30'
+last_commit: '2026-12-07'
 emudhra:
   status: blocked
   found: 8
@@ -79,6 +67,6 @@ emudhra:
   electron: 45.3.3
   source: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-arm64-mac.zip
   found_in: Gather-1.43.3-arm64-mac.zip
-  checked: '2026-12-03'
-  checked_for: 45.3.3@v1.43.3
-we_checked: 753f46144e44
+  checked: '2026-12-08'
+  checked_for: 45.3.3@v1.44.2
+we_checked: f1b1fb8ca257

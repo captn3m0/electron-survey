@@ -4,65 +4,75 @@ website: https://github.com/hoowhoami/EchoMusic
 repository: https://github.com/hoowhoami/EchoMusic
 aur:
 - echo-music-bin
-electron: 43.1.1
+electron: 43.7.6
 method: which-electron-rg
-latest: v2.3.2
-src: https://github.com/hoowhoami/EchoMusic/archive/refs/tags/v2.3.2.zip
+latest: v2.3.3
+src: https://github.com/hoowhoami/EchoMusic/archive/refs/tags/v2.3.3.zip
 downloads:
-- name: EchoMusic-2.3.2-linux-aarch64.pkg.tar.zst
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-aarch64.pkg.tar.zst
-- name: EchoMusic-2.3.2-linux-aarch64.rpm
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-aarch64.rpm
-- name: EchoMusic-2.3.2-linux-amd64.deb
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-amd64.deb
-- name: EchoMusic-2.3.2-linux-arm64.AppImage
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-arm64.AppImage
-- name: EchoMusic-2.3.2-linux-arm64.deb
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-arm64.deb
-- name: EchoMusic-2.3.2-linux-arm64.tar.gz
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-arm64.tar.gz
-- name: EchoMusic-2.3.2-linux-x64.pkg.tar.zst
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x64.pkg.tar.zst
-- name: EchoMusic-2.3.2-linux-x64.tar.gz
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x64.tar.gz
-- name: EchoMusic-2.3.2-linux-x86_64.AppImage
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x86_64.AppImage
-- name: EchoMusic-2.3.2-linux-x86_64.rpm
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x86_64.rpm
-- name: EchoMusic-2.3.2-mac-arm64.zip
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-mac-arm64.zip
-- name: EchoMusic-2.3.2-mac-x64.zip
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-mac-x64.zip
-- name: EchoMusic-2.3.2-macOS-arm64.dmg
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-macOS-arm64.dmg
-- name: EchoMusic-2.3.2-macOS-x64.dmg
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-macOS-x64.dmg
-- name: EchoMusic-2.3.2-Windows-Setup-arm64.exe
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-Windows-Setup-arm64.exe
-- name: EchoMusic-2.3.2-Windows-Setup-x64.exe
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-Windows-Setup-x64.exe
+- name: EchoMusic-2.3.3-linux-aarch64.pkg.tar.zst
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-aarch64.pkg.tar.zst
+- name: EchoMusic-2.3.3-linux-aarch64.rpm
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-aarch64.rpm
+- name: EchoMusic-2.3.3-linux-amd64.deb
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-amd64.deb
+- name: EchoMusic-2.3.3-linux-arm64.AppImage
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-arm64.AppImage
+- name: EchoMusic-2.3.3-linux-arm64.deb
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-arm64.deb
+- name: EchoMusic-2.3.3-linux-arm64.tar.gz
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-arm64.tar.gz
+- name: EchoMusic-2.3.3-linux-x64.pkg.tar.zst
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-x64.pkg.tar.zst
+- name: EchoMusic-2.3.3-linux-x64.tar.gz
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-x64.tar.gz
+- name: EchoMusic-2.3.3-linux-x86_64.AppImage
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-x86_64.AppImage
+- name: EchoMusic-2.3.3-linux-x86_64.rpm
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-x86_64.rpm
+- name: EchoMusic-2.3.3-mac-arm64.zip
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-mac-arm64.zip
+- name: EchoMusic-2.3.3-mac-x64.zip
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-mac-x64.zip
+- name: EchoMusic-2.3.3-macOS-arm64.dmg
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-macOS-arm64.dmg
+- name: EchoMusic-2.3.3-macOS-x64.dmg
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-macOS-x64.dmg
+- name: EchoMusic-2.3.3-Windows-Setup-arm64.exe
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-Windows-Setup-arm64.exe
+- name: EchoMusic-2.3.3-Windows-Setup-x64.exe
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-Windows-Setup-x64.exe
 - name: latest-linux-arm64.yml
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest-linux-arm64.yml
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest-linux.yml
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest-mac.yml
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/latest.yml
-last_commit: '2026-12-06'
+  url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/latest.yml
+last_commit: '2026-12-07'
 aur_downloads:
-- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-aarch64.rpm
-  name: EchoMusic-2.3.2-linux-aarch64.rpm
+- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-arm64.deb
+  name: EchoMusic-2.3.3-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.2/EchoMusic-2.3.2-linux-x86_64.rpm
-  name: EchoMusic-2.3.2-linux-x86_64.rpm
+- url: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-amd64.deb
+  name: EchoMusic-2.3.3-linux-amd64.deb
   arch: x86_64
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/hoowhoami/EchoMusic/releases/download/v2.2.8/EchoMusic-2.2.8-linux-aarch64.rpm
-  found_in: EchoMusic-2.2.8-linux-aarch64.rpm
+  source: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-aarch64.rpm
+  found_in: EchoMusic-2.3.3-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
-  echo-music-bin: 2.3.2-2
+  echo-music-bin: 2.3.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.7.6
+  source: https://github.com/hoowhoami/EchoMusic/releases/download/v2.3.3/EchoMusic-2.3.3-linux-aarch64.rpm
+  found_in: EchoMusic-2.3.3-linux-aarch64.rpm
+  checked: '2026-12-08'
+  checked_for: 43.7.6@v2.3.3
+we_checked: c6d2e2b6f594
