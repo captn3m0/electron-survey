@@ -55,7 +55,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-06'
+last_commit: '2026-12-08'
 aur_downloads:
 - url: https://raw.githubusercontent.com/SabakiHQ/Sabaki/v0.60.3/LICENSE.md
   name: LICENSE.md

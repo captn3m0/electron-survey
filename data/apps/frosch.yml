@@ -40,3 +40,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   frosch-bin: 2.0.2-12
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/ivanrey/Frosch/releases/download/v2.0.2/Frosch-linux-ia32.zip
+  found_in: Frosch-linux-ia32.zip
+  checked: '2026-12-09'
+  checked_for: 11.5.0@v2.0.2
+we_checked: e56f971adbe3

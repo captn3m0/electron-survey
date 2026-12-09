@@ -3,13 +3,13 @@ name: Inethi
 website: https://www.inethi.org.za/software/
 aur:
 - inethi-bin
-electron: 23.3.13
-method: aur-depends
+electron: 23.3.1
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/inethi-bin
-  found_in: inethi-bin
-  signal: depends on electron23; reported as the newest 23.x release (23.3.13)
+  kind: binary
+  source: https://github.com/iNethi/inethi-network-builder/releases/download/1.0.1/inethi_1.0.1_amd64.deb
+  found_in: inethi_1.0.1_amd64.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/iNethi/inethi-network-builder/releases/download/1.0.1/inethi_1.0.1_amd64.deb
   name: inethi_1.0.1_amd64.deb
@@ -18,3 +18,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:urls:5cfe8a935408
 aur_bin_versions:
   inethi-bin: 1.0.1-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.1
+  source: https://github.com/iNethi/inethi-network-builder/releases/download/1.0.1/inethi_1.0.1_amd64.deb
+  found_in: inethi_1.0.1_amd64.deb
+  checked: '2026-12-09'
+  checked_for: 23.3.1@
+we_checked: 32d7609fb392

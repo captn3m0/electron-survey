@@ -29,7 +29,17 @@ downloads:
   url: https://github.com/gristlabs/grist-desktop/releases/download/v0.3.18/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/gristlabs/grist-desktop/releases/download/v0.3.13/grist-desktop-0.3.13-linux-x86_64.AppImage
-  found_in: grist-desktop-0.3.13-linux-x86_64.AppImage
+  source: https://github.com/gristlabs/grist-desktop/releases/download/v0.3.18/grist-desktop-0.3.18-linux-x86_64.AppImage
+  found_in: grist-desktop-0.3.18-linux-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.3.0
+  source: https://github.com/gristlabs/grist-desktop/releases/download/v0.3.18/grist-desktop-0.3.18-linux-x86_64.AppImage
+  found_in: grist-desktop-0.3.18-linux-x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 41.3.0@v0.3.18
+we_checked: dd15c6fb8bc4

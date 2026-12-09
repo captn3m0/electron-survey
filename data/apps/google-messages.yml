@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   google-messages-bin: 1.0.9_4-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://gitlab.com/linuxbombay/googlemessages/binaries/1.0.9-4/-/raw/main/GoogleMessages-arm64.AppImage
+  found_in: GoogleMessages-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 39.2.7@
+we_checked: fa7968c196c1

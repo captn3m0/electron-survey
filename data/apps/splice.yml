@@ -11,21 +11,21 @@ packages:
   os: macos
   arch: arm64
 name: Splice
-electron: 38.4.0
+electron: 45.2.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://desktop.splice.com/conveyor/stable/splice-5.4.15-mac-aarch64.zip
-  found_in: splice-5.4.15-mac-aarch64.zip
-  signal: which-electron rg signal (2 signals agreed)
+  source: https://desktop.splice.com/conveyor/stable/splice-5.5.0-mac-aarch64.zip
+  found_in: splice-5.5.0-mac-aarch64.zip
+  signal: which-electron rg signal
 brew_installs: 100
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 38.4.0
-  source: https://desktop.splice.com/conveyor/stable/splice-5.4.15-mac-aarch64.zip
-  found_in: splice-5.4.15-mac-aarch64.zip
-  checked: '2026-12-04'
-  checked_for: 38.4.0@
-we_checked: 730c95528bd1
+  electron: 45.2.3
+  source: https://desktop.splice.com/conveyor/stable/splice-5.5.0-mac-aarch64.zip
+  found_in: splice-5.5.0-mac-aarch64.zip
+  checked: '2026-12-09'
+  checked_for: 45.2.3@
+we_checked: 600a010547da

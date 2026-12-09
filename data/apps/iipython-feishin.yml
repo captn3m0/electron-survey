@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   iipython-feishin-electron-bin: 26.05.10_1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.4.0
+  source: https://github.com/iceyear/iipython-feishin-electron-bin/releases/download/26.05.10-1.0/Feishin-linux-x64.tar.xz
+  found_in: Feishin-linux-x64.tar.xz
+  checked: '2026-12-09'
+  checked_for: 39.4.0@26.05.10-1.0
+we_checked: 80627e450480

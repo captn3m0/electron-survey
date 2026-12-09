@@ -17,3 +17,13 @@ evidence:
   found_in: GChat-macOS-v1.0.1.zip
   signal: which-electron rg signal
 last_commit: '2023-06-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.2.0
+  source: https://github.com/dcrousso/GChat/releases/download/v1.0.1/GChat-macOS-v1.0.1.zip
+  found_in: GChat-macOS-v1.0.1.zip
+  checked: '2026-12-09'
+  checked_for: 23.2.0@v1.0.1
+we_checked: 68840f551f9a

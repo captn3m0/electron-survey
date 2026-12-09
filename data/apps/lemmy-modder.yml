@@ -52,3 +52,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lemmy-modder-app-bin: 0.4.0-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.0
+  source: https://github.com/tgxn/lemmy-modder/releases/download/v0.4.0/LemmyModder-0.4.0-linux-x86_64.rpm
+  found_in: LemmyModder-0.4.0-linux-x86_64.rpm
+  checked: '2026-12-09'
+  checked_for: 25.3.0@v0.4.0
+we_checked: 8bbb7f6fd79c

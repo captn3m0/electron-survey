@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   hyperkeys-bin: 1.3.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/xurei/hyperkeys/releases/download/v1.3.4/HyperKeys-1.3.4.AppImage
+  found_in: HyperKeys-1.3.4.AppImage
+  checked: '2026-12-09'
+  checked_for: 26.6.10@
+we_checked: b2efc3b04c5b

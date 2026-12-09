@@ -3,12 +3,12 @@ name: Image Metahub
 website: https://imagemetahub.com/
 aur:
 - image-metahub-bin
-electron: 38.2.2
+electron: 45.3.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.18.0/Image.MetaHub-0.18.0.AppImage
-  found_in: Image.MetaHub-0.18.0.AppImage
+  source: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/Image.MetaHub-0.24.1.AppImage
+  found_in: Image.MetaHub-0.24.1.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/Image.MetaHub-0.24.1.AppImage
@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   image-metahub-bin: 0.24.1-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.1
+  source: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/Image.MetaHub-0.24.1.AppImage
+  found_in: Image.MetaHub-0.24.1.AppImage
+  checked: '2026-12-09'
+  checked_for: 45.3.1@
+we_checked: f62dcccf2b5a

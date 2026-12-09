@@ -33,8 +33,8 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://download2.gridtracker.org/GridTracker2-2.261117.7-universal-mac.zip
-  found_in: GridTracker2-2.261117.7-universal-mac.zip
+  source: https://download2.gridtracker.org/GridTracker2-2.261130.0-universal-mac.zip
+  found_in: GridTracker2-2.261130.0-universal-mac.zip
   signal: which-electron rg signal
 aur_bin_versions:
   gridtracker2-bin: 2.250914.1-1
@@ -43,8 +43,8 @@ emudhra:
   found: 0
   of: 8
   electron: 35.7.5
-  source: https://download2.gridtracker.org/GridTracker2-2.261117.7-universal-mac.zip
-  found_in: GridTracker2-2.261117.7-universal-mac.zip
-  checked: '2026-12-03'
+  source: https://download2.gridtracker.org/GridTracker2-2.261130.0-universal-mac.zip
+  found_in: GridTracker2-2.261130.0-universal-mac.zip
+  checked: '2026-12-09'
   checked_for: 35.7.5@
-we_checked: 6d5ae8b772f2
+we_checked: 4490a3203586

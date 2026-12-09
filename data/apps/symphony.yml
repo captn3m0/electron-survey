@@ -12,4 +12,4 @@ evidence:
   found_in: SymphonyElectron-26.5.1/package-lock.json
   signal: electron pinned in package-lock.json
   source: https://github.com/symphonyoss/SymphonyElectron/archive/refs/tags/v26.5.1.zip
-last_commit: '2026-12-06'
+last_commit: '2026-12-08'

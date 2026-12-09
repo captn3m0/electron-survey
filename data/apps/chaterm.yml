@@ -14,10 +14,10 @@ evidence:
   signal: depends on electron41; reported as the newest 41.x release (41.10.2)
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/chaterm/Chaterm/releases/download/v0.14.0/chaterm-0.14.0-linux-amd64.deb
-  name: chaterm-0.14.0-linux-amd64.deb
+- url: https://github.com/chaterm/Chaterm/releases/download/v0.14.1/chaterm-0.14.1-linux-amd64.deb
+  name: chaterm-0.14.1-linux-amd64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p2:urls:69d78c6919ab
+we_tried: we1.2.1+p2:urls:7343b3cbe63f
 aur_bin_versions:
-  chaterm-bin: 0.14.0-1
+  chaterm-bin: 0.14.1-1

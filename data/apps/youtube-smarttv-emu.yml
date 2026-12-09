@@ -20,7 +20,7 @@ evidence:
   source: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/1.1.0/youtube-smarttv-emu-1.1.0.x86_64.rpm
   found_in: youtube-smarttv-emu-1.1.0.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2025-12-21'
+last_commit: '2026-12-08'
 aur_downloads:
 - url: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/1.1.0/youtube-smarttv-emu-1.1.0.x86_64.rpm
   name: youtube-smarttv-emu-1.1.0.x86_64.rpm

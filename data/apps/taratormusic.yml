@@ -27,7 +27,7 @@ evidence:
   found_in: TaratorMusic.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-03'
+last_commit: '2026-12-08'
 aur_downloads:
 - url: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
   name: TaratorMusic.AppImage

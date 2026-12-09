@@ -17,8 +17,8 @@ downloads:
   url: https://github.com/littlebutt/github-panel/releases/download/v0.1.0/github-panel_0.1.0_amd64.deb
 evidence:
   kind: binary
-  source: https://github.com/littlebutt/github-panel/releases/download/v0.1.0/github-panel-darwin-arm64-0.1.0.zip
-  found_in: github-panel-darwin-arm64-0.1.0.zip
+  source: https://github.com/littlebutt/github-panel/releases/download/v0.1.0/github-panel_0.1.0_amd64.deb
+  found_in: github-panel_0.1.0_amd64.deb
   signal: which-electron rg signal
 last_commit: '2025-01-13'
 aur_downloads:
@@ -28,3 +28,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   github-panel-bin: 0.1.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/littlebutt/github-panel/releases/download/v0.1.0/github-panel_0.1.0_amd64.deb
+  found_in: github-panel_0.1.0_amd64.deb
+  checked: '2026-12-09'
+  checked_for: 33.2.1@v0.1.0
+we_checked: 4088d081311c

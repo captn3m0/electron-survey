@@ -4,7 +4,7 @@ website: https://github.com/Saturnine-Softworks/Lexicanter
 repository: https://github.com/Saturnine-Softworks/Lexicanter
 aur:
 - lexicanter-bin
-electron: 38.3.0
+electron: 44.4.5
 method: which-electron-rg
 latest: 2.3.3
 src: https://github.com/Saturnine-Softworks/Lexicanter/archive/refs/tags/2.3.3.zip
@@ -43,8 +43,8 @@ downloads:
   url: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.3/Lexicanter.Setup.2.3.3.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.0/Lexicanter-2.3.0-arm64.AppImage
-  found_in: Lexicanter-2.3.0-arm64.AppImage
+  source: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.2/Lexicanter-2.3.2-arm64.AppImage
+  found_in: Lexicanter-2.3.2-arm64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-10-30'
 aur_downloads:
@@ -58,3 +58,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lexicanter-bin: 2.3.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.5
+  source: https://github.com/Saturnine-Softworks/Lexicanter/releases/download/2.3.2/Lexicanter-2.3.2-arm64.AppImage
+  found_in: Lexicanter-2.3.2-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 44.4.5@2.3.3
+we_checked: 0afaae4ef024

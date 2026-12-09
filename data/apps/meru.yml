@@ -77,18 +77,18 @@ latest: v3.65.1
 src: https://github.com/timche/gmail-desktop/archive/refs/tags/v3.65.1.zip
 evidence:
   kind: binary
-  source: https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-3.65.0-arm64.dmg
-  found_in: Meru-3.65.0-arm64.dmg
+  source: https://github.com/zoidsh/meru/releases/download/v3.65.1/Meru-3.65.1-arm64.dmg
+  found_in: Meru-3.65.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.2.3
-  source: https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-3.65.0-arm64.dmg
-  found_in: Meru-3.65.0-arm64.dmg
-  checked: '2026-12-08'
+  source: https://github.com/zoidsh/meru/releases/download/v3.65.1/Meru-3.65.1-arm64.dmg
+  found_in: Meru-3.65.1-arm64.dmg
+  checked: '2026-12-09'
   checked_for: 45.2.3@v3.65.1
-we_checked: 195f90601e41
+we_checked: 9684b68e8679

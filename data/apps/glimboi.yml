@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:5048549fb493
+we_tried: we1.2.1+p2:urls:5048549fb493
 aur_bin_versions:
   glimboi-bin: 2.7.6-11

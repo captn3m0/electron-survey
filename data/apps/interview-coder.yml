@@ -54,3 +54,13 @@ evidence:
   source: https://github.com/ibttf/interview-coder/releases/download/v1.0.33/Interview-Coder-arm64.zip
   found_in: Interview-Coder-arm64.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.4.6
+  source: https://github.com/ibttf/interview-coder/releases/download/v1.0.33/Interview-Coder-arm64.zip
+  found_in: Interview-Coder-arm64.zip
+  checked: '2026-12-09'
+  checked_for: 29.4.6@v1.0.33
+we_checked: cc8b1d32c9d7

@@ -14,3 +14,20 @@ downloads:
   name: appimage-x64
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+electron: 45.2.3
+method: which-electron-rg
+evidence:
+  kind: binary
+  source: https://carrots.browser.horse/download/darwin-arm64
+  found_in: darwin-arm64
+  signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://carrots.browser.horse/download/darwin-arm64
+  found_in: darwin-arm64
+  checked: '2026-12-09'
+  checked_for: 45.2.3@
+we_checked: e365f5f1b713

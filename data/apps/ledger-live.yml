@@ -9,11 +9,11 @@ aur:
 - ledger-live-desktop-appimage
 electron: 45.3.2
 method: which-electron-rg
-latest: live-mobile@4.31.0
-src: https://github.com/LedgerHQ/ledger-live/archive/refs/tags/live-mobile@4.31.0.zip
+latest: live-mobile@4.32.0
+src: https://github.com/LedgerHQ/ledger-live/archive/refs/tags/live-mobile@4.32.0.zip
 homepage: true
 aur_votes: 10
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://download.live.ledger.com/ledger-live-desktop-4.30.0-linux-x86_64.AppImage
   name: ledger-live-desktop-4.30.0-linux-x86_64.AppImage
@@ -41,6 +41,6 @@ emudhra:
   electron: 45.3.2
   source: https://download.live.ledger.com/ledger-live-desktop-4.30.0-linux-x86_64.AppImage
   found_in: ledger-live-desktop-4.30.0-linux-x86_64.AppImage
-  checked: '2026-12-03'
-  checked_for: 45.3.2@live-mobile@4.31.0
-we_checked: 85dcd08c25a9
+  checked: '2026-12-09'
+  checked_for: 45.3.2@live-mobile@4.32.0
+we_checked: e8824df3aa95

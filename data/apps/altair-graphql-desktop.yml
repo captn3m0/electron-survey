@@ -72,8 +72,8 @@ src: https://github.com/altair-graphql/altair/archive/refs/tags/v8.5.13.zip
 we_tried: we0:v8.5.7
 evidence:
   kind: binary
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.12/altair_8.5.12_arm64_mac.zip
-  found_in: altair_8.5.12_arm64_mac.zip
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
+  found_in: altair_8.5.13_arm64_mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -98,8 +98,8 @@ emudhra:
   found: 0
   of: 8
   electron: 38.3.0
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.12/altair_8.5.12_arm64_mac.zip
-  found_in: altair_8.5.12_arm64_mac.zip
-  checked: '2026-12-08'
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
+  found_in: altair_8.5.13_arm64_mac.zip
+  checked: '2026-12-09'
   checked_for: 38.3.0@v8.5.13
-we_checked: 79710e2872f3
+we_checked: 9dd526866158

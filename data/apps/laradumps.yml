@@ -28,7 +28,7 @@ electron: 38.1.0
 aur:
 - laradumps-bin
 name: LaraDumps
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/laradumps/app/releases/download/v4.21.0/LaraDumps-4.21.0.AppImage
   name: LaraDumps-4.21.0.AppImage

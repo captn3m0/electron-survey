@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   hyperamp-bin: 1.2.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.0.2
+  source: https://github.com/hypermodules/hyperamp/releases/download/v1.2.0/Hyperamp-1.2.0-arm64.AppImage
+  found_in: Hyperamp-1.2.0-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 33.0.2@
+we_checked: 4dab71408758

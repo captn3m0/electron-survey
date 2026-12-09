@@ -27,3 +27,12 @@ evidence:
   source: https://github.com/bitburner-official/bitburner-src/archive/refs/tags/v3.0.2.zip
 aur_votes: 1
 last_commit: '2026-12-05'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/bitburner-official/bitburner-src/releases/download/v3.0.2/bitburner-darwin-universal.zip
+  found_in: bitburner-darwin-universal.zip
+  checked: '2026-12-09'
+  checked_for: 45.5.0@v3.0.2

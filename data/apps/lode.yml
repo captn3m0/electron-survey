@@ -10,7 +10,7 @@ evidence:
   source: https://aur.archlinux.org/packages/lode-bin
   found_in: lode-bin
   signal: depends on electron30; reported as the newest 30.x release (30.5.1)
-we_tried: we1.2.1+p1:urls:ed99fe76a230
+we_tried: we1.2.1+p2:urls:ed99fe76a230
 unmaintained: true
 unmaintained_reason: GitHub repo lodeapp/lode is archived; last release v0.36.0 published
   2024-09-26.

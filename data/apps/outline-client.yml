@@ -31,7 +31,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-03'
+last_commit: '2026-12-08'
 emudhra:
   status: missing
   found: 0

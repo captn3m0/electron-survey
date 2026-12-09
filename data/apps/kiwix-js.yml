@@ -3,7 +3,7 @@ name: Kiwix JS
 website: https://pwa.kiwix.org/
 aur:
 - kiwix-js-electron-bin
-electron: 43.1.1
+electron: 43.7.5
 method: which-electron-rg
 aur_downloads:
 - url: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
@@ -20,8 +20,18 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.8.6/Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
-  found_in: Kiwix-JS-Electron-3.8.6-E-arm64.AppImage
+  source: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
+  found_in: Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
   signal: which-electron rg signal
 aur_bin_versions:
   kiwix-js-electron-bin: 3.9.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.7.5
+  source: https://github.com/kiwix/kiwix-js-pwa/releases/download/v3.9.3/Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
+  found_in: Kiwix-JS-Electron-3.9.3-E-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 43.7.5@
+we_checked: 9f9b5985a9ac

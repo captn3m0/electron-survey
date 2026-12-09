@@ -109,7 +109,7 @@ electron: 45.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/block/goose/releases/download/v1.61.1/Goose.zip
+  source: https://github.com/block/goose/releases/download/v1.62.0/Goose.zip
   found_in: Goose.zip
   signal: which-electron rg signal
 homepage: true
@@ -120,8 +120,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.4.1
-  source: https://github.com/block/goose/releases/download/v1.61.1/Goose.zip
+  source: https://github.com/block/goose/releases/download/v1.62.0/Goose.zip
   found_in: Goose.zip
-  checked: '2026-12-08'
+  checked: '2026-12-09'
   checked_for: 45.4.1@v1.62.0
-we_checked: 8aee9994759f
+we_checked: 64c16f8ee388

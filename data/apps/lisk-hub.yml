@@ -15,13 +15,13 @@ unmaintained_source: https://github.com/LiskHQ/lisk-desktop
 unmaintained_checked: '2026-11-28'
 aur_bin_versions:
   lisk-desktop-bin: 4.0.0-2
-electron: 29.4.6
-method: aur-depends
+electron: 29.3.0
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/lisk-desktop-bin
-  found_in: lisk-desktop-bin
-  signal: depends on electron29; reported as the newest 29.x release (29.4.6)
+  kind: binary
+  source: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-linux-x86_64-4.0.0.AppImage
+  found_in: lisk-linux-x86_64-4.0.0.AppImage
+  signal: which-electron rg signal
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (lisk-desktop-bin) repackages
   the vendor binary
@@ -67,3 +67,13 @@ downloads:
   url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-x64-4.0.0.exe
 - name: lisk-win-x64-4.0.0.exe.blockmap
   url: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-win-x64-4.0.0.exe.blockmap
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.3.0
+  source: https://github.com/LiskHQ/lisk-desktop/releases/download/v4.0.0/lisk-linux-x86_64-4.0.0.AppImage
+  found_in: lisk-linux-x86_64-4.0.0.AppImage
+  checked: '2026-12-09'
+  checked_for: 29.3.0@v4.0.0
+we_checked: 1c687d184edd

@@ -22,3 +22,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/getflywheel/local-components
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.8.0
+  source: https://cdn.localwp.com/releases-stable/10.0.0+6907/local-10.0.0-linux.rpm
+  found_in: local-10.0.0-linux.rpm
+  checked: '2026-12-09'
+  checked_for: 37.8.0@
+we_checked: cc8af99c281c

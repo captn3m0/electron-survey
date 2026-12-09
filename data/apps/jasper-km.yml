@@ -4,7 +4,7 @@ website: https://github.com/cjmalloy/jasper-app
 repository: https://github.com/cjmalloy/jasper-app
 aur:
 - jasper-km-bin
-electron: 43.1.1
+electron: 45.6.1
 method: which-electron-rg
 latest: v1.3.18
 src: https://github.com/cjmalloy/jasper-app/archive/refs/tags/v1.3.18.zip
@@ -33,10 +33,10 @@ downloads:
   url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.1.16/Jasper-1.1.16.AppImage
-  found_in: Jasper-1.1.16.AppImage
+  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
+  found_in: Jasper-1.3.18.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-06'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
   name: Jasper-1.3.18.AppImage
@@ -48,3 +48,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   jasper-km-bin: 1.3.18-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.6.1
+  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
+  found_in: Jasper-1.3.18.AppImage
+  checked: '2026-12-09'
+  checked_for: 45.6.1@v1.3.18
+we_checked: 51b44e5f4b7c

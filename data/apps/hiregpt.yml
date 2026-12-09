@@ -17,3 +17,13 @@ evidence:
   found_in: HireGPT-darwin-x64-v0.2.0.zip
   signal: which-electron rg signal
 last_commit: '2023-04-20'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.0.0
+  source: https://github.com/jaejaywoo/HireGPT/releases/download/v0.2.0/HireGPT-darwin-x64-v0.2.0.zip
+  found_in: HireGPT-darwin-x64-v0.2.0.zip
+  checked: '2026-12-09'
+  checked_for: 23.0.0@v0.2.0
+we_checked: b60a0d49b61d

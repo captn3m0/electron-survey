@@ -22,3 +22,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/pablopunk/healthi-app
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.0.1
+  source: https://github.com/pablopunk/healthi-app/releases/download/4.0.1/Healthi-4.0.1-mac.zip
+  found_in: Healthi-4.0.1-mac.zip
+  checked: '2026-12-09'
+  checked_for: 4.0.1@4.0.1
+we_checked: 2f58e3cdf651

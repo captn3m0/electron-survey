@@ -27,13 +27,13 @@ packages:
   os: linux
   arch: x64
 name: Discord
-electron: 44.11.5
+electron: 44.12.0
 method: which-electron-rg
 additionalAUR:
 - discord-canary-electron-bin
 evidence:
   kind: binary
-  source: https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.425/Discord.dmg
+  source: https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg
   found_in: Discord.dmg
   signal: which-electron rg signal
 homepage: true
@@ -49,12 +49,12 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 44.11.5
-  source: https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.425/Discord.dmg
+  electron: 44.12.0
+  source: https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg
   found_in: Discord.dmg
-  checked: '2026-12-03'
-  checked_for: 44.11.5@
-we_checked: b3c870ecece1
+  checked: '2026-12-09'
+  checked_for: 44.12.0@
+we_checked: 5fdfb06c2fc3
 prefer: homebrew
 prefer_reason: cask discord ships the vendor's own macOS build, so its binary shows
   the Electron actually released

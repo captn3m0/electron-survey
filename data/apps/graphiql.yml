@@ -36,3 +36,13 @@ downloads:
   url: https://github.com/skevy/graphiql-app/releases/download/v0.7.2/latest-mac.yml
 - name: latest.yml
   url: https://github.com/skevy/graphiql-app/releases/download/v0.7.2/latest.yml
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.4.13
+  source: https://github.com/skevy/graphiql-app/releases/download/v0.7.2/graphiql-app-0.7.2-x86_64.AppImage
+  found_in: graphiql-app-0.7.2-x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 1.4.13@v0.7.2
+we_checked: 22fc0e1df113

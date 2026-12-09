@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   homeassistant-desktop-bin: 1.1.1-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/mikepruett3/homeassistant-desktop/releases/download/v1.1.1/homeassistant-desktop-1.1.1-1.x86_64.rpm
+  found_in: homeassistant-desktop-1.1.1-1.x86_64.rpm
+  checked: '2026-12-09'
+  checked_for: 33.2.1@v1.1.1
+we_checked: d4166e5954d2

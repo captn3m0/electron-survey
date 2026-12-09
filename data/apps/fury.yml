@@ -21,3 +21,13 @@ evidence:
   found_in: Fury-0.1.18-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-04-30'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/naveen-devang/Fury/releases/download/v0.1.18/Fury-0.1.18-arm64.dmg
+  found_in: Fury-0.1.18-arm64.dmg
+  checked: '2026-12-09'
+  checked_for: 28.3.3@v0.1.18
+we_checked: ce36a0d86b3b

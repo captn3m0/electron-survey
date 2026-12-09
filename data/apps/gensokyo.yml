@@ -40,3 +40,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/Prince527GitHub/Gensokyo-Radio
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.0.2
+  source: https://github.com/Prince527GitHub/Gensokyo-Radio/releases/download/1.0.0/Linux.zip
+  found_in: Linux.zip
+  checked: '2026-12-09'
+  checked_for: 31.0.2@1.0.0
+we_checked: 4adf780d1146
