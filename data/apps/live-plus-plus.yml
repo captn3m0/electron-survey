@@ -4,7 +4,7 @@ website: https://github.com/dipelta/live-plus-plus
 repository: https://github.com/dipelta/live-plus-plus
 aur:
 - live-plus-plus-bin
-electron: 28.3.3
+electron: 42.11.1
 method: which-electron-rg
 latest: v2.3.12
 src: https://github.com/dipelta/live-plus-plus/archive/refs/tags/v2.3.12.zip
@@ -21,8 +21,8 @@ downloads:
   url: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.12/live-plus-plus-2.3.12.AppImage
 evidence:
   kind: binary
-  source: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.10/live++-2.3.10.AppImage
-  found_in: live++-2.3.10.AppImage
+  source: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.12/live-plus-plus-2.3.12.AppImage
+  found_in: live-plus-plus-2.3.12.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-05'
 aur_downloads:
@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   live-plus-plus-bin: 2.3.12-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.11.1
+  source: https://github.com/dipelta/live-plus-plus/releases/download/v2.3.12/live-plus-plus-2.3.12.AppImage
+  found_in: live-plus-plus-2.3.12.AppImage
+  checked: '2026-12-09'
+  checked_for: 42.11.1@v2.3.12
+we_checked: b7a9b0734430

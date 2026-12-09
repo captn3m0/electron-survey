@@ -26,6 +26,6 @@ aur_downloads:
   name: fvc_2.3.2_amd64.deb.zip
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v2.3.2
+we_tried: we1.2.1+p2:v2.3.2
 aur_bin_versions:
   fvc-bin: 2.3.2-12

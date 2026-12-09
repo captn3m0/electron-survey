@@ -32,6 +32,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v1.2
+we_tried: we1.2.1+p2:v1.2
 aur_bin_versions:
   gptm-bin: 1.2-2

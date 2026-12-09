@@ -21,3 +21,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   liveplay-bin: 2.6.0-1
+we_checked: 74a896c4f1f5

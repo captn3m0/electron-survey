@@ -29,3 +29,5 @@ emudhra:
   checked: '2026-12-04'
   checked_for: 36.9.5@
 we_checked: e34b1639c5eb
+homebrew_deprecated: true
+homebrew_deprecation_reason: discontinued

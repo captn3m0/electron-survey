@@ -38,6 +38,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v4.5.0
+we_tried: we1.2.1+p2:v4.5.0
 aur_bin_versions:
   kahla-bin: 4.5.0-13

@@ -19,16 +19,16 @@ method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.8.0/AigcPanel-2.8.0-mac-arm64.dmg
-  found_in: AigcPanel-2.8.0-mac-arm64.dmg
+  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.9.0/AigcPanel-2.9.0-mac-arm64.dmg
+  found_in: AigcPanel-2.9.0-mac-arm64.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.4.1
-  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.8.0/AigcPanel-2.8.0-mac-arm64.dmg
-  found_in: AigcPanel-2.8.0-mac-arm64.dmg
-  checked: '2026-12-03'
+  source: https://github.com/modstart-lib/aigcpanel/releases/download/v2.9.0/AigcPanel-2.9.0-mac-arm64.dmg
+  found_in: AigcPanel-2.9.0-mac-arm64.dmg
+  checked: '2026-12-09'
   checked_for: 45.4.1@
-we_checked: 6fedbdef2d1f
+we_checked: 57939d6c6869

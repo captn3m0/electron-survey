@@ -31,3 +31,13 @@ evidence:
   found_in: ICXOR-1.1.1-universal-mac.zip
   signal: which-electron rg signal
 last_commit: '2025-08-22'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.2.0
+  source: https://github.com/MarkPoloChina/ICXOR/releases/download/v1.1.1/ICXOR-1.1.1-universal-mac.zip
+  found_in: ICXOR-1.1.1-universal-mac.zip
+  checked: '2026-12-09'
+  checked_for: 26.2.0@v1.1.1
+we_checked: 06b4a77336c2

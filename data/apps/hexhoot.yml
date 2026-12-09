@@ -3,12 +3,12 @@ name: Hexhoot
 website: http://blog.hexhoot.com/
 aur:
 - hexhoot-bin
-electron: 30.0.2
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/zenineasa/HexHoot/releases/download/v1.0.4/hexhoot-1.0.4-1.x86_64.rpm
-  found_in: hexhoot-1.0.4-1.x86_64.rpm
+  source: https://github.com/zenineasa/HexHoot/releases/download/v2.0.0/hexhoot_2.0.0-1_arm64.deb
+  found_in: hexhoot_2.0.0-1_arm64.deb
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/zenineasa/HexHoot/releases/download/v2.0.0/hexhoot_2.0.0-1_arm64.deb
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   hexhoot-bin: 2.0.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/zenineasa/HexHoot/releases/download/v2.0.0/hexhoot_2.0.0-1_arm64.deb
+  found_in: hexhoot_2.0.0-1_arm64.deb
+  checked: '2026-12-09'
+  checked_for: 45.5.0@
+we_checked: 1d2257df755c

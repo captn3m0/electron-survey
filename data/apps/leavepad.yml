@@ -7,7 +7,7 @@ aur:
 additionalAUR:
 - leavepad-bin
 - leavepad-git
-electron: 43.2.0
+electron: 45.5.0
 method: which-electron-rg
 latest: v2.10.7
 src: https://github.com/kaishuu0123/leavepad/archive/refs/tags/v2.10.7.zip
@@ -40,7 +40,17 @@ downloads:
   url: https://github.com/kaishuu0123/leavepad/releases/download/v2.10.7/leavepad_2.10.7_amd64.snap
 evidence:
   kind: binary
-  source: https://github.com/kaishuu0123/leavepad/releases/download/v2.7.2/leavepad-2.7.2.AppImage
-  found_in: leavepad-2.7.2.AppImage
+  source: https://github.com/kaishuu0123/leavepad/releases/download/v2.10.7/leavepad-2.10.7.AppImage
+  found_in: leavepad-2.10.7.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-07'
+last_commit: '2026-12-08'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/kaishuu0123/leavepad/releases/download/v2.10.7/leavepad-2.10.7.AppImage
+  found_in: leavepad-2.10.7.AppImage
+  checked: '2026-12-09'
+  checked_for: 45.5.0@v2.10.7
+we_checked: dc88892de95e

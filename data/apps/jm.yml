@@ -29,3 +29,13 @@ prefer_reason: no usable cask; the AUR -bin package (jm-desktop-bin) repackages 
   vendor binary
 aur_bin_versions:
   jm-desktop-bin: 2.2.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.5.0
+  source: https://github.com/Dedicatus546/jm-desktop/releases/download/v2.2.1/jm-desktop-Linux-x64-2.2.1.zip
+  found_in: jm-desktop-Linux-x64-2.2.1.zip
+  checked: '2026-12-09'
+  checked_for: 42.5.0@v2.2.1
+we_checked: 98d059fcd40e

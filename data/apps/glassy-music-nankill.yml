@@ -4,7 +4,7 @@ website: https://github.com/NanKillBro/glassy-music-nankill
 repository: https://github.com/NanKillBro/glassy-music-nankill
 aur:
 - glassy-music-nankill-git
-electron: 42.5.0
+electron: 45.3.2
 method: which-electron-rg
 latest: v4.3.0
 src: https://github.com/NanKillBro/glassy-music-nankill/archive/refs/tags/v4.3.0.zip
@@ -49,7 +49,17 @@ downloads:
   url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.0.0/glassy-music-nankill-mod-4.0.0.aarch64.rpm
-  found_in: glassy-music-nankill-mod-4.0.0.aarch64.rpm
+  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.aarch64.rpm
+  found_in: glassy-music-nankill-4.3.0.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-04'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.aarch64.rpm
+  found_in: glassy-music-nankill-4.3.0.aarch64.rpm
+  checked: '2026-12-09'
+  checked_for: 45.3.2@v4.3.0
+we_checked: 5ef05f95e2d3

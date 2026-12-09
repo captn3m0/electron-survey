@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   kalidoface-bin: 0.1.0-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.0.0
+  source: https://github.com/yeemachine/kalidoface/releases/download/v0.1.0/kalidoface_0.1.0_amd64.deb
+  found_in: kalidoface_0.1.0_amd64.deb
+  checked: '2026-12-09'
+  checked_for: 24.0.0@
+we_checked: 43ba5b624552

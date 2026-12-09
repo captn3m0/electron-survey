@@ -19,3 +19,13 @@ evidence:
   found_in: Leser-1.0.0.dmg
   signal: which-electron rg signal
 last_commit: '2024-06-29'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.6
+  source: https://github.com/kangood/leser/releases/download/v1.0.0/Leser-1.0.0.dmg
+  found_in: Leser-1.0.0.dmg
+  checked: '2026-12-09'
+  checked_for: 28.2.6@v1.0.0
+we_checked: 8ef098a08994

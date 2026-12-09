@@ -16,3 +16,13 @@ evidence:
   source: https://assets.kerlig.com/download/Kerlig-2.5.3-arm64.dmg
   found_in: Kerlig-2.5.3-arm64.dmg
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.2.7
+  source: https://assets.kerlig.com/download/Kerlig-2.5.3-arm64.dmg
+  found_in: Kerlig-2.5.3-arm64.dmg
+  checked: '2026-12-09'
+  checked_for: 39.2.7@
+we_checked: 874c7d86d091

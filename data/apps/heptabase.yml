@@ -23,46 +23,46 @@ aur:
 - heptabase-bin
 homebrew: heptabase
 downloads:
-- name: Heptabase-1.119.1-arm64-mac.zip
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64-mac.zip
-- name: Heptabase-1.119.1-arm64-mac.zip.blockmap
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64-mac.zip.blockmap
-- name: Heptabase-1.119.1-arm64.dmg
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64.dmg
-- name: Heptabase-1.119.1-arm64.dmg.blockmap
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64.dmg.blockmap
-- name: Heptabase-1.119.1-mac.zip
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-mac.zip
-- name: Heptabase-1.119.1-mac.zip.blockmap
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-mac.zip.blockmap
-- name: Heptabase-1.119.1.AppImage
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1.AppImage
-- name: Heptabase-1.119.1.dmg
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1.dmg
-- name: Heptabase-1.119.1.dmg.blockmap
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1.dmg.blockmap
-- name: Heptabase-Setup-1.119.1.exe
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-Setup-1.119.1.exe
-- name: Heptabase-Setup-1.119.1.exe.blockmap
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-Setup-1.119.1.exe.blockmap
+- name: Heptabase-1.119.2-arm64-mac.zip
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64-mac.zip
+- name: Heptabase-1.119.2-arm64-mac.zip.blockmap
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64-mac.zip.blockmap
+- name: Heptabase-1.119.2-arm64.dmg
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64.dmg
+- name: Heptabase-1.119.2-arm64.dmg.blockmap
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64.dmg.blockmap
+- name: Heptabase-1.119.2-mac.zip
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-mac.zip
+- name: Heptabase-1.119.2-mac.zip.blockmap
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-mac.zip.blockmap
+- name: Heptabase-1.119.2.AppImage
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2.AppImage
+- name: Heptabase-1.119.2.dmg
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2.dmg
+- name: Heptabase-1.119.2.dmg.blockmap
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2.dmg.blockmap
+- name: Heptabase-Setup-1.119.2.exe
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-Setup-1.119.2.exe
+- name: Heptabase-Setup-1.119.2.exe.blockmap
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-Setup-1.119.2.exe.blockmap
 - name: latest-linux.yml
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/latest-linux.yml
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/latest-mac.yml
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/heptameta/project-meta/releases/download/v1.119.1/latest.yml
+  url: https://github.com/heptameta/project-meta/releases/download/v1.119.2/latest.yml
 electron: 37.10.3
 method: which-electron-rg
-latest: v1.119.1
-src: https://github.com/heptameta/project-meta/archive/refs/tags/v1.119.1.zip
+latest: v1.119.2
+src: https://github.com/heptameta/project-meta/archive/refs/tags/v1.119.2.zip
 evidence:
   kind: binary
-  source: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64-mac.zip
-  found_in: Heptabase-1.119.1-arm64-mac.zip
+  source: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64-mac.zip
+  found_in: Heptabase-1.119.2-arm64-mac.zip
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-04'
+last_commit: '2026-12-08'
 aur_downloads:
 - url: https://github.com/heptameta/project-meta/releases/download/v1.112.7/Heptabase-1.112.7.appimage
   name: Heptabase-1.112.7.appimage
@@ -75,8 +75,8 @@ emudhra:
   found: 0
   of: 8
   electron: 37.10.3
-  source: https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-arm64-mac.zip
-  found_in: Heptabase-1.119.1-arm64-mac.zip
-  checked: '2026-12-05'
-  checked_for: 37.10.3@v1.119.1
-we_checked: 973efbfec337
+  source: https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-arm64-mac.zip
+  found_in: Heptabase-1.119.2-arm64-mac.zip
+  checked: '2026-12-09'
+  checked_for: 37.10.3@v1.119.2
+we_checked: b2376892e756

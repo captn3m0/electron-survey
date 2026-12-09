@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   kick-vod-downloader-bin: 1.0.6-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.6.0
+  source: https://github.com/juddydev/kick-vod-downloader/releases/download/12135550805/Kick.VOD.Downloader-1.0.6.AppImage
+  found_in: Kick.VOD.Downloader-1.0.6.AppImage
+  checked: '2026-12-09'
+  checked_for: 31.6.0@12135550805
+we_checked: 203d14c545fa

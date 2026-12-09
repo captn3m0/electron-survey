@@ -13,7 +13,7 @@ downloads:
 homebrew: false
 name: lightgallery
 last_commit: '2020-04-26'
-we_tried: we1.2.1+p1:0.1.1
+we_tried: we1.2.1+p2:0.1.1
 unmaintained: true
 unmaintained_reason: no commit or release in 24 months
 unmaintained_source: https://github.com/sachinchoolur/lightgallery-desktop

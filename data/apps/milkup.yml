@@ -23,5 +23,5 @@ evidence:
   found_in: app.asar (packed package.json)
   signal: electron version read from a package.json packed inside the app's asar archive
 aur_votes: 1
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 we_checked: d897c37c4eef

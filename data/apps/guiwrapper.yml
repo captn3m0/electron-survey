@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   guiwrapper-bin: 0.7.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.0.1
+  source: https://github.com/frodal/GUIwrapper/releases/download/v0.7.4/guiwrapper-0.7.4-full.nupkg
+  found_in: guiwrapper-0.7.4-full.nupkg
+  checked: '2026-12-09'
+  checked_for: 31.0.1@v0.7.4
+we_checked: 971418a26f07

@@ -54,11 +54,11 @@ emudhra:
   found: 0
   of: 8
   electron: 38.3.0
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.12/altair_8.5.12_arm64_mac.zip
-  found_in: altair_8.5.12_arm64_mac.zip
-  checked: '2026-12-07'
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
+  found_in: altair_8.5.13_arm64_mac.zip
+  checked: '2026-12-09'
   checked_for: 38.3.0@
-we_checked: bd0a0c67f9d9
+we_checked: 420e708b6692
 src: https://github.com/altair-graphql/altair/archive/refs/heads/master.zip
 electron: 38.3.0
 method: which-electron-rg
@@ -66,8 +66,8 @@ electron_src: https://github.com/altair-graphql/altair/archive/refs/heads/master
 electron_src_commit: '2026-10-20'
 evidence:
   kind: binary
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.12/altair_8.5.12_arm64_mac.zip
-  found_in: altair_8.5.12_arm64_mac.zip
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
+  found_in: altair_8.5.13_arm64_mac.zip
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask altair-graphql-client ships the vendor's own macOS build, so its

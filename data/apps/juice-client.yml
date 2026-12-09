@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   juice-client-bin: 1.1.18-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.4.7
+  source: https://github.com/irrvlo/juice-client/releases/download/v1.1.18/juice-client-1.1.18-linux-x86_64.AppImage
+  found_in: juice-client-1.1.18-linux-x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 10.4.7@
+we_checked: ec8151197add

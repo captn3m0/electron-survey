@@ -22,3 +22,13 @@ evidence:
   source: https://github.com/Koushikphy/Interactive_Data_Editor/releases/download/v2.13.1/interactive-data-editor_2.13.1_x86_64.AppImage
   found_in: interactive-data-editor_2.13.1_x86_64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 17.4.11
+  source: https://github.com/Koushikphy/Interactive_Data_Editor/releases/download/v2.13.1/interactive-data-editor_2.13.1_x86_64.AppImage
+  found_in: interactive-data-editor_2.13.1_x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 17.4.11@v2.13.1
+we_checked: 4afc8575f9ca

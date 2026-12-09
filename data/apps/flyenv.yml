@@ -71,8 +71,8 @@ latest: v4.21.2
 src: https://github.com/xpf0000/FlyEnv/archive/refs/tags/v4.21.2.zip
 evidence:
   kind: binary
-  source: https://github.com/xpf0000/FlyEnv/releases/download/v4.21.1/FlyEnv-4.21.1-arm64-mac.zip
-  found_in: FlyEnv-4.21.1-arm64-mac.zip
+  source: https://github.com/xpf0000/FlyEnv/releases/download/v4.21.2/FlyEnv-4.21.2-arm64-mac.zip
+  found_in: FlyEnv-4.21.2-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 100
 last_commit: '2026-12-07'
@@ -81,8 +81,8 @@ emudhra:
   found: 0
   of: 8
   electron: 39.8.10
-  source: https://github.com/xpf0000/FlyEnv/releases/download/v4.21.1/FlyEnv-4.21.1-arm64-mac.zip
-  found_in: FlyEnv-4.21.1-arm64-mac.zip
-  checked: '2026-12-08'
+  source: https://github.com/xpf0000/FlyEnv/releases/download/v4.21.2/FlyEnv-4.21.2-arm64-mac.zip
+  found_in: FlyEnv-4.21.2-arm64-mac.zip
+  checked: '2026-12-09'
   checked_for: 39.8.10@v4.21.2
-we_checked: 843c5617af28
+we_checked: 5319f97adddb

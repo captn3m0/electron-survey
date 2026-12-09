@@ -4,7 +4,7 @@ website: https://github.com/QiuYeDx/FusionKit
 repository: https://github.com/QiuYeDx/FusionKit
 aur:
 - fusionkit-git
-electron: 33.4.11
+electron: 41.10.6
 method: which-electron-rg
 latest: v0.5.2
 src: https://github.com/QiuYeDx/FusionKit/archive/refs/tags/v0.5.2.zip
@@ -27,7 +27,17 @@ downloads:
   url: https://github.com/QiuYeDx/FusionKit/releases/download/v0.5.2/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/QiuYeDx/FusionKit/releases/download/v0.2.11/FusionKit_0.2.11.dmg
-  found_in: FusionKit_0.2.11.dmg
+  source: https://github.com/QiuYeDx/FusionKit/releases/download/v0.5.2/FusionKit_0.5.2_arm64.zip
+  found_in: FusionKit_0.5.2_arm64.zip
   signal: which-electron rg signal
 last_commit: '2026-11-21'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.6
+  source: https://github.com/QiuYeDx/FusionKit/releases/download/v0.5.2/FusionKit_0.5.2_arm64.zip
+  found_in: FusionKit_0.5.2_arm64.zip
+  checked: '2026-12-09'
+  checked_for: 41.10.6@v0.5.2
+we_checked: 7256a9c6ebf1

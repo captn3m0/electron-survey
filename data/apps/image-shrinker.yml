@@ -22,3 +22,13 @@ evidence:
   found_in: Image-Shrinker-1.6.4-mac.zip
   signal: which-electron fingerprint signal
 last_commit: '2026-07-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.1.5
+  source: https://github.com/stefansl/image-shrinker/releases/download/v1.6.4/Image-Shrinker-1.6.4-mac.zip
+  found_in: Image-Shrinker-1.6.4-mac.zip
+  checked: '2026-12-09'
+  checked_for: 10.1.5@v1.6.4
+we_checked: 050f20a63cf2

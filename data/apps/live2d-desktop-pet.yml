@@ -17,3 +17,13 @@ evidence:
   found_in: Miku_Pet.zip
   signal: which-electron rg signal
 last_commit: '2025-08-16'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.8.8
+  source: https://github.com/wasd09090030/live2Dpet_Miku/releases/download/V1.0/Miku_Pet.zip
+  found_in: Miku_Pet.zip
+  checked: '2026-12-09'
+  checked_for: 24.8.8@V1.0
+we_checked: 5869754a86c8

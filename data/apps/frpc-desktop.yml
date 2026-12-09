@@ -17,28 +17,52 @@ packages:
   arch: arm64
 electron: 39.8.4
 method: which-electron-rg
-latest: v2.0.3
-src: https://github.com/luckjiawei/frpc-desktop/archive/refs/tags/v2.0.3.zip
+latest: v2.1.1
+src: https://github.com/luckjiawei/frpc-desktop/archive/refs/tags/v2.1.1.zip
 downloads:
-- name: Frpc-Desktop-2.0.3-1.x86_64.rpm
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop-2.0.3-1.x86_64.rpm
-- name: Frpc-Desktop_2.0.3_amd64.AppImage
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_amd64.AppImage
-- name: Frpc-Desktop_2.0.3_amd64.deb
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_amd64.deb
-- name: Frpc-Desktop_2.0.3_universal.dmg
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_universal.dmg
-- name: Frpc-Desktop_2.0.3_windows_x64_portable.zip
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_windows_x64_portable.zip
-- name: Frpc-Desktop_2.0.3_x64-setup.exe
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_x64-setup.exe
-- name: Frpc-Desktop_2.0.3_x64_en-US.msi
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_2.0.3_x64_en-US.msi
+- name: Frpc-Desktop-2.1.1-1.x86_64.rpm
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop-2.1.1-1.x86_64.rpm
+- name: Frpc-Desktop-2.1.1-1.x86_64.rpm.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop-2.1.1-1.x86_64.rpm.sig
+- name: Frpc-Desktop_2.1.1_amd64.AppImage
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_amd64.AppImage
+- name: Frpc-Desktop_2.1.1_amd64.AppImage.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_amd64.AppImage.sig
+- name: Frpc-Desktop_2.1.1_amd64.deb
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_amd64.deb
+- name: Frpc-Desktop_2.1.1_amd64.deb.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_amd64.deb.sig
+- name: Frpc-Desktop_2.1.1_universal.dmg
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_universal.dmg
+- name: Frpc-Desktop_2.1.1_windows_x64_portable.zip
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_windows_x64_portable.zip
+- name: Frpc-Desktop_2.1.1_x64-setup.exe
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_x64-setup.exe
+- name: Frpc-Desktop_2.1.1_x64-setup.exe.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_x64-setup.exe.sig
+- name: Frpc-Desktop_2.1.1_x64_en-US.msi
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_x64_en-US.msi
+- name: Frpc-Desktop_2.1.1_x64_en-US.msi.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_2.1.1_x64_en-US.msi.sig
 - name: Frpc-Desktop_universal.app.tar.gz
-  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.0.3/Frpc-Desktop_universal.app.tar.gz
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_universal.app.tar.gz
+- name: Frpc-Desktop_universal.app.tar.gz.sig
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/Frpc-Desktop_universal.app.tar.gz.sig
+- name: latest.json
+  url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.1.1/latest.json
 last_commit: '2026-12-08'
 evidence:
   kind: binary
-  source: https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.6/Frpc-Desktop-1.2.6.x86_64.rpm
-  found_in: Frpc-Desktop-1.2.6.x86_64.rpm
+  source: https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.5/Frpc-Desktop-1.2.5-arm64.AppImage
+  found_in: Frpc-Desktop-1.2.5-arm64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.4
+  source: https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.5/Frpc-Desktop-1.2.5-arm64.AppImage
+  found_in: Frpc-Desktop-1.2.5-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 39.8.4@v2.1.1
+we_checked: c765d7c77039

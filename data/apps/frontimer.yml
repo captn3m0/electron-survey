@@ -27,3 +27,13 @@ evidence:
   found_in: frontimer-0.1.17.AppImage
   signal: which-electron rg signal
 last_commit: '2025-11-01'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.0.1
+  source: https://github.com/seita1996/frontimer/releases/download/v0.1.17/frontimer-0.1.17.AppImage
+  found_in: frontimer-0.1.17.AppImage
+  checked: '2026-12-09'
+  checked_for: 25.0.1@v0.1.17
+we_checked: 80a2f9858e31

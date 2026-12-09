@@ -21,3 +21,13 @@ evidence:
   found_in: jts-hud-7.13.26-unpacked.zip
   signal: which-electron rg signal
 last_commit: '2026-07-14'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.10
+  source: https://github.com/JohnTimmermann/JTs-Hud/releases/download/v7.13.26/jts-hud-7.13.26-unpacked.zip
+  found_in: jts-hud-7.13.26-unpacked.zip
+  checked: '2026-12-09'
+  checked_for: 39.8.10@v7.13.26
+we_checked: e73082228d29

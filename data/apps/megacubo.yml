@@ -11,13 +11,13 @@ evidence:
   found_in: megacubo-bin
   signal: depends on electron35; reported as the newest 35.x release (35.7.5)
 aur_downloads:
-- url: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.1/Megacubo_17.8.1_linux_arm64.tar.gz
-  name: Megacubo_17.8.1_linux_arm64.tar.gz
+- url: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_linux_arm64.tar.gz
+  name: Megacubo_17.8.2_linux_arm64.tar.gz
   arch: aarch64
   source: aur-bin
-- url: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.1/Megacubo_17.8.1_linux_x64.tar.gz
-  name: Megacubo_17.8.1_linux_x64.tar.gz
+- url: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_linux_x64.tar.gz
+  name: Megacubo_17.8.2_linux_x64.tar.gz
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  megacubo-bin: 17.8.1-1
+  megacubo-bin: 17.8.2-1

@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   kobo2notion-bin: 1.2.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.0.1
+  source: https://github.com/ghnmqdtg/Kobo2Notion/releases/download/v1.2.0/kobo2notion-1.2.0.AppImage
+  found_in: kobo2notion-1.2.0.AppImage
+  checked: '2026-12-09'
+  checked_for: 42.0.1@v1.2.0
+we_checked: 4e1a8b22c6e2

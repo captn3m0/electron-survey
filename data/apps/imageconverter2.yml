@@ -26,3 +26,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   imageconverter2-bin: 1.0.9-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.7
+  source: https://github.com/tkroo/image-converter2/releases/download/1.0.9/imageconverter2-1.0.9.AppImage
+  found_in: imageconverter2-1.0.9.AppImage
+  checked: '2026-12-09'
+  checked_for: 25.9.7@1.0.9
+we_checked: 3f50a41d6a69

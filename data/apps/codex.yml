@@ -42,3 +42,12 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   codex-bin: 2.0.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.3.1
+  source: https://github.com/jcv8000/Codex/releases/download/v2.0.5/Codex-2.0.5.tar.xz
+  found_in: Codex-2.0.5.tar.xz
+  checked: '2026-12-09'
+  checked_for: 32.3.1@v2.0.5

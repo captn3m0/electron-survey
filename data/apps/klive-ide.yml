@@ -4,14 +4,14 @@ website: https://github.com/Dotneteer/kliveide
 repository: https://github.com/Dotneteer/kliveide
 aur:
 - klive-ide-bin
-electron: 39.2.3
+electron: 45.3.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/Dotneteer/kliveide/releases/download/v0.57.0/KliveIdeSetup-0.57.0-arm64.AppImage
-  found_in: KliveIdeSetup-0.57.0-arm64.AppImage
+  source: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
+  found_in: KliveIdeSetup-0.70.0-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-07'
+last_commit: '2026-12-08'
 src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.70.0.zip
 aur_downloads:
 - url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.70.0/LICENSE
@@ -50,3 +50,13 @@ downloads:
   url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/SHA256SUMS.txt
 aur_bin_versions:
   klive-ide-bin: 0.70.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.1
+  source: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
+  found_in: KliveIdeSetup-0.70.0-arm64.AppImage
+  checked: '2026-12-09'
+  checked_for: 45.3.1@v0.70.0
+we_checked: e87496abe634

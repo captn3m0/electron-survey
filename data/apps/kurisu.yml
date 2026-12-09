@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   kurisu-bin: 1.2.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.3.0
+  source: https://github.com/MCDFsteve/Kurisu/releases/download/v1.2.0/Kurisu-1.2.0-linux-x86_64.AppImage
+  found_in: Kurisu-1.2.0-linux-x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 29.3.0@v1.2.0
+we_checked: 2f0e139371b8

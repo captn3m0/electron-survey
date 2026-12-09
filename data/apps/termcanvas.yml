@@ -49,3 +49,7 @@ evidence:
   signal: electron pinned in pnpm-lock.yaml
   reconstructed: true
 last_commit: '2026-05-31'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/blueberrycongee/termcanvas
+unmaintained_checked: '2026-12-09'

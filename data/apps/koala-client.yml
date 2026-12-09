@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   koala-client-bin: 2.1.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/jackschedel/KoalaClient/releases/download/f250677133bca22bd36de4a46eb351bc807fa7ec-11876220306/KoalaClient-2.1.1-linux-x86_64.AppImage
+  found_in: KoalaClient-2.1.1-linux-x86_64.AppImage
+  checked: '2026-12-09'
+  checked_for: 28.3.3@
+we_checked: d88bda38a5b5

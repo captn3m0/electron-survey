@@ -48,3 +48,12 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/datproject/dat-desktop
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 6.1.7
+  source: https://github.com/dat-ecosystem-archive/dat-desktop/releases/download/v3.0.1/Dat-Desktop-3.0.1-mac.zip
+  found_in: Dat-Desktop-3.0.1-mac.zip
+  checked: '2026-12-09'
+  checked_for: 8.0.1@v3.0.1

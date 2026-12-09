@@ -51,7 +51,7 @@ downloads:
   url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest.yml
 homebrew: freeshow
 brew_installs: 100
-last_commit: '2026-12-07'
+last_commit: '2026-12-08'
 evidence:
   kind: binary
   source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip

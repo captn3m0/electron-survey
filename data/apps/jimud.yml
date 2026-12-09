@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   jimud-bin: 1.7.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.3
+  source: https://github.com/icewolfz/jiMUD/releases/download/v1.7.0/jimud-1.7.0.x86_64.rpm
+  found_in: jimud-1.7.0.x86_64.rpm
+  checked: '2026-12-09'
+  checked_for: 37.2.3@
+we_checked: 05a325364c97

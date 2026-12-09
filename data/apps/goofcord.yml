@@ -58,7 +58,7 @@ evidence:
   found_in: GoofCord-2.3.2-linux-aarch64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
-  goofcord-bin: 2.3.2-1
+  goofcord-bin: 2.3.2-2
 emudhra:
   status: blocked
   found: 8

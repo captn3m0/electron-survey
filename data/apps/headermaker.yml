@@ -19,3 +19,13 @@ evidence:
   found_in: HeaderMaker.dmg
   signal: which-electron rg signal
 last_commit: '2024-09-18'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.3.0
+  source: https://github.com/NewBumpEr/HeaderMaker/releases/download/v1.0.3/HeaderMaker.dmg
+  found_in: HeaderMaker.dmg
+  checked: '2026-12-09'
+  checked_for: 31.3.0@v1.0.3
+we_checked: e3ce63075c30

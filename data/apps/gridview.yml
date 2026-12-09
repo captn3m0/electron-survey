@@ -19,4 +19,4 @@ downloads:
   url: https://github.com/0000xFFFF/gridview/releases/download/v3.14.0/gridview-linux-x86_64-v3.14.0.tar.gz
 - name: gridview-windows-x64.zip
   url: https://github.com/0000xFFFF/gridview/releases/download/v3.14.0/gridview-windows-x64.zip
-we_tried: we1.2.1+p1:v3.14.0
+we_tried: we1.2.1+p2:v3.14.0

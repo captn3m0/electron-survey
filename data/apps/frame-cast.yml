@@ -40,3 +40,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   frame-cast-bin: 1.1.0-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.8.8
+  source: https://github.com/nathan-fiscaletti/framecast/releases/download/v1.1.0/FrameCast.Setup.darwin_arm64.dmg
+  found_in: FrameCast.Setup.darwin_arm64.dmg
+  checked: '2026-12-09'
+  checked_for: 24.8.8@v1.1.0
+we_checked: a727a0f5dfb2

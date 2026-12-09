@@ -25,17 +25,17 @@ aur:
 - bitwarden-bin
 homebrew: bitwarden
 downloads:
-- name: web-2026.11.1-selfhosted-COMMERCIAL.zip
-  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.1/web-2026.11.1-selfhosted-COMMERCIAL.zip
-- name: web-2026.11.1-selfhosted-open-source.zip
-  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.1/web-2026.11.1-selfhosted-open-source.zip
+- name: web-2026.11.2-selfhosted-COMMERCIAL.zip
+  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.2/web-2026.11.2-selfhosted-COMMERCIAL.zip
+- name: web-2026.11.2-selfhosted-open-source.zip
+  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.2/web-2026.11.2-selfhosted-open-source.zip
 electron: 43.8.6
 method: which-electron-rg
-latest: web-v2026.11.1
-src: https://github.com/bitwarden/clients/archive/refs/tags/web-v2026.11.1.zip
+latest: web-v2026.11.2
+src: https://github.com/bitwarden/clients/archive/refs/tags/web-v2026.11.2.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
@@ -56,7 +56,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitwarden-bin: 2026.11.0-2
-we_checked: 5254c638c115
+we_checked: a9bd26e96015
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -68,5 +68,5 @@ emudhra:
   electron: 43.8.6
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
   found_in: bit-Bitwarden-2026.11.0-universal.dmg
-  checked: '2026-12-08'
-  checked_for: 43.8.6@web-v2026.11.1
+  checked: '2026-12-09'
+  checked_for: 43.8.6@web-v2026.11.2

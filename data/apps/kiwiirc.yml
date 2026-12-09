@@ -23,6 +23,6 @@ aur_downloads:
   name: kiwiirc-desktop_v1.7.1-2_linux_amd64.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:2b07d3cb63cd
+we_tried: we1.2.1+p2:urls:2b07d3cb63cd
 aur_bin_versions:
   kiwiirc-desktop-bin: 1.7.1-8

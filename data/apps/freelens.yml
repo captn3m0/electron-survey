@@ -228,7 +228,7 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/freelensapp/freelens/releases/download/v2.1.0/Freelens-2.1.0-linux-amd64.AppImage
   name: Freelens-2.1.0-linux-amd64.AppImage

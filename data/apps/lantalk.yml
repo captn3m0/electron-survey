@@ -52,3 +52,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lantalk-bin: 1.0.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/scriptkavi/lantalk/releases/download/v1.0.4/lantalk-1.0.4.AppImage
+  found_in: lantalk-1.0.4.AppImage
+  checked: '2026-12-09'
+  checked_for: 28.3.3@v1.0.4
+we_checked: 50d665d758a5

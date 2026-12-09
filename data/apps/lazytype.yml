@@ -16,3 +16,13 @@ evidence:
   source: https://github.com/ngudbhav/lazyType/releases/download/v1.0.1/Setupx64.exe
   found_in: Setupx64.exe
   signal: which-electron version_file signal (3 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 6.0.9
+  source: https://github.com/ngudbhav/lazyType/releases/download/v1.0.1/Setupx64.exe
+  found_in: Setupx64.exe
+  checked: '2026-12-09'
+  checked_for: 6.0.9@v1.0.1
+we_checked: 4cbc54c9212a

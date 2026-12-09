@@ -1,4 +1,4 @@
-generated: '2026-12-08'
+generated: '2026-12-09'
 source: NVD CVE API 2.0, cpe:2.3:a:google:chrome
 total_cves: 7947
 scored_cves: 7920
@@ -10318,6 +10318,13 @@ by_electron:
     medium: 1005
     low: 113
     total: 2470
+  43.9.2:
+    chromium: 150.0.7871.250
+    critical: 326
+    high: 1026
+    medium: 1005
+    low: 113
+    total: 2470
   44.0.0:
     chromium: 152.0.7977.54
     critical: 260
@@ -10556,6 +10563,13 @@ by_electron:
     medium: 587
     low: 64
     total: 1666
+  44.12.2:
+    chromium: 152.0.7977.169
+    critical: 206
+    high: 809
+    medium: 587
+    low: 64
+    total: 1666
   45.0.0:
     chromium: 156.0.8078.48
     critical: 75
@@ -10655,6 +10669,13 @@ by_electron:
     low: 23
     total: 506
   45.6.1:
+    chromium: 156.0.8078.129
+    critical: 59
+    high: 246
+    medium: 178
+    low: 23
+    total: 506
+  45.6.2:
     chromium: 156.0.8078.129
     critical: 59
     high: 246
