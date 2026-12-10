@@ -98,3 +98,13 @@ evidence:
   source: https://github.com/tareqimbasher/NetPad/releases/download/v0.12.0/netpad-0.12.0-linux-x86_64.rpm
   found_in: netpad-0.12.0-linux-x86_64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.2.0
+  source: https://github.com/tareqimbasher/NetPad/releases/download/v0.12.0/netpad-0.12.0-linux-x86_64.rpm
+  found_in: netpad-0.12.0-linux-x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 36.2.0@v0.12.0
+we_checked: 0d560dd25024

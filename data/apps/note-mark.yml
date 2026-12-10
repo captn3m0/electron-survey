@@ -37,3 +37,13 @@ downloads:
   url: https://github.com/AbdulDevHub/NoteMark/releases/download/v2.0.0/NoteMark-2.0.0-x64.dmg.blockmap
 - name: NoteMark-2.0.0-x86_64.AppImage
   url: https://github.com/AbdulDevHub/NoteMark/releases/download/v2.0.0/NoteMark-2.0.0-x86_64.AppImage
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/AbdulDevHub/NoteMark/releases/download/v2.0.0/NoteMark-2.0.0-x86_64.AppImage
+  found_in: NoteMark-2.0.0-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 45.2.3@v2.0.0
+we_checked: 97aaad79733b

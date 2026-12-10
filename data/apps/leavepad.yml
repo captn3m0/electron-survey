@@ -43,7 +43,7 @@ evidence:
   source: https://github.com/kaishuu0123/leavepad/releases/download/v2.10.7/leavepad-2.10.7.AppImage
   found_in: leavepad-2.10.7.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 emudhra:
   status: blocked
   found: 8

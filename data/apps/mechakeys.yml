@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mechakeys-bin: 2.0.6-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.2.3
+  source: https://github.com/robolab-io/mechakeys-distro/releases/download/v2.0.6/MechaKeys-2.0.6.AppImage
+  found_in: MechaKeys-2.0.6.AppImage
+  checked: '2026-12-10'
+  checked_for: 12.2.3@
+we_checked: c03d414a356c

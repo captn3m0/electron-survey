@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   luminary-bin: 0.1.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/nascarjake/luminary/releases/download/v0.1.2/Luminary_0.1.2_arm64.deb
+  found_in: Luminary_0.1.2_arm64.deb
+  checked: '2026-12-10'
+  checked_for: 28.3.3@
+we_checked: e20d06c9bdf5

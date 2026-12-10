@@ -54,3 +54,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/MCDFsteve/NipaPlay
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.3.0
+  source: https://github.com/MCDFsteve/NipaPlay/releases/download/1.7.0/NipaPlay-1.7.0-linux-arm64.zip
+  found_in: NipaPlay-1.7.0-linux-arm64.zip
+  checked: '2026-12-10'
+  checked_for: 29.3.0@1.7.0
+we_checked: 168ebac15d71

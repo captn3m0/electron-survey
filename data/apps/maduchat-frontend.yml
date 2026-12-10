@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   maduchat-frontend-bin: 1.2.1-7
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.2.4
+  source: https://github.com/Madu-de/MaduChat/releases/download/v1.2.1/maduchat-frontend-1.2.1-linux-arm64.zip
+  found_in: maduchat-frontend-1.2.1-linux-arm64.zip
+  checked: '2026-12-10'
+  checked_for: 26.2.4@v1.2.1
+we_checked: 497ef49579bd

@@ -17,3 +17,13 @@ evidence:
   source: https://www.oculus.com/x2asset/electron-apps/odh/39d919119a63419159e7dce344162dfb/Meta%20Quest%20Developer%20Hub-6.4.1.zip
   found_in: Meta%20Quest%20Developer%20Hub-6.4.1.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.1.1
+  source: https://www.oculus.com/x2asset/electron-apps/odh/39d919119a63419159e7dce344162dfb/Meta%20Quest%20Developer%20Hub-6.4.1.zip
+  found_in: Meta%20Quest%20Developer%20Hub-6.4.1.zip
+  checked: '2026-12-10'
+  checked_for: 32.1.1@
+we_checked: 51a1b0fc8946

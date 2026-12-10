@@ -6,6 +6,6 @@ name: Metronome
 downloads:
 - url: https://github.com/afractal/metronome-app/releases/download/1.0.60/Metronome-v1.0.60.exe
   name: Metronome-v1.0.60.exe
-we_tried: we1.2.1+p1:urls:824862dbf9b7
+we_tried: we1.2.1+p2:urls:824862dbf9b7
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

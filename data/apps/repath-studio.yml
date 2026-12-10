@@ -3,28 +3,28 @@ name: Repath Studio
 website: https://repath.studio/
 aur:
 - repath-studio-bin
-electron: 45.3.3
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/repath-studio/repath-studio/releases/download/v0.4.30/repath-studio-linux.AppImage
+  source: https://github.com/repath-studio/repath-studio/releases/download/v0.4.31/repath-studio-linux.AppImage
   found_in: repath-studio-linux.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/repath-studio/repath-studio/releases/download/v0.4.30/repath-studio-linux.AppImage
+- url: https://github.com/repath-studio/repath-studio/releases/download/v0.4.31/repath-studio-linux.AppImage
   name: repath-studio-linux.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  repath-studio-bin: 0.4.30-1
+  repath-studio-bin: 0.4.31-1
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.3.3
-  source: https://github.com/repath-studio/repath-studio/releases/download/v0.4.30/repath-studio-linux.AppImage
+  electron: 45.5.0
+  source: https://github.com/repath-studio/repath-studio/releases/download/v0.4.31/repath-studio-linux.AppImage
   found_in: repath-studio-linux.AppImage
-  checked: '2026-12-07'
-  checked_for: 45.3.3@
-we_checked: 64f135e7f622
+  checked: '2026-12-10'
+  checked_for: 45.5.0@
+we_checked: 3b015deafc14

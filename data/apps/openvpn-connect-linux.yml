@@ -4,7 +4,7 @@ website: https://github.com/dresden196/openvpn-connect-linux
 repository: https://github.com/dresden196/openvpn-connect-linux
 aur:
 - openvpn-connect-linux
-electron: 37.10.3
+electron: 44.5.1
 method: which-electron-rg
 latest: v3.8.2
 src: https://github.com/dresden196/openvpn-connect-linux/archive/refs/tags/v3.8.2.zip
@@ -17,7 +17,17 @@ downloads:
   url: https://github.com/dresden196/openvpn-connect-linux/releases/download/v3.8.2/openvpn-connect-linux-3.8.2-x86_64.rpm
 evidence:
   kind: binary
-  source: https://github.com/dresden196/openvpn-connect-linux/releases/download/v3.8.0/openvpn-connect-linux-3.8.0-x86_64.AppImage
-  found_in: openvpn-connect-linux-3.8.0-x86_64.AppImage
+  source: https://github.com/dresden196/openvpn-connect-linux/releases/download/v3.8.2/openvpn-connect-linux-3.8.2-x86_64.rpm
+  found_in: openvpn-connect-linux-3.8.2-x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-10-06'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.5.1
+  source: https://github.com/dresden196/openvpn-connect-linux/releases/download/v3.8.2/openvpn-connect-linux-3.8.2-x86_64.rpm
+  found_in: openvpn-connect-linux-3.8.2-x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 44.5.1@v3.8.2
+we_checked: 1eb3fdb0de8b

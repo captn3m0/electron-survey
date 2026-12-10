@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   monit-bin: 0.8.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.4.4
+  source: https://github.com/fzf404/Monit/releases/download/v0.8.1/Monit-0.8.1-linux-x86_64.AppImage
+  found_in: Monit-0.8.1-linux-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 21.4.4@
+we_checked: a7eb7b24a181

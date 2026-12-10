@@ -3,12 +3,12 @@ name: Neanes
 website: https://danielgarthur.github.io/neanes/
 aur:
 - neanes-bin
-electron: 43.1.0
+electron: 45.5.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/neanes/neanes/releases/download/v0.5.45/Neanes-0.5.45-arm64.AppImage
-  found_in: Neanes-0.5.45-arm64.AppImage
+  source: https://github.com/neanes/neanes/releases/download/v0.5.61/Neanes-0.5.61-arm64.AppImage
+  found_in: Neanes-0.5.61-arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/neanes/neanes/releases/download/v0.5.61/Neanes-0.5.61-arm64.AppImage
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   neanes-bin: 0.5.61-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/neanes/neanes/releases/download/v0.5.61/Neanes-0.5.61-arm64.AppImage
+  found_in: Neanes-0.5.61-arm64.AppImage
+  checked: '2026-12-10'
+  checked_for: 45.5.0@
+we_checked: e2379a78f0c4

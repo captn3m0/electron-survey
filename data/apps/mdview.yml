@@ -63,3 +63,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mdview-bin: 4.0.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.6.1
+  source: https://github.com/c3er/mdview/releases/download/v4.0.1/mdview-4.0.1-x86_64.AppImage
+  found_in: mdview-4.0.1-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 40.6.1@v4.0.2
+we_checked: 13fd40d4bc83

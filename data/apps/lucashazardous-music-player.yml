@@ -40,3 +40,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/LucasHazardous/music-player
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.3.0
+  source: https://github.com/LucasHazardous/music-player/releases/download/v2.12.5/music-player-2.12.5.AppImage
+  found_in: music-player-2.12.5.AppImage
+  checked: '2026-12-10'
+  checked_for: 26.3.0@v2.12.5
+we_checked: d6a7b4db64d6

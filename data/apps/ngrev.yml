@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ngrev-bin: 0.0.35-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.0.3
+  source: https://github.com/mgechev/ngrev/releases/download/v0.0.35/ngrev-0.0.35.AppImage
+  found_in: ngrev-0.0.35.AppImage
+  checked: '2026-12-10'
+  checked_for: 11.0.3@v0.0.35
+we_checked: dbffbc900ec0

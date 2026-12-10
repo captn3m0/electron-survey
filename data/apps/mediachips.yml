@@ -43,7 +43,7 @@ downloads:
   checksum: 2a68abb3823662746df5c1cbee746d9b35116dfdd8fca26699646a2ebb1bbf11
 - name: SHA256SUMS.txt
   url: https://github.com/fupdec/MediaChips/releases/download/v3.3.0/SHA256SUMS.txt
-electron: 42.5.0
+electron: 42.11.18
 method: which-electron-rg
 aur:
 - mediachips-bin
@@ -51,10 +51,10 @@ name: mediaChips
 electron_src: https://github.com/fupdec/mediaChips/archive/refs/tags/v1.5.0.zip
 evidence:
   kind: binary
-  source: https://github.com/fupdec/mediaChips/releases/download/v1.3.4/MediaChips.v1.3.4.Linux.AppImage
-  found_in: MediaChips.v1.3.4.Linux.AppImage
+  source: https://github.com/fupdec/mediaChips/releases/download/v3.3.0/MediaChips.v3.3.0.Linux.AppImage
+  found_in: MediaChips.v3.3.0.Linux.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/fupdec/mediaChips/releases/download/v3.3.0/MediaChips.v3.3.0.Linux.AppImage
   name: MediaChips.v3.3.0.Linux.AppImage
@@ -62,3 +62,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mediachips-bin: 3.3.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.18
+  source: https://github.com/fupdec/mediaChips/releases/download/v3.3.0/MediaChips.v3.3.0.Linux.AppImage
+  found_in: MediaChips.v3.3.0.Linux.AppImage
+  checked: '2026-12-10'
+  checked_for: 42.11.18@v3.3.0
+we_checked: 6a0edfddd775

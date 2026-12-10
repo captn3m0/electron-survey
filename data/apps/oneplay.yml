@@ -17,3 +17,13 @@ evidence:
   found_in: Oneplay-1.1.1-mac.zip
   signal: which-electron rg signal
 last_commit: '2026-07-15'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.2.0
+  source: https://github.com/ndungtse/oneplay_desktop_app/releases/download/macos_v1.1.1/Oneplay-1.1.1-mac.zip
+  found_in: Oneplay-1.1.1-mac.zip
+  checked: '2026-12-10'
+  checked_for: 21.2.0@macos_v1.1.1
+we_checked: 1c83887262c7

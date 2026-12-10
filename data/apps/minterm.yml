@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   minterm-bin: 1.0.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.2.8
+  source: https://github.com/peace317/minterm/releases/download/release%2F1.0.0/MinTerm-1.0.0.AppImage
+  found_in: MinTerm-1.0.0.AppImage
+  checked: '2026-12-10'
+  checked_for: 16.2.8@release/1.0.0
+we_checked: fdd8d2347c84

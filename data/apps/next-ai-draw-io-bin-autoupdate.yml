@@ -6,7 +6,7 @@ aur:
 - next-ai-draw-io-bin-autoupdate
 additionalAUR:
 - next-ai-draw-io-bin
-electron: 39.2.7
+electron: 45.2.3
 method: which-electron-rg
 latest: v0.5.2
 src: https://github.com/DayuanJiang/next-ai-draw-io/archive/refs/tags/v0.5.2.zip
@@ -51,7 +51,17 @@ downloads:
   url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io.Setup.0.5.2.exe
 evidence:
   kind: binary
-  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.4.16/next-ai-draw-io-0.4.16.aarch64.rpm
-  found_in: next-ai-draw-io-0.4.16.aarch64.rpm
+  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
+  found_in: next-ai-draw-io-0.5.2.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-09'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
+  found_in: next-ai-draw-io-0.5.2.aarch64.rpm
+  checked: '2026-12-10'
+  checked_for: 45.2.3@v0.5.2
+we_checked: ccab5b84b917

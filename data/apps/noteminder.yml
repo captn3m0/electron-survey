@@ -29,8 +29,8 @@ downloads:
   url: https://github.com/hypn05/NoteMinder/releases/download/v1.4.2/noteminder_1.4.2_arm64.deb
 evidence:
   kind: binary
-  source: https://github.com/hypn05/NoteMinder/releases/download/v1.1.6/NoteMinder-1.1.6-arm64.AppImage
-  found_in: NoteMinder-1.1.6-arm64.AppImage
+  source: https://github.com/hypn05/NoteMinder/releases/download/v1.4.2/noteminder-1.4.2.aarch64.rpm
+  found_in: noteminder-1.4.2.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-08-19'
 aur_downloads:
@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   noteminder-bin: 1.4.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.3.11
+  source: https://github.com/hypn05/NoteMinder/releases/download/v1.4.2/noteminder-1.4.2.aarch64.rpm
+  found_in: noteminder-1.4.2.aarch64.rpm
+  checked: '2026-12-10'
+  checked_for: 27.3.11@v1.4.2
+we_checked: 5434dcc4832c

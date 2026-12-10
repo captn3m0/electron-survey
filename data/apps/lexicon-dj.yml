@@ -13,7 +13,7 @@ downloads:
   version: 1.11.10
 electron: 32.3.3
 method: which-electron-rg
-brew_installs: 10
+brew_installs: 100
 evidence:
   kind: binary
   source: https://update.rekord.cloud/releases/lexicon/latest/lexicon-1.12.9-mac-aarch64.zip

@@ -41,3 +41,13 @@ prefer_reason: no usable cask; the AUR -bin package (owa-desktop-bin) repackages
   vendor binary
 aur_bin_versions:
   owa-desktop-bin: 1.0.1-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.1
+  source: https://github.com/mikepruett3/owa-desktop/releases/download/v1.0.1/owa-desktop-1.0.1-1.x86_64.rpm
+  found_in: owa-desktop-1.0.1-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 25.3.1@v1.0.1
+we_checked: c5c58c35e5fa

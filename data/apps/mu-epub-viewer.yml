@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mu-epub-viewer-bin: 1.1.4-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.0.4
+  source: https://github.com/azu/mu-epub-reader/releases/download/v1.1.4/mu-epub-viewer-1.1.4.AppImage
+  found_in: mu-epub-viewer-1.1.4.AppImage
+  checked: '2026-12-10'
+  checked_for: 16.0.4@v1.1.4
+we_checked: 09d72aacf6ff

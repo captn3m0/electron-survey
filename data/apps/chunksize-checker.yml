@@ -28,7 +28,7 @@ evidence:
   source: https://github.com/yuma-shintani/chunksize-checker/releases/download/v0.0.5/Chunk-Size-Checker-0.0.5-win.zip
   found_in: Chunk-Size-Checker-0.0.5-win.zip
   signal: which-electron rg signal
-last_commit: '2026-12-03'
+last_commit: '2026-12-09'
 emudhra:
   status: missing
   found: 0

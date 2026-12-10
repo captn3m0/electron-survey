@@ -23,7 +23,7 @@ packages:
   format: deb
   os: linux
   arch: x64
-electron: 39.2.4
+electron: 42.11.18
 method: which-electron-rg
 latest: v1.7.2
 src: https://github.com/MoeKoeMusic/MoeKoeMusic/archive/refs/tags/v1.7.2.zip
@@ -61,6 +61,16 @@ downloads:
 last_commit: '2026-12-05'
 evidence:
   kind: binary
-  source: https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.6.9/MoeKoe_Music_v1.6.9-x86_64.AppImage
-  found_in: MoeKoe_Music_v1.6.9-x86_64.AppImage
+  source: https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.7.2/MoeKoe_Music_v1.7.2-x86_64.AppImage
+  found_in: MoeKoe_Music_v1.7.2-x86_64.AppImage
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 42.11.18
+  source: https://github.com/MoeKoeMusic/MoeKoeMusic/releases/download/v1.7.2/MoeKoe_Music_v1.7.2-x86_64.AppImage
+  found_in: MoeKoe_Music_v1.7.2-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 42.11.18@v1.7.2
+we_checked: e9cfd34801a8

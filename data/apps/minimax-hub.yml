@@ -19,3 +19,13 @@ aur_downloads:
   name: MiniMax%20Hub-2.0.2-arm64-mac.zip
   arch: aarch64
   source: aur-bin
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.0
+  source: https://filecdn.minimax.chat/public/minimax-hub/release/domestic/builds/2.0.2/hilo-desktop-714/MiniMax%20Hub-2.0.2-mac.zip
+  found_in: MiniMax%20Hub-2.0.2-mac.zip
+  checked: '2026-12-10'
+  checked_for: 43.1.0@
+we_checked: 8850817183e9

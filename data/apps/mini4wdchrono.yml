@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mini4wdchrono-bin: 0.18.1-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 9.4.4
+  source: https://github.com/Pimentoso/mini4wdchrono/releases/download/v0.18.1/Mini4wdChrono-linux-x64.zip
+  found_in: Mini4wdChrono-linux-x64.zip
+  checked: '2026-12-10'
+  checked_for: 9.4.4@v0.21.0
+we_checked: 03e87f9bc2c9

@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   magicavoxel-launcher-bin: 1.0.2-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.1.0
+  source: https://github.com/Kan-A-Pesh/magicavoxel-launcher/releases/download/v1.0.2/magicavoxel-launcher-1.0.2-1.x86_64.rpm
+  found_in: magicavoxel-launcher-1.0.2-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 30.1.0@v1.0.2
+we_checked: 96ea47cd72e3

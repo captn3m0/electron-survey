@@ -19,3 +19,13 @@ evidence:
   found_in: MacChatGPT-silicon.dmg
   signal: which-electron rg signal
 last_commit: '2023-09-06'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.1.0
+  source: https://github.com/justinhartman/MacChatGPT/releases/download/1.0.0/MacChatGPT-silicon.dmg
+  found_in: MacChatGPT-silicon.dmg
+  checked: '2026-12-10'
+  checked_for: 23.1.0@1.0.0
+we_checked: d71593fd7056

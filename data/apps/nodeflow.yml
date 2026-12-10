@@ -28,3 +28,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/maxnth/NodeFlow
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.1
+  source: https://github.com/maxnth/NodeFlow/releases/download/0.0.2-alpha/NodeFlow-0.0.2.AppImage
+  found_in: NodeFlow-0.0.2.AppImage
+  checked: '2026-12-10'
+  checked_for: 23.3.1@
+we_checked: 32ab01a99907

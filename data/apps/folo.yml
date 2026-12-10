@@ -63,7 +63,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.18.0/Folo-1.18.0-linux-x64.deb
   name: Folo-1.18.0-linux-x64.deb

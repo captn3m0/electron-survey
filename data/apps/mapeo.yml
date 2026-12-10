@@ -15,6 +15,6 @@ aur_downloads:
   name: Install_Mapeo_v5.6.4_linux.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:b08aac8f3c58
+we_tried: we1.2.1+p2:urls:b08aac8f3c58
 aur_bin_versions:
   mapeo-desktop-bin: 5.6.4-1

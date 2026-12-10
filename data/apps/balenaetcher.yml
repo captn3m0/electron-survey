@@ -65,25 +65,23 @@ downloads:
   url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Linux.x64.txt
 - name: SHA256SUMS.Windows.x64.txt
   url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Windows.x64.txt
-electron: 37.2.4
+electron: 44.9.1
 method: which-electron-rg
 latest: v2.1.12
 src: https://github.com/balena-io/etcher/archive/refs/tags/v2.1.12.zip
 evidence:
   kind: binary
-  source: https://github.com/balena-io/etcher/releases/download/v2.1.6/balena-etcher-2.1.6-1.x86_64.rpm
-  found_in: balena-etcher-2.1.6-1.x86_64.rpm
+  source: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm
+  found_in: balena-etcher-2.1.12-1.x86_64.rpm
   signal: which-electron rg signal
-homepage: true
-brew_installs: 10000
 last_commit: '2026-12-07'
-we_checked: 7637bf489ae2
+we_checked: d19e7e4672fa
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 4.0.4
-  source: https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9-arm64.dmg
-  found_in: balenaEtcher-2.1.9-arm64.dmg
-  checked: '2026-12-08'
-  checked_for: 37.2.4@v2.1.12
+  electron: 44.9.1
+  source: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm
+  found_in: balena-etcher-2.1.12-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 44.9.1@v2.1.12

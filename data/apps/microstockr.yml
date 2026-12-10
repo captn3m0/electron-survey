@@ -9,10 +9,20 @@ downloads:
   name: MicrostockrSetup.exe
 - url: https://microstockr.com/downloads/Microstockr-mac.zip
   name: Microstockr-mac.zip
-electron: 42.1.0
+electron: 43.3.0
 method: which-electron-rg
 evidence:
   kind: binary
   source: https://microstockr.com/downloads/Microstockr-mac.zip
   found_in: Microstockr-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.3.0
+  source: https://microstockr.com/downloads/Microstockr-mac.zip
+  found_in: Microstockr-mac.zip
+  checked: '2026-12-10'
+  checked_for: 43.3.0@
+we_checked: bb2aafc01b61

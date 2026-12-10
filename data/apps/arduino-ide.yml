@@ -48,7 +48,7 @@ evidence:
 homepage: true
 aur_votes: 1
 brew_installs: 10000
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 emudhra:
   status: missing
   found: 0

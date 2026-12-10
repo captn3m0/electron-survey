@@ -31,6 +31,6 @@ emudhra:
   electron: 4.0.6
   source: https://github.com/liberodark/ODrive/releases/download/0.2.1/OpenDrive.0.2.1.AppImage
   found_in: OpenDrive.0.2.1.AppImage
-  checked: '2026-12-04'
+  checked: '2026-12-10'
   checked_for: 4.0.6@0.2.1
-we_checked: fcdc339b5d5b
+we_checked: c5d6620c6383

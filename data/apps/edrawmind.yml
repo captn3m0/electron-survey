@@ -12,7 +12,7 @@ downloads:
 - url: https://download.wondershare.com/cbs_down/edrawmind_13.0.16_full5378.zip
   name: edrawmind_13.0.16_full5378.zip
   version: 13.0.16
-brew_installs: 100
+brew_installs: 10
 we_tried: we1.2.1+p2:urls:b9324e125aa9
 aur_downloads:
 - url: https://download.edrawsoft.com/edrawmind-x86_64.deb

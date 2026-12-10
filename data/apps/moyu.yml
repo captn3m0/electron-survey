@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   moyu-bin: 0.8.0_beta-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.2
+  source: https://github.com/trueleaf/moyu/releases/download/0.8.0-beta/moyu-0.8.0.AppImage
+  found_in: moyu-0.8.0.AppImage
+  checked: '2026-12-10'
+  checked_for: 13.6.2@
+we_checked: 69ce186b1de4

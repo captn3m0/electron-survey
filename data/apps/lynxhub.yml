@@ -7,7 +7,7 @@ aur:
 additionalAUR:
 - lynxhub-bin
 - lynxhub-git
-electron: 42.5.0
+electron: 45.3.1
 method: which-electron-rg
 latest: V3.7.0
 src: https://github.com/KindaBrazy/LynxHub/archive/refs/tags/V3.7.0.zip
@@ -66,7 +66,17 @@ downloads:
   url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_x64-Setup.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.5.5/LynxHub-V3.5.5-linux_aarch64.rpm
-  found_in: LynxHub-V3.5.5-linux_aarch64.rpm
+  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_aarch64.rpm
+  found_in: LynxHub-V3.7.0-linux_aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-08'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.1
+  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_aarch64.rpm
+  found_in: LynxHub-V3.7.0-linux_aarch64.rpm
+  checked: '2026-12-10'
+  checked_for: 45.3.1@V3.7.0
+we_checked: 8cb8d32fa2e5

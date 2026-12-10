@@ -41,7 +41,7 @@ packages:
 name: Postman
 evidence:
   kind: binary
-  source: https://dl.pstmn.io/download/version/12.40.1/osx_arm64
+  source: https://dl.pstmn.io/download/version/12.40.2/osx_arm64
   found_in: osx_arm64
   signal: which-electron rg signal
 homepage: true
@@ -81,11 +81,11 @@ emudhra:
   found: 0
   of: 8
   electron: 38.8.6
-  source: https://dl.pstmn.io/download/version/12.40.1/osx_arm64
+  source: https://dl.pstmn.io/download/version/12.40.2/osx_arm64
   found_in: osx_arm64
-  checked: '2026-12-09'
+  checked: '2026-12-10'
   checked_for: 38.8.6@
-we_checked: b4592676b721
+we_checked: 01308a2235a9
 prefer: homebrew
 prefer_reason: cask postman ships the vendor's own macOS build; the AUR Electron dependency
   was an older major

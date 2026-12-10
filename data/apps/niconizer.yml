@@ -20,7 +20,7 @@ evidence:
   source: https://github.com/matzkoh/niconizer/releases/download/v2.0.155/niconizer-darwin-x64.zip
   found_in: niconizer-darwin-x64.zip
   signal: which-electron rg signal (2 signals agreed)
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/matzkoh/niconizer/releases/download/v2.0.155/niconizer-linux-x64.zip
   name: niconizer-linux-x64.zip
@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   niconizer-bin: 2.0.155-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.6
+  source: https://github.com/matzkoh/niconizer/releases/download/v2.0.155/niconizer-darwin-x64.zip
+  found_in: niconizer-darwin-x64.zip
+  checked: '2026-12-10'
+  checked_for: 37.2.6@v2.0.155
+we_checked: 19e51905c699

@@ -1,25 +1,25 @@
 id: display-dj
 repository: https://github.com/synle/display-dj
 website: https://github.com/synle/display-dj
-latest: v12.7.1
-src: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
+latest: v12.8.0
+src: https://github.com/synle/display-dj/archive/refs/tags/v12.8.0.zip
 downloads:
-- name: Display.DJ_12.7.1_aarch64.AppImage
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_aarch64.AppImage
-- name: Display.DJ_12.7.1_aarch64.dmg
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_aarch64.dmg
-- name: Display.DJ_12.7.1_amd64.AppImage
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_amd64.AppImage
-- name: Display.DJ_12.7.1_amd64.deb
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_amd64.deb
-- name: Display.DJ_12.7.1_arm64-setup.exe
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_arm64-setup.exe
-- name: Display.DJ_12.7.1_arm64.deb
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_arm64.deb
-- name: Display.DJ_12.7.1_x64-setup.exe
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_x64-setup.exe
-- name: Display.DJ_12.7.1_x64.dmg
-  url: https://github.com/synle/display-dj/releases/download/v12.7.1/Display.DJ_12.7.1_x64.dmg
+- name: Display.DJ_12.8.0_aarch64.AppImage
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_aarch64.AppImage
+- name: Display.DJ_12.8.0_aarch64.dmg
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_aarch64.dmg
+- name: Display.DJ_12.8.0_amd64.AppImage
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_amd64.AppImage
+- name: Display.DJ_12.8.0_amd64.deb
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_amd64.deb
+- name: Display.DJ_12.8.0_arm64-setup.exe
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_arm64-setup.exe
+- name: Display.DJ_12.8.0_arm64.deb
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_arm64.deb
+- name: Display.DJ_12.8.0_x64-setup.exe
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_x64-setup.exe
+- name: Display.DJ_12.8.0_x64.dmg
+  url: https://github.com/synle/display-dj/releases/download/v12.8.0/Display.DJ_12.8.0_x64.dmg
 electron: 19.1.9
 method: src-range-guess
 aur: false
@@ -29,7 +29,7 @@ evidence:
   found_in: display-dj-1.11.8/package.json
   signal: no lockfile; range "^19.0.2" resolved to its highest known match
   source: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
-last_commit: '2026-11-18'
+last_commit: '2026-12-10'
 we_tried: we1.2.1+p1:v12.7.1
 electron_src: https://github.com/synle/display-dj/archive/refs/tags/v12.7.1.zip
 prefer: source

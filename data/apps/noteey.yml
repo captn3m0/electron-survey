@@ -27,8 +27,18 @@ electron: 31.1.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/andyyoungm/muenzo/releases/download/v1.60.1/Noteey-1.60.1.universal.zip
-  found_in: Noteey-1.60.1.universal.zip
+  source: https://github.com/andyyoungm/muenzo/releases/download/v1.64.0/Noteey-1.64.0.universal.zip
+  found_in: Noteey-1.64.0.universal.zip
   signal: which-electron rg signal
 aur_bin_versions:
   noteey-bin: 1.53.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.1.0
+  source: https://github.com/andyyoungm/muenzo/releases/download/v1.64.0/Noteey-1.64.0.universal.zip
+  found_in: Noteey-1.64.0.universal.zip
+  checked: '2026-12-10'
+  checked_for: 31.1.0@v1.64.0
+we_checked: 930534ef78d1

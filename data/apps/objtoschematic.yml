@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   objtoschematic-bin: 0.7.1-13
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/LucasDower/ObjToSchematic/releases/download/v0.7.1/ObjToSchematic-0.7.1-linux-x64.zip
+  found_in: ObjToSchematic-0.7.1-linux-x64.zip
+  checked: '2026-12-10'
+  checked_for: 13.6.9@
+we_checked: 85c90b344402

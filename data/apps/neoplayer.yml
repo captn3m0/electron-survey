@@ -15,6 +15,6 @@ aur_downloads:
   name: neoplayer-linux-v1.5.5.zip
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:fa619f6a152f
+we_tried: we1.2.1+p2:urls:fa619f6a152f
 aur_bin_versions:
   neoplayer-bin: 1.5.5-1

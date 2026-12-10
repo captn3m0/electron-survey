@@ -12,7 +12,7 @@ electron: 37.10.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://releases.bootstrapstudio.io/9.0.1/Bootstrap%20Studio%20(arm64).dmg
+  source: https://releases.bootstrapstudio.io/9.0.3/Bootstrap%20Studio%20(arm64).dmg
   found_in: Bootstrap%20Studio%20(arm64).dmg
   signal: which-electron rg signal
 aur_votes: 10
@@ -22,8 +22,8 @@ emudhra:
   found: 0
   of: 8
   electron: 37.10.3
-  source: https://releases.bootstrapstudio.io/9.0.1/Bootstrap%20Studio%20(arm64).dmg
+  source: https://releases.bootstrapstudio.io/9.0.3/Bootstrap%20Studio%20(arm64).dmg
   found_in: Bootstrap%20Studio%20(arm64).dmg
-  checked: '2026-12-03'
+  checked: '2026-12-10'
   checked_for: 37.10.3@
-we_checked: fa2c7c9ed596
+we_checked: fc112ba1235b

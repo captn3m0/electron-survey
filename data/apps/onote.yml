@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   onote-bin: 0.11.0-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.8
+  source: https://github.com/pansinm/ONote/releases/download/v0.11.0/ONote-linux-x86_64-0.11.0.rpm
+  found_in: ONote-linux-x86_64-0.11.0.rpm
+  checked: '2026-12-10'
+  checked_for: 25.9.8@v0.11.0
+we_checked: 59e95ad526b7

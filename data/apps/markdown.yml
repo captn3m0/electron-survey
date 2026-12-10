@@ -28,3 +28,13 @@ evidence:
   found_in: MarkdownEditor-6.1.0.AppImage
   signal: which-electron fingerprint signal (2 signals agreed)
 last_commit: '2020-07-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 6.0.11
+  source: https://github.com/JP1016/Markdown-Electron/releases/download/1/MarkdownEditor-6.1.0.AppImage
+  found_in: MarkdownEditor-6.1.0.AppImage
+  checked: '2026-12-10'
+  checked_for: 6.0.11@1
+we_checked: 29626c0991b6
