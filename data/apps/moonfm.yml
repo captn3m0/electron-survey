@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   moonfm-bin: 5.0.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.4.0
+  source: https://moon.fm/dist/MoonFM-5.0.3-x86_64.AppImage
+  found_in: MoonFM-5.0.3-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 26.4.0@
+we_checked: 833a9f5066b5

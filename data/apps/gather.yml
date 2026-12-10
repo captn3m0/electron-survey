@@ -47,12 +47,16 @@ downloads:
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest-mac.yml-backup-2026-12-07T19.34.33.907Z
 - name: latest-mac.yml-backup-2026-12-08T21.43.35.689Z
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest-mac.yml-backup-2026-12-08T21.43.35.689Z
+- name: latest-mac.yml-backup-2026-12-09T16.58.03.007Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest-mac.yml-backup-2026-12-09T16.58.03.007Z
 - name: latest.yml
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml
 - name: latest.yml-backup-2026-12-07T19.34.33.903Z
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml-backup-2026-12-07T19.34.33.903Z
 - name: latest.yml-backup-2026-12-08T21.43.35.686Z
   url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml-backup-2026-12-08T21.43.35.686Z
+- name: latest.yml-backup-2026-12-09T16.58.02.835Z
+  url: https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/latest.yml-backup-2026-12-09T16.58.02.835Z
 electron: 45.6.0
 method: which-electron-rg
 latest: v1.44.2

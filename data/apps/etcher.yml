@@ -59,3 +59,15 @@ downloads:
   url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Linux.x64.txt
 - name: SHA256SUMS.Windows.x64.txt
   url: https://github.com/balena-io/etcher/releases/download/v2.1.12/SHA256SUMS.Windows.x64.txt
+homebrew: etcher
+homepage: true
+brew_installs: 10000
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.4
+  source: https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-linux-x64-2.1.4.zip
+  found_in: balenaEtcher-linux-x64-2.1.4.zip
+  checked: '2026-12-10'
+  checked_for: 37.2.4@v2.1.12

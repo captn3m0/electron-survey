@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mic-mutebar-bin: 1.4.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.5.0
+  source: https://github.com/azu/mic-mutebar/releases/download/v1.4.1/mic-mutebar-1.4.1-1.x86_64.rpm
+  found_in: mic-mutebar-1.4.1-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 25.5.0@v1.4.1
+we_checked: 40b834c4c246

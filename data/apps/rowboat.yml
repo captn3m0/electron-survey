@@ -38,11 +38,11 @@ method: which-electron-rg
 latest: v1.1.4
 src: https://github.com/rowboatlabs/rowboat/archive/refs/tags/v1.1.4.zip
 brew_installs: 100
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 evidence:
   kind: binary
-  source: https://github.com/rowboatlabs/rowboat/releases/download/v1.0.9/Rowboat-darwin-arm64-1.0.9.zip
-  found_in: Rowboat-darwin-arm64-1.0.9.zip
+  source: https://github.com/rowboatlabs/rowboat/releases/download/v1.1.4/Rowboat-darwin-arm64-1.1.4.zip
+  found_in: Rowboat-darwin-arm64-1.1.4.zip
   signal: which-electron rg signal
 aur:
 - rowboat-bin
@@ -58,8 +58,8 @@ emudhra:
   found: 0
   of: 8
   electron: 39.2.7
-  source: https://github.com/rowboatlabs/rowboat/releases/download/v1.0.9/Rowboat-darwin-arm64-1.0.9.zip
-  found_in: Rowboat-darwin-arm64-1.0.9.zip
-  checked: '2026-12-09'
+  source: https://github.com/rowboatlabs/rowboat/releases/download/v1.1.4/Rowboat-darwin-arm64-1.1.4.zip
+  found_in: Rowboat-darwin-arm64-1.1.4.zip
+  checked: '2026-12-10'
   checked_for: 39.2.7@v1.1.4
-we_checked: 3998b2cf3706
+we_checked: 0d9b063159e0

@@ -44,7 +44,7 @@ downloads:
   url: https://github.com/patrikx3/redis-ui/releases/download/v2026.10.100/p3x-redis-ui_2026.10.100_amd64.deb
 - name: p3x-redis-ui_2026.10.100_arm64.deb
   url: https://github.com/patrikx3/redis-ui/releases/download/v2026.10.100/p3x-redis-ui_2026.10.100_arm64.deb
-electron: 41.1.1
+electron: 44.1.1
 method: which-electron-rg
 aur:
 - p3x-redis-ui-bin
@@ -52,8 +52,8 @@ name: P3X Redis UI
 electron_src: https://github.com/patrikx3/redis-ui/archive/refs/tags/v2026.4.3014.zip
 evidence:
   kind: binary
-  source: https://github.com/patrikx3/onenote/releases/download/v2026.4.132/p3x-onenote-2026.4.132.aarch64.rpm
-  found_in: p3x-onenote-2026.4.132.aarch64.rpm
+  source: https://github.com/patrikx3/redis-ui/releases/download/v2026.10.100/p3x-redis-ui-2026.10.100.aarch64.rpm
+  found_in: p3x-redis-ui-2026.10.100.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-09-02'
 aur_downloads:
@@ -74,3 +74,13 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (p3x-redis-ui-bin) repackages
   the vendor binary
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.1.1
+  source: https://github.com/patrikx3/redis-ui/releases/download/v2026.10.100/p3x-redis-ui-2026.10.100.aarch64.rpm
+  found_in: p3x-redis-ui-2026.10.100.aarch64.rpm
+  checked: '2026-12-10'
+  checked_for: 44.1.1@v2026.10.100
+we_checked: f838d6ee6f7e

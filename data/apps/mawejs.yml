@@ -4,7 +4,7 @@ website: https://github.com/mkoskim/mawejs
 repository: https://github.com/mkoskim/mawejs
 aur:
 - mawejs-bin
-electron: 40.8.5
+electron: 41.10.7
 method: which-electron-rg
 latest: v0.30.0
 src: https://github.com/mkoskim/mawejs/archive/refs/tags/v0.30.0.zip
@@ -23,8 +23,8 @@ downloads:
   url: https://github.com/mkoskim/mawejs/releases/download/v0.30.0/mawejs.Setup.0.30.0.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/mkoskim/mawejs/releases/download/v0.25.0/mawejs-0.25.0.AppImage
-  found_in: mawejs-0.25.0.AppImage
+  source: https://github.com/mkoskim/mawejs/releases/download/v0.30.0/mawejs-0.30.0.AppImage
+  found_in: mawejs-0.30.0.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-08'
 aur_downloads:
@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mawejs-bin: 0.30.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.7
+  source: https://github.com/mkoskim/mawejs/releases/download/v0.30.0/mawejs-0.30.0.AppImage
+  found_in: mawejs-0.30.0.AppImage
+  checked: '2026-12-10'
+  checked_for: 41.10.7@v0.30.0
+we_checked: 3fac3d5de03d

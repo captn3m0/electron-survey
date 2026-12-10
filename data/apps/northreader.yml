@@ -16,3 +16,13 @@ evidence:
   source: https://buildserver.futureglobe.de/NorthReader/NorthReaderSetup.dmg
   found_in: NorthReaderSetup.dmg
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 3.0.0
+  source: https://buildserver.futureglobe.de/NorthReader/NorthReaderSetup.dmg
+  found_in: NorthReaderSetup.dmg
+  checked: '2026-12-10'
+  checked_for: 3.0.0@
+we_checked: 2b096260b50a

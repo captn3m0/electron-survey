@@ -88,7 +88,7 @@ evidence:
   source: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-02'
+last_commit: '2026-12-09'
 aur_downloads:
 - url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-linux-aarch64.rpm
   name: SwitchHosts-5.0.3-linux-aarch64.rpm

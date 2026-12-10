@@ -1,35 +1,35 @@
 id: gdevelop
 repository: https://github.com/4ian/GDevelop
 website: https://gdevelop-app.com/
-latest: v5.6.288
-src: https://github.com/4ian/GDevelop/archive/refs/tags/v5.6.288.zip
+latest: v.5.6.289
+src: https://github.com/4ian/GDevelop/archive/refs/tags/v.5.6.289.zip
 downloads:
-- name: GDevelop-5-5.6.288-arm64.AppImage
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-arm64.AppImage
-- name: GDevelop-5-5.6.288-linux.zip
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-linux.zip
-- name: GDevelop-5-5.6.288-universal-mac.zip
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-universal-mac.zip
-- name: GDevelop-5-5.6.288-universal.dmg
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-universal.dmg
-- name: GDevelop-5-5.6.288-universal.dmg.blockmap
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-universal.dmg.blockmap
-- name: GDevelop-5-5.6.288-win.zip
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-win.zip
-- name: GDevelop-5-5.6.288.AppImage
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288.AppImage
-- name: GDevelop-5-Setup-5.6.288.exe
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-Setup-5.6.288.exe
-- name: GDevelop-5-Setup-5.6.288.exe.blockmap
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-Setup-5.6.288.exe.blockmap
+- name: GDevelop-5-5.6.289-arm64.AppImage
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-arm64.AppImage
+- name: GDevelop-5-5.6.289-linux.zip
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-linux.zip
+- name: GDevelop-5-5.6.289-universal-mac.zip
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-universal-mac.zip
+- name: GDevelop-5-5.6.289-universal.dmg
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-universal.dmg
+- name: GDevelop-5-5.6.289-universal.dmg.blockmap
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-universal.dmg.blockmap
+- name: GDevelop-5-5.6.289-win.zip
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289-win.zip
+- name: GDevelop-5-5.6.289.AppImage
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-5.6.289.AppImage
+- name: GDevelop-5-Setup-5.6.289.exe
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-Setup-5.6.289.exe
+- name: GDevelop-5-Setup-5.6.289.exe.blockmap
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/GDevelop-5-Setup-5.6.289.exe.blockmap
 - name: latest-linux-arm64.yml
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/latest-linux-arm64.yml
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/latest-linux.yml
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/latest-mac.yml
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/4ian/GDevelop/releases/download/v5.6.288/latest.yml
+  url: https://github.com/4ian/GDevelop/releases/download/v.5.6.289/latest.yml
 electron: 45.2.3
 method: which-electron-rg
 aur:
@@ -48,7 +48,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-08'
+last_commit: '2026-12-10'
 prefer: homebrew
 prefer_reason: cask gdevelop ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -59,6 +59,6 @@ emudhra:
   electron: 45.2.3
   source: https://github.com/4ian/GDevelop/releases/download/v5.6.288/GDevelop-5-5.6.288-universal.dmg
   found_in: GDevelop-5-5.6.288-universal.dmg
-  checked: '2026-12-03'
-  checked_for: 45.2.3@v5.6.288
-we_checked: 2eafc2a581b0
+  checked: '2026-12-10'
+  checked_for: 45.2.3@v.5.6.289
+we_checked: 1f7ee62005df

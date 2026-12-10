@@ -35,7 +35,7 @@ latest: web-v2026.11.2
 src: https://github.com/bitwarden/clients/archive/refs/tags/web-v2026.11.2.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg

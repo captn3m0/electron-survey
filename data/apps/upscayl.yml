@@ -65,7 +65,7 @@ evidence:
 homepage: true
 aur_votes: 1
 brew_installs: 10000
-last_commit: '2026-12-08'
+last_commit: '2026-12-10'
 prefer: homebrew
 prefer_reason: cask upscayl ships the vendor's own macOS build, so its binary shows
   the Electron actually released

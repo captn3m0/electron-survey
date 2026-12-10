@@ -42,3 +42,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/JustSch/node-snapdrop-electron
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.2.0
+  source: https://github.com/JustSch/node-snapdrop-electron/releases/download/v1.0.4/snapdrop-1.0.4-1.x86_64.rpm
+  found_in: snapdrop-1.0.4-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 21.2.0@v1.0.4
+we_checked: 7d7ef6e294ba

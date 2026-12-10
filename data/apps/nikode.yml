@@ -4,34 +4,33 @@ website: https://github.com/m1z23r/nikode
 repository: https://github.com/m1z23r/nikode
 aur:
 - nikode-bin
-latest: v4.7.3
-src: https://github.com/m1z23r/nikode/archive/refs/tags/v4.7.3.zip
+latest: v4.7.4
+src: https://github.com/m1z23r/nikode/archive/refs/tags/v4.7.4.zip
 downloads:
-- name: Nikode-4.7.3-arm64.dmg
-  url: https://github.com/M1z23R/nikode/releases/download/v4.7.3/Nikode-4.7.3-arm64.dmg
-- name: Nikode-4.7.3.AppImage
-  url: https://github.com/M1z23R/nikode/releases/download/v4.7.3/Nikode-4.7.3.AppImage
-- name: nikode-4.7.3.pacman
-  url: https://github.com/M1z23R/nikode/releases/download/v4.7.3/nikode-4.7.3.pacman
-- name: Nikode.Setup.4.7.3.exe
-  url: https://github.com/M1z23R/nikode/releases/download/v4.7.3/Nikode.Setup.4.7.3.exe
-- name: nikode_4.7.3_amd64.deb
-  url: https://github.com/M1z23R/nikode/releases/download/v4.7.3/nikode_4.7.3_amd64.deb
+- name: Nikode-4.7.4-arm64.dmg
+  url: https://github.com/M1z23R/nikode/releases/download/v4.7.4/Nikode-4.7.4-arm64.dmg
+- name: Nikode-4.7.4.AppImage
+  url: https://github.com/M1z23R/nikode/releases/download/v4.7.4/Nikode-4.7.4.AppImage
+- name: nikode-4.7.4.pacman
+  url: https://github.com/M1z23R/nikode/releases/download/v4.7.4/nikode-4.7.4.pacman
+- name: Nikode.Setup.4.7.4.exe
+  url: https://github.com/M1z23R/nikode/releases/download/v4.7.4/Nikode.Setup.4.7.4.exe
+- name: nikode_4.7.4_amd64.deb
+  url: https://github.com/M1z23R/nikode/releases/download/v4.7.4/nikode_4.7.4_amd64.deb
 electron: 40.4.1
 method: src-package-lock
-electron_src: https://github.com/m1z23r/nikode/archive/refs/tags/v4.7.3.zip
+electron_src: https://github.com/m1z23r/nikode/archive/refs/tags/v4.7.4.zip
 evidence:
   kind: lockfile
-  source: https://github.com/search?q=repo%3Am1z23r%2Fnikode+path%3Apackage-lock.json+electron&type=code
-  found_in: package-lock.json
+  found_in: nikode-4.7.4/package-lock.json
   signal: electron pinned in package-lock.json
-  reconstructed: true
+  source: https://github.com/m1z23r/nikode/archive/refs/tags/v4.7.4.zip
 aur_votes: 1
-last_commit: '2026-06-18'
+last_commit: '2026-12-09'
 aur_downloads:
-- url: https://github.com/m1z23r/nikode/releases/download/v4.7.3/Nikode-4.7.3.pacman
-  name: Nikode-4.7.3.pacman
+- url: https://github.com/m1z23r/nikode/releases/download/v4.7.4/Nikode-4.7.4.pacman
+  name: Nikode-4.7.4.pacman
   arch: any
   source: aur-bin
 aur_bin_versions:
-  nikode-bin: 4.7.3-1
+  nikode-bin: 4.7.4-1

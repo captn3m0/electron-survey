@@ -19,3 +19,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   own3d-desktop-bin: 2.6.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.4.6
+  source: https://github.com/own3d/desktop/releases/download/2.6.0/own3d-desktop-2.6.0-1.x86_64.rpm
+  found_in: own3d-desktop-2.6.0-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 29.4.6@
+we_checked: 95cd8ff29969

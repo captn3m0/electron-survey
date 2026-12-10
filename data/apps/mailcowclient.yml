@@ -20,3 +20,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mailcowclient-bin: 0.0.10-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.10/mailcowclient-0.0.10.AppImage
+  found_in: mailcowclient-0.0.10.AppImage
+  checked: '2026-12-10'
+  checked_for: 33.2.1@
+we_checked: 4922fd9329fb

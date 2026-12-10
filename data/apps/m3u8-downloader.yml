@@ -52,3 +52,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   m3u8downloader-bin: 0.8.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/gonwan/m3u8-downloader/releases/download/v0.8.2/m3u8downloader-v0.8.2-linux-x64.tar.gz
+  found_in: m3u8downloader-v0.8.2-linux-x64.tar.gz
+  checked: '2026-12-10'
+  checked_for: 28.3.3@v2.3.4
+we_checked: 562cdad4849b

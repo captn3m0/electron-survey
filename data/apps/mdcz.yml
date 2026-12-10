@@ -29,9 +29,19 @@ downloads:
   url: https://github.com/ShotHeadman/mdcz/releases/download/v0.23.0/SHA256SUMS.txt
 evidence:
   kind: binary
-  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.11.0/MDCz-0.11.0.AppImage
-  found_in: MDCz-0.11.0.AppImage
+  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.23.0/MDCz-0.23.0-linux-x86_64.AppImage
+  found_in: MDCz-0.23.0-linux-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 39.8.9
+  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.23.0/MDCz-0.23.0-linux-x86_64.AppImage
+  found_in: MDCz-0.23.0-linux-x86_64.AppImage
+  checked: '2026-12-10'
+  checked_for: 39.8.9@v0.23.0
+we_checked: 4257d5365d74

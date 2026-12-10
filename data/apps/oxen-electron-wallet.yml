@@ -37,3 +37,13 @@ evidence:
   found_in: oxen-electron-wallet-1.8.4-linux.AppImage
   signal: which-electron fingerprint signal (2 signals agreed)
 last_commit: '2025-06-18'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.2.12
+  source: https://github.com/oxen-io/oxen-electron-gui-wallet/releases/download/v1.8.4/oxen-electron-wallet-1.8.4-linux.AppImage
+  found_in: oxen-electron-wallet-1.8.4-linux.AppImage
+  checked: '2026-12-10'
+  checked_for: 4.2.12@v1.8.4
+we_checked: cd599758624f

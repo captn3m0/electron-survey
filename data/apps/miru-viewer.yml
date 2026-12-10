@@ -21,3 +21,13 @@ evidence:
   found_in: miru-1.5.0-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-12-05'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.8.0
+  source: https://github.com/ytakahashi/miru/releases/download/v1.5.0/miru-1.5.0-arm64.dmg
+  found_in: miru-1.5.0-arm64.dmg
+  checked: '2026-12-10'
+  checked_for: 40.8.0@v1.5.0
+we_checked: d4005fc13921

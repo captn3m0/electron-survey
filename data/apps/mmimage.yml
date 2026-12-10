@@ -23,3 +23,13 @@ evidence:
   found_in: MMImage-Mac-0.0.7-Installer.dmg
   signal: which-electron rg signal
 last_commit: '2026-04-14'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.0.2
+  source: https://github.com/gaspardruan/MMImage/releases/download/v0.0.7/MMImage-Mac-0.0.7-Installer.dmg
+  found_in: MMImage-Mac-0.0.7-Installer.dmg
+  checked: '2026-12-10'
+  checked_for: 33.0.2@v0.0.7
+we_checked: 0c4499416876

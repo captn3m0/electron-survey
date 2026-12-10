@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mouse-automator-bin: 1.0.16-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.8
+  source: https://github.com/cch01/mouse-automator/releases/download/v1.0.16/Mouse-Automator-Linux-1.0.16.AppImage
+  found_in: Mouse-Automator-Linux-1.0.16.AppImage
+  checked: '2026-12-10'
+  checked_for: 30.0.8@v1.0.16
+we_checked: 638f30ae9ed3

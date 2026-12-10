@@ -15,3 +15,13 @@ aur_downloads:
   name: MasterGo-1.10.11.dmg
   arch: any
   source: aur-bin
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.6
+  source: https://static.mastergo.com/plugins/desktop/macos-arm/MasterGo-1.10.11.dmg
+  found_in: MasterGo-1.10.11.dmg
+  checked: '2026-12-10'
+  checked_for: 31.7.6@
+we_checked: 72879fa647d0

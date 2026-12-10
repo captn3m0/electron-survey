@@ -31,7 +31,7 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 40.9.2
+electron: 43.8.13
 method: which-electron-rg
 latest: v2.12.7
 src: https://github.com/lyswhut/lx-music-desktop/archive/refs/tags/v2.12.7.zip
@@ -89,6 +89,16 @@ downloads:
 last_commit: '2026-12-01'
 evidence:
   kind: binary
-  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.2/lx-music-desktop-2.12.2.x64.rpm
-  found_in: lx-music-desktop-2.12.2.x64.rpm
+  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7.x64.rpm
+  found_in: lx-music-desktop-2.12.7.x64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.13
+  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7.x64.rpm
+  found_in: lx-music-desktop-2.12.7.x64.rpm
+  checked: '2026-12-10'
+  checked_for: 43.8.13@v2.12.7
+we_checked: d5808469dc86

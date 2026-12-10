@@ -51,7 +51,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 aur_downloads:
 - url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/gitify_8.3.0_amd64.deb
   name: gitify_8.3.0_amd64.deb

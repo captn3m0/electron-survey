@@ -3,13 +3,13 @@ name: Megacubo
 website: https://megacubo.tv/
 aur:
 - megacubo-bin
-electron: 35.7.5
-method: aur-depends
+electron: 45.5.0
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/megacubo-bin
-  found_in: megacubo-bin
-  signal: depends on electron35; reported as the newest 35.x release (35.7.5)
+  kind: binary
+  source: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_linux_arm64.tar.gz
+  found_in: Megacubo_17.8.2_linux_arm64.tar.gz
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_linux_arm64.tar.gz
   name: Megacubo_17.8.2_linux_arm64.tar.gz
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   megacubo-bin: 17.8.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.5.0
+  source: https://github.com/EdenwareApps/Megacubo/releases/download/v17.8.2/Megacubo_17.8.2_linux_arm64.tar.gz
+  found_in: Megacubo_17.8.2_linux_arm64.tar.gz
+  checked: '2026-12-10'
+  checked_for: 45.5.0@
+we_checked: fd0aa8cdf3ac

@@ -4,7 +4,7 @@ website: https://github.com/Omniaevo/mqtt5-explorer
 repository: https://github.com/Omniaevo/mqtt5-explorer
 aur:
 - mqtt5-explorer-bin
-electron: 28.1.0
+electron: 44.7.0
 method: which-electron-rg
 latest: v3.0.0
 src: https://github.com/Omniaevo/mqtt5-explorer/archive/refs/tags/v3.0.0.zip
@@ -29,7 +29,7 @@ downloads:
   url: https://github.com/Omniaevo/mqtt5-explorer/releases/download/v3.0.0/mqtt5-explorer-3.0.0-win32-x64.exe
 evidence:
   kind: binary
-  source: https://github.com/Omniaevo/mqtt5-explorer/releases/download/v1.19.1/io.github.Omniaevo.mqtt5-explorer.tar.gz
+  source: https://github.com/Omniaevo/mqtt5-explorer/releases/download/v3.0.0/io.github.Omniaevo.mqtt5-explorer.tar.gz
   found_in: io.github.Omniaevo.mqtt5-explorer.tar.gz
   signal: which-electron rg signal
 last_commit: '2026-11-09'
@@ -40,3 +40,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mqtt5-explorer-bin: 3.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.7.0
+  source: https://github.com/Omniaevo/mqtt5-explorer/releases/download/v3.0.0/io.github.Omniaevo.mqtt5-explorer.tar.gz
+  found_in: io.github.Omniaevo.mqtt5-explorer.tar.gz
+  checked: '2026-12-10'
+  checked_for: 44.7.0@v3.0.0
+we_checked: bc67593eaa4d

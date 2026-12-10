@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lyrically-bin: 0.7.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.1.1
+  source: https://github.com/CyanSalt/lyrically/releases/download/v0.7.0/Lyrically-darwin-arm64.zip
+  found_in: Lyrically-darwin-arm64.zip
+  checked: '2026-12-10'
+  checked_for: 38.1.1@v0.7.0
+we_checked: 9d396ba325e2

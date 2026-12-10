@@ -54,7 +54,7 @@ evidence:
   found_in: LosslessCut-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 aur_votes: 1
 prefer: homebrew
 prefer_reason: cask losslesscut ships the vendor's own macOS build, so its binary

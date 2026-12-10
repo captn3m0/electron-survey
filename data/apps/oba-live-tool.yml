@@ -27,7 +27,17 @@ downloads:
   url: https://github.com/qiutongxue/oba-live-tool/releases/download/v1.6.3/oba-live-tool_1.6.3_windows_x64.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/qiutongxue/oba-live-tool/releases/download/v1.6.1/oba-live-tool_1.6.1_macos_arm64.dmg
-  found_in: oba-live-tool_1.6.1_macos_arm64.dmg
+  source: https://github.com/qiutongxue/oba-live-tool/releases/download/v1.6.3/oba-live-tool_1.6.3_macos_arm64.dmg
+  found_in: oba-live-tool_1.6.3_macos_arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-12-05'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.5
+  source: https://github.com/qiutongxue/oba-live-tool/releases/download/v1.6.3/oba-live-tool_1.6.3_macos_arm64.dmg
+  found_in: oba-live-tool_1.6.3_macos_arm64.dmg
+  checked: '2026-12-10'
+  checked_for: 36.9.5@v1.6.3
+we_checked: 0f681dca4818

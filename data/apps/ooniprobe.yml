@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   ooniprobe-desktop-bin: 3.10.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.0.11
+  source: https://github.com/ooni/probe-desktop/releases/download/v3.10.1/OONI-Probe-3.10.1.AppImage
+  found_in: OONI-Probe-3.10.1.AppImage
+  checked: '2026-12-10'
+  checked_for: 12.0.11@v3.10.1
+we_checked: 5e4199a206fe

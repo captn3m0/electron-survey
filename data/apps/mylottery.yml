@@ -14,3 +14,13 @@ evidence:
   source: https://gitee.com/gemron/myLottery/releases/download/v0.1/myLottery-win32-ia32.7z
   found_in: myLottery-win32-ia32.7z
   signal: which-electron version_file signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.8.2
+  source: https://gitee.com/gemron/myLottery/releases/download/v0.1/myLottery-win32-ia32.7z
+  found_in: myLottery-win32-ia32.7z
+  checked: '2026-12-10'
+  checked_for: 1.8.2@
+we_checked: ef01eeefe183

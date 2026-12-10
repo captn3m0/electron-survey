@@ -31,3 +31,13 @@ evidence:
   found_in: Manyi-Transformer-1.2.0-mac.zip
   signal: which-electron rg signal
 last_commit: '2023-07-31'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.10
+  source: https://github.com/MarshallChang/Manyi-transformer/releases/download/v1.2.0/Manyi-Transformer-1.2.0-mac.zip
+  found_in: Manyi-Transformer-1.2.0-mac.zip
+  checked: '2026-12-10'
+  checked_for: 23.3.10@v1.2.0
+we_checked: 79e6790bc01c

@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   mods-manager-for-3dmigoto-bin: 1.10.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.0.1
+  source: https://github.com/XiaoLinXiaoZhu/Mods-Manager-for-3Dmigoto/releases/download/v1.10.4/mods-manager-for-3dmigoto-1.10.4-1.x86_64.rpm
+  found_in: mods-manager-for-3dmigoto-1.10.4-1.x86_64.rpm
+  checked: '2026-12-10'
+  checked_for: 32.0.1@
+we_checked: e75206d6530e

@@ -10,7 +10,7 @@ homebrew: playback
 name: Playback
 electron: 0.35.4
 method: which-electron-fingerprint
-brew_installs: 10
+brew_installs: 1
 homebrew_deprecated: true
 homebrew_deprecation_reason: unmaintained
 homebrew_disabled: true

@@ -17,3 +17,20 @@ downloads:
   name: arm64
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+electron: 16.0.7
+method: which-electron-rg
+evidence:
+  kind: binary
+  source: https://notejoy.com/downloads/mac/x64
+  found_in: x64
+  signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 16.0.7
+  source: https://notejoy.com/downloads/mac/x64
+  found_in: x64
+  checked: '2026-12-10'
+  checked_for: 16.0.7@
+we_checked: 8fcd46c662ff

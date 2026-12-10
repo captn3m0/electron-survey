@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nats-js-client-bin: 0.1.5-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.7
+  source: https://github.com/S-404/nats-client-gui/releases/download/v0.1.5/nats-js-client-Linux-0.1.5.AppImage
+  found_in: nats-js-client-Linux-0.1.5.AppImage
+  checked: '2026-12-10'
+  checked_for: 26.6.7@v0.1.5
+we_checked: 493ae818a74d

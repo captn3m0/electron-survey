@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   lyricistant-bin: 3.4.7-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.0.1
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.4.7/lyricistant-linux_arm64.AppImage
+  found_in: lyricistant-linux_arm64.AppImage
+  checked: '2026-12-10'
+  checked_for: 30.0.1@
+we_checked: 4d323515d7a6

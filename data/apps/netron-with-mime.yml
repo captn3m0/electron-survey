@@ -21,3 +21,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   netron-with-mime-bin: 9.3.9-1
+we_checked: f0961520b6ee

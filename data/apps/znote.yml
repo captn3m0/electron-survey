@@ -1,41 +1,41 @@
 id: znote
 repository: https://github.com/alagrede/znote-app
 website: https://znote.io
-latest: v4.12.0
-src: https://github.com/alagrede/znote-app/archive/refs/tags/v4.12.0.zip
+latest: v4.13.0
+src: https://github.com/alagrede/znote-app/archive/refs/tags/v4.13.0.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/latest-linux-arm64.yml
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/latest-linux.yml
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/latest-mac.yml
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/latest.yml
-- name: znote-4.12.0-arm64-mac.zip
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-arm64-mac.zip
-- name: znote-4.12.0-arm64-mac.zip.blockmap
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-arm64-mac.zip.blockmap
-- name: znote-4.12.0-arm64.AppImage
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-arm64.AppImage
-- name: znote-4.12.0-arm64.dmg
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-arm64.dmg
-- name: znote-4.12.0-arm64.dmg.blockmap
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-arm64.dmg.blockmap
-- name: znote-4.12.0-mac.zip
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-mac.zip
-- name: znote-4.12.0-mac.zip.blockmap
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0-mac.zip.blockmap
-- name: znote-4.12.0.AppImage
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0.AppImage
-- name: znote-4.12.0.dmg
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0.dmg
-- name: znote-4.12.0.dmg.blockmap
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-4.12.0.dmg.blockmap
-- name: znote-Setup-4.12.0.exe
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-Setup-4.12.0.exe
-- name: znote-Setup-4.12.0.exe.blockmap
-  url: https://github.com/alagrede/znote-app/releases/download/v4.12.0/znote-Setup-4.12.0.exe.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/latest.yml
+- name: znote-4.13.0-arm64-mac.zip
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64-mac.zip
+- name: znote-4.13.0-arm64-mac.zip.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64-mac.zip.blockmap
+- name: znote-4.13.0-arm64.AppImage
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.AppImage
+- name: znote-4.13.0-arm64.dmg
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.dmg
+- name: znote-4.13.0-arm64.dmg.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.dmg.blockmap
+- name: znote-4.13.0-mac.zip
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-mac.zip
+- name: znote-4.13.0-mac.zip.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-mac.zip.blockmap
+- name: znote-4.13.0.AppImage
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0.AppImage
+- name: znote-4.13.0.dmg
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0.dmg
+- name: znote-4.13.0.dmg.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0.dmg.blockmap
+- name: znote-Setup-4.13.0.exe
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-Setup-4.13.0.exe
+- name: znote-Setup-4.13.0.exe.blockmap
+  url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-Setup-4.13.0.exe.blockmap
 aur:
 - znote-bin
 electron: 36.9.5
@@ -49,34 +49,34 @@ packages:
   arch: arm64
 aur_votes: 1
 brew_installs: 10
-last_commit: '2026-12-08'
+last_commit: '2026-12-09'
 evidence:
   kind: binary
-  source: https://github.com/alagrede/znote-app/releases/download/v4.11.1/znote-4.11.1-arm64.dmg
-  found_in: znote-4.11.1-arm64.dmg
+  source: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.dmg
+  found_in: znote-4.13.0-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
 - url: https://znote.io/cgu.html
   name: cgu.html
   arch: any
   source: aur-bin
-- url: https://github.com/alagrede/znote-app/releases/download/v4.11.1/znote-4.11.1-arm64.AppImage
-  name: znote-4.11.1-arm64.AppImage
+- url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.AppImage
+  name: znote-4.13.0-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/alagrede/znote-app/releases/download/v4.11.1/znote-4.11.1.AppImage
-  name: znote-4.11.1.AppImage
+- url: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0.AppImage
+  name: znote-4.13.0.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  znote-bin: 4.11.1-1
+  znote-bin: 4.13.0-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 36.9.5
-  source: https://github.com/alagrede/znote-app/releases/download/v4.11.1/znote-4.11.1-arm64.dmg
-  found_in: znote-4.11.1-arm64.dmg
-  checked: '2026-12-09'
-  checked_for: 36.9.5@v4.12.0
-we_checked: d92fea496373
+  source: https://github.com/alagrede/znote-app/releases/download/v4.13.0/znote-4.13.0-arm64.dmg
+  found_in: znote-4.13.0-arm64.dmg
+  checked: '2026-12-10'
+  checked_for: 36.9.5@v4.13.0
+we_checked: 3b0ebd011ddc

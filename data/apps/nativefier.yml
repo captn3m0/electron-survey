@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   nativefier-gui-bin: 0.9.0-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.1.0
+  source: https://github.com/mattruzzi/nativefier-gui/releases/download/0.9.0/nativefier-gui-linux-arm64.zip
+  found_in: nativefier-gui-linux-arm64.zip
+  checked: '2026-12-10'
+  checked_for: 26.1.0@
+we_checked: c979317ddd49

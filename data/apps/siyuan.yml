@@ -35,48 +35,48 @@ aur:
 homebrew: siyuan
 downloads:
 - name: SHA256SUMS.txt
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/SHA256SUMS.txt
-- name: siyuan-3.8.12-linux-arm64.AppImage
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.AppImage
-  checksum: 4d216f9128444cf59793c3714b012270348055beb9bddcb56e99178363296272
-- name: siyuan-3.8.12-linux-arm64.deb
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.deb
-  checksum: da0cf342352ba830f2254d71010a0267ed6fe0bd442e5a04faae42ffdb30773a
-- name: siyuan-3.8.12-linux-arm64.rpm
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.rpm
-  checksum: 998eb7746cdf90e92525bb40b8ca721815f64de7ad26ee9e0d267c025162e89f
-- name: siyuan-3.8.12-linux-arm64.tar.gz
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux-arm64.tar.gz
-  checksum: 50fbbe430ace8ee18fe145a8a400c2a469c855483f026eb40d68d2f53f05fd85
-- name: siyuan-3.8.12-linux.AppImage
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.AppImage
-  checksum: 5dd611c0aa882816a946fbfe58f389b0da0691583cdef1815751468052814da7
-- name: siyuan-3.8.12-linux.deb
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.deb
-  checksum: 280f7e46e6bed0bd8f87905e659836a85e8b2f4562c6599c67152d631d571223
-- name: siyuan-3.8.12-linux.rpm
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.rpm
-  checksum: 9defa41cbf0ac6e2e6a293ef5efb831b0768a1b701216a937367baf91dce94c7
-- name: siyuan-3.8.12-linux.tar.gz
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.tar.gz
-  checksum: a60bbba4f90d9bfc79a350bcfa2e1ecf422d5d423465efa62b4f18dd9a31f2f4
-- name: siyuan-3.8.12-mac-arm64.dmg
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac-arm64.dmg
-  checksum: ad8f00c1df985d3079c6e8425c34b6eb3fff7a41f5c36fc900bc429586ea90af
-- name: siyuan-3.8.12-mac.dmg
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac.dmg
-  checksum: b7a41c47cf09c7cd1b47d26b2eaa4264e0308a75e1b55603932e847a7529f94a
-- name: siyuan-3.8.12-win-arm64.exe
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win-arm64.exe
-  checksum: 0fe4181a0750bca6f012155426de3534e4ab8bb16c91c670207c57cbffaa1342
-- name: siyuan-3.8.12-win.exe
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-win.exe
-  checksum: 1cc059f6543cb5ea52b84545fe01736b60408a647c8d0c440b6a1997bc5e598a
-- name: siyuan-3.8.12.apk
-  url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12.apk
-  checksum: fcacefe186666b3dc9904ecd6a0d9c8f51da803c90a01db5a39e8181b4c1282d
-latest: v3.8.12
-src: https://github.com/siyuan-note/siyuan/archive/refs/tags/v3.8.12.zip
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/SHA256SUMS.txt
+- name: siyuan-3.9.0-linux-arm64.AppImage
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux-arm64.AppImage
+  checksum: 42adeebe9e320f5ec496636415c6f35a1eed53a00611bde6da05d7982514d181
+- name: siyuan-3.9.0-linux-arm64.deb
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux-arm64.deb
+  checksum: 0cea8b55e2f5f94c7a7da455b284633f4e71780d8e98dc60859c2e09a02a696a
+- name: siyuan-3.9.0-linux-arm64.rpm
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux-arm64.rpm
+  checksum: ffe316737abba8df902e4bdf510792338651d9f7801802098d115b2e0b119e91
+- name: siyuan-3.9.0-linux-arm64.tar.gz
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux-arm64.tar.gz
+  checksum: 69263809c1bda092aecbec6b0e82894efedfb0edb8e01b9f85799a892430d27e
+- name: siyuan-3.9.0-linux.AppImage
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.AppImage
+  checksum: 2c6848d0c22c3a1f0fe32eb6e0853616c3812bba2dcedba48768c69f3425d82c
+- name: siyuan-3.9.0-linux.deb
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.deb
+  checksum: c4ceb545583e829828568cdc3afe02cc49d0295b485aca0cc3b5b1cf8d2b32ef
+- name: siyuan-3.9.0-linux.rpm
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.rpm
+  checksum: ea223e2a31743f0fd8bd95f4076eca1af360aa91eb3fc718069a4ff51ab55abf
+- name: siyuan-3.9.0-linux.tar.gz
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.tar.gz
+  checksum: dc0dcc6137604942661d53d03fc82a085825b54fc7d36f0e3f267e0fecb4bf8c
+- name: siyuan-3.9.0-mac-arm64.dmg
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-mac-arm64.dmg
+  checksum: a3cb855432725b1cbec8a7fe74bb9c61b11fcffc62933f7f59a03154cea62817
+- name: siyuan-3.9.0-mac.dmg
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-mac.dmg
+  checksum: 86170dfa4d8b7f6d211613a3a2995383d9eb02cdd63fd6fa0e83fffd5303a918
+- name: siyuan-3.9.0-win-arm64.exe
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-win-arm64.exe
+  checksum: 6e6ad27ea80cce84ef106c793280817e25efe07290551e1f74da246568032d27
+- name: siyuan-3.9.0-win.exe
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-win.exe
+  checksum: 99f23d0cfc768d8661e8996d21325b2d5f0962157c842661fbb376fb79c08aa0
+- name: siyuan-3.9.0.apk
+  url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0.apk
+  checksum: a145cfacb409392c7ce76d5c24f7b2d3b9873cb471af293b95ec46b03ef92bc3
+latest: v3.9.0
+src: https://github.com/siyuan-note/siyuan/archive/refs/tags/v3.9.0.zip
 electron: 44.11.5
 method: which-electron-rg
 electron_src: https://github.com/siyuan-note/siyuan/archive/refs/tags/v3.8.0.zip
@@ -87,15 +87,15 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 aur_downloads:
-- url: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-linux.AppImage
-  name: siyuan-3.8.12-linux.AppImage
+- url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-linux.AppImage
+  name: siyuan-3.9.0-linux.AppImage
   arch: any
   source: aur-bin
 homepage: true
 aur_bin_versions:
-  siyuan-bin: 3.8.12-1
+  siyuan-bin: 3.9.0-1
 emudhra:
   status: blocked
   found: 8
@@ -103,6 +103,6 @@ emudhra:
   electron: 44.11.5
   source: https://github.com/siyuan-note/siyuan/releases/download/v3.8.12/siyuan-3.8.12-mac-arm64.dmg
   found_in: siyuan-3.8.12-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 44.11.5@v3.8.12
-we_checked: f42c94e48eaa
+  checked: '2026-12-10'
+  checked_for: 44.11.5@v3.9.0
+we_checked: ce04780d7e22

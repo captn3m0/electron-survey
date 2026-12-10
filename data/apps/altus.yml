@@ -41,7 +41,7 @@ evidence:
   found_in: Altus-5.9.0.AppImage
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
-last_commit: '2026-12-07'
+last_commit: '2026-12-09'
 emudhra:
   status: blocked
   found: 8

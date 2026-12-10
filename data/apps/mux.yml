@@ -77,11 +77,21 @@ downloads:
   checksum: 9b2d3a9e25220947fdd294b0bad53290fa24ac1ae212941f13ee08096f317953
 - name: xum-0.32.5-x86_64-linux.AppImage.sha256
   url: https://github.com/coder/xum/releases/download/v0.32.5/xum-0.32.5-x86_64-linux.AppImage.sha256
-last_commit: '2026-12-09'
-electron: 40.9.3
+last_commit: '2026-12-10'
+electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/coder/mux/releases/download/v0.28.1/mux-0.28.1-arm64.AppImage
-  found_in: mux-0.28.1-arm64.AppImage
-  signal: which-electron rg signal (3 signals agreed)
+  source: https://github.com/coder/xum/releases/download/v0.32.5/mux-0.32.5-arm64-linux.AppImage
+  found_in: mux-0.32.5-arm64-linux.AppImage
+  signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 44.10.0
+  source: https://github.com/coder/xum/releases/download/v0.32.5/mux-0.32.5-arm64-linux.AppImage
+  found_in: mux-0.32.5-arm64-linux.AppImage
+  checked: '2026-12-10'
+  checked_for: 44.10.0@v0.32.5
+we_checked: e5e3c36da5ce
