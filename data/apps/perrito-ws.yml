@@ -27,3 +27,13 @@ evidence:
   found_in: perrito_ws-1.1.0-full.nupkg
   signal: which-electron rg signal
 last_commit: '2025-03-28'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.6
+  source: https://github.com/KAIKAKU-AI/perrito-ws/releases/download/v1.1.0/perrito_ws-1.1.0-full.nupkg
+  found_in: perrito_ws-1.1.0-full.nupkg
+  checked: '2026-12-11'
+  checked_for: 29.1.6@v1.1.0
+we_checked: 575e35b16e4b

@@ -74,7 +74,7 @@ evidence:
   found_in: tropy-1.17.3-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 10
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 aur_downloads:
 - url: https://github.com/tropy/tropy/releases/download/v1.17.3/tropy-1.17.3-x64-shared.tar.bz2
   name: tropy-1.17.3-x64-shared.tar.bz2

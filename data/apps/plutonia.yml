@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   plutonia-bin: 1.1.19-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.3.0
+  source: https://github.com/Plutonia-Games/Plutonia-Launcher/releases/download/1.1.19/Plutonia-linux-x86_64.AppImage
+  found_in: Plutonia-linux-x86_64.AppImage
+  checked: '2026-12-11'
+  checked_for: 38.3.0@1.1.19
+we_checked: d84384f66091

@@ -23,3 +23,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/favo/electron-player
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.2.0
+  source: https://github.com/favo/electron-player/releases/download/v.1.2.0/pintomind-player.AppImage
+  found_in: pintomind-player.AppImage
+  checked: '2026-12-11'
+  checked_for: 23.2.0@v.1.2.0
+we_checked: 0f05682f545b

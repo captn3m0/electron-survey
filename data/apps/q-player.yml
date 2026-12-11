@@ -27,3 +27,13 @@ evidence:
   source: https://github.com/Toooorch/q-player/releases/download/1.1.0/q-player-1.1.0.x86_64.rpm
   found_in: q-player-1.1.0.x86_64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.1.2
+  source: https://github.com/Toooorch/q-player/releases/download/1.1.0/q-player-1.1.0.x86_64.rpm
+  found_in: q-player-1.1.0.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 38.1.2@1.1.0
+we_checked: 64640a20ee93

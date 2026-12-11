@@ -23,32 +23,32 @@ aur:
 - altus
 electron: 45.3.2
 method: which-electron-rg
-latest: 5.9.0
-src: https://github.com/amanharwara/altus/archive/refs/tags/5.9.0.zip
+latest: 5.10.0
+src: https://github.com/amanharwara/altus/archive/refs/tags/5.10.0.zip
 downloads:
-- name: Altus-5.9.0-arm64.dmg
-  url: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-5.9.0-arm64.dmg
-- name: Altus-5.9.0.AppImage
-  url: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-5.9.0.AppImage
-- name: Altus-5.9.0.dmg
-  url: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-5.9.0.dmg
-- name: Altus-Setup-5.9.0.exe
-  url: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-Setup-5.9.0.exe
+- name: Altus-5.10.0-arm64.dmg
+  url: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-5.10.0-arm64.dmg
+- name: Altus-5.10.0.AppImage
+  url: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-5.10.0.AppImage
+- name: Altus-5.10.0.dmg
+  url: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-5.10.0.dmg
+- name: Altus-Setup-5.10.0.exe
+  url: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-Setup-5.10.0.exe
 we_tried: we0:5.8.1
 evidence:
   kind: binary
-  source: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-5.9.0.AppImage
-  found_in: Altus-5.9.0.AppImage
+  source: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-5.10.0.AppImage
+  found_in: Altus-5.10.0.AppImage
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.3.2
-  source: https://github.com/amanharwara/altus/releases/download/5.9.0/Altus-5.9.0.AppImage
-  found_in: Altus-5.9.0.AppImage
-  checked: '2026-12-07'
-  checked_for: 45.3.2@5.9.0
-we_checked: c3a064ce38c0
+  source: https://github.com/amanharwara/altus/releases/download/5.10.0/Altus-5.10.0.AppImage
+  found_in: Altus-5.10.0.AppImage
+  checked: '2026-12-11'
+  checked_for: 45.3.2@5.10.0
+we_checked: 93505b341a5a

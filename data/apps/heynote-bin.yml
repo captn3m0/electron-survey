@@ -60,7 +60,7 @@ evidence:
   found_in: Heynote_2.9.1_x86_64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-06-24'
+last_commit: '2026-12-10'
 emudhra:
   status: missing
   found: 0

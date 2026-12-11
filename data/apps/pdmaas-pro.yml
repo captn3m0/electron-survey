@@ -19,6 +19,6 @@ aur_downloads:
   name: PDMaas-Pro-linux_amd64_v2.3.3.deb
   arch: x86_64
   source: aur-bin
-we_tried: we1.2.1+p1:urls:f6b05656f066
+we_tried: we1.2.1+p2:urls:f6b05656f066
 aur_bin_versions:
   pdmaas-pro-bin: 2.3.3-1

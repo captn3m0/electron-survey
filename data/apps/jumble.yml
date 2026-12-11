@@ -50,7 +50,7 @@ evidence:
   source: https://github.com/CodyTseng/jumble/releases/download/v26.11.2/Jumble-linux-arm64.AppImage
   found_in: Jumble-linux-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 aur_downloads:
 - url: https://raw.githubusercontent.com/CodyTseng/jumble/v26.11.2/LICENSE
   name: LICENSE

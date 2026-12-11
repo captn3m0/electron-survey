@@ -4,7 +4,7 @@ website: https://github.com/zackria/Plex-Folder-Playlist-Creator
 repository: https://github.com/zackria/Plex-Folder-Playlist-Creator
 aur:
 - plex-folder-playlist-creator-bin
-electron: 37.3.1
+electron: 44.3.0
 method: which-electron-rg
 latest: V1.0.5
 src: https://github.com/zackria/Plex-Folder-Playlist-Creator/archive/refs/tags/V1.0.5.zip
@@ -23,8 +23,8 @@ downloads:
   url: https://github.com/zackria/Plex-Folder-Playlist-Creator/releases/download/V1.0.5/PlexFolderPlaylistCreator-1.0.5-x86_64.AppImage
 evidence:
   kind: binary
-  source: https://github.com/zackria/Plex-Folder-Playlist-Creator/releases/download/V1.0.4/PlexFolderPlaylistCreator-1.0.4-arm64.deb
-  found_in: PlexFolderPlaylistCreator-1.0.4-arm64.deb
+  source: https://github.com/zackria/Plex-Folder-Playlist-Creator/releases/download/V1.0.5/PlexFolderPlaylistCreator-1.0.5-amd64.deb
+  found_in: PlexFolderPlaylistCreator-1.0.5-amd64.deb
   signal: which-electron rg signal
 last_commit: '2026-10-03'
 aur_downloads:
@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   plex-folder-playlist-creator-bin: 1.0.5-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.3.0
+  source: https://github.com/zackria/Plex-Folder-Playlist-Creator/releases/download/V1.0.5/PlexFolderPlaylistCreator-1.0.5-amd64.deb
+  found_in: PlexFolderPlaylistCreator-1.0.5-amd64.deb
+  checked: '2026-12-11'
+  checked_for: 44.3.0@V1.0.5
+we_checked: 825415a3b8c0

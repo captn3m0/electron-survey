@@ -45,3 +45,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/ozankaraali/PiTV
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.0
+  source: https://github.com/ozankaraali/PiTV/releases/download/latest/pitv-1.1.2-1.x86_64.rpm
+  found_in: pitv-1.1.2-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 22.0.0@latest
+we_checked: 939635060fd5

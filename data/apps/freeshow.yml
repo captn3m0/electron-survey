@@ -4,58 +4,58 @@ website: https://github.com/ChurchApps/FreeShow
 repository: https://github.com/ChurchApps/FreeShow
 aur:
 - freeshow-electron-bin
-electron: 37.10.3
+electron: 45.6.1
 method: which-electron-rg
-latest: v1.6.7
-src: https://github.com/ChurchApps/FreeShow/archive/refs/tags/v1.6.7.zip
+latest: v1.6.8
+src: https://github.com/ChurchApps/FreeShow/archive/refs/tags/v1.6.8.zip
 downloads:
-- name: FreeShow-1.6.7-aarch64.rpm
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-aarch64.rpm
-- name: FreeShow-1.6.7-amd64.deb
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-amd64.deb
-- name: FreeShow-1.6.7-arm64.AppImage
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.AppImage
-- name: FreeShow-1.6.7-arm64.deb
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.deb
-- name: FreeShow-1.6.7-arm64.dmg
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.dmg
-- name: FreeShow-1.6.7-arm64.dmg.blockmap
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.dmg.blockmap
-- name: FreeShow-1.6.7-arm64.zip
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip
-- name: FreeShow-1.6.7-arm64.zip.blockmap
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip.blockmap
-- name: FreeShow-1.6.7-x64.dmg
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.dmg
-- name: FreeShow-1.6.7-x64.dmg.blockmap
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.dmg.blockmap
-- name: FreeShow-1.6.7-x64.exe
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.exe
-- name: FreeShow-1.6.7-x64.exe.blockmap
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.exe.blockmap
-- name: FreeShow-1.6.7-x64.zip
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.zip
-- name: FreeShow-1.6.7-x64.zip.blockmap
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x64.zip.blockmap
-- name: FreeShow-1.6.7-x86_64.AppImage
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x86_64.AppImage
-- name: FreeShow-1.6.7-x86_64.rpm
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-x86_64.rpm
+- name: FreeShow-1.6.8-aarch64.rpm
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-aarch64.rpm
+- name: FreeShow-1.6.8-amd64.deb
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-amd64.deb
+- name: FreeShow-1.6.8-arm64.AppImage
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.AppImage
+- name: FreeShow-1.6.8-arm64.deb
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.deb
+- name: FreeShow-1.6.8-arm64.dmg
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.dmg
+- name: FreeShow-1.6.8-arm64.dmg.blockmap
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.dmg.blockmap
+- name: FreeShow-1.6.8-arm64.zip
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.zip
+- name: FreeShow-1.6.8-arm64.zip.blockmap
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.zip.blockmap
+- name: FreeShow-1.6.8-x64.dmg
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.dmg
+- name: FreeShow-1.6.8-x64.dmg.blockmap
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.dmg.blockmap
+- name: FreeShow-1.6.8-x64.exe
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.exe
+- name: FreeShow-1.6.8-x64.exe.blockmap
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.exe.blockmap
+- name: FreeShow-1.6.8-x64.zip
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.zip
+- name: FreeShow-1.6.8-x64.zip.blockmap
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.zip.blockmap
+- name: FreeShow-1.6.8-x86_64.AppImage
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x86_64.AppImage
+- name: FreeShow-1.6.8-x86_64.rpm
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x86_64.rpm
 - name: latest-linux-arm64.yml
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest-linux-arm64.yml
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest-linux.yml
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest-mac.yml
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/latest.yml
+  url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/latest.yml
 homebrew: freeshow
 brew_installs: 100
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 evidence:
   kind: binary
-  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip
-  found_in: FreeShow-1.6.7-arm64.zip
+  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.zip
+  found_in: FreeShow-1.6.8-arm64.zip
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-amd64.deb
@@ -65,12 +65,12 @@ aur_downloads:
 aur_bin_versions:
   freeshow-electron-bin: 1.6.7-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 37.10.3
-  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-arm64.zip
-  found_in: FreeShow-1.6.7-arm64.zip
-  checked: '2026-12-03'
-  checked_for: 37.10.3@v1.6.7
-we_checked: f93e206a1257
+  electron: 45.6.1
+  source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.zip
+  found_in: FreeShow-1.6.8-arm64.zip
+  checked: '2026-12-11'
+  checked_for: 45.6.1@v1.6.8
+we_checked: 9fee8328c0a7

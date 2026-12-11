@@ -7,7 +7,7 @@ aur:
 additionalAUR:
 - pandora-box-bin
 - pandora-box-git
-electron: 41.1.0
+electron: 45.2.1
 method: which-electron-rg
 latest: v1.0.26
 src: https://github.com/snakem982/Pandora-Box/archive/refs/tags/v1.0.26.zip
@@ -38,8 +38,18 @@ downloads:
   url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-windows-arm64.zip
 evidence:
   kind: binary
-  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.23/Pandora-Box-v1.0.23-linux-amd64.rpm
-  found_in: Pandora-Box-v1.0.23-linux-amd64.rpm
+  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
+  found_in: Pandora-Box-v1.0.26-linux-amd64.rpm
   signal: which-electron rg signal
 last_commit: '2026-11-28'
 we_tried: we1.2.1+p1:v1.0.22
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.1
+  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
+  found_in: Pandora-Box-v1.0.26-linux-amd64.rpm
+  checked: '2026-12-11'
+  checked_for: 45.2.1@v1.0.26
+we_checked: c67a9d99d811

@@ -4,7 +4,7 @@ website: https://github.com/kondoumh/sbe
 repository: https://github.com/kondoumh/sbe
 aur:
 - sbe-bin
-electron: 39.2.0
+electron: 45.2.3
 method: which-electron-rg
 latest: v3.9.3
 src: https://github.com/kondoumh/sbe/archive/refs/tags/v3.9.3.zip
@@ -17,8 +17,8 @@ downloads:
   url: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe.Setup.3.9.3.exe
 evidence:
   kind: binary
-  source: https://github.com/kondoumh/sbe/releases/download/v3.8.0/sbe-3.8.0.AppImage
-  found_in: sbe-3.8.0.AppImage
+  source: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
+  found_in: sbe-3.9.3.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-08'
 aur_downloads:
@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   sbe-bin: 3.9.3-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.2.3
+  source: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
+  found_in: sbe-3.9.3.AppImage
+  checked: '2026-12-11'
+  checked_for: 45.2.3@v3.9.3
+we_checked: c9f663f8a052

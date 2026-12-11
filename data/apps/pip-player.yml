@@ -19,8 +19,18 @@ downloads:
   url: https://github.com/WickyPlays/pip-player/releases/download/v1.2.4/pip-player_1.2.4_amd64.deb
 evidence:
   kind: binary
-  source: https://github.com/WickyPlays/pip-player/releases/download/v1.2.3/PIP-Player-1.2.3.AppImage
-  found_in: PIP-Player-1.2.3.AppImage
+  source: https://github.com/WickyPlays/pip-player/releases/download/v1.2.4/PIP-Player-1.2.4.AppImage
+  found_in: PIP-Player-1.2.4.AppImage
   signal: which-electron rg signal
 last_commit: '2026-09-27'
 we_tried: we1.2.1+p1:release-1.2.2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.7.7
+  source: https://github.com/WickyPlays/pip-player/releases/download/v1.2.4/PIP-Player-1.2.4.AppImage
+  found_in: PIP-Player-1.2.4.AppImage
+  checked: '2026-12-11'
+  checked_for: 31.7.7@v1.2.4
+we_checked: bcae3b7a1ceb

@@ -4,7 +4,7 @@ website: https://github.com/Sofie-Automation/sofie-chef
 repository: https://github.com/Sofie-Automation/sofie-chef
 aur:
 - sofie-chef-bin
-electron: 40.6.1
+electron: 44.4.5
 method: which-electron-rg
 latest: v0.7.0
 src: https://github.com/Sofie-Automation/sofie-chef/archive/refs/tags/v0.7.0.zip
@@ -23,8 +23,8 @@ downloads:
   url: https://github.com/Sofie-Automation/sofie-chef/releases/download/v0.7.0/SofieChef.0.7.0.Windows.Installer.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/Sofie-Automation/sofie-chef/releases/download/v0.6.0/SofieChef-0.6.0-Linux-Executable.AppImage
-  found_in: SofieChef-0.6.0-Linux-Executable.AppImage
+  source: https://github.com/Sofie-Automation/sofie-chef/releases/download/v0.7.0/SofieChef-0.7.0-Linux-Executable.AppImage
+  found_in: SofieChef-0.7.0-Linux-Executable.AppImage
   signal: which-electron rg signal
 last_commit: '2026-11-25'
 aur_downloads:
@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   sofie-chef-bin: 0.7.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 44.4.5
+  source: https://github.com/Sofie-Automation/sofie-chef/releases/download/v0.7.0/SofieChef-0.7.0-Linux-Executable.AppImage
+  found_in: SofieChef-0.7.0-Linux-Executable.AppImage
+  checked: '2026-12-11'
+  checked_for: 44.4.5@v0.7.0
+we_checked: de008cdbdcac

@@ -73,7 +73,7 @@ evidence:
   found_in: Kando-3.0.1-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-07'
+last_commit: '2026-12-10'
 emudhra:
   status: missing
   found: 0

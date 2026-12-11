@@ -33,3 +33,13 @@ evidence:
   found_in: snsdeck-0.0.3-1.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2025-12-29'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.0.0
+  source: https://github.com/meganii/snsdeck/releases/download/v0.0.3/snsdeck-0.0.3-1.x86_64.rpm
+  found_in: snsdeck-0.0.3-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 26.0.0@v0.0.3
+we_checked: af85251029d4

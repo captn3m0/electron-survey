@@ -50,7 +50,7 @@ aur_downloads:
   name: Quark-linux-amd64-0.6.4.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v0.6.2
+we_tried: we1.2.1+p2:v0.6.2
 aur_bin_versions:
   quark-electron-bin: 0.6.4-1
 unmaintained: true

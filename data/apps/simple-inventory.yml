@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   simple-inventory-bin: 1.0.1-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.2
+  source: https://github.com/osoyinas/simple-inventory/releases/download/1.0.1/Inventario-Linux-1.0.1.AppImage
+  found_in: Inventario-Linux-1.0.1.AppImage
+  checked: '2026-12-11'
+  checked_for: 26.6.2@1.1.1
+we_checked: 6cd22de50d34

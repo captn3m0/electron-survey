@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   polar-bin: 4.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.3
+  source: https://github.com/jamaljsr/polar/releases/download/v4.0.0/polar-linux-x86_64-v4.0.0.rpm
+  found_in: polar-linux-x86_64-v4.0.0.rpm
+  checked: '2026-12-11'
+  checked_for: 13.6.3@
+we_checked: 88fe89e427ca

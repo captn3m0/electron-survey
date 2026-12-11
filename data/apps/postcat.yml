@@ -70,3 +70,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   postcat-bin: 0.5.1-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.1.0
+  source: https://github.com/Postcatlab/postcat/releases/download/v0.5.1/Postcat-0.5.1.AppImage
+  found_in: Postcat-0.5.1.AppImage
+  checked: '2026-12-11'
+  checked_for: 22.1.0@v0.5.1
+we_checked: 0b75d0245a87

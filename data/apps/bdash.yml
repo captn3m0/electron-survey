@@ -1,29 +1,29 @@
 id: bdash
 repository: https://github.com/bdash-app/bdash
 website: https://github.com/bdash-app/bdash
-latest: v1.35.4
-src: https://github.com/bdash-app/bdash/archive/refs/tags/v1.35.4.zip
+latest: v1.36.0
+src: https://github.com/bdash-app/bdash/archive/refs/tags/v1.36.0.zip
 downloads:
-- name: Bdash-1.35.4-universal-mac.zip
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal-mac.zip
-- name: Bdash-1.35.4-universal-mac.zip.blockmap
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal-mac.zip.blockmap
-- name: Bdash-1.35.4-universal.dmg
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal.dmg
-- name: Bdash-1.35.4-universal.dmg.blockmap
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal.dmg.blockmap
-- name: Bdash-1.35.4.AppImage
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4.AppImage
-- name: Bdash-Setup-1.35.4.exe
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-Setup-1.35.4.exe
-- name: Bdash-Setup-1.35.4.exe.blockmap
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-Setup-1.35.4.exe.blockmap
+- name: Bdash-1.36.0-universal-mac.zip
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal-mac.zip
+- name: Bdash-1.36.0-universal-mac.zip.blockmap
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal-mac.zip.blockmap
+- name: Bdash-1.36.0-universal.dmg
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal.dmg
+- name: Bdash-1.36.0-universal.dmg.blockmap
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal.dmg.blockmap
+- name: Bdash-1.36.0.AppImage
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0.AppImage
+- name: Bdash-Setup-1.36.0.exe
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-Setup-1.36.0.exe
+- name: Bdash-Setup-1.36.0.exe.blockmap
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-Setup-1.36.0.exe.blockmap
 - name: latest-linux.yml
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/latest-linux.yml
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/latest-mac.yml
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/bdash-app/bdash/releases/download/v1.35.4/latest.yml
+  url: https://github.com/bdash-app/bdash/releases/download/v1.36.0/latest.yml
 electron: 42.11.18
 method: which-electron-rg
 aur:
@@ -37,8 +37,8 @@ packages:
 electron_src: https://github.com/bdash-app/bdash/archive/refs/tags/v1.35.4.zip
 evidence:
   kind: binary
-  source: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal-mac.zip
-  found_in: Bdash-1.35.4-universal-mac.zip
+  source: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal-mac.zip
+  found_in: Bdash-1.36.0-universal-mac.zip
   signal: which-electron rg signal
 brew_installs: 10
 last_commit: '2026-12-10'
@@ -50,8 +50,8 @@ emudhra:
   found: 8
   of: 8
   electron: 42.11.18
-  source: https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal-mac.zip
-  found_in: Bdash-1.35.4-universal-mac.zip
-  checked: '2026-12-04'
-  checked_for: 42.11.18@v1.35.4
-we_checked: f406216e61d1
+  source: https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal-mac.zip
+  found_in: Bdash-1.36.0-universal-mac.zip
+  checked: '2026-12-11'
+  checked_for: 42.11.18@v1.36.0
+we_checked: 92e02ce99cf9

@@ -22,6 +22,6 @@ aur_downloads:
   name: rem_0.2.4_amd64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v0.2.6
+we_tried: we1.2.1+p2:v0.2.6
 aur_bin_versions:
   rem-player-bin: 0.2.4-2

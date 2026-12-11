@@ -8,7 +8,7 @@ downloads:
   url: https://github.com/hsbalar/preserver/releases/download/v3.0.0/Preserver-linux-x64.tar.gz
 name: Preserver
 last_commit: '2020-10-16'
-we_tried: we1.2.1+p1:v3.0.0
+we_tried: we1.2.1+p2:v3.0.0
 unmaintained: true
 unmaintained_reason: No release since 2016, no commit since 2020
 unmaintained_source: https://github.com/hsbalar/Preserver

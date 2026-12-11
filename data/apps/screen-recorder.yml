@@ -21,3 +21,13 @@ evidence:
   found_in: screen_recorder_app-1.0.0-full.nupkg
   signal: which-electron rg signal
 last_commit: '2023-11-05'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.2
+  source: https://github.com/petya0927/screen-recorder-app/releases/download/v1.0.0/screen_recorder_app-1.0.0-full.nupkg
+  found_in: screen_recorder_app-1.0.0-full.nupkg
+  checked: '2026-12-11'
+  checked_for: 25.3.2@v1.0.0
+we_checked: db7a62fa3048

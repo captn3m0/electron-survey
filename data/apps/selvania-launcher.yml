@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   selvania-launcher-bin: 2.2.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/luuxis/Selvania-Launcher/releases/download/2.2.2/Selvania-Launcher-linux-x86_64.AppImage
+  found_in: Selvania-Launcher-linux-x86_64.AppImage
+  checked: '2026-12-11'
+  checked_for: 40.0.0@
+we_checked: 4c9be022d383

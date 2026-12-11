@@ -102,20 +102,20 @@ evidence:
 brew_installs: 100
 last_commit: '2026-12-09'
 aur_downloads:
-- url: https://raw.githubusercontent.com/Kuingsmile/PicList/v3.6.1/LICENSE
+- url: https://raw.githubusercontent.com/Kuingsmile/PicList/v3.7.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-aarch64.rpm
-  name: PicList-3.6.1-aarch64.rpm
+- url: https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-3.7.0-arm64.deb
+  name: PicList-3.7.0-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-x86_64.rpm
-  name: PicList-3.6.1-x86_64.rpm
+- url: https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-3.7.0-amd64.deb
+  name: PicList-3.7.0-amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  piclist-bin: 3.6.1-1
+  piclist-bin: 3.7.0-1
 emudhra:
   status: blocked
   found: 8
@@ -123,6 +123,6 @@ emudhra:
   electron: 45.4.1
   source: https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-3.7.0-arm64.dmg
   found_in: PicList-3.7.0-arm64.dmg
-  checked: '2026-12-10'
+  checked: '2026-12-11'
   checked_for: 45.4.1@v3.7.0
-we_checked: d479e9605064
+we_checked: 0147056f821d

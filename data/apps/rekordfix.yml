@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   rekordfix-bin: 0.16.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.3.2
+  source: https://github.com/rzuppur/rekordfix/releases/download/v0.16.0/Rekordfix-0.16.0-arm64-mac.zip
+  found_in: Rekordfix-0.16.0-arm64-mac.zip
+  checked: '2026-12-11'
+  checked_for: 36.3.2@v0.16.0
+we_checked: 7ccc70a695b9

@@ -3,13 +3,13 @@ name: Paradise Pi
 website: https://paradise-pi.github.io/ParadisePi/
 aur:
 - paradise-pi-bin
-electron: 24.8.8
-method: aur-depends
+electron: 24.4.1
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/paradise-pi-bin
-  found_in: paradise-pi-bin
-  signal: depends on electron24; reported as the newest 24.x release (24.8.8)
+  kind: binary
+  source: https://github.com/Paradise-Pi/ParadisePi/releases/download/v2.5.1/paradise-pi_2.5.1_amd64.deb
+  found_in: paradise-pi_2.5.1_amd64.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/Paradise-Pi/ParadisePi/releases/download/v2.5.1/paradise-pi_2.5.1_amd64.deb
   name: paradise-pi_2.5.1_amd64.deb
@@ -18,3 +18,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:urls:eb7f29d944ee
 aur_bin_versions:
   paradise-pi-bin: 2.5.1-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.4.1
+  source: https://github.com/Paradise-Pi/ParadisePi/releases/download/v2.5.1/paradise-pi_2.5.1_amd64.deb
+  found_in: paradise-pi_2.5.1_amd64.deb
+  checked: '2026-12-11'
+  checked_for: 24.4.1@
+we_checked: dfd17dc29dba

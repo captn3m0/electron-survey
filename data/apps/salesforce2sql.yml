@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   salesforce2sql-bin: 0.12.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.2.0
+  source: https://github.com/acrosman/Salesforce2Sql/releases/download/v0.12.0/salesforce2sql-0.12.0-1.x86_64.rpm
+  found_in: salesforce2sql-0.12.0-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 36.2.0@v0.12.0
+we_checked: cc2cccdfa143

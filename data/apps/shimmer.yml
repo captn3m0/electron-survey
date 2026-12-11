@@ -21,3 +21,13 @@ evidence:
   found_in: Shimmer.v3.0.0.Apple.Silicon.dmg
   signal: which-electron rg signal
 last_commit: '2025-09-13'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.0.0
+  source: https://github.com/Akashonbeats/Shimmer/releases/download/v3.0.0/Shimmer.v3.0.0.Apple.Silicon.dmg
+  found_in: Shimmer.v3.0.0.Apple.Silicon.dmg
+  checked: '2026-12-11'
+  checked_for: 38.0.0@v3.0.0
+we_checked: 1f11cae78ed4

@@ -19,7 +19,7 @@ downloads:
   url: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.4.0/servicebus-browser-windows.exe
 evidence:
   kind: binary
-  source: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.3.1/servicebus-browser-linux.AppImage
+  source: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.4.0/servicebus-browser-linux.AppImage
   found_in: servicebus-browser-linux.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-07'
@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   servicebus-browser-bin: 2.4.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.1
+  source: https://github.com/mligtenberg/ServicebusBrowser/releases/download/2.4.0/servicebus-browser-linux.AppImage
+  found_in: servicebus-browser-linux.AppImage
+  checked: '2026-12-11'
+  checked_for: 43.1.1@2.4.0
+we_checked: 4ede3579a33d

@@ -27,3 +27,13 @@ evidence:
   found_in: Pflux-0.3.1-arm64.AppImage
   signal: which-electron rg signal
 last_commit: '2025-04-19'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/gaspardruan/pflux/releases/download/v0.3.1/Pflux-0.3.1-arm64.AppImage
+  found_in: Pflux-0.3.1-arm64.AppImage
+  checked: '2026-12-11'
+  checked_for: 26.6.10@v0.3.1
+we_checked: faa7589fd774

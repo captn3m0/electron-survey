@@ -16,8 +16,8 @@ electron: 43.8.4
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-universal.dmg
-  found_in: mendeley-reference-manager-2.153.0-universal.dmg
+  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0-universal.dmg
+  found_in: mendeley-reference-manager-2.154.0-universal.dmg
   signal: which-electron rg signal
 brew_installs: 100
 emudhra:
@@ -25,8 +25,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.4
-  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-universal.dmg
-  found_in: mendeley-reference-manager-2.153.0-universal.dmg
-  checked: '2026-12-05'
+  source: https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0-universal.dmg
+  found_in: mendeley-reference-manager-2.154.0-universal.dmg
+  checked: '2026-12-11'
   checked_for: 43.8.4@
-we_checked: f2b64e4259a9
+we_checked: 612d610a0c56

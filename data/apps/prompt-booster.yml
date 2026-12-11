@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   prompt-booster-bin: 0.8.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.3.1
+  source: https://github.com/hexart/prompt-booster/releases/download/v0.8.0/Prompt-Booster-0.8.0-arm64.AppImage
+  found_in: Prompt-Booster-0.8.0-arm64.AppImage
+  checked: '2026-12-11'
+  checked_for: 37.3.1@
+we_checked: 5ae27aa8431a

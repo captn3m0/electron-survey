@@ -15,6 +15,6 @@ aur_downloads:
   name: r5_desktop_wallet_104_linux_x86-64.deb
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:145382eaa35b
+we_tried: we1.2.1+p2:urls:145382eaa35b
 aur_bin_versions:
   r5-wallet-bin: 1.0.4_beta-1

@@ -16,16 +16,16 @@ method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.52-arm64.mac.zip
-  found_in: Spline-0.20.52-arm64.mac.zip
+  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.53-arm64.mac.zip
+  found_in: Spline-0.20.53-arm64.mac.zip
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.8.7
-  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.52-arm64.mac.zip
-  found_in: Spline-0.20.52-arm64.mac.zip
-  checked: '2026-12-04'
+  source: https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.53-arm64.mac.zip
+  found_in: Spline-0.20.53-arm64.mac.zip
+  checked: '2026-12-11'
   checked_for: 43.8.7@
-we_checked: 02b7a1c74d73
+we_checked: 34add91ed200

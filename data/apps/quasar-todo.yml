@@ -40,3 +40,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/spenserblack/quasar-todo
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.3.25
+  source: https://github.com/spenserblack/quasar-todo/releases/download/v0.1.4/Quasar-Todo-0.1.4.AppImage
+  found_in: Quasar-Todo-0.1.4.AppImage
+  checked: '2026-12-11'
+  checked_for: 22.3.25@v0.1.4
+we_checked: 7f4e53b2dd09

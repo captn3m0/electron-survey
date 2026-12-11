@@ -23,3 +23,13 @@ evidence:
   found_in: SHRIMP-0.1.7.AppImage
   signal: which-electron rg signal
 last_commit: '2026-05-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.9.5
+  source: https://github.com/TheSingularis/shrimp/releases/download/v0.1.7/SHRIMP-0.1.7.AppImage
+  found_in: SHRIMP-0.1.7.AppImage
+  checked: '2026-12-11'
+  checked_for: 36.9.5@v0.1.7
+we_checked: 4b5589eda678

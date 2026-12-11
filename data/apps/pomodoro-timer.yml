@@ -19,3 +19,13 @@ evidence:
   found_in: macos-apple-silicon.dmg
   signal: which-electron rg signal
 last_commit: '2024-12-14'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.2.1
+  source: https://github.com/pauchiner/pomodoro-timer/releases/download/v1.1.0/macos-apple-silicon.dmg
+  found_in: macos-apple-silicon.dmg
+  checked: '2026-12-11'
+  checked_for: 26.2.1@v1.1.0
+we_checked: 92f7ef60fdd8

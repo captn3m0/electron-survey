@@ -54,7 +54,7 @@ evidence:
   source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
   found_in: next-ai-draw-io-0.5.2.aarch64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-09'
+last_commit: '2026-12-11'
 emudhra:
   status: blocked
   found: 8

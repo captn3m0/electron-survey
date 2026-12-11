@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   shoppinglist-bin: 1.0.0-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 17.0.0
+  source: https://github.com/MillerSpil/ShoppingListApplication/releases/download/production-linux/shoppinglist-linux-x64.7z
+  found_in: shoppinglist-linux-x64.7z
+  checked: '2026-12-11'
+  checked_for: 17.0.0@production-windows
+we_checked: ae199efdf1f8

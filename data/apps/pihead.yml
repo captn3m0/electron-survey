@@ -19,3 +19,13 @@ evidence:
   found_in: pihead-gui-Linux-ARM64-0.0.1.AppImage
   signal: which-electron rg signal
 last_commit: '2025-01-05'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.5.1
+  source: https://github.com/jaredthejellyfish/pihead-gui/releases/download/v0.0.1/pihead-gui-Linux-ARM64-0.0.1.AppImage
+  found_in: pihead-gui-Linux-ARM64-0.0.1.AppImage
+  checked: '2026-12-11'
+  checked_for: 30.5.1@v0.0.1
+we_checked: e923eb3a4eb3

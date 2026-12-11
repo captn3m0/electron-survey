@@ -21,3 +21,13 @@ evidence:
   found_in: PDFkit-1.0.0-arm64.AppImage
   signal: which-electron rg signal
 last_commit: '2025-05-28'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 35.4.0
+  source: https://github.com/gianlu15/PDFkit/releases/download/v1.0.0/PDFkit-1.0.0-arm64.AppImage
+  found_in: PDFkit-1.0.0-arm64.AppImage
+  checked: '2026-12-11'
+  checked_for: 35.4.0@v1.0.0
+we_checked: c52daeef3f4f
