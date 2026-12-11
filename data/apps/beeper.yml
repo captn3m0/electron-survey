@@ -30,14 +30,14 @@ electron: 45.6.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.412-arm64-mac.zip
-  found_in: Beeper-4.3.412-arm64-mac.zip
+  source: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418-arm64-mac.zip
+  found_in: Beeper-4.3.418-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
 aur_downloads:
-- url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.412-x86_64.AppImage
-  name: Beeper-4.3.412-x86_64.AppImage
+- url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418-x86_64.AppImage
+  name: Beeper-4.3.418-x86_64.AppImage
   arch: any
   source: aur-bin
 - url: https://api.beeper.com/desktop/download/linux/x64/stable/com.automattic.beeper.desktop
@@ -45,14 +45,14 @@ aur_downloads:
   arch: any
   source: aur-bin
 aur_bin_versions:
-  beeper-bin: 1:4.3.412-1
+  beeper-bin: 1:4.3.418-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.6.1
-  source: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.412-arm64-mac.zip
-  found_in: Beeper-4.3.412-arm64-mac.zip
-  checked: '2026-12-10'
+  source: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418-arm64-mac.zip
+  found_in: Beeper-4.3.418-arm64-mac.zip
+  checked: '2026-12-11'
   checked_for: 45.6.1@
-we_checked: fe81437927ea
+we_checked: 1619e6f15630

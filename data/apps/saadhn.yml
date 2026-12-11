@@ -19,3 +19,13 @@ evidence:
   source: https://github.com/arkokoley/saadhn/releases/download/v0.3/Saadhn-darwin-x64.zip
   found_in: Saadhn-darwin-x64.zip
   signal: which-electron version_file signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 0.37.3
+  source: https://github.com/arkokoley/saadhn/releases/download/v0.3/Saadhn-darwin-x64.zip
+  found_in: Saadhn-darwin-x64.zip
+  checked: '2026-12-11'
+  checked_for: 0.37.3@v0.3
+we_checked: 7d10331eeab1

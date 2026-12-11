@@ -40,7 +40,7 @@ evidence:
   source: https://aur.archlinux.org/packages/ultra-tracker-bin
   found_in: ultra-tracker-bin
   signal: depends on electron28; reported as the newest 28.x release (28.3.3)
-last_commit: '2026-11-05'
+last_commit: '2026-12-11'
 aur_downloads:
 - url: https://github.com/barcradio/ultra-tracker/releases/download/v1.2.1/ultra-tracker_1.2.1_arm64.deb
   name: ultra-tracker_1.2.1_arm64.deb

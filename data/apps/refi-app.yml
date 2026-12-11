@@ -69,3 +69,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   refi-app-bin: 0.0.19-11
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 12.0.0
+  source: https://github.com/thanhlmm/refi-app/releases/download/v0.0.19/Refi-App-0.0.19-arm64-mac.zip
+  found_in: Refi-App-0.0.19-arm64-mac.zip
+  checked: '2026-12-11'
+  checked_for: 12.0.0@v0.0.19
+we_checked: cad00ed0277f

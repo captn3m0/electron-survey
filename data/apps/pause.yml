@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   pause-desktop-bin: 0.9.2-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.1.0
+  source: https://github.com/Thomsch/pause/releases/download/v0.9.2/Pause-0.9.2.AppImage
+  found_in: Pause-0.9.2.AppImage
+  checked: '2026-12-11'
+  checked_for: 27.1.0@v0.9.2
+we_checked: f7cf823006db

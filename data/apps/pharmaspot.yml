@@ -23,3 +23,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   pharmaspot-bin: 1.5.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.2.2
+  source: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.5.3/PharmaSpot-1.5.3-1.x86_64.rpm
+  found_in: PharmaSpot-1.5.3-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 41.2.2@
+we_checked: 6d50f5cba83a

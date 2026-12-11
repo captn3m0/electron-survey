@@ -16,12 +16,12 @@ packages:
   arch: arm64
 aur:
 - claude-desktop
-electron: 45.6.1
+electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads.claude.ai/releases/darwin/universal/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.zip
-  found_in: Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.zip
+  source: https://downloads.claude.ai/releases/darwin/universal/19.9903.0/Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip
+  found_in: Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip
   signal: which-electron rg signal
 homepage: true
 homebrew: claude
@@ -29,12 +29,12 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.6.1
-  source: https://downloads.claude.ai/releases/darwin/universal/18.57950.2/Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.zip
-  found_in: Claude-a2c398029e0bbd446dd069781ec3fae5d4c37b59.zip
-  checked: '2026-12-10'
-  checked_for: 45.6.1@
-we_checked: c2062033574f
+  electron: 45.7.0
+  source: https://downloads.claude.ai/releases/darwin/universal/19.9903.0/Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip
+  found_in: Claude-12b14dcbe79700be693fe7914cb6e58b278f80f9.zip
+  checked: '2026-12-11'
+  checked_for: 45.7.0@
+we_checked: 89da892a2c80
 prefer: homebrew
 prefer_reason: cask claude ships the vendor's own macOS build, so its binary shows
   the Electron actually released

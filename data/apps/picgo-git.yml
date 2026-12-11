@@ -57,7 +57,17 @@ downloads:
   url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x86_64.AppImage
 evidence:
   kind: binary
-  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.1/PicGo-3.0.1-arm64.AppImage
-  found_in: PicGo-3.0.1-arm64.AppImage
+  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
+  found_in: PicGo-3.0.5-arm64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-09'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 38.7.2
+  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
+  found_in: PicGo-3.0.5-arm64.AppImage
+  checked: '2026-12-11'
+  checked_for: 38.7.2@v3.0.5
+we_checked: b5a52850a436

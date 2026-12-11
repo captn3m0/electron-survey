@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:a7e6f032f777
+we_tried: we1.2.1+p2:urls:a7e6f032f777
 aur_bin_versions:
   prompt-evaluator-bin: 0.0.1-1

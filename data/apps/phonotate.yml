@@ -25,3 +25,13 @@ evidence:
   found_in: phonotate_1.0.5_arm64.deb
   signal: which-electron rg signal
 last_commit: '2025-01-17'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.0.0
+  source: https://github.com/LoganRickert/Phonotate.App/releases/download/1.0.5/phonotate_1.0.5_arm64.deb
+  found_in: phonotate_1.0.5_arm64.deb
+  checked: '2026-12-11'
+  checked_for: 34.0.0@1.0.5
+we_checked: f32a8ad7c27f

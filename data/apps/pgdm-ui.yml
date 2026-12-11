@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   pgdm-ui-bin: 1.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.1.0
+  source: https://github.com/ucd-library/pgdm-ui/releases/download/1.0.0/PostGres.Data.Management-1.0.0-arm64.dmg
+  found_in: PostGres.Data.Management-1.0.0-arm64.dmg
+  checked: '2026-12-11'
+  checked_for: 31.1.0@1.0.0
+we_checked: 7e6db2a84e7d

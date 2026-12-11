@@ -63,7 +63,7 @@ evidence:
   source: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.70/freellmapi-desktop-0.16.70.x86_64.rpm
   found_in: freellmapi-desktop-0.16.70.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 homebrew: false
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

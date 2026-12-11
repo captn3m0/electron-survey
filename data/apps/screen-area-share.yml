@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   screen-area-share-bin: 1.4.2-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.2.0
+  source: https://github.com/mPyKen/ScreenAreaShare/releases/download/v1.4.2/screen-area-share-1.4.2-1.x86_64.rpm
+  found_in: screen-area-share-1.4.2-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 34.2.0@v1.4.2
+we_checked: 50c82019973d

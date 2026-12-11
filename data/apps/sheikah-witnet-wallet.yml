@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   sheikah-witnet-wallet-bin: 2.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.4.0
+  source: https://github.com/witnet/sheikah/releases/download/v2.0.0/Sheikah-Witnet-wallet-2.0.0.AppImage
+  found_in: Sheikah-Witnet-wallet-2.0.0.AppImage
+  checked: '2026-12-11'
+  checked_for: 33.4.0@
+we_checked: 0a249642e4f2

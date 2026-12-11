@@ -16,8 +16,8 @@ electron: 37.2.4
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.45.zip
-  found_in: 1.1.45.zip
+  source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.46.zip
+  found_in: 1.1.46.zip
   signal: which-electron rg signal
 brew_installs: 100
 prefer: homebrew
@@ -28,8 +28,8 @@ emudhra:
   found: 0
   of: 8
   electron: 37.2.4
-  source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.45.zip
-  found_in: 1.1.45.zip
-  checked: '2026-12-04'
+  source: https://desktop-app.poecdn.net/updates/darwin_arm64/1.1.46.zip
+  found_in: 1.1.46.zip
+  checked: '2026-12-11'
   checked_for: 37.2.4@
-we_checked: 452af09c959f
+we_checked: 1e2244b25b26

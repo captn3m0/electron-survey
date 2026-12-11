@@ -8,7 +8,7 @@ name: Riot
 aur_votes: 10
 brew_installs: 1000
 repository_path: apps/desktop
-last_commit: '2026-12-08'
+last_commit: '2026-12-10'
 emudhra:
   status: blocked
   found: 8

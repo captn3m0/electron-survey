@@ -62,7 +62,7 @@ evidence:
   found_in: Simplenote-macOS-2.27.2.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-03'
+last_commit: '2026-12-10'
 prefer: homebrew
 prefer_reason: cask simplenote ships the vendor's own macOS build, so its binary shows
   the Electron actually released

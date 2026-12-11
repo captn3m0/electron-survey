@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:82226915269a
+we_tried: we1.2.1+p2:urls:8e5859642f0f
 aur_bin_versions:
   requesto-bin: 1.19.0-1

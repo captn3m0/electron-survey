@@ -6,8 +6,8 @@ aur:
 - yet-another-electron-term
 electron: 39.8.10
 method: aur-depends
-latest: v8.0.3
-src: https://github.com/invince/YAET/archive/refs/tags/v8.0.3.zip
+latest: v8.2.0
+src: https://github.com/invince/YAET/archive/refs/tags/v8.2.0.zip
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/yet-another-electron-term

@@ -19,8 +19,8 @@ electron: 41.3.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads2.saleae.com/logic2/Logic-2.4.50-macos-arm64.zip
-  found_in: Logic-2.4.50-macos-arm64.zip
+  source: https://downloads2.saleae.com/logic2/Logic-2.4.51-macos-arm64.zip
+  found_in: Logic-2.4.51-macos-arm64.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 100
@@ -29,11 +29,11 @@ emudhra:
   found: 0
   of: 8
   electron: 41.3.0
-  source: https://downloads2.saleae.com/logic2/Logic-2.4.50-macos-arm64.zip
-  found_in: Logic-2.4.50-macos-arm64.zip
-  checked: '2026-12-03'
+  source: https://downloads2.saleae.com/logic2/Logic-2.4.51-macos-arm64.zip
+  found_in: Logic-2.4.51-macos-arm64.zip
+  checked: '2026-12-11'
   checked_for: 41.3.0@
-we_checked: 16e8633a2a9d
+we_checked: 7b1ec44075ef
 prefer: homebrew
 prefer_reason: cask saleae-logic ships the vendor's own macOS build, so its binary
   shows the Electron actually released

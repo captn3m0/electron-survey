@@ -33,3 +33,13 @@ evidence:
   found_in: RyuSAK-1.6.2-1.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2023-10-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 18.3.7
+  source: https://github.com/Ecks1337/RyuSAK/releases/download/v1.6.2/RyuSAK-1.6.2-1.x86_64.rpm
+  found_in: RyuSAK-1.6.2-1.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 18.3.7@v1.6.2
+we_checked: 6e915306e94a

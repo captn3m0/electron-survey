@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:cf64c0cbd76b
+we_tried: we1.2.1+p2:urls:cf64c0cbd76b
 aur_bin_versions:
   solar-wallet-bin: 0.28.1-8

@@ -26,69 +26,67 @@ packages:
 homebrew: lobehub
 downloads:
 - name: desktop-published.v1.json
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/desktop-published.v1.json
-- name: desktop-sources.failed-run-47107653321.json
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/desktop-sources.failed-run-47107653321.json
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/desktop-published.v1.json
 - name: desktop-sources.v1.json
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/desktop-sources.v1.json
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/desktop-sources.v1.json
 - name: latest-linux.yml
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/latest-linux.yml
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/latest-linux.yml
 - name: latest-mac-arm64.yml
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/latest-mac-arm64.yml
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/latest-mac-arm64.yml
 - name: latest-mac-x64.yml
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/latest-mac-x64.yml
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/latest-mac-x64.yml
 - name: latest-mac.yml
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/latest-mac.yml
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/latest.yml
-- name: LobeHub-2.3.7-arm64-mac.zip
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip
-- name: LobeHub-2.3.7-arm64-mac.zip.blockmap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip.blockmap
-- name: LobeHub-2.3.7-arm64.dmg
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg
-- name: LobeHub-2.3.7-arm64.dmg.blockmap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-arm64.dmg.blockmap
-- name: LobeHub-2.3.7-mac.zip
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip
-- name: LobeHub-2.3.7-mac.zip.blockmap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip.blockmap
-- name: LobeHub-2.3.7-setup.exe
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe
-- name: LobeHub-2.3.7-setup.exe.blockmap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe.blockmap
-- name: LobeHub-2.3.7-x64.dmg
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg
-- name: LobeHub-2.3.7-x64.dmg.blockmap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-x64.dmg.blockmap
-- name: LobeHub-2.3.7.AppImage
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7.AppImage
-- name: lobehub-desktop-2.3.7.tar.gz
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/lobehub-desktop-2.3.7.tar.gz
-- name: lobehub-desktop-2.3.7.x86_64.rpm
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/lobehub-desktop-2.3.7.x86_64.rpm
-- name: lobehub-desktop_2.3.7_amd64.deb
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.deb
-- name: lobehub-desktop_2.3.7_amd64.snap
-  url: https://github.com/lobehub/lobehub/releases/download/v2.3.7/lobehub-desktop_2.3.7_amd64.snap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/latest.yml
+- name: LobeHub-2.3.9-arm64-mac.zip
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-arm64-mac.zip
+- name: LobeHub-2.3.9-arm64-mac.zip.blockmap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-arm64-mac.zip.blockmap
+- name: LobeHub-2.3.9-arm64.dmg
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-arm64.dmg
+- name: LobeHub-2.3.9-arm64.dmg.blockmap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-arm64.dmg.blockmap
+- name: LobeHub-2.3.9-mac.zip
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-mac.zip
+- name: LobeHub-2.3.9-mac.zip.blockmap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-mac.zip.blockmap
+- name: LobeHub-2.3.9-setup.exe
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-setup.exe
+- name: LobeHub-2.3.9-setup.exe.blockmap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-setup.exe.blockmap
+- name: LobeHub-2.3.9-x64.dmg
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-x64.dmg
+- name: LobeHub-2.3.9-x64.dmg.blockmap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9-x64.dmg.blockmap
+- name: LobeHub-2.3.9.AppImage
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/LobeHub-2.3.9.AppImage
+- name: lobehub-desktop-2.3.9.tar.gz
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/lobehub-desktop-2.3.9.tar.gz
+- name: lobehub-desktop-2.3.9.x86_64.rpm
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/lobehub-desktop-2.3.9.x86_64.rpm
+- name: lobehub-desktop_2.3.9_amd64.deb
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/lobehub-desktop_2.3.9_amd64.deb
+- name: lobehub-desktop_2.3.9_amd64.snap
+  url: https://github.com/lobehub/lobehub/releases/download/v2.3.9/lobehub-desktop_2.3.9_amd64.snap
 electron: 44.5.1
 method: which-electron-rg
-latest: v2.3.7
-src: https://github.com/lobehub/lobe-chat/archive/refs/tags/v2.3.7.zip
+latest: v2.3.9
+src: https://github.com/lobehub/lobe-chat/archive/refs/tags/v2.3.9.zip
 evidence:
   kind: binary
-  source: https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip
-  found_in: LobeHub-2.3.7-arm64-mac.zip
+  source: https://github.com/lobehub/lobe-chat/releases/download/v2.3.9/LobeHub-2.3.9-arm64-mac.zip
+  found_in: LobeHub-2.3.9-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 44.5.1
-  source: https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-arm64-mac.zip
-  found_in: LobeHub-2.3.7-arm64-mac.zip
-  checked: '2026-12-04'
-  checked_for: 44.5.1@v2.3.7
-we_checked: 464eda4c950d
+  source: https://github.com/lobehub/lobe-chat/releases/download/v2.3.9/LobeHub-2.3.9-arm64-mac.zip
+  found_in: LobeHub-2.3.9-arm64-mac.zip
+  checked: '2026-12-11'
+  checked_for: 44.5.1@v2.3.9
+we_checked: 0845f009e0e2

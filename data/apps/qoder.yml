@@ -32,3 +32,4 @@ aur_bin_versions:
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (qoder-bin) repackages the vendor
   binary
+we_checked: e87f617d2a43

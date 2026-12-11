@@ -23,3 +23,13 @@ evidence:
   found_in: RoundDrop-1.6.2-arm64-mac.zip
   signal: which-electron rg signal
 last_commit: '2026-12-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.3.0
+  source: https://github.com/nekobato/RoundDrop/releases/download/v1.6.2/RoundDrop-1.6.2-arm64-mac.zip
+  found_in: RoundDrop-1.6.2-arm64-mac.zip
+  checked: '2026-12-11'
+  checked_for: 42.3.0@v1.6.2
+we_checked: 77b82c5acc4b

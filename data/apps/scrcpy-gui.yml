@@ -15,8 +15,8 @@ packages:
   format: deb
   os: linux
   arch: x64
-electron: 2.0.18
-method: which-electron-fingerprint
+electron: 43.8.3
+method: which-electron-rg
 latest: v2.5.0
 src: https://github.com/SimonAKing/scrcpy-gui/archive/refs/tags/v2.5.0.zip
 downloads:
@@ -70,6 +70,16 @@ downloads:
 last_commit: '2026-12-05'
 evidence:
   kind: binary
-  source: https://github.com/SimonAKing/scrcpy-gui/releases/download/1.5.1/ScrcpyGui-1.5.1.AppImage
-  found_in: ScrcpyGui-1.5.1.AppImage
-  signal: which-electron fingerprint signal (2 signals agreed)
+  source: https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.5.0/Scrcpy.GUI-2.5.0-linux-x64.tar.gz
+  found_in: Scrcpy.GUI-2.5.0-linux-x64.tar.gz
+  signal: which-electron rg signal
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.3
+  source: https://github.com/SimonAKing/scrcpy-gui/releases/download/v2.5.0/Scrcpy.GUI-2.5.0-linux-x64.tar.gz
+  found_in: Scrcpy.GUI-2.5.0-linux-x64.tar.gz
+  checked: '2026-12-11'
+  checked_for: 43.8.3@v2.5.0
+we_checked: 3c2666009d95

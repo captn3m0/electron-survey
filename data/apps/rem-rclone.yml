@@ -19,7 +19,7 @@ packages:
   format: appimage
   os: linux
   arch: x64
-electron: 30.5.1
+electron: 37.10.3
 method: which-electron-rg
 latest: v1.5.0
 src: https://github.com/liriliri/rem/archive/refs/tags/v1.5.0.zip
@@ -39,6 +39,16 @@ downloads:
 last_commit: '2026-11-16'
 evidence:
   kind: binary
-  source: https://github.com/liriliri/rem/releases/download/v1.4.0/REM-1.4.0-linux-x86_64.AppImage
-  found_in: REM-1.4.0-linux-x86_64.AppImage
+  source: https://github.com/liriliri/rem/releases/download/v1.5.0/REM-1.5.0-linux-x86_64.rpm
+  found_in: REM-1.5.0-linux-x86_64.rpm
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.10.3
+  source: https://github.com/liriliri/rem/releases/download/v1.5.0/REM-1.5.0-linux-x86_64.rpm
+  found_in: REM-1.5.0-linux-x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 37.10.3@v1.5.0
+we_checked: 51b4a69e793b

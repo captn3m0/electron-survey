@@ -38,8 +38,8 @@ evidence:
   source: https://dl.firefly.iota.org/firefly-iota-desktop-2.1.2.dmg
   found_in: firefly-iota-desktop-2.1.2.dmg
   signal: which-electron rg signal
-brew_installs: 1
-last_commit: '2026-12-09'
+brew_installs: 10
+last_commit: '2026-12-10'
 aur_downloads:
 - url: https://github.com/iotaledger/firefly/releases/download/desktop-iota-2.1.2/firefly-iota-desktop-2.1.2.AppImage
   name: firefly-iota-desktop-2.1.2.AppImage

@@ -3,35 +3,35 @@ name: Altarik Launcher
 website: https://altarik.fr/
 aur:
 - altarik-launcher-bin
-electron: 40.8.0
+electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/AltarikMC/Launcher/releases/download/2.3.3/Altarik.Launcher-linux-x64-2.3.3.zip
-  found_in: Altarik.Launcher-linux-x64-2.3.3.zip
+  source: https://github.com/AltarikMC/Launcher/releases/download/2.4.0/Altarik.Launcher-linux-x64-2.4.0.zip
+  found_in: Altarik.Launcher-linux-x64-2.4.0.zip
   signal: which-electron rg signal (2 signals agreed)
 aur_downloads:
-- url: https://github.com/AltarikMC/Launcher/releases/download/2.3.3/Altarik.Launcher-linux-x64-2.3.3.zip
-  name: Altarik.Launcher-linux-x64-2.3.3.zip
+- url: https://github.com/AltarikMC/Launcher/releases/download/2.4.0/Altarik.Launcher-linux-x64-2.4.0.zip
+  name: Altarik.Launcher-linux-x64-2.4.0.zip
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/AltarikMC/Launcher/2.3.3/LICENSE
+- url: https://raw.githubusercontent.com/AltarikMC/Launcher/2.4.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/AltarikMC/Launcher/2.3.3/icon.ico
+- url: https://raw.githubusercontent.com/AltarikMC/Launcher/2.4.0/icon.ico
   name: icon.ico
   arch: any
   source: aur-bin
 aur_bin_versions:
-  altarik-launcher-bin: 2.3.3-1
+  altarik-launcher-bin: 2.4.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.8.0
-  source: https://github.com/AltarikMC/Launcher/releases/download/2.3.3/Altarik.Launcher-linux-x64-2.3.3.zip
-  found_in: Altarik.Launcher-linux-x64-2.3.3.zip
-  checked: '2026-12-07'
-  checked_for: 40.8.0@
-we_checked: 6300fa0ea942
+  electron: 45.7.0
+  source: https://github.com/AltarikMC/Launcher/releases/download/2.4.0/Altarik.Launcher-linux-x64-2.4.0.zip
+  found_in: Altarik.Launcher-linux-x64-2.4.0.zip
+  checked: '2026-12-11'
+  checked_for: 45.7.0@
+we_checked: f3a7c005c6a5

@@ -23,3 +23,13 @@ evidence:
   found_in: shutdown_scheduler-0.0.7-full.nupkg
   signal: which-electron rg signal
 last_commit: '2025-06-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.0.2
+  source: https://github.com/clicktodev/ShutdownScheduler/releases/download/v0.0.7/shutdown_scheduler-0.0.7-full.nupkg
+  found_in: shutdown_scheduler-0.0.7-full.nupkg
+  checked: '2026-12-11'
+  checked_for: 33.0.2@v0.0.7
+we_checked: 55aaa9e67c55

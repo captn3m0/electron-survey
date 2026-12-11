@@ -15,16 +15,16 @@ method: which-electron-rg
 brew_installs: 10
 evidence:
   kind: binary
-  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.476-arm64-mac.zip
-  found_in: Mathcha%20Notebook-1.0.476-arm64-mac.zip
+  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.479-arm64-mac.zip
+  found_in: Mathcha%20Notebook-1.0.479-arm64-mac.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 41.3.0
-  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.476-arm64-mac.zip
-  found_in: Mathcha%20Notebook-1.0.476-arm64-mac.zip
-  checked: '2026-12-07'
+  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.479-arm64-mac.zip
+  found_in: Mathcha%20Notebook-1.0.479-arm64-mac.zip
+  checked: '2026-12-11'
   checked_for: 41.3.0@
-we_checked: b8ab1ad4134f
+we_checked: c4f4503bec64

@@ -58,3 +58,13 @@ evidence:
   found_in: rubick-4.3.8-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-01-14'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.0.0
+  source: https://github.com/rubickCenter/rubick/releases/download/v4.3.8/rubick-4.3.8-arm64.dmg
+  found_in: rubick-4.3.8-arm64.dmg
+  checked: '2026-12-11'
+  checked_for: 26.0.0@v4.3.8
+we_checked: 1c5b01257ee2

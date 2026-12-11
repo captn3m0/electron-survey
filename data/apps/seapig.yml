@@ -30,3 +30,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/yasumichi/seapig
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 6.0.8
+  source: https://github.com/yasumichi/seapig/releases/download/v0.8.2/seapig-linux-arm64-0.8.2.zip
+  found_in: seapig-linux-arm64-0.8.2.zip
+  checked: '2026-12-11'
+  checked_for: 6.0.8@v0.8.2
+we_checked: 69a3203fa980

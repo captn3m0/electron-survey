@@ -70,7 +70,7 @@ downloads:
   url: https://github.com/magiksoft/aider-desk/releases/download/v0.95.0/latest-mac.yml
 - name: latest.yml
   url: https://github.com/magiksoft/aider-desk/releases/download/v0.95.0/latest.yml
-last_commit: '2026-12-09'
+last_commit: '2026-12-10'
 evidence:
   kind: binary
   source: https://github.com/magiksoft/aider-desk/releases/download/v0.95.0/aider-desk-0.95.0.aarch64.rpm

@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   simplemediaupscalerlite-bin: 2.0.0-9
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.4.1
+  source: https://github.com/simplePCBuilding/SimpleMediaUpscalerLite/releases/download/V2.0.0/SimpleMediaUpscalerLite-V2.0.0.x86_64.rpm
+  found_in: SimpleMediaUpscalerLite-V2.0.0.x86_64.rpm
+  checked: '2026-12-11'
+  checked_for: 24.4.1@
+we_checked: 43f13fe61727

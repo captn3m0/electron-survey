@@ -64,7 +64,7 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 emudhra:
   status: missing
   found: 0

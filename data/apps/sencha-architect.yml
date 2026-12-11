@@ -9,3 +9,4 @@ downloads:
 name: Sencha Architect
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
+we_tried: we1.2.1+p2:urls:03b13b8ab2d6

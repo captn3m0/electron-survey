@@ -4,7 +4,7 @@ website: https://github.com/enzomtpYT/Pawtop
 repository: https://github.com/enzomtpYT/Pawtop
 aur:
 - pawtop
-electron: 41.7.1
+electron: 45.3.2
 method: which-electron-rg
 latest: v3.3.4
 src: https://github.com/enzomtpYT/Pawtop/archive/refs/tags/v3.3.4.zip
@@ -57,7 +57,17 @@ downloads:
   url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop_3.3.4_arm64.deb
 evidence:
   kind: binary
-  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.2.1/pawtop-3.2.1.aarch64.rpm
-  found_in: pawtop-3.2.1.aarch64.rpm
+  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.aarch64.rpm
+  found_in: pawtop-3.3.4.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-05'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.3.2
+  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.aarch64.rpm
+  found_in: pawtop-3.3.4.aarch64.rpm
+  checked: '2026-12-11'
+  checked_for: 45.3.2@v3.3.4
+we_checked: fb4b5c1ac290

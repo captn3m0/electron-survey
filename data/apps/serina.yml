@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   serina-bin: 0.4.0-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.2.0
+  source: https://github.com/ORN-Fox/serina-1/releases/download/R0.4.0/serina-0-4-0-linux-x64.zip
+  found_in: serina-0-4-0-linux-x64.zip
+  checked: '2026-12-11'
+  checked_for: 24.2.0@
+we_checked: b2e34d6ae37d

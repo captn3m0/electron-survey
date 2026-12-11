@@ -17,3 +17,13 @@ evidence:
   found_in: Pomotro-win32-x64.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2025-07-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.2.0
+  source: https://github.com/Ranork/Pomotro/releases/download/v1.2/Pomotro-win32-x64.zip
+  found_in: Pomotro-win32-x64.zip
+  checked: '2026-12-11'
+  checked_for: 25.2.0@v1.2
+we_checked: 02916a910bee

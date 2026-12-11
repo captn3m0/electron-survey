@@ -25,17 +25,109 @@ aur:
 - bitwarden-bin
 homebrew: bitwarden
 downloads:
-- name: web-2026.11.2-selfhosted-COMMERCIAL.zip
-  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.2/web-2026.11.2-selfhosted-COMMERCIAL.zip
-- name: web-2026.11.2-selfhosted-open-source.zip
-  url: https://github.com/bitwarden/clients/releases/download/web-v2026.11.2/web-2026.11.2-selfhosted-open-source.zip
+- name: bit-Bitwarden-2026.11.1-amd64.deb
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-amd64.deb
+- name: bit-Bitwarden-2026.11.1-arm64-store.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-arm64-store.appx
+- name: bit-Bitwarden-2026.11.1-arm64.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-arm64.appx
+- name: bit-bitwarden-2026.11.1-arm64.nsis.7z
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden-2026.11.1-arm64.nsis.7z
+- name: bit-Bitwarden-2026.11.1-universal-mac.zip
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal-mac.zip
+- name: bit-Bitwarden-2026.11.1-universal.dmg
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg
+- name: bit-Bitwarden-2026.11.1-universal.dmg.blockmap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.dmg.blockmap
+- name: bit-Bitwarden-2026.11.1-universal.pkg.archive
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-universal.pkg.archive
+- name: bit-Bitwarden-2026.11.1-x64-store.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x64-store.appx
+- name: bit-Bitwarden-2026.11.1-x64.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x64.appx
+- name: bit-bitwarden-2026.11.1-x64.nsis.7z
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden-2026.11.1-x64.nsis.7z
+- name: bit-Bitwarden-2026.11.1-x86_64.AppImage
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x86_64.AppImage
+- name: bit-Bitwarden-2026.11.1-x86_64.rpm
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-x86_64.rpm
+- name: bit-Bitwarden-Installer-2026.11.1.exe
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Installer-2026.11.1.exe
+- name: bit-Bitwarden-Portable-2026.11.1.exe
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-Portable-2026.11.1.exe
+- name: bit-bitwarden.2026.11.1.nupkg
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden.2026.11.1.nupkg
+- name: bit-bitwarden_2026.11.1_amd64.snap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_amd64.snap
+- name: bit-bitwarden_2026.11.1_arm64.snap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_arm64.snap
+- name: bit-bitwarden_2026.11.1_arm64.tar.gz
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_arm64.tar.gz
+- name: bit-bitwarden_2026.11.1_x64.tar.gz
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_x64.tar.gz
+- name: bit-latest-linux.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-latest-linux.yml
+- name: bit-latest-mac.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-latest-mac.yml
+- name: bit-latest.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-latest.yml
+- name: bit-macos-build-number.json
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-macos-build-number.json
+- name: oss-Bitwarden-2026.11.1-amd64.deb
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-amd64.deb
+- name: oss-Bitwarden-2026.11.1-arm64-store.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-arm64-store.appx
+- name: oss-Bitwarden-2026.11.1-arm64.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-arm64.appx
+- name: oss-bitwarden-2026.11.1-arm64.nsis.7z
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden-2026.11.1-arm64.nsis.7z
+- name: oss-Bitwarden-2026.11.1-universal-mac.zip
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-universal-mac.zip
+- name: oss-Bitwarden-2026.11.1-universal.dmg
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-universal.dmg
+- name: oss-Bitwarden-2026.11.1-universal.dmg.blockmap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-universal.dmg.blockmap
+- name: oss-Bitwarden-2026.11.1-universal.pkg.archive
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-universal.pkg.archive
+- name: oss-Bitwarden-2026.11.1-x64-store.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x64-store.appx
+- name: oss-Bitwarden-2026.11.1-x64.appx
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x64.appx
+- name: oss-bitwarden-2026.11.1-x64.nsis.7z
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden-2026.11.1-x64.nsis.7z
+- name: oss-Bitwarden-2026.11.1-x86_64.AppImage
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x86_64.AppImage
+- name: oss-Bitwarden-2026.11.1-x86_64.rpm
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-2026.11.1-x86_64.rpm
+- name: oss-Bitwarden-Installer-2026.11.1.exe
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-Installer-2026.11.1.exe
+- name: oss-Bitwarden-Portable-2026.11.1.exe
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-Bitwarden-Portable-2026.11.1.exe
+- name: oss-bitwarden.2026.11.1.nupkg
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden.2026.11.1.nupkg
+- name: oss-bitwarden_2026.11.1_amd64.snap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden_2026.11.1_amd64.snap
+- name: oss-bitwarden_2026.11.1_arm64.snap
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden_2026.11.1_arm64.snap
+- name: oss-bitwarden_2026.11.1_arm64.tar.gz
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden_2026.11.1_arm64.tar.gz
+- name: oss-bitwarden_2026.11.1_x64.tar.gz
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-bitwarden_2026.11.1_x64.tar.gz
+- name: oss-latest-linux.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-latest-linux.yml
+- name: oss-latest-mac.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-latest-mac.yml
+- name: oss-latest.yml
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-latest.yml
+- name: oss-macos-build-number.json
+  url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/oss-macos-build-number.json
 electron: 43.8.6
 method: which-electron-rg
-latest: web-v2026.11.2
-src: https://github.com/bitwarden/clients/archive/refs/tags/web-v2026.11.2.zip
+latest: desktop-v2026.11.1
+src: https://github.com/bitwarden/clients/archive/refs/tags/desktop-v2026.11.1.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
@@ -56,7 +148,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitwarden-bin: 2026.11.0-2
-we_checked: a9bd26e96015
+we_checked: 618c744a9df8
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -68,5 +160,5 @@ emudhra:
   electron: 43.8.6
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.0/bit-Bitwarden-2026.11.0-universal.dmg
   found_in: bit-Bitwarden-2026.11.0-universal.dmg
-  checked: '2026-12-09'
-  checked_for: 43.8.6@web-v2026.11.2
+  checked: '2026-12-11'
+  checked_for: 43.8.6@desktop-v2026.11.1

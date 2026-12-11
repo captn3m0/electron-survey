@@ -42,3 +42,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/SkywardAI/shibuya
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.0.0
+  source: https://github.com/SkywardAI/shibuya/releases/download/v0.2.8/Shibuya-0.2.8.AppImage
+  found_in: Shibuya-0.2.8.AppImage
+  checked: '2026-12-11'
+  checked_for: 32.0.0@v0.2.8
+we_checked: 118d6bb2a7c7
