@@ -81,7 +81,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-10'
+last_commit: '2026-12-12'
 aur_downloads:
 - url: https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-linux-x64.deb
   name: affine-0.27.4-stable-linux-x64.deb

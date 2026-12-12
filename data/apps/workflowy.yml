@@ -11,50 +11,50 @@ aur:
 homebrew: workflowy
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/latest-linux.yml
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/latest-mac.yml
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/latest.yml
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/latest.yml
 - name: WorkFlowy-amd64.deb
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-amd64.deb
-- name: WorkFlowy-Installer-4.3.2612011046.exe
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-Installer-4.3.2612011046.exe
-- name: WorkFlowy-Installer-4.3.2612011046.exe.blockmap
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-Installer-4.3.2612011046.exe.blockmap
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-amd64.deb
+- name: WorkFlowy-Installer-4.3.2612110552.exe
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-Installer-4.3.2612110552.exe
+- name: WorkFlowy-Installer-4.3.2612110552.exe.blockmap
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-Installer-4.3.2612110552.exe.blockmap
 - name: WorkFlowy-Installer.exe
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-Installer.exe
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-Installer.exe
 - name: WorkFlowy-x86_64.AppImage
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-x86_64.AppImage
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-x86_64.AppImage
 - name: WorkFlowy-x86_64.rpm
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy-x86_64.rpm
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy-x86_64.rpm
 - name: WorkFlowy.dmg
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.dmg
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.dmg
 - name: WorkFlowy.dmg.blockmap
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.dmg.blockmap
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.dmg.blockmap
 - name: WorkFlowy.zip
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip
 - name: WorkFlowy.zip.blockmap
-  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip.blockmap
-latest: v4.3.2612011046
-src: https://github.com/workflowy/desktop/archive/refs/tags/v4.3.2612011046.zip
+  url: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip.blockmap
+latest: v4.3.2612110552
+src: https://github.com/workflowy/desktop/archive/refs/tags/v4.3.2612110552.zip
 electron: 38.8.6
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip
+  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip
   found_in: WorkFlowy.zip
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-01'
+last_commit: '2026-12-11'
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.8.6
-  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip
+  source: https://github.com/workflowy/desktop/releases/download/v4.3.2612110552/WorkFlowy.zip
   found_in: WorkFlowy.zip
-  checked: '2026-12-04'
-  checked_for: 38.8.6@v4.3.2612011046
-we_checked: f902333299d6
+  checked: '2026-12-12'
+  checked_for: 38.8.6@v4.3.2612110552
+we_checked: cf142c97dcbc

@@ -30,3 +30,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/M4rti21/voosweeper
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.3.13
+  source: https://github.com/M4rti21/voosweeper/releases/download/1.3/voosweeper-linux.AppImage
+  found_in: voosweeper-linux.AppImage
+  checked: '2026-12-12'
+  checked_for: 23.3.13@1.4
+we_checked: dab9b6d5d293

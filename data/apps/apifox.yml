@@ -32,7 +32,7 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  apifox-bin: 2.8.55-1
+  apifox-bin: 2.8.57-1
 emudhra:
   status: missing
   found: 0

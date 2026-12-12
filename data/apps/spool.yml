@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:f9a29f8e34b4
+we_tried: we1.2.1+p2:urls:f9a29f8e34b4
 aur_bin_versions:
   spool-bin: 0.6.3-1

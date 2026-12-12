@@ -36,3 +36,13 @@ evidence:
   signal: which-electron rg signal
 aur_bin_versions:
   tesler-bin: 1.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.5.0
+  source: https://github.com/j-catania/TeslaSentinelViewer/releases/download/v1.0.0/TesLEr-1.0.0.AppImage
+  found_in: TesLEr-1.0.0.AppImage
+  checked: '2026-12-12'
+  checked_for: 42.5.0@v1.0.0
+we_checked: cfbfd7655f56

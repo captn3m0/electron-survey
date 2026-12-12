@@ -1,21 +1,23 @@
 id: quba-e-invoice-viewer
 repository: https://github.com/ZUGFeRD/quba-viewer
 website: https://quba-viewer.org/
-latest: 2.0.0
-src: https://github.com/ZUGFeRD/quba-viewer/archive/refs/tags/2.0.0.zip
+latest: v2.1.0
+src: https://github.com/ZUGFeRD/quba-viewer/archive/refs/tags/v2.1.0.zip
 downloads:
-- name: Quba-2.0.0-linux-x64.deb
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-linux-x64.deb
-- name: Quba-2.0.0-linux-x64.rpm
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-linux-x64.rpm
-- name: Quba-2.0.0-linux-x64.tar.gz
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-linux-x64.tar.gz
-- name: Quba-2.0.0-macos-arm64.dmg
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-macos-arm64.dmg
-- name: Quba-2.0.0-windows-x64.exe
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-windows-x64.exe
-- name: Quba-2.0.0-windows-x64.zip
-  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-windows-x64.zip
+- name: Quba-2.1.0-linux-x64.deb
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-linux-x64.deb
+- name: Quba-2.1.0-linux-x64.rpm
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-linux-x64.rpm
+- name: Quba-2.1.0-linux-x64.tar.gz
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-linux-x64.tar.gz
+- name: Quba-2.1.0-macos-arm64.dmg
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-macos-arm64.dmg
+- name: Quba-2.1.0-windows-x64.exe
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.exe
+- name: Quba-2.1.0-windows-x64.msi
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.msi
+- name: Quba-2.1.0-windows-x64.zip
+  url: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.zip
 electron: 37.9.0
 method: src-package-lock
 homebrew: quba
@@ -31,17 +33,17 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/ZUGFeRD/quba-viewer/archive/refs/tags/2.0.0.zip
 brew_installs: 10
-last_commit: '2026-12-10'
+last_commit: '2026-12-12'
 prefer: homebrew
 prefer_reason: cask quba ships the vendor's own macOS build, so its binary shows the
   Electron actually released
-we_tried: we1.2.1+p2:2.0.0
+we_tried: we1.2.1+p2:v2.1.0
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 1.7.7
-  source: https://github.com/ZUGFeRD/quba-viewer/releases/download/2.0.0/Quba-2.0.0-windows-x64.zip
-  found_in: Quba-2.0.0-windows-x64.zip
-  checked: '2026-12-05'
-  checked_for: 37.9.0@2.0.0
+  source: https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-windows-x64.zip
+  found_in: Quba-2.1.0-windows-x64.zip
+  checked: '2026-12-12'
+  checked_for: 37.9.0@v2.1.0

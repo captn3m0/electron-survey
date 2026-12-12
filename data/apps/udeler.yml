@@ -51,3 +51,13 @@ evidence:
   found_in: Udeler_Setup-v1.14.0_linux-x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-10-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.5.0
+  source: https://github.com/heliomarpm/udemy-downloader-gui/releases/download/v1.14.0/Udeler_Setup-v1.14.0_linux-x86_64.rpm
+  found_in: Udeler_Setup-v1.14.0_linux-x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 11.5.0@v1.14.0
+we_checked: 6df4ac23d3a4

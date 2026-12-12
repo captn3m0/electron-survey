@@ -8,30 +8,30 @@ additionalAUR:
 - woocommerce-pos-bin
 electron: 41.7.1
 method: which-electron-rg
-latest: v2.0.8
-src: https://github.com/wcpos/electron/archive/refs/tags/v2.0.8.zip
+latest: v2.0.9
+src: https://github.com/wcpos/electron/archive/refs/tags/v2.0.9.zip
 downloads:
 - name: RELEASES
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/RELEASES
-- name: WCPOS-2.0.8-arm64.dmg
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WCPOS-2.0.8-arm64.dmg
-- name: WCPOS-2.0.8-Setup.exe
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WCPOS-2.0.8-Setup.exe
-- name: WCPOS-2.0.8-x64.dmg
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WCPOS-2.0.8-x64.dmg
-- name: WCPOS-darwin-arm64-2.0.8.zip
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WCPOS-darwin-arm64-2.0.8.zip
-- name: WCPOS-darwin-x64-2.0.8.zip
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WCPOS-darwin-x64-2.0.8.zip
-- name: woocommerce-pos-2.0.8-1.x86_64.rpm
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/woocommerce-pos-2.0.8-1.x86_64.rpm
-- name: woocommerce-pos_2.0.8_amd64.deb
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/woocommerce-pos_2.0.8_amd64.deb
-- name: WooCommercePOS-2.0.8-full.nupkg
-  url: https://github.com/wcpos/electron/releases/download/v2.0.8/WooCommercePOS-2.0.8-full.nupkg
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/RELEASES
+- name: WCPOS-2.0.9-arm64.dmg
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WCPOS-2.0.9-arm64.dmg
+- name: WCPOS-2.0.9-Setup.exe
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WCPOS-2.0.9-Setup.exe
+- name: WCPOS-2.0.9-x64.dmg
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WCPOS-2.0.9-x64.dmg
+- name: WCPOS-darwin-arm64-2.0.9.zip
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WCPOS-darwin-arm64-2.0.9.zip
+- name: WCPOS-darwin-x64-2.0.9.zip
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WCPOS-darwin-x64-2.0.9.zip
+- name: woocommerce-pos-2.0.9-1.x86_64.rpm
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/woocommerce-pos-2.0.9-1.x86_64.rpm
+- name: woocommerce-pos_2.0.9_amd64.deb
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/woocommerce-pos_2.0.9_amd64.deb
+- name: WooCommercePOS-2.0.9-full.nupkg
+  url: https://github.com/wcpos/electron/releases/download/v2.0.9/WooCommercePOS-2.0.9-full.nupkg
 evidence:
   kind: binary
   source: https://github.com/wcpos/electron/releases/download/v1.9.9/woocommerce-pos-1.9.9-1.x86_64.rpm
   found_in: woocommerce-pos-1.9.9-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'

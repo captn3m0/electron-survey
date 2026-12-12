@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   venom86-bin: 1.0.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.8
+  source: https://github.com/Qrodex/venom86/releases/download/v1.0.3/venom86-1.0.3.x86_64.rpm
+  found_in: venom86-1.0.3.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 25.9.8@v1.0.3
+we_checked: e94a3877a8fd

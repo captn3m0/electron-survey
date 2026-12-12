@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   space-snake-bin: 0.11.1-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.8.4
+  source: https://github.com/ilyagru/Space-Snake/releases/download/0.11.1/Space-Snake-linux-x64-v0.11.1.zip
+  found_in: Space-Snake-linux-x64-v0.11.1.zip
+  checked: '2026-12-12'
+  checked_for: 1.8.4@0.11.1
+we_checked: 64c7ac94ed19

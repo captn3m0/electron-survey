@@ -18,7 +18,7 @@ evidence:
   source: https://github.com/Michael-Vanderford/electron-file-manager/releases/download/electron-file-manager-v2.2.0/electron-file-manager-2.2.0.x86_64.rpm
   found_in: electron-file-manager-2.2.0.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-11-10'
+last_commit: '2026-12-11'
 aur_downloads:
 - url: https://github.com/Michael-Vanderford/electron-file-manager/releases/download/electron-file-manager-v2.2.0/electron-file-manager_2.2.0_amd64.deb
   name: electron-file-manager_2.2.0_amd64.deb

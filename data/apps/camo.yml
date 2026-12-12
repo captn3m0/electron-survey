@@ -7,7 +7,7 @@ downloads:
 - url: https://releases.reincubate.com/camo/camo-macos-2.8.1.24089.zip
   name: camo-macos-2.8.1.24089.zip
   version: 2.8.1,24089
-we_tried: we1.2.1+p2:urls:a765036c8840
+we_tried: we1.2.1+p2:urls:05b75d66dd6c
 brew_installs: 1000
 prefer: homebrew
 prefer_reason: cask camo-studio ships the vendor's own macOS build, so its binary

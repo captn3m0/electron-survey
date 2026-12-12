@@ -12,16 +12,16 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.8.6-linux-aarch64.rpm
-  name: XTerminal-5.8.6-linux-aarch64.rpm
+- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.12.18-linux-arm64.deb
+  name: XTerminal-5.12.18-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.8.6-linux-x86_64.rpm
-  name: XTerminal-5.8.6-linux-x86_64.rpm
+- url: https://cdn-cn.xterminal.cn/downloads/XTerminal-5.12.18-linux-amd64.deb
+  name: XTerminal-5.12.18-linux-amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  xterminal-bin: 5.8.6-1
+  xterminal-bin: 5.12.18-1
 emudhra:
   status: missing
   found: 0
@@ -31,4 +31,4 @@ emudhra:
   found_in: XTerminal-5.8.6-linux-aarch64.rpm
   checked: '2026-12-07'
   checked_for: 40.6.0@
-we_checked: 97fa7656d5c2
+we_checked: f9204d2cb582

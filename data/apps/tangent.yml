@@ -9,8 +9,8 @@ electron: 42.1.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.2.AppImage
-  found_in: Tangent-0.12.2.AppImage
+  source: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.10.AppImage
+  found_in: Tangent-0.12.10.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.10.AppImage
@@ -20,3 +20,13 @@ aur_downloads:
 aur_bin_versions:
   tangent-bin: 0.12.10-1
   tangent-dev-bin: 0.12.2beta.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 42.1.0
+  source: https://suchnsuch-public.s3.us-east-2.amazonaws.com/Tangent/Releases/Tangent-0.12.10.AppImage
+  found_in: Tangent-0.12.10.AppImage
+  checked: '2026-12-12'
+  checked_for: 42.1.0@
+we_checked: c9f264199494

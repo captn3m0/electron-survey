@@ -65,7 +65,7 @@ downloads:
 - name: HttpToolkit-1.27.4.exe
   url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4.exe
 aur_votes: 10
-last_commit: '2026-12-07'
+last_commit: '2026-12-11'
 evidence:
   kind: binary
   source: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.rpm

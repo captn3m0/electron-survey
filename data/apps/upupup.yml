@@ -4,18 +4,18 @@ website: https://github.com/unclemcz/upupup
 repository: https://github.com/unclemcz/upupup
 aur:
 - upupup-bin
-electron: 32.3.3
-method: aur-depends
+electron: 32.1.0
+method: which-electron-rg
 latest: 0.0.5
 src: https://github.com/unclemcz/upupup/archive/refs/tags/0.0.5.zip
 downloads:
 - name: upupup_0.0.5_amd64.deb
   url: https://github.com/unclemcz/upupup/releases/download/0.0.5/upupup_0.0.5_amd64.deb
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/upupup-bin
-  found_in: upupup-bin
-  signal: depends on electron32; reported as the newest 32.x release (32.3.3)
+  kind: binary
+  source: https://github.com/unclemcz/upupup/releases/download/0.0.5/upupup_0.0.5_amd64.deb
+  found_in: upupup_0.0.5_amd64.deb
+  signal: which-electron rg signal
 last_commit: '2025-01-25'
 aur_downloads:
 - url: https://github.com/unclemcz/upupup/releases/download/0.0.5/upupup_0.0.5_amd64.deb
@@ -25,3 +25,13 @@ aur_downloads:
 we_tried: we1.2.1+p1:0.0.5
 aur_bin_versions:
   upupup-bin: 0.0.5-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.1.0
+  source: https://github.com/unclemcz/upupup/releases/download/0.0.5/upupup_0.0.5_amd64.deb
+  found_in: upupup_0.0.5_amd64.deb
+  checked: '2026-12-12'
+  checked_for: 32.1.0@0.0.5
+we_checked: d73b88bcfc28

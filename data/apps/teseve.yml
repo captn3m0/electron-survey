@@ -17,3 +17,13 @@ evidence:
   source: https://github.com/teseve/teseve/releases/download/0.5.3/Teseve-0.5.3-mac-x64.zip
   found_in: Teseve-0.5.3-mac-x64.zip
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.2.1
+  source: https://github.com/teseve/teseve/releases/download/0.5.3/Teseve-0.5.3-mac-x64.zip
+  found_in: Teseve-0.5.3-mac-x64.zip
+  checked: '2026-12-12'
+  checked_for: 1.2.1@0.5.3
+we_checked: fc0ed0a85228

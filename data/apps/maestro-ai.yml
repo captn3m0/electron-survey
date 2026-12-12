@@ -22,41 +22,43 @@ packages:
 homebrew: maestro
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/latest-linux-arm64.yml
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/latest-linux.yml
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/latest-mac.yml
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/latest.yml
-- name: maestro-1.0.4-aarch64.rpm
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-aarch64.rpm
-- name: maestro-1.0.4-amd64.deb
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-amd64.deb
-- name: maestro-1.0.4-arm64-mac.dmg
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-arm64-mac.dmg
-- name: maestro-1.0.4-arm64-mac.zip
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-arm64-mac.zip
-- name: maestro-1.0.4-arm64.AppImage
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-arm64.AppImage
-- name: maestro-1.0.4-arm64.deb
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-arm64.deb
-- name: maestro-1.0.4-x64-mac.dmg
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-x64-mac.dmg
-- name: maestro-1.0.4-x64-mac.zip
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-x64-mac.zip
-- name: maestro-1.0.4-x86_64.AppImage
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-x86_64.AppImage
-- name: maestro-1.0.4-x86_64.rpm
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/maestro-1.0.4-x86_64.rpm
-- name: Maestro-Portable-1.0.4-x64.exe
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/Maestro-Portable-1.0.4-x64.exe
-- name: Maestro-Setup-1.0.4-x64.exe
-  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.4/Maestro-Setup-1.0.4-x64.exe
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/latest.yml
+- name: maestro-1.0.5-aarch64.rpm
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-aarch64.rpm
+- name: maestro-1.0.5-amd64.deb
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-amd64.deb
+- name: maestro-1.0.5-arm64-mac.dmg
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-arm64-mac.dmg
+- name: maestro-1.0.5-arm64-mac.zip
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-arm64-mac.zip
+- name: maestro-1.0.5-arm64.AppImage
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-arm64.AppImage
+- name: maestro-1.0.5-arm64.deb
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-arm64.deb
+- name: maestro-1.0.5-x64-mac.dmg
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-x64-mac.dmg
+- name: maestro-1.0.5-x64-mac.zip
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-x64-mac.zip
+- name: maestro-1.0.5-x86_64.AppImage
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-x86_64.AppImage
+- name: maestro-1.0.5-x86_64.rpm
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/maestro-1.0.5-x86_64.rpm
+- name: Maestro-Portable-1.0.5-x64.exe
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/Maestro-Portable-1.0.5-x64.exe
+- name: Maestro-Setup-1.0.5-x64.exe
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/Maestro-Setup-1.0.5-x64.exe
+- name: windows-signature.json
+  url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/windows-signature.json
 electron: 41.10.7
 method: which-electron-rg
-latest: v1.0.4
-src: https://github.com/pedramamini/Maestro/archive/refs/tags/v1.0.4.zip
+latest: v1.0.5
+src: https://github.com/pedramamini/Maestro/archive/refs/tags/v1.0.5.zip
 evidence:
   kind: binary
   source: https://github.com/pedramamini/Maestro/releases/download/v1.0.4/Maestro-1.0.4-arm64-mac.dmg
@@ -64,7 +66,7 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-11'
+last_commit: '2026-12-12'
 emudhra:
   status: missing
   found: 0
@@ -72,6 +74,6 @@ emudhra:
   electron: 41.10.7
   source: https://github.com/pedramamini/Maestro/releases/download/v1.0.4/Maestro-1.0.4-arm64-mac.dmg
   found_in: Maestro-1.0.4-arm64-mac.dmg
-  checked: '2026-12-03'
-  checked_for: 41.10.7@v1.0.4
-we_checked: 5eb7e1be6836
+  checked: '2026-12-12'
+  checked_for: 41.10.7@v1.0.5
+we_checked: 69bde5c90b89

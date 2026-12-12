@@ -22,8 +22,8 @@ electron: 43.8.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://packages.loom.com/desktop-packages/Loom-0.391.0-arm64.dmg
-  found_in: Loom-0.391.0-arm64.dmg
+  source: https://packages.loom.com/desktop-packages/Loom-0.392.0-arm64.dmg
+  found_in: Loom-0.392.0-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 emudhra:
@@ -31,11 +31,11 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.3
-  source: https://packages.loom.com/desktop-packages/Loom-0.391.0-arm64.dmg
-  found_in: Loom-0.391.0-arm64.dmg
-  checked: '2026-12-10'
+  source: https://packages.loom.com/desktop-packages/Loom-0.392.0-arm64.dmg
+  found_in: Loom-0.392.0-arm64.dmg
+  checked: '2026-12-12'
   checked_for: 43.8.3@
-we_checked: 08b0cf642168
+we_checked: c5b9cca4ce49
 prefer: homebrew
 prefer_reason: cask loom ships the vendor's own macOS build, so its binary shows the
   Electron actually released

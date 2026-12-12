@@ -20,6 +20,6 @@ evidence:
   source: https://github.com/ragestudio/comty/releases/download/desktop-v0.13.1/Comty-0.13.1.AppImage
   found_in: Comty-0.13.1.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-05'
+last_commit: '2026-12-11'
 we_tried: we1.2.1+p1:rel-261106_1
 we_checked: 423b5751a7f3

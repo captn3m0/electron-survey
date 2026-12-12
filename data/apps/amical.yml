@@ -17,50 +17,50 @@ packages:
   arch: x64
 homebrew: amical
 downloads:
-- name: Amical-1.14.0-full.nupkg
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-1.14.0-full.nupkg
-- name: Amical-darwin-arm64-1.14.0.zip
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-darwin-arm64-1.14.0.zip
-- name: Amical-darwin-x64-1.14.0.zip
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-darwin-x64-1.14.0.zip
+- name: Amical-1.14.2-full.nupkg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-1.14.2-full.nupkg
+- name: Amical-darwin-arm64-1.14.2.zip
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-darwin-arm64-1.14.2.zip
+- name: Amical-darwin-x64-1.14.2.zip
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-darwin-x64-1.14.2.zip
 - name: Amical-macos-arm64.dmg
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-macos-arm64.dmg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-macos-arm64.dmg
 - name: Amical-macos-x64.dmg
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-macos-x64.dmg
-- name: Amical-windows-arm64-1.14.0-full.nupkg
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-windows-arm64-1.14.0-full.nupkg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-macos-x64.dmg
+- name: Amical-windows-arm64-1.14.2-full.nupkg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-windows-arm64-1.14.2-full.nupkg
 - name: Amical-windows-arm64.exe
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-windows-arm64.exe
-- name: Amical-windows-x64-1.14.0-full.nupkg
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-windows-x64-1.14.0-full.nupkg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-windows-arm64.exe
+- name: Amical-windows-x64-1.14.2-full.nupkg
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-windows-x64-1.14.2-full.nupkg
 - name: Amical-windows-x64.exe
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-windows-x64.exe
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-windows-x64.exe
 - name: release-notes.json
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/release-notes.json
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/release-notes.json
 - name: RELEASES
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/RELEASES
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/RELEASES
 - name: RELEASES-windows-arm64
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/RELEASES-windows-arm64
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/RELEASES-windows-arm64
 - name: RELEASES-windows-x64
-  url: https://github.com/amicalhq/amical/releases/download/v1.14.0/RELEASES-windows-x64
+  url: https://github.com/amicalhq/amical/releases/download/v1.14.2/RELEASES-windows-x64
 electron: 44.11.3
 method: which-electron-rg
-latest: v1.14.0
-src: https://github.com/amicalhq/amical/archive/refs/tags/v1.14.0.zip
+latest: v1.14.2
+src: https://github.com/amicalhq/amical/archive/refs/tags/v1.14.2.zip
 evidence:
   kind: binary
-  source: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-macos-arm64.dmg
+  source: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-macos-arm64.dmg
   found_in: Amical-macos-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.11.3
-  source: https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-macos-arm64.dmg
+  source: https://github.com/amicalhq/amical/releases/download/v1.14.2/Amical-macos-arm64.dmg
   found_in: Amical-macos-arm64.dmg
-  checked: '2026-12-10'
-  checked_for: 44.11.3@v1.14.0
-we_checked: 7a9ad29a2d90
+  checked: '2026-12-12'
+  checked_for: 44.11.3@v1.14.2
+we_checked: 0d701d390db2

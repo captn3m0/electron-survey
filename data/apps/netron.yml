@@ -1,28 +1,28 @@
 id: netron
 repository: https://github.com/lutzroeder/netron
 website: https://www.lutzroeder.com/ai
-latest: v9.3.9
-src: https://github.com/lutzroeder/netron/archive/refs/tags/v9.3.9.zip
+latest: v9.4.0
+src: https://github.com/lutzroeder/netron/archive/refs/tags/v9.4.0.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/latest-linux.yml
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/latest-mac.yml
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/latest.yml
-- name: Netron-9.3.9-amd64.deb
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-amd64.deb
-- name: Netron-9.3.9-mac.zip
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-mac.zip
-- name: Netron-9.3.9-mac.zip.blockmap
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-mac.zip.blockmap
-- name: Netron-9.3.9-x86_64.rpm
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-x86_64.rpm
-- name: Netron-9.3.9.dmg
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9.dmg
-- name: Netron-Setup-9.3.9.exe
-  url: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-Setup-9.3.9.exe
-electron: 45.6.0
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/latest.yml
+- name: Netron-9.4.0-amd64.deb
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-amd64.deb
+- name: Netron-9.4.0-mac.zip
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-mac.zip
+- name: Netron-9.4.0-mac.zip.blockmap
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-mac.zip.blockmap
+- name: Netron-9.4.0-x86_64.rpm
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-x86_64.rpm
+- name: Netron-9.4.0.dmg
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0.dmg
+- name: Netron-Setup-9.4.0.exe
+  url: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-Setup-9.4.0.exe
+electron: 45.7.0
 method: which-electron-rg
 aur:
 - netron
@@ -38,12 +38,12 @@ name: Netron
 electron_src: https://github.com/lutzroeder/netron/archive/refs/tags/v9.3.8.zip
 evidence:
   kind: binary
-  source: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-mac.zip
-  found_in: Netron-9.3.9-mac.zip
+  source: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-mac.zip
+  found_in: Netron-9.4.0-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-10'
+last_commit: '2026-12-12'
 prefer: homebrew
 prefer_reason: cask netron ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -51,9 +51,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.6.0
-  source: https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-mac.zip
-  found_in: Netron-9.3.9-mac.zip
-  checked: '2026-12-05'
-  checked_for: 45.6.0@v9.3.9
-we_checked: 59413113c898
+  electron: 45.7.0
+  source: https://github.com/lutzroeder/netron/releases/download/v9.4.0/Netron-9.4.0-mac.zip
+  found_in: Netron-9.4.0-mac.zip
+  checked: '2026-12-12'
+  checked_for: 45.7.0@v9.4.0
+we_checked: eb61c31b5ec1

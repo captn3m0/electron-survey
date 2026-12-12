@@ -19,6 +19,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:urls:1ae075550f16
+we_tried: we1.2.1+p2:urls:1ae075550f16
 aur_bin_versions:
   spearmint-test-bin: 0.14.0-8

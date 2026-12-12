@@ -21,3 +21,13 @@ evidence:
   found_in: tcgtools-portable.zip
   signal: which-electron rg signal
 last_commit: '2025-02-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.0.1
+  source: https://github.com/Kazbonfim/tcgtools/releases/download/1.8.6/tcgtools-portable.zip
+  found_in: tcgtools-portable.zip
+  checked: '2026-12-12'
+  checked_for: 34.0.1@1.8.6
+we_checked: 58ab3b3a0b50

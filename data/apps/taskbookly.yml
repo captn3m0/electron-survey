@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   taskbookly-bin: 0.1.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.3.1
+  source: https://github.com/TaskBookly/app/releases/download/v0.1.1/Taskbookly.AppImage
+  found_in: Taskbookly.AppImage
+  checked: '2026-12-12'
+  checked_for: 36.3.1@v1.0.2
+we_checked: 7bc38170ebb1

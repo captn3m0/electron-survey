@@ -21,3 +21,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/levarr/Spotbar
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.1.2
+  source: https://github.com/fabcolonna/Spotbar/releases/download/v1.0.0/spotbar-1.0.0.dmg
+  found_in: spotbar-1.0.0.dmg
+  checked: '2026-12-12'
+  checked_for: 24.1.2@v1.0.0
+we_checked: ba6808771033

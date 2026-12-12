@@ -24,3 +24,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   thinreports-section-editor-bin: 1.0.0_dev-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 21.0.1
+  source: https://github.com/thinreports/thinreports-section-editor/releases/download/v1.0.0-dev/thinreports-section-editor-1.0.0-dev-linux-20240116-67b3e2.AppImage
+  found_in: thinreports-section-editor-1.0.0-dev-linux-20240116-67b3e2.AppImage
+  checked: '2026-12-12'
+  checked_for: 21.0.1@
+we_checked: 34d03703c939

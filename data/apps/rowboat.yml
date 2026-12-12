@@ -38,7 +38,7 @@ method: which-electron-rg
 latest: v1.1.4
 src: https://github.com/rowboatlabs/rowboat/archive/refs/tags/v1.1.4.zip
 brew_installs: 100
-last_commit: '2026-12-10'
+last_commit: '2026-12-12'
 evidence:
   kind: binary
   source: https://github.com/rowboatlabs/rowboat/releases/download/v1.1.4/Rowboat-darwin-arm64-1.1.4.zip

@@ -41,7 +41,7 @@ evidence:
   source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
   found_in: Pandora-Box-v1.0.26-linux-amd64.rpm
   signal: which-electron rg signal
-last_commit: '2026-11-28'
+last_commit: '2026-12-11'
 we_tried: we1.2.1+p1:v1.0.22
 emudhra:
   status: blocked

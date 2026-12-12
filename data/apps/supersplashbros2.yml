@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   supersplashbros2-bin: 1.1.0-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.0.2
+  source: https://github.com/NM-Games/super-splash-bros-2/releases/download/1.1.0/supersplashbros2-1.1.0.aarch64.rpm
+  found_in: supersplashbros2-1.1.0.aarch64.rpm
+  checked: '2026-12-12'
+  checked_for: 34.0.2@1.1.0
+we_checked: 60dce55f79a7

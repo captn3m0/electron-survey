@@ -74,7 +74,7 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 aur_downloads:
 - url: https://wallet.trezor.io/data/bridge/2.0.30/trezor-bridge_2.0.30_i386.deb
   name: trezor-bridge_2.0.30_i386.deb
@@ -88,21 +88,21 @@ aur_downloads:
   name: trezor-bridge_2.0.30_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://raw.githubusercontent.com/trezor/trezor-suite/v26.11.2/LICENSE.md
+- url: https://raw.githubusercontent.com/trezor/trezor-suite/v26.12.1/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
-- url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-arm64.AppImage
-  name: Trezor-Suite-26.11.2-linux-arm64.AppImage
+- url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-arm64.AppImage
+  name: Trezor-Suite-26.12.1-linux-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-x86_64.AppImage
-  name: Trezor-Suite-26.11.2-linux-x86_64.AppImage
+- url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-x86_64.AppImage
+  name: Trezor-Suite-26.12.1-linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
   trezor-bridge-bin: 2.0.30-4
-  trezor-suite-bin: 26.11.2-2
+  trezor-suite-bin: 26.12.1-1
 emudhra:
   status: blocked
   found: 8
@@ -110,6 +110,6 @@ emudhra:
   electron: 44.11.2
   source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.11.2-mac-arm64.dmg
   found_in: Trezor-Suite-26.11.2-mac-arm64.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-12'
   checked_for: 44.11.2@v26.11.2
-we_checked: b3777232dd1c
+we_checked: 85aaeb12dbc8

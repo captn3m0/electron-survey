@@ -11,14 +11,14 @@ evidence:
   found_in: shuli-0.10.7.aarch64.rpm
   signal: which-electron rg signal
 aur_downloads:
-- url: https://file.slinote.com/installer/linux-arm/shuli_0.13.8_arm64.deb
-  name: shuli_0.13.8_arm64.deb
+- url: https://file.slinote.com/installer/linux-arm/shuli_0.14.0_arm64.deb
+  name: shuli_0.14.0_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://file.slinote.com/installer/linux/shuli_0.13.8_amd64.deb
-  name: shuli_0.13.8_amd64.deb
+- url: https://file.slinote.com/installer/linux/shuli_0.14.0_amd64.deb
+  name: shuli_0.14.0_amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  shuli-bin: 0.13.8-1
-we_checked: 51996041d5eb
+  shuli-bin: 0.14.0-1
+we_checked: ed68c94cf5cd
