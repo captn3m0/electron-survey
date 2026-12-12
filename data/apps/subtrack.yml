@@ -28,3 +28,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   subtrack-bin: 1.1.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/jin-taiyu/SubTrack/releases/download/v1.1.1/SubTrack-1.1.1.AppImage
+  found_in: SubTrack-1.1.1.AppImage
+  checked: '2026-12-12'
+  checked_for: 28.3.3@v1.1.1
+we_checked: 2e4a48b1198d

@@ -47,3 +47,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   video-hub-app-bin: 3.2.0-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.1.0
+  source: https://github.com/whyboris/Video-Hub-App/releases/download/v3.2.0/Video.Hub.App.3.Demo-3.2.0.AppImage
+  found_in: Video.Hub.App.3.Demo-3.2.0.AppImage
+  checked: '2026-12-12'
+  checked_for: 23.1.0@v3.3.0
+we_checked: 546c2a3546e0

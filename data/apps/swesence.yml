@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   swesence-bin: 1.0.0-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.1.1
+  source: https://github.com/glitchcodes/Swesence/releases/download/v1.0.0/Swesence-1.0.0-linux-amd64.deb
+  found_in: Swesence-1.0.0-linux-amd64.deb
+  checked: '2026-12-12'
+  checked_for: 20.1.1@v1.0.0
+we_checked: 5591acfa86c7

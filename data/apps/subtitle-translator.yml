@@ -17,8 +17,8 @@ downloads:
   url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.1.0.AppImage
 evidence:
   kind: binary
-  source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.0.2/Subtitle.Translator-2.0.2.AppImage
-  found_in: Subtitle.Translator-2.0.2.AppImage
+  source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.1.0.AppImage
+  found_in: Subtitle.Translator-2.1.0.AppImage
   signal: which-electron rg signal
 last_commit: '2026-10-17'
 aur_downloads:
@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   subtitle-translator-electron-bin: 2.1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 43.1.0
+  source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.1.0.AppImage
+  found_in: Subtitle.Translator-2.1.0.AppImage
+  checked: '2026-12-12'
+  checked_for: 43.1.0@2.1.0
+we_checked: 266900f1e41d

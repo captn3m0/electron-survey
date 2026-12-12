@@ -18,3 +18,13 @@ evidence:
   signal: which-electron rg signal (2 signals agreed)
 aur_bin_versions:
   vectorx-bin: 2.0.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/Anand-Rift/VectorX_Benchmarker/releases/download/VectorX_v.2.0.0_Major_Release/VectorXBenchmark-cpu-linux-x64.zip
+  found_in: VectorXBenchmark-cpu-linux-x64.zip
+  checked: '2026-12-12'
+  checked_for: 26.6.10@
+we_checked: 9e3008e272e7

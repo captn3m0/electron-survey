@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tmax-bin: 1.12.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 30.5.1
+  source: https://github.com/InbarR/tmax/releases/download/v1.12.1/tmax-1.12.1-1.x86_64.rpm
+  found_in: tmax-1.12.1-1.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 30.5.1@
+we_checked: 3af7e57e2cdb

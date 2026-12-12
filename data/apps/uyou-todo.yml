@@ -50,3 +50,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   uyou-todo-bin: 3.2.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.4.0
+  source: https://github.com/tonylu110/uyou-todo-electron/releases/download/3.2.0/uyou.ToDo-3.2.0-arm64.AppImage
+  found_in: uyou.ToDo-3.2.0-arm64.AppImage
+  checked: '2026-12-12'
+  checked_for: 40.4.0@3.2.0
+we_checked: 7c4ce726c5dd

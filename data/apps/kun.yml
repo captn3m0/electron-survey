@@ -46,5 +46,5 @@ evidence:
   source: https://github.com/KunAgent/Kun/releases/download/v0.2.34/Kun-0.2.34-mac-arm64.zip
   found_in: Kun-0.2.34-mac-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-07'
+last_commit: '2026-12-11'
 we_checked: 2b72775e5b1c

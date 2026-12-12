@@ -7,7 +7,7 @@ electron: 39.2.7
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://comate-ide.cdn.bcebos.com/download/stable/b0a3898a5a5ca92be2dc09a8bb0f91d341925e3a-273608800/Comate-linux-arm64.tar.gz
+  source: https://comate-ide.cdn.bcebos.com/download/stable/fde8029f23c9ecde88e649cb9a1e7681ebdf28ef-280960170/Comate-linux-arm64.tar.gz
   found_in: Comate-linux-arm64.tar.gz
   signal: which-electron rg signal
 aur_downloads:
@@ -15,23 +15,23 @@ aur_downloads:
   name: glxiygwdx
   arch: any
   source: aur-bin
-- url: https://comate-ide.cdn.bcebos.com/download/stable/b0a3898a5a5ca92be2dc09a8bb0f91d341925e3a-273608800/Comate-linux-arm64.tar.gz
+- url: https://comate-ide.cdn.bcebos.com/download/stable/fde8029f23c9ecde88e649cb9a1e7681ebdf28ef-280960170/Comate-linux-arm64.tar.gz
   name: Comate-linux-arm64.tar.gz
   arch: aarch64
   source: aur-bin
-- url: https://comate-ide.cdn.bcebos.com/download/stable/b0a3898a5a5ca92be2dc09a8bb0f91d341925e3a-273608800/Comate-linux-x64.tar.gz
+- url: https://comate-ide.cdn.bcebos.com/download/stable/fde8029f23c9ecde88e649cb9a1e7681ebdf28ef-280960170/Comate-linux-x64.tar.gz
   name: Comate-linux-x64.tar.gz
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  comate-bin: 3.11.5-1
+  comate-bin: 3.11.6-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 39.2.7
-  source: https://comate-ide.cdn.bcebos.com/download/stable/b0a3898a5a5ca92be2dc09a8bb0f91d341925e3a-273608800/Comate-linux-arm64.tar.gz
+  source: https://comate-ide.cdn.bcebos.com/download/stable/fde8029f23c9ecde88e649cb9a1e7681ebdf28ef-280960170/Comate-linux-arm64.tar.gz
   found_in: Comate-linux-arm64.tar.gz
-  checked: '2026-12-08'
+  checked: '2026-12-12'
   checked_for: 39.2.7@
-we_checked: 2438bae083e1
+we_checked: 56ef99360b99

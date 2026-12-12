@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   space-client-bin: 2.0.11-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 40.0.0
+  source: https://github.com/xtonysanx/Space-Client/releases/download/2.0.11/Space-Client-linux-x86_64.AppImage
+  found_in: Space-Client-linux-x86_64.AppImage
+  checked: '2026-12-12'
+  checked_for: 40.0.0@
+we_checked: 9f5f6ad8420d

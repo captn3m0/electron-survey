@@ -149,7 +149,7 @@ evidence:
   source: https://github.com/amd/gaia/releases/download/v0.28.0/gaia-agent-ui-0.28.0-arm64.zip
   found_in: gaia-agent-ui-0.28.0-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-11'
+last_commit: '2026-12-12'
 aur_votes: 1
 emudhra:
   status: blocked

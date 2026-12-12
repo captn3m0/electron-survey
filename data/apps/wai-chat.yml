@@ -23,3 +23,13 @@ evidence:
   found_in: wai_chat_desktopt-1.1.2-full.nupkg
   signal: which-electron rg signal
 last_commit: '2023-06-10'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 24.1.3
+  source: https://github.com/ptp-build/wai-chat-desktop/releases/download/v1.1.2/wai_chat_desktopt-1.1.2-full.nupkg
+  found_in: wai_chat_desktopt-1.1.2-full.nupkg
+  checked: '2026-12-12'
+  checked_for: 24.1.3@v1.1.2
+we_checked: 62083b36a329

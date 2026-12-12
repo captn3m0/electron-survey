@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tesladashcampro-bin: 1.0.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.2.1
+  source: https://github.com/JustForFunOk/TeslaDashcamPro/releases/download/v1.0.3/TeslaDashcamPro-1.0.3-1.x86_64.rpm
+  found_in: TeslaDashcamPro-1.0.3-1.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 32.2.1@v1.0.3
+we_checked: 43682b7b4784

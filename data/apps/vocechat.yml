@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   vocechat-desktop-bin: 0.9.3-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 32.3.3
+  source: https://github.com/Privoce/vocechat-desktop/releases/download/v0.9.3/VoceChat-0.9.3.x86_64.rpm
+  found_in: VoceChat-0.9.3.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 32.3.3@v0.9.3
+we_checked: cc0355296d58

@@ -9,7 +9,7 @@ packages:
   os: macos
   arch: arm64
 brew_installs: 1000
-last_commit: '2026-12-07'
+last_commit: '2026-12-11'
 latest: v1.27.4
 src: https://github.com/httptoolkit/httptoolkit-desktop/archive/refs/tags/v1.27.4.zip
 downloads:

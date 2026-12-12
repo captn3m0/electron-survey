@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tomatox-bin: 2.0.2-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 3.1.13
+  source: https://github.com/yanjiaxuan/TOMATOX/releases/download/v2.0.2/TOMATOX-2.0.2.AppImage
+  found_in: TOMATOX-2.0.2.AppImage
+  checked: '2026-12-12'
+  checked_for: 3.1.13@v2.0.2
+we_checked: 45e1693bcefe

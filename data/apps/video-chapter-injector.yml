@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   video-chapter-injector-bin: 1.0.0-4
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.4
+  source: https://github.com/markbattistella/video-chapter-injector/releases/download/1.0.0/video-chapter-injector-linux.zip
+  found_in: video-chapter-injector-linux.zip
+  checked: '2026-12-12'
+  checked_for: 29.1.4@1.0.0
+we_checked: 8f1a9d524b77

@@ -69,7 +69,7 @@ evidence:
   found_in: iptvnator-0.26.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 prefer: homebrew
 prefer_reason: cask iptvnator ships the vendor's own macOS build, so its binary shows
   the Electron actually released

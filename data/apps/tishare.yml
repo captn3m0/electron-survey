@@ -3,12 +3,12 @@ name: Tishare
 website: https://dlguswo333.github.io/tishare-docs
 aur:
 - tishare-desktop-bin
-electron: 37.2.6
+electron: 45.4.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/dlguswo333/tishare-desktop/releases/download/v0.5.2/tiShare-0.5.2.AppImage
-  found_in: tiShare-0.5.2.AppImage
+  source: https://github.com/dlguswo333/tishare-desktop/releases/download/v0.6.2/tiShare-v0.6.2.AppImage
+  found_in: tiShare-v0.6.2.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/dlguswo333/tishare-desktop/releases/download/v0.6.2/tiShare-v0.6.2.AppImage
@@ -21,3 +21,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   tishare-desktop-bin: 0.6.2-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.4.1
+  source: https://github.com/dlguswo333/tishare-desktop/releases/download/v0.6.2/tiShare-v0.6.2.AppImage
+  found_in: tiShare-v0.6.2.AppImage
+  checked: '2026-12-12'
+  checked_for: 45.4.1@
+we_checked: b35366984250

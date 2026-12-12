@@ -48,3 +48,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   spie-bin: 0.5.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.5.8
+  source: https://github.com/robsonos/spie/releases/download/v0.5.0/SPIE-linux-x64-0.5.0-install.tar.xz
+  found_in: SPIE-linux-x64-0.5.0-install.tar.xz
+  checked: '2026-12-12'
+  checked_for: 34.5.8@v0.5.0
+we_checked: b1958bc5c768

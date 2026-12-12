@@ -26,7 +26,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-06-02'
+last_commit: '2026-12-11'
 src: https://github.com/voideditor/void/archive/refs/heads/main.zip
 aur_downloads:
 - url: https://github.com/voideditor/binaries/releases/download/1.99.30044/void_1.99.30044_amd64.deb

@@ -24,7 +24,7 @@ evidence:
   source: https://github.com/jagrat7/linux-wallpaper-engine/releases/download/v0.4.15/linux-wallpaper-engine-0.4.15-x86_64.rpm
   found_in: linux-wallpaper-engine-0.4.15-x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-08'
+last_commit: '2026-12-11'
 emudhra:
   status: missing
   found: 0

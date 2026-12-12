@@ -31,3 +31,13 @@ evidence:
   found_in: Visty-0.0.4-arm64-mac.zip
   signal: which-electron rg signal
 last_commit: '2026-01-10'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.3.1
+  source: https://github.com/fiahfy/visty/releases/download/v0.0.4/Visty-0.0.4-arm64-mac.zip
+  found_in: Visty-0.0.4-arm64-mac.zip
+  checked: '2026-12-12'
+  checked_for: 31.3.1@v0.0.4
+we_checked: ab249ab7a9c9

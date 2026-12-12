@@ -23,3 +23,13 @@ unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/gabrielesilinic/stage-retriever
 unmaintained_checked: '2026-12-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.5
+  source: https://github.com/gabrielesilinic/stage-retriever/releases/download/v0.0.2/StageRetriever-windows-amd64.7z
+  found_in: StageRetriever-windows-amd64.7z
+  checked: '2026-12-12'
+  checked_for: 28.2.5@v0.0.2
+we_checked: 01ce282e4da1

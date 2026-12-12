@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   utilso-bin: 4.4.0-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 15.0.0
+  source: https://cdn.utilso.com/Utilso-4.4.0.AppImage
+  found_in: Utilso-4.4.0.AppImage
+  checked: '2026-12-12'
+  checked_for: 15.0.0@
+we_checked: 5612629e7ad0

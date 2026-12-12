@@ -46,10 +46,10 @@ downloads:
   url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Windows_Setup_4.6.7.exe
 evidence:
   kind: binary
-  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.2/WebGAL_Terre_Linux_Arm64_4.6.2.zip
-  found_in: WebGAL_Terre_Linux_Arm64_4.6.2.zip
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
+  found_in: WebGAL_Terre_Linux_4.6.7.zip
   signal: which-electron rg signal
-last_commit: '2026-11-21'
+last_commit: '2026-12-12'
 aur_downloads:
 - url: https://raw.githubusercontent.com/MakinoharaShoko/WebGAL_Terre/4.6.7/LICENSE
   name: LICENSE
@@ -65,3 +65,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   webgal-terre-bin: 4.6.7-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.3.3
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
+  found_in: WebGAL_Terre_Linux_4.6.7.zip
+  checked: '2026-12-12'
+  checked_for: 29.3.3@4.6.7
+we_checked: fb8604458832

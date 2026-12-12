@@ -23,3 +23,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   swc-mclauncher-bin: 1.1.12-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.1.4
+  source: https://github.com/Davis-Software/swc_mclauncher/releases/download/v1.1.12/swc_mclauncher-1.1.12.x86_64.rpm
+  found_in: swc_mclauncher-1.1.12.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 28.1.4@
+we_checked: e2a270a2ba59

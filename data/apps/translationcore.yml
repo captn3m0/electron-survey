@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   translationcore-bin: 3.7.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.3.2
+  source: https://github.com/unfoldingWord/translationCore/releases/download/v3.7.0/tC-linux-arm64-3.7.0-MAX-c16e207.deb
+  found_in: tC-linux-arm64-3.7.0-MAX-c16e207.deb
+  checked: '2026-12-12'
+  checked_for: 25.3.2@
+we_checked: ea19fd532d15

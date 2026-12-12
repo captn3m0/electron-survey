@@ -9,45 +9,45 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 44.4.3
+electron: 45.6.1
 method: which-electron-rg
-latest: v0.0.64
-src: https://github.com/DmytroVasin/DrawPen/archive/refs/tags/v0.0.64.zip
+latest: v0.0.65
+src: https://github.com/DmytroVasin/DrawPen/archive/refs/tags/v0.0.65.zip
 downloads:
-- name: drawpen-0.0.64-1.x86_64.rpm
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/drawpen-0.0.64-1.x86_64.rpm
-- name: DrawPen-0.0.64-arm64.dmg
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-arm64.dmg
-- name: DrawPen-0.0.64-full.nupkg
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-full.nupkg
-- name: DrawPen-0.0.64-x64.dmg
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-x64.dmg
-- name: DrawPen-darwin-arm64-0.0.64.zip
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-darwin-arm64-0.0.64.zip
-- name: DrawPen-darwin-x64-0.0.64.zip
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-darwin-x64-0.0.64.zip
-- name: DrawPen-linux-x64-0.0.64.zip
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-linux-x64-0.0.64.zip
-- name: DrawPen-win32-x64-0.0.64.zip
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-win32-x64-0.0.64.zip
-- name: drawpen-x11-0.0.64-1.x86_64.rpm
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/drawpen-x11-0.0.64-1.x86_64.rpm
-- name: drawpen-x11_0.0.64_amd64.deb
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/drawpen-x11_0.0.64_amd64.deb
+- name: drawpen-0.0.65-1.x86_64.rpm
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/drawpen-0.0.65-1.x86_64.rpm
+- name: DrawPen-0.0.65-arm64.dmg
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-0.0.65-arm64.dmg
+- name: DrawPen-0.0.65-full.nupkg
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-0.0.65-full.nupkg
+- name: DrawPen-0.0.65-x64.dmg
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-0.0.65-x64.dmg
+- name: DrawPen-darwin-arm64-0.0.65.zip
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-darwin-arm64-0.0.65.zip
+- name: DrawPen-darwin-x64-0.0.65.zip
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-darwin-x64-0.0.65.zip
+- name: DrawPen-linux-x64-0.0.65.zip
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-linux-x64-0.0.65.zip
+- name: DrawPen-win32-x64-0.0.65.zip
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-win32-x64-0.0.65.zip
+- name: drawpen-x11-0.0.65-1.x86_64.rpm
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/drawpen-x11-0.0.65-1.x86_64.rpm
+- name: drawpen-x11_0.0.65_amd64.deb
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/drawpen-x11_0.0.65_amd64.deb
 - name: DrawPen.Setup.exe
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen.Setup.exe
-- name: drawpen_0.0.64_amd64.deb
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/drawpen_0.0.64_amd64.deb
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen.Setup.exe
+- name: drawpen_0.0.65_amd64.deb
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/drawpen_0.0.65_amd64.deb
 - name: RELEASES
-  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/RELEASES
+  url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/RELEASES
 homebrew: drawpen
 evidence:
   kind: binary
-  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-arm64.dmg
-  found_in: DrawPen-0.0.64-arm64.dmg
+  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-0.0.65-arm64.dmg
+  found_in: DrawPen-0.0.65-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-06'
+last_commit: '2026-12-11'
 aur_downloads:
 - url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.62/drawpen-0.0.62-1.x86_64.rpm
   name: drawpen-0.0.62-1.x86_64.rpm
@@ -56,12 +56,12 @@ aur_downloads:
 aur_bin_versions:
   drawpen-bin: 0.0.62-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 44.4.3
-  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-arm64.dmg
-  found_in: DrawPen-0.0.64-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 44.4.3@v0.0.64
-we_checked: 0aecb7d7e5bc
+  electron: 45.6.1
+  source: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/DrawPen-0.0.65-arm64.dmg
+  found_in: DrawPen-0.0.65-arm64.dmg
+  checked: '2026-12-12'
+  checked_for: 45.6.1@v0.0.65
+we_checked: dc1bed4a4b94

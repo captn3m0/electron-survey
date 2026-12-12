@@ -23,3 +23,13 @@ evidence:
   found_in: spx-translation-2.0.5.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2023-12-12'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 25.9.2
+  source: https://github.com/mlmdflr/spx-translation/releases/download/vv2.0.5-1/spx-translation-2.0.5.x86_64.rpm
+  found_in: spx-translation-2.0.5.x86_64.rpm
+  checked: '2026-12-12'
+  checked_for: 25.9.2@vv2.0.5-1
+we_checked: 921e9813fba0

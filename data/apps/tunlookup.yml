@@ -41,3 +41,13 @@ evidence:
   source: https://github.com/thephucit/tunlookup/releases/download/4.2.4/Tunlookup-4.2.4-arm64-mac.zip
   found_in: Tunlookup-4.2.4-arm64-mac.zip
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 33.2.1
+  source: https://github.com/thephucit/tunlookup/releases/download/4.2.4/Tunlookup-4.2.4-arm64-mac.zip
+  found_in: Tunlookup-4.2.4-arm64-mac.zip
+  checked: '2026-12-12'
+  checked_for: 33.2.1@4.2.4
+we_checked: a8e09bb56809

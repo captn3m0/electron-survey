@@ -1,27 +1,27 @@
 id: github-desktop
 repository: https://github.com/desktop/desktop
 website: https://desktop.github.com
-latest: release-3.7.2
-src: https://github.com/desktop/desktop/archive/refs/tags/release-3.7.2.zip
+latest: release-4.0.0
+src: https://github.com/desktop/desktop/archive/refs/tags/release-4.0.0.zip
 downloads:
-- name: GitHub.Desktop-3.7.2-checksums.txt
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHub.Desktop-3.7.2-checksums.txt
+- name: GitHub.Desktop-4.0.0-checksums.txt
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-4.0.0-checksums.txt
 - name: GitHub.Desktop-arm64.zip
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHub.Desktop-arm64.zip
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-arm64.zip
 - name: GitHub.Desktop-x64.zip
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHub.Desktop-x64.zip
-- name: GitHubDesktop-3.7.2-x64-delta.nupkg
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHubDesktop-3.7.2-x64-delta.nupkg
-  checksum: 1fcb244a703cb4c70ecc42ea9c2b776d4da52cf46828bbcb1917932d47e727c4
-- name: GitHubDesktop-3.7.2-x64-full.nupkg
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHubDesktop-3.7.2-x64-full.nupkg
-  checksum: ff87fc5b1945344213a47ca76a0321a61ae7e0c29222ee95ee9a3978bf105e31
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHub.Desktop-x64.zip
+- name: GitHubDesktop-4.0.0-x64-delta.nupkg
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktop-4.0.0-x64-delta.nupkg
+  checksum: 5d6816e88bd80c4dd063f08f3e1c493275cc1f88180626fee519edbac45cacb6
+- name: GitHubDesktop-4.0.0-x64-full.nupkg
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktop-4.0.0-x64-full.nupkg
+  checksum: 7b75cb617900cc0a825db979947736d58a5273f39bac5739c74b8fbfd94dc47d
 - name: GitHubDesktopSetup-x64.exe
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHubDesktopSetup-x64.exe
-  checksum: 2517a08167bc44b7965a82be6a78592523004b2a7e34d8a4e326fa24fe0abd3d
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktopSetup-x64.exe
+  checksum: 83b52decb7be64eac69e8ed641b320c1f26ad5b4958923411c8744e1f3b7886a
 - name: GitHubDesktopSetup-x64.msi
-  url: https://github.com/desktop/desktop/releases/download/release-3.7.2/GitHubDesktopSetup-x64.msi
-  checksum: 0eff41bcee2223b921731dfccb3ab40ddfbcf3237976c40b9bc08c3081c72539
+  url: https://github.com/desktop/desktop/releases/download/release-4.0.0/GitHubDesktopSetup-x64.msi
+  checksum: b382731b1bb897880bf4c09bb6892445a36e0829f8ca6588d2b2f7fd6799b9b5
 electron: 44.11.2
 method: which-electron-rg
 aur:
@@ -48,7 +48,7 @@ evidence:
 homepage: true
 aur_votes: 100
 brew_installs: 10000
-last_commit: '2026-12-10'
+last_commit: '2026-12-11'
 aur_downloads:
 - url: https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-amd64-3.4.13-linux1.deb
   name: GitHubDesktop-linux-amd64-3.4.13-linux1.deb
@@ -92,6 +92,6 @@ emudhra:
   electron: 44.11.2
   source: https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktop-arm64.zip
   found_in: GitHubDesktop-arm64.zip
-  checked: '2026-12-10'
-  checked_for: 44.11.2@release-3.7.2
-we_checked: 1482e89a93e3
+  checked: '2026-12-12'
+  checked_for: 44.11.2@release-4.0.0
+we_checked: 085f28395812

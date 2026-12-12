@@ -26,3 +26,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   walc-bin: 0.3.3-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.3.8
+  source: https://github.com/WAClient/WALC/releases/download/v0.3.3/WALC-0.3.3.AppImage
+  found_in: WALC-0.3.3.AppImage
+  checked: '2026-12-12'
+  checked_for: 20.3.8@v0.3.3
+we_checked: d2804bb234c1

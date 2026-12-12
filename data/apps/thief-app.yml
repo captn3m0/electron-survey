@@ -43,3 +43,13 @@ evidence:
   found_in: thief-4.0.0-linux64.AppImage
   signal: which-electron fingerprint signal
 last_commit: '2024-02-27'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 8.2.3
+  source: https://github.com/cteamx/Thief/releases/download/4.0.0/thief-4.0.0-linux64.AppImage
+  found_in: thief-4.0.0-linux64.AppImage
+  checked: '2026-12-12'
+  checked_for: 8.2.3@4.0.0
+we_checked: 145522b2a350

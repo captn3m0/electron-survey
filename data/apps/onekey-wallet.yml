@@ -13,12 +13,12 @@ downloads:
 aur_votes: 1
 brew_installs: 100
 aur_downloads:
-- url: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.7.0/OneKey-Wallet-6.7.0-linux-arm64.AppImage
-  name: OneKey-Wallet-6.7.0-linux-arm64.AppImage
+- url: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-linux-arm64.AppImage
+  name: OneKey-Wallet-6.8.0-linux-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.7.0/OneKey-Wallet-6.7.0-linux-x86_64.AppImage
-  name: OneKey-Wallet-6.7.0-linux-x86_64.AppImage
+- url: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-linux-x86_64.AppImage
+  name: OneKey-Wallet-6.8.0-linux-x86_64.AppImage
   arch: x86_64
   source: aur-bin
 evidence:
@@ -27,7 +27,7 @@ evidence:
   found_in: OneKey-Wallet-6.8.0-mac-arm64.dmg
   signal: which-electron rg signal
 aur_bin_versions:
-  onekey-wallet-bin: 6.7.0-1
+  onekey-wallet-bin: 6.8.0-1
 emudhra:
   status: blocked
   found: 8
@@ -35,6 +35,6 @@ emudhra:
   electron: 44.11.5
   source: https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-mac-arm64.dmg
   found_in: OneKey-Wallet-6.8.0-mac-arm64.dmg
-  checked: '2026-12-04'
+  checked: '2026-12-12'
   checked_for: 44.11.5@
-we_checked: 67fee490a07d
+we_checked: 397fd9d57554

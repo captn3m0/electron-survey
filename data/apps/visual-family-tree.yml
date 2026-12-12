@@ -42,3 +42,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   visualfamilytree-bin: 1.4.0-10
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.0.1
+  source: https://github.com/Jisco/VisualFamilyTree/releases/download/v1.4.0/VisualFamilyTree.1.4.0.AppImage
+  found_in: VisualFamilyTree.1.4.0.AppImage
+  checked: '2026-12-12'
+  checked_for: 4.0.1@v1.4.0
+we_checked: c4021314ad78

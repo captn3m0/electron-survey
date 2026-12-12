@@ -20,3 +20,13 @@ evidence:
   found_in: Soundnode-win32-x64.zip
   signal: which-electron version_file signal (3 signals agreed)
 last_commit: '2026-08-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.4.4
+  source: https://github.com/Soundnode/soundnode-app/releases/download/7.0.0/Soundnode-win32-x64.zip
+  found_in: Soundnode-win32-x64.zip
+  checked: '2026-12-12'
+  checked_for: 1.4.4@7.0.0
+we_checked: fa1ac7a8fdf8

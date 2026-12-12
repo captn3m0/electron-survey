@@ -21,3 +21,13 @@ evidence:
   found_in: sorted_photography-2.1.0-full.nupkg
   signal: which-electron rg signal
 last_commit: '2025-06-19'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 36.3.2
+  source: https://github.com/trumanjchan/sorted-photography/releases/download/v2.1.0/sorted_photography-2.1.0-full.nupkg
+  found_in: sorted_photography-2.1.0-full.nupkg
+  checked: '2026-12-12'
+  checked_for: 36.3.2@v2.1.0
+we_checked: 025ff7b1b4f9

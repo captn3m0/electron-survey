@@ -40,3 +40,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   timetracker-bin: 0.9.24-3
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.6.10
+  source: https://github.com/DerKommentator/time-tracker/releases/download/v0.9.24/TimeTracker-0.9.24-linux-x64.tar.gz
+  found_in: TimeTracker-0.9.24-linux-x64.tar.gz
+  checked: '2026-12-12'
+  checked_for: 26.6.10@v0.9.24
+we_checked: '259585391236'

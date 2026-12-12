@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   spplice-bin: 2.0.11-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 23.0.0
+  source: https://www.p2r3.com/spplice/app/spplice.AppImage
+  found_in: spplice.AppImage
+  checked: '2026-12-12'
+  checked_for: 23.0.0@
+we_checked: 745449cce9a0

@@ -14,16 +14,16 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/setchy/atlassify/releases/download/v3.17.4/atlassify-3.17.4.x86_64.rpm
-  name: atlassify-3.17.4.x86_64.rpm
+- url: https://github.com/setchy/atlassify/releases/download/v3.17.5/atlassify_3.17.5_amd64.deb
+  name: atlassify_3.17.5_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/setchy/atlassify/v3.17.4/LICENSE
+- url: https://raw.githubusercontent.com/setchy/atlassify/v3.17.5/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  atlassify-bin: 3.17.4-1
+  atlassify-bin: 3.17.5-1
 emudhra:
   status: blocked
   found: 8
@@ -33,4 +33,4 @@ emudhra:
   found_in: atlassify-3.17.4.x86_64.rpm
   checked: '2026-12-05'
   checked_for: 45.2.3@
-we_checked: fe9918992063
+we_checked: 58e18fec8377

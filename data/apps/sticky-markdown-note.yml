@@ -23,3 +23,13 @@ evidence:
   found_in: Sticky.Markdown.Note-1.4.0-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2025-06-17'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.4.6
+  source: https://github.com/seongmini/sticky-markdown-note/releases/download/v1.4.0/Sticky.Markdown.Note-1.4.0-arm64.dmg
+  found_in: Sticky.Markdown.Note-1.4.0-arm64.dmg
+  checked: '2026-12-12'
+  checked_for: 29.4.6@v1.4.0
+we_checked: 6e89c77bdca9

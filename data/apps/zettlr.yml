@@ -1,39 +1,39 @@
 id: zettlr
 repository: https://github.com/zettlr/zettlr
 website: https://www.zettlr.com/
-latest: v4.11.0
-src: https://github.com/zettlr/zettlr/archive/refs/tags/v4.11.0.zip
+latest: v4.11.1
+src: https://github.com/zettlr/zettlr/archive/refs/tags/v4.11.1.zip
 downloads:
 - name: SHA256SUMS.txt
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/SHA256SUMS.txt
-- name: Zettlr-4.11.0-aarch64.rpm
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-aarch64.rpm
-  checksum: 13e2e2c5d22ab42349ea17603465737b33a8af452debbe9e0a13d89f8823af24
-- name: Zettlr-4.11.0-amd64.deb
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-amd64.deb
-  checksum: 52ade1012e395d7401ac8207f7a58244d8bed4ff2ed3fae2a370e0e9ce068cac
-- name: Zettlr-4.11.0-arm64.AppImage
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.AppImage
-  checksum: fb4153b95f15d4800824823c50597e9971fea7ae3cb0a9a3747c6cd832571d1c
-- name: Zettlr-4.11.0-arm64.deb
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.deb
-  checksum: bd1a89418338b1fe3895bf3708ca77bdaf33cbc824f06545deb41785e916bb69
-- name: Zettlr-4.11.0-arm64.dmg
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.dmg
-  checksum: 68e57c3dcb8275b175ac1b67f7d94945c84e0a7c4da6e1ab6b6e8fcd64458793
-- name: Zettlr-4.11.0-x64.dmg
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x64.dmg
-  checksum: bb805e85a2459cb0f32a69590251c3f3ce3feec1d155959a11673d1201e0724d
-- name: Zettlr-4.11.0-x64.exe
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x64.exe
-  checksum: c2a1cdac2d8b80e188470ff7fbd9f51626cab3fa602d3b297b20110a561fb984
-- name: Zettlr-4.11.0-x86_64.AppImage
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x86_64.AppImage
-  checksum: e9b5406d62e2c9e5fef3adb092877669d849d16a217375c4e1736cf9c7aa9bd7
-- name: Zettlr-4.11.0-x86_64.rpm
-  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-x86_64.rpm
-  checksum: 4236803cf04a716655674243747c21ce35b38ce85daf71bd782ff343574bd0ac
-electron: 44.10.2
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/SHA256SUMS.txt
+- name: Zettlr-4.11.1-aarch64.rpm
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-aarch64.rpm
+  checksum: d284a0a919ac036e4d1125ca7289a511fb7cfad419efca9fcdd1a6a3c6847f6a
+- name: Zettlr-4.11.1-amd64.deb
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-amd64.deb
+  checksum: 652744bc70b53436c80b538531a7d42daafb2c6107b2f526ea4dd56d26267789
+- name: Zettlr-4.11.1-arm64.AppImage
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.AppImage
+  checksum: 2313f1b09fdd401c1a1db1fda170a03c0dd7956501357adf2ad36d702d7143a0
+- name: Zettlr-4.11.1-arm64.deb
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.deb
+  checksum: 40e7291527c1e27eb31fa79899e3d177e66a994e010fd28be03f66ebfaacde97
+- name: Zettlr-4.11.1-arm64.dmg
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.dmg
+  checksum: 279f9f690f676e95a655078f549af779a6e1cf26a5deac0dbd944b9886990b48
+- name: Zettlr-4.11.1-x64.dmg
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x64.dmg
+  checksum: 473de38b4ad90027a9c8b2f69e30cd8d6df3a1428e24d7a451e6e9ffab5f9fc9
+- name: Zettlr-4.11.1-x64.exe
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x64.exe
+  checksum: 61d80ed4e5d8ab51c3d33cbb9abab0642a690e6952e9d5a1e59967a6ac9a4533
+- name: Zettlr-4.11.1-x86_64.AppImage
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x86_64.AppImage
+  checksum: 226a949f4451732c65bdc527aabed02bb5ba7c522dd921c119102d786dd7c4c6
+- name: Zettlr-4.11.1-x86_64.rpm
+  url: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x86_64.rpm
+  checksum: 29225d657163d60c33f6bcb81873f76b61850bd1847cdb7e11d62ce6489c802d
+electron: 44.12.0
 method: which-electron-rg
 aur:
 - zettlr-git
@@ -62,8 +62,8 @@ name: Zettlr
 electron_src: https://github.com/zettlr/zettlr/archive/refs/tags/v4.11.0.zip
 evidence:
   kind: binary
-  source: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.dmg
-  found_in: Zettlr-4.11.0-arm64.dmg
+  source: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.dmg
+  found_in: Zettlr-4.11.1-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -76,9 +76,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 44.10.2
-  source: https://github.com/Zettlr/Zettlr/releases/download/v4.11.0/Zettlr-4.11.0-arm64.dmg
-  found_in: Zettlr-4.11.0-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 44.10.2@v4.11.0
-we_checked: 4ced8659f34a
+  electron: 44.12.0
+  source: https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.dmg
+  found_in: Zettlr-4.11.1-arm64.dmg
+  checked: '2026-12-12'
+  checked_for: 44.12.0@v4.11.1
+we_checked: 7bd1936eca24

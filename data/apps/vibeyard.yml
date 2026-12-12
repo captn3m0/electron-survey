@@ -43,8 +43,8 @@ downloads:
   url: https://github.com/elirantutia/vibeyard/releases/download/v0.3.11/vibeyard_0.3.11_amd64.deb
 evidence:
   kind: binary
-  source: https://github.com/elirantutia/vibeyard/releases/download/v0.3.4/Vibeyard-0.3.4.AppImage
-  found_in: Vibeyard-0.3.4.AppImage
+  source: https://github.com/elirantutia/vibeyard/releases/download/v0.3.11/Vibeyard-0.3.11.AppImage
+  found_in: Vibeyard-0.3.11.AppImage
   signal: which-electron rg signal
 last_commit: '2026-11-26'
 aur_downloads:
@@ -58,3 +58,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   vibeyard-bin: 0.3.11-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.1.0
+  source: https://github.com/elirantutia/vibeyard/releases/download/v0.3.11/Vibeyard-0.3.11.AppImage
+  found_in: Vibeyard-0.3.11.AppImage
+  checked: '2026-12-12'
+  checked_for: 41.1.0@v0.3.11
+we_checked: 3f325af119fc
