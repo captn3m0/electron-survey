@@ -31,109 +31,78 @@ aur:
 - padloc-bin
 homebrew: padloc
 downloads:
-- name: latest-linux.yml
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/latest-linux.yml
-- name: latest-mac.yml
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/latest-mac.yml
-- name: latest.yml
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/latest.yml
-- name: padloc_4.3.0_android.apk
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_android.apk
-- name: padloc_4.3.0_linux_electron_amd64.deb
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_amd64.deb
-  checksum: 490f04bd96af62a0d45db5dc8a46c9bb292bcc8569beb9af64668d026a9676d7
-- name: padloc_4.3.0_linux_electron_amd64.snap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_amd64.snap
-  checksum: bddd8679c7be448cd6cb28954011c634371cba53948f04a206afafc3a251d642
-- name: padloc_4.3.0_linux_electron_x86_64.AppImage
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_x86_64.AppImage
-  checksum: 07e91c18a099ae5daade3229dcb06f35ead7f15c3dd724c7854ac20d20624c1e
-- name: padloc_4.3.0_linux_electron_x86_64.flatpak
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_electron_x86_64.flatpak
-  checksum: 0da27d048f730cf860425451b03ea7db6e0b9630ade927ba8b3f52bd29b50df4
-- name: padloc_4.3.0_linux_tauri_amd64.AppImage
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_tauri_amd64.AppImage
-- name: padloc_4.3.0_linux_tauri_amd64.AppImage.tar.gz
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_tauri_amd64.AppImage.tar.gz
-- name: padloc_4.3.0_linux_tauri_amd64.AppImage.tar.gz.sig
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_tauri_amd64.AppImage.tar.gz.sig
-- name: padloc_4.3.0_linux_tauri_amd64.deb
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_linux_tauri_amd64.deb
-- name: padloc_4.3.0_macos_electron_arm64.dmg
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg
-  checksum: 0b20d0941d2c54a3201269954e92662444fef14baf06c2bd8410df9eb50158fb
-- name: padloc_4.3.0_macos_electron_arm64.dmg.blockmap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg.blockmap
-- name: padloc_4.3.0_macos_electron_arm64.zip
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.zip
-- name: padloc_4.3.0_macos_electron_arm64.zip.blockmap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.zip.blockmap
-- name: padloc_4.3.0_macos_electron_x64.dmg
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_x64.dmg
-  checksum: fcc1e0dac20d2b95eef4343186ecfff7429754632be4a3a7c953432ffebceb91
-- name: padloc_4.3.0_macos_electron_x64.dmg.blockmap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_x64.dmg.blockmap
-- name: padloc_4.3.0_macos_electron_x64.zip
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_x64.zip
-- name: padloc_4.3.0_macos_electron_x64.zip.blockmap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_x64.zip.blockmap
-- name: padloc_4.3.0_macos_tauri_x64.dmg
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_tauri_x64.dmg
-- name: padloc_4.3.0_macos_tauri_x86_64.app.tar.gz
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_tauri_x86_64.app.tar.gz
-- name: padloc_4.3.0_macos_tauri_x86_64.app.tar.gz.sig
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_tauri_x86_64.app.tar.gz.sig
-- name: padloc_4.3.0_pwa.tar.gz
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_pwa.tar.gz
-- name: padloc_4.3.0_web-extension_chrome.crx
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_web-extension_chrome.crx
-- name: padloc_4.3.0_web-extension_unsigned.zip
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_web-extension_unsigned.zip
-- name: padloc_4.3.0_windows_electron_x64.exe
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_windows_electron_x64.exe
-  checksum: e0ab519c7f216c1259c5419bad92a81ab103a99594073d527a3b130664be58c1
-- name: padloc_4.3.0_windows_electron_x64.exe.blockmap
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_windows_electron_x64.exe.blockmap
-- name: padloc_4.3.0_windows_tauri_x64.msi
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_windows_tauri_x64.msi
-- name: padloc_4.3.0_windows_tauri_x64.msi.zip
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_windows_tauri_x64.msi.zip
-- name: padloc_4.3.0_windows_tauri_x64.msi.zip.sig
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_windows_tauri_x64.msi.zip.sig
+- name: padloc_4.4.0_android.apk
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_android.apk
+  checksum: a827f1ac5caac930443b2bf0e33fa7c88b51b17957d654eac6c05e323189aa1d
+- name: padloc_4.4.0_linux_tauri_amd64.AppImage
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_linux_tauri_amd64.AppImage
+  checksum: 393d69d1209cc1794ca5e9700d17032ff81765846b580470b0288ff32590e672
+- name: padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz
+  checksum: 449dfda79eb7ff31d2ee6bbc7635511149b7db2e042c2b073d59241c7f40b9e7
+- name: padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz.sig
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz.sig
+  checksum: 46193f31a93b556f9f0e20a86c1e2ba3fe967855135e05c01f5ab816393e7423
+- name: padloc_4.4.0_linux_tauri_amd64.deb
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_linux_tauri_amd64.deb
+  checksum: f694b0e2722c0902b04f910370f47337816520af91624768b19d7136345aed90
+- name: padloc_4.4.0_macos_tauri_aarch64.app.tar.gz
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_aarch64.app.tar.gz
+  checksum: 7358ec573c7e9e43d6ef783616c33a938ae5c90489cf5e11dfddde3f2ffb2898
+- name: padloc_4.4.0_macos_tauri_aarch64.app.tar.gz.sig
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_aarch64.app.tar.gz.sig
+  checksum: 970d2af410ecd12a345af8bae2889e07b3ad853c846f745b60e6afba76f2e9c1
+- name: padloc_4.4.0_macos_tauri_aarch64.dmg
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_aarch64.dmg
+  checksum: 37e2625877b1b5c159a7eaf66a5a2d3b80832aa67f65a80adee1f5b4f0709777
+- name: padloc_4.4.0_macos_tauri_x86_64.app.tar.gz
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_x86_64.app.tar.gz
+  checksum: b60832fef7840dacdef0823f62b4ce254324d8156e2dee643b8c52e2007962e1
+- name: padloc_4.4.0_macos_tauri_x86_64.app.tar.gz.sig
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_x86_64.app.tar.gz.sig
+  checksum: 83f1b03b54954c6d1d1d26c82cdad01b405fc0fe3369f63ce541823453fc082f
+- name: padloc_4.4.0_macos_tauri_x86_64.dmg
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_macos_tauri_x86_64.dmg
+  checksum: fbf7b4a3b59285ac6de0c4703236b0964955e37f7597cb2742375eb7431156d0
+- name: padloc_4.4.0_pwa.tar.gz
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_pwa.tar.gz
+- name: padloc_4.4.0_web-extension_chrome.crx
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_web-extension_chrome.crx
+- name: padloc_4.4.0_web-extension_firefox_unsigned.zip
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_web-extension_firefox_unsigned.zip
+- name: padloc_4.4.0_web-extension_unsigned.zip
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_web-extension_unsigned.zip
+- name: padloc_4.4.0_windows_tauri_x64.msi
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_windows_tauri_x64.msi
+  checksum: 42cef0353a616c44870a489e2e4eef52a368f98ee709c404a5c6919b1b11fd64
+- name: padloc_4.4.0_windows_tauri_x64.msi.zip
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_windows_tauri_x64.msi.zip
+  checksum: 05feaa099ab55ffa15eb03f1efde1e767b1905fb905fa1a530995e672f94802f
+- name: padloc_4.4.0_windows_tauri_x64.msi.zip.sig
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/padloc_4.4.0_windows_tauri_x64.msi.zip.sig
+  checksum: 98a187b7aefcaa2e6ee6718100dc9cafb8f7f9c1d82057d3a51d9640dca3a5ff
 - name: parse-csp.ts
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/parse-csp.ts
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/parse-csp.ts
 - name: sha256sum-apk.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-apk.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-apk.txt
 - name: sha256sum-crx.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-crx.txt
-- name: sha256sum-electron-appimage.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-appimage.txt
-- name: sha256sum-electron-deb.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-deb.txt
-- name: sha256sum-electron-dmg.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-dmg.txt
-- name: sha256sum-electron-exe.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-exe.txt
-- name: sha256sum-electron-flatpak.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-flatpak.txt
-- name: sha256sum-electron-snap.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-electron-snap.txt
-- name: sha256sum-tauri-appimage.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-tauri-appimage.txt
-- name: sha256sum-tauri-deb.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-tauri-deb.txt
-- name: sha256sum-tauri-dmg.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-tauri-dmg.txt
-- name: sha256sum-tauri-msi.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sum-tauri-msi.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-crx.txt
+- name: sha256sum-tauri-darwin-aarch64.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-tauri-darwin-aarch64.txt
+- name: sha256sum-tauri-darwin-x86_64.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-tauri-darwin-x86_64.txt
+- name: sha256sum-tauri-linux-x86_64.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-tauri-linux-x86_64.txt
+- name: sha256sum-tauri-windows-x86_64.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sum-tauri-windows-x86_64.txt
 - name: sha256sums-web.txt
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/sha256sums-web.txt
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/sha256sums-web.txt
 - name: tauri-update.json
-  url: https://github.com/padloc/padloc/releases/download/v4.3.0/tauri-update.json
+  url: https://github.com/padloc/padloc/releases/download/v4.4.0/tauri-update.json
 electron: 19.0.5
 method: which-electron-rg
-latest: v4.3.0
-src: https://github.com/padloc/padloc/archive/refs/tags/v4.3.0.zip
+latest: v4.4.0
+src: https://github.com/padloc/padloc/archive/refs/tags/v4.4.0.zip
 brew_installs: 100
 last_commit: '2026-12-11'
 aur_downloads:
@@ -155,6 +124,6 @@ emudhra:
   electron: 19.0.5
   source: https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_arm64.dmg
   found_in: padloc_4.3.0_macos_electron_arm64.dmg
-  checked: '2026-12-05'
-  checked_for: 19.0.5@v4.3.0
-we_checked: 554d85e8615a
+  checked: '2026-12-13'
+  checked_for: 19.0.5@v4.4.0
+we_checked: 49c9d0727bb1

@@ -44,3 +44,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yaradio-yamusic-bin: 1.0.6-8
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 9.4.4
+  source: https://github.com/dedpnd/yaradio-yamusic/releases/download/v1.0.6/YaMusic.app-1.0.6.AppImage
+  found_in: YaMusic.app-1.0.6.AppImage
+  checked: '2026-12-13'
+  checked_for: 9.4.4@v1.0.6
+we_checked: 9d6fe1881e56

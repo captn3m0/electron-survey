@@ -16,3 +16,13 @@ evidence:
   found_in: Yet-Another-Gitbook-Reader-0.8.8-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2021-01-25'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 10.2.0
+  source: https://github.com/gnu4cn/gitbook-reader-app/releases/download/v0.8.8/Yet-Another-Gitbook-Reader-0.8.8-x86_64.AppImage
+  found_in: Yet-Another-Gitbook-Reader-0.8.8-x86_64.AppImage
+  checked: '2026-12-13'
+  checked_for: 10.2.0@v0.8.8
+we_checked: ad1349b3403b

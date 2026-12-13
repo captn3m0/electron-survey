@@ -26,12 +26,22 @@ downloads:
 - name: ZimaOS.Client-2.0.7.AppImage
   url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/ZimaOS.Client-2.0.7.AppImage
   checksum: 64a5c07c18f562b8396acfbdd6aba4a02999ad7f7d38cad5c8d9a3c46e98e564
-electron: 28.3.3
+electron: 43.8.4
 method: which-electron-rg
 electron_src: https://github.com/chicohaager/zima-linux-client/archive/refs/tags/v0.9.23.zip
 evidence:
   kind: binary
-  source: https://github.com/chicohaager/zima-linux-client/releases/download/v0.9.23/ZimaOS.Client-0.9.23.AppImage
-  found_in: ZimaOS.Client-0.9.23.AppImage
+  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.x86_64.rpm
+  found_in: zima-linux-client-2.0.7.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-11-10'
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 43.8.4
+  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.x86_64.rpm
+  found_in: zima-linux-client-2.0.7.x86_64.rpm
+  checked: '2026-12-13'
+  checked_for: 43.8.4@v2.0.7
+we_checked: 553febe86328

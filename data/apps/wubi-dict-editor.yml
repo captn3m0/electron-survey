@@ -27,7 +27,17 @@ downloads:
   url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/WubiDictEditor-1.5.3-full.nupkg
 evidence:
   kind: binary
-  source: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.33/wubi-dict-editor-v1.33-win32-x64.zip
-  found_in: wubi-dict-editor-v1.33-win32-x64.zip
-  signal: which-electron rg signal (2 signals agreed)
+  source: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/wubi-dict-editor_1.5.3_amd64.deb
+  found_in: wubi-dict-editor_1.5.3_amd64.deb
+  signal: which-electron rg signal
 last_commit: '2026-12-08'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.3.3
+  source: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/wubi-dict-editor_1.5.3_amd64.deb
+  found_in: wubi-dict-editor_1.5.3_amd64.deb
+  checked: '2026-12-13'
+  checked_for: 28.3.3@v1.5.3
+we_checked: d41f78225ea4

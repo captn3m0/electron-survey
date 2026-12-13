@@ -55,25 +55,25 @@ downloads:
   url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/Maestro-Setup-1.0.5-x64.exe
 - name: windows-signature.json
   url: https://github.com/RunMaestro/Maestro/releases/download/v1.0.5/windows-signature.json
-electron: 41.10.7
+electron: 42.11.18
 method: which-electron-rg
 latest: v1.0.5
 src: https://github.com/pedramamini/Maestro/archive/refs/tags/v1.0.5.zip
 evidence:
   kind: binary
-  source: https://github.com/pedramamini/Maestro/releases/download/v1.0.4/Maestro-1.0.4-arm64-mac.dmg
-  found_in: Maestro-1.0.4-arm64-mac.dmg
+  source: https://github.com/pedramamini/Maestro/releases/download/v1.0.5/Maestro-1.0.5-arm64-mac.dmg
+  found_in: Maestro-1.0.5-arm64-mac.dmg
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-12'
+last_commit: '2026-12-13'
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 41.10.7
-  source: https://github.com/pedramamini/Maestro/releases/download/v1.0.4/Maestro-1.0.4-arm64-mac.dmg
-  found_in: Maestro-1.0.4-arm64-mac.dmg
-  checked: '2026-12-12'
-  checked_for: 41.10.7@v1.0.5
-we_checked: 69bde5c90b89
+  electron: 42.11.18
+  source: https://github.com/pedramamini/Maestro/releases/download/v1.0.5/Maestro-1.0.5-arm64-mac.dmg
+  found_in: Maestro-1.0.5-arm64-mac.dmg
+  checked: '2026-12-13'
+  checked_for: 42.11.18@v1.0.5
+we_checked: 69132db1ef5a

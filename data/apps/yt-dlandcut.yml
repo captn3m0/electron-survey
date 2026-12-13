@@ -4,7 +4,7 @@ website: https://github.com/Markkop/yt-dlandcut
 repository: https://github.com/Markkop/yt-dlandcut
 aur:
 - yt-dlandcut-bin
-electron: 25.4.0
+electron: 45.0.0
 method: which-electron-rg
 latest: v4.0.0
 src: https://github.com/Markkop/yt-dlandcut/archive/refs/tags/v4.0.0.zip
@@ -27,8 +27,8 @@ downloads:
   url: https://github.com/Markkop/yt-dlandcut/releases/download/v4.0.0/yt-dlandcut-4.0.0-win-x64.exe
 evidence:
   kind: binary
-  source: https://github.com/Markkop/yt-dlandcut/releases/download/v3.0.0/yt-dlandcut-3.0.0.AppImage
-  found_in: yt-dlandcut-3.0.0.AppImage
+  source: https://github.com/Markkop/yt-dlandcut/releases/download/v4.0.0/yt-dlandcut-4.0.0-linux-x86_64.AppImage
+  found_in: yt-dlandcut-4.0.0-linux-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-08'
 aur_downloads:
@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yt-dlandcut-bin: 4.0.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.0.0
+  source: https://github.com/Markkop/yt-dlandcut/releases/download/v4.0.0/yt-dlandcut-4.0.0-linux-x86_64.AppImage
+  found_in: yt-dlandcut-4.0.0-linux-x86_64.AppImage
+  checked: '2026-12-13'
+  checked_for: 45.0.0@v4.0.0
+we_checked: 3cf3027367ce

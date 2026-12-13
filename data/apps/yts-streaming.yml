@@ -17,3 +17,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yts-streaming-bin: 4.0.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 29.1.0
+  source: https://github.com/iambpn/YTS-Streaming/releases/download/4.0.1/yts-streaming-4.0.0.AppImage
+  found_in: yts-streaming-4.0.0.AppImage
+  checked: '2026-12-13'
+  checked_for: 29.1.0@
+we_checked: 4423f561dd31

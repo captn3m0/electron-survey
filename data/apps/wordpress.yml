@@ -47,3 +47,13 @@ evidence:
   source: https://github.com/Automattic/wp-desktop/releases/download/v8.0.4/win-unpacked-ia32.tar.gz
   found_in: win-unpacked-ia32.tar.gz
   signal: which-electron rg signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 26.2.4
+  source: https://github.com/Automattic/wp-desktop/releases/download/v8.0.4/win-unpacked-ia32.tar.gz
+  found_in: win-unpacked-ia32.tar.gz
+  checked: '2026-12-13'
+  checked_for: 26.2.4@v8.0.4
+we_checked: 2aa9dd3586cd

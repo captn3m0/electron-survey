@@ -27,27 +27,27 @@ aur:
 - webgal-terre-bin
 electron: 29.3.3
 method: which-electron-rg
-latest: 4.6.7
-src: https://github.com/OpenWebGAL/WebGAL_Terre/archive/refs/tags/4.6.7.zip
+latest: 4.7.0
+src: https://github.com/OpenWebGAL/WebGAL_Terre/archive/refs/tags/4.7.0.zip
 downloads:
-- name: WebGAL_Terre_Android_4.6.7.apk
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Android_4.6.7.apk
-- name: WebGAL_Terre_Linux_4.6.7.zip
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
-- name: WebGAL_Terre_Linux_Arm64_4.6.7.zip
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
-- name: WebGAL_Terre_Mac_4.6.7.zip
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Mac_4.6.7.zip
-- name: WebGAL_Terre_Mac_Intel_4.6.7.zip
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Mac_Intel_4.6.7.zip
-- name: WebGAL_Terre_Windows_4.6.7.zip
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Windows_4.6.7.zip
-- name: WebGAL_Terre_Windows_Setup_4.6.7.exe
-  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Windows_Setup_4.6.7.exe
+- name: WebGAL_Terre_Android_4.7.0.apk
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Android_4.7.0.apk
+- name: WebGAL_Terre_Linux_4.7.0.zip
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Linux_4.7.0.zip
+- name: WebGAL_Terre_Linux_Arm64_4.7.0.zip
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Linux_Arm64_4.7.0.zip
+- name: WebGAL_Terre_Mac_4.7.0.zip
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Mac_4.7.0.zip
+- name: WebGAL_Terre_Mac_Intel_4.7.0.zip
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Mac_Intel_4.7.0.zip
+- name: WebGAL_Terre_Windows_4.7.0.zip
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Windows_4.7.0.zip
+- name: WebGAL_Terre_Windows_Setup_4.7.0.exe
+  url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Windows_Setup_4.7.0.exe
 evidence:
   kind: binary
-  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
-  found_in: WebGAL_Terre_Linux_4.6.7.zip
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
+  found_in: WebGAL_Terre_Linux_Arm64_4.6.7.zip
   signal: which-electron rg signal
 last_commit: '2026-12-12'
 aur_downloads:
@@ -70,8 +70,8 @@ emudhra:
   found: 0
   of: 8
   electron: 29.3.3
-  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_4.6.7.zip
-  found_in: WebGAL_Terre_Linux_4.6.7.zip
-  checked: '2026-12-12'
-  checked_for: 29.3.3@4.6.7
-we_checked: fb8604458832
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
+  found_in: WebGAL_Terre_Linux_Arm64_4.6.7.zip
+  checked: '2026-12-13'
+  checked_for: 29.3.3@4.7.0
+we_checked: 332a703805be

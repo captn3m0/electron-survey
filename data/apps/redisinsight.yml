@@ -47,12 +47,12 @@ aur:
 - redisinsight-git
 aur_votes: 10
 aur_downloads:
-- url: https://download.redisinsight.redis.com/releases/3.8.0/Redis-Insight-linux-x86_64.AppImage
+- url: https://download.redisinsight.redis.com/releases/3.10.2/Redis-Insight-linux-x86_64.AppImage
   name: Redis-Insight-linux-x86_64.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  redisinsight-bin: 3.8.0-1
+  redisinsight-bin: 3.10.2-1
 emudhra:
   status: blocked
   found: 8
@@ -60,6 +60,6 @@ emudhra:
   electron: 43.8.7
   source: https://s3.amazonaws.com/redisinsight.download/public/releases/3.10.2/Redis-Insight-mac-arm64.dmg
   found_in: Redis-Insight-mac-arm64.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-13'
   checked_for: 43.8.7@3.10.2
-we_checked: c5548727279c
+we_checked: 7b0e5297fce4

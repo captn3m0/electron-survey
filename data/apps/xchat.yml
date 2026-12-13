@@ -32,3 +32,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   xchat-bin: 1.0.0-6
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.0.4
+  source: https://github.com/xYx-c/xchat/releases/download/1.0.0/xchat_1.0.0.rpm
+  found_in: xchat_1.0.0.rpm
+  checked: '2026-12-13'
+  checked_for: 27.0.4@1.0.0
+we_checked: dfc7af34fd05

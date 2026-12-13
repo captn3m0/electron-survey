@@ -46,3 +46,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yarle-evernote-to-md-bin: 6.16.1-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.0
+  source: https://github.com/akosbalasko/yarle/releases/download/v6.16.1/yarle-evernote-to-md_linux_x86_64.rpm
+  found_in: yarle-evernote-to-md_linux_x86_64.rpm
+  checked: '2026-12-13'
+  checked_for: 22.0.0@v6.16.1
+we_checked: 2ceed0e4ee7c

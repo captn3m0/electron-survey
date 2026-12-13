@@ -21,3 +21,13 @@ evidence:
   found_in: wx-read-0.2.2-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-01-28'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 22.0.3
+  source: https://github.com/estepona/wx-read-desktop/releases/download/v0.2.2/wx-read-0.2.2-arm64.dmg
+  found_in: wx-read-0.2.2-arm64.dmg
+  checked: '2026-12-13'
+  checked_for: 22.0.3@v0.2.2
+we_checked: 1ad5a50d5592

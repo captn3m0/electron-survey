@@ -36,6 +36,6 @@ aur_downloads:
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v1.0.0
+we_tried: we1.2.1+p2:v1.0.0
 aur_bin_versions:
   youtube-transcript-fetcher-bin: 1.0.0-1

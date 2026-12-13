@@ -53,3 +53,13 @@ evidence:
   found_in: yesplaymusic-0.4.5.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2024-01-04'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.6.9
+  source: https://github.com/shih-liang/YesPlayMusicOSD/releases/download/v0.4.5/yesplaymusic-0.4.5.x86_64.rpm
+  found_in: yesplaymusic-0.4.5.x86_64.rpm
+  checked: '2026-12-13'
+  checked_for: 13.6.9@v0.4.5
+we_checked: 57f739219945

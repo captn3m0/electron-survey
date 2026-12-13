@@ -17,3 +17,4 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   xuanxuan-bin: 11.0-1
+we_tried: we1.2.1+p2:urls:fab994e8e4b9

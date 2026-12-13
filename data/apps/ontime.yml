@@ -26,24 +26,24 @@ packages:
 homebrew: ontime
 downloads:
 - name: ontime-linux-arm64.AppImage
-  url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-linux-arm64.AppImage
+  url: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-linux-arm64.AppImage
 - name: ontime-linux-x86_64.AppImage
-  url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-linux-x86_64.AppImage
+  url: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-linux-x86_64.AppImage
 - name: ontime-macOS-arm64.dmg
-  url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-arm64.dmg
+  url: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-macOS-arm64.dmg
 - name: ontime-macOS-x64.dmg
-  url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-x64.dmg
+  url: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-macOS-x64.dmg
 - name: ontime-win64.exe
-  url: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-win64.exe
+  url: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-win64.exe
 electron: 43.8.4
 method: which-electron-rg
-latest: v4.16.0
-src: https://github.com/cpvalente/ontime/archive/refs/tags/v4.16.0.zip
+latest: v4.16.1
+src: https://github.com/cpvalente/ontime/archive/refs/tags/v4.16.1.zip
 brew_installs: 10
-last_commit: '2026-12-11'
+last_commit: '2026-12-12'
 evidence:
   kind: binary
-  source: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-arm64.dmg
+  source: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-macOS-arm64.dmg
   found_in: ontime-macOS-arm64.dmg
   signal: which-electron rg signal
 emudhra:
@@ -51,8 +51,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.4
-  source: https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-arm64.dmg
+  source: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-macOS-arm64.dmg
   found_in: ontime-macOS-arm64.dmg
-  checked: '2026-12-04'
-  checked_for: 43.8.4@v4.16.0
-we_checked: 03dfba8d4b2c
+  checked: '2026-12-13'
+  checked_for: 43.8.4@v4.16.1
+we_checked: 8119c4a3fc4c

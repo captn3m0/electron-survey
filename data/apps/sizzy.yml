@@ -8,7 +8,7 @@ homebrew: sizzy
 downloads:
 - *id001
 name: Sizzy
-brew_installs: 10
+brew_installs: 100
 dead: true
 dead_kind: not-electron
 dead_reason: 'dropped on review: no Electron signal in any artefact, package or source'

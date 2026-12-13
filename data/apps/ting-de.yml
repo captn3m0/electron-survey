@@ -19,6 +19,6 @@ evidence:
   source: https://aur.archlinux.org/packages/ting-de
   found_in: ting-de
   signal: depends on electron11; reported as the newest 11.x release (11.5.0)
-we_tried: we1.2.1+p1:urls:9c6d1dab15b7
+we_tried: we1.2.1+p2:urls:9c6d1dab15b7
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries

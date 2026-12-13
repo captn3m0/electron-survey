@@ -3,13 +3,13 @@ name: Yidongbangong
 website: https://oa.cmzq-office.com/web/ydbg/hebangong
 aur:
 - yidongbangong-bin
-electron: 13.6.9
-method: aur-depends
+electron: 20.3.12
+method: which-electron-rg
 evidence:
-  kind: aur-depends
-  source: https://aur.archlinux.org/packages/yidongbangong-bin
-  found_in: yidongbangong-bin
-  signal: depends on electron13; reported as the newest 13.x release (13.6.9)
+  kind: binary
+  source: https://dlydbg.cmzq-office.com/pc/uos_1.0.8_arm64.deb
+  found_in: uos_1.0.8_arm64.deb
+  signal: which-electron rg signal
 aur_downloads:
 - url: https://oa.cmzq-office.com/web/ydbg/hebangong/about-service.html
   name: about-service.html
@@ -25,3 +25,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yidongbangong-bin: 1.0.8-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 20.3.12
+  source: https://dlydbg.cmzq-office.com/pc/uos_1.0.8_arm64.deb
+  found_in: uos_1.0.8_arm64.deb
+  checked: '2026-12-13'
+  checked_for: 20.3.12@
+we_checked: 1185d4b2697b

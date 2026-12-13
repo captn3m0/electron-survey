@@ -26,6 +26,6 @@ aur_downloads:
   name: WinKey-2.0.0.pacman
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:Update
+we_tried: we1.2.1+p2:Update
 aur_bin_versions:
   winkey-bin: 2.0.0-1

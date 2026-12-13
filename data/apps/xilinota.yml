@@ -38,3 +38,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   xilinota-bin: 2.15.1-4
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.2.0
+  source: https://github.com/XilinJia/Xilinota/releases/download/v2.15.1/Xilinota-2.15.1.dmg
+  found_in: Xilinota-2.15.1.dmg
+  checked: '2026-12-13'
+  checked_for: 28.2.0@v2.15.1
+we_checked: 05bc1e1285ee

@@ -25,7 +25,7 @@ packages:
   arch: x64
 aur:
 - yank-note
-electron: 41.7.0
+electron: 41.10.6
 method: which-electron-rg
 latest: v3.93.1
 src: https://github.com/purocean/yn/archive/refs/tags/v3.93.1.zip
@@ -74,7 +74,17 @@ downloads:
   url: https://github.com/purocean/yn/releases/download/v3.93.1/Yank-Note-win-x64-3.93.1.zip
 evidence:
   kind: binary
-  source: https://github.com/purocean/yn/releases/download/v3.92.1/Yank-Note-linux-arm64-3.92.1.AppImage
-  found_in: Yank-Note-linux-arm64-3.92.1.AppImage
+  source: https://github.com/purocean/yn/releases/download/v3.93.1/Yank-Note-linux-arm64-3.93.1.AppImage
+  found_in: Yank-Note-linux-arm64-3.93.1.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-10'
+last_commit: '2026-12-12'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 41.10.6
+  source: https://github.com/purocean/yn/releases/download/v3.93.1/Yank-Note-linux-arm64-3.93.1.AppImage
+  found_in: Yank-Note-linux-arm64-3.93.1.AppImage
+  checked: '2026-12-13'
+  checked_for: 41.10.6@v3.93.1
+we_checked: 4adbe42fa87d

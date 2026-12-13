@@ -34,3 +34,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   yakuza-bin: 0.2.4-2
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 28.1.4
+  source: https://github.com/fzdwx/yakuza/releases/download/0.2.4/yakuza-0.1.0.AppImage
+  found_in: yakuza-0.1.0.AppImage
+  checked: '2026-12-13'
+  checked_for: 28.1.4@0.2.4
+we_checked: a5aa75d454c1

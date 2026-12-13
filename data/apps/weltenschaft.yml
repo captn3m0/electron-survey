@@ -16,3 +16,13 @@ evidence:
   found_in: Weltenschaft.0.4.2.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2026-06-30'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 9.2.1
+  source: https://github.com/HoubkneghteS/Weltenschaft/releases/download/v0.4.2/Weltenschaft.0.4.2.zip
+  found_in: Weltenschaft.0.4.2.zip
+  checked: '2026-12-13'
+  checked_for: 9.2.1@v0.4.2
+we_checked: b569ba57518a

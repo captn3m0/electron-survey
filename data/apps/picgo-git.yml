@@ -60,7 +60,7 @@ evidence:
   source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
   found_in: PicGo-3.0.5-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-09'
+last_commit: '2026-12-12'
 emudhra:
   status: missing
   found: 0

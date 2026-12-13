@@ -36,3 +36,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   zxinfo-file-browser-bin: 1.2.5-5
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 27.1.2
+  source: https://github.com/thomasheckmann/zxinfo-file-browser/releases/download/v1.2.5-final/zxinfo-file-browser-1.2.5-final.AppImage
+  found_in: zxinfo-file-browser-1.2.5-final.AppImage
+  checked: '2026-12-13'
+  checked_for: 27.1.2@v1.2.5-final
+we_checked: 63edb626d88e

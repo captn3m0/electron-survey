@@ -28,65 +28,65 @@ method: which-electron-rg
 homebrew: notesnook
 downloads:
 - name: generated-sources.json
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/generated-sources.json
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/generated-sources.json
 - name: latest-linux-arm64.yml
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/latest-linux-arm64.yml
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/latest-linux.yml
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/latest-mac.yml
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/latest.yml
-- name: notesnook_build_v3.4.14.zip
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_build_v3.4.14.zip
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/latest.yml
+- name: notesnook_build_v3.4.15.zip
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_build_v3.4.15.zip
 - name: notesnook_linux_arm64.AppImage
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_linux_arm64.AppImage
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_linux_arm64.AppImage
 - name: notesnook_linux_x86_64.AppImage
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_linux_x86_64.AppImage
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_linux_x86_64.AppImage
 - name: notesnook_mac_arm64.dmg
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.dmg
 - name: notesnook_mac_arm64.dmg.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.dmg.blockmap
 - name: notesnook_mac_arm64.zip
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.zip
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.zip
 - name: notesnook_mac_arm64.zip.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.zip.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.zip.blockmap
 - name: notesnook_mac_x64.dmg
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_x64.dmg
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_x64.dmg
 - name: notesnook_mac_x64.dmg.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_x64.dmg.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_x64.dmg.blockmap
 - name: notesnook_mac_x64.zip
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_x64.zip
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_x64.zip
 - name: notesnook_mac_x64.zip.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_x64.zip.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_x64.zip.blockmap
 - name: notesnook_win.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win.exe
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win.exe
 - name: notesnook_win.exe.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win.exe.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win.exe.blockmap
 - name: notesnook_win_arm64.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_arm64.exe
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_arm64.exe
 - name: notesnook_win_arm64.exe.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_arm64.exe.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_arm64.exe.blockmap
 - name: notesnook_win_arm64_portable.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_arm64_portable.exe
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_arm64_portable.exe
 - name: notesnook_win_portable.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_portable.exe
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_portable.exe
 - name: notesnook_win_x64.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_x64.exe
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_x64.exe
 - name: notesnook_win_x64.exe.blockmap
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_x64.exe.blockmap
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_x64.exe.blockmap
 - name: notesnook_win_x64_portable.exe
-  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_win_x64_portable.exe
-latest: v3.4.14
-src: https://github.com/streetwriters/notesnook/archive/refs/tags/v3.4.14.zip
+  url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_win_x64_portable.exe
+latest: v3.4.15
+src: https://github.com/streetwriters/notesnook/archive/refs/tags/v3.4.15.zip
 evidence:
   kind: binary
-  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg
+  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.dmg
   found_in: notesnook_mac_arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-11'
+last_commit: '2026-12-12'
 aur_downloads:
 - url: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_linux_arm64.AppImage
   name: notesnook_linux_arm64.AppImage
@@ -103,8 +103,8 @@ emudhra:
   found: 0
   of: 8
   electron: 37.10.3
-  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_arm64.dmg
+  source: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.dmg
   found_in: notesnook_mac_arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 37.10.3@v3.4.14
-we_checked: 3f97b2ce7595
+  checked: '2026-12-13'
+  checked_for: 37.10.3@v3.4.15
+we_checked: 9c2f45ec3e5b

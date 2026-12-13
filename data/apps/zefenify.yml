@@ -15,3 +15,13 @@ evidence:
   source: https://github.com/zefenify/Wolf-Cola/releases/download/v2.3/Zefenify-v2.3-macOS.zip
   found_in: Zefenify-v2.3-macOS.zip
   signal: which-electron fingerprint signal (2 signals agreed)
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 4.0.1
+  source: https://github.com/zefenify/Wolf-Cola/releases/download/v2.3/Zefenify-v2.3-macOS.zip
+  found_in: Zefenify-v2.3-macOS.zip
+  checked: '2026-12-13'
+  checked_for: 4.0.1@v2.3
+we_checked: 832533e43416

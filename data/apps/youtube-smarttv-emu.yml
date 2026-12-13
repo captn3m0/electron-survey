@@ -30,3 +30,13 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   youtube-smarttv-emu-bin: 1.1.0-1
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 34.0.0
+  source: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/1.1.0/youtube-smarttv-emu-1.1.0.x86_64.rpm
+  found_in: youtube-smarttv-emu-1.1.0.x86_64.rpm
+  checked: '2026-12-13'
+  checked_for: 34.0.0@v1.2.0
+we_checked: 2b6956a3268c

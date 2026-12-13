@@ -16,3 +16,4 @@ dead_reason: NVIDIA retired the Omniverse Launcher desktop app on 2025-10-01; no
   distributed as a desktop app.
 dead_source: https://docs.omniverse.nvidia.com/launcher/latest/index.html
 dead_checked: '2026-08-28'
+homepage: true

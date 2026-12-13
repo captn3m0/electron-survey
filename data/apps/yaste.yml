@@ -17,3 +17,13 @@ evidence:
   found_in: yaste-v1.1.zip
   signal: which-electron rg signal (2 signals agreed)
 last_commit: '2024-07-03'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 31.0.1
+  source: https://github.com/LuanRoger/yaste/releases/download/v1.1.0/yaste-v1.1.zip
+  found_in: yaste-v1.1.zip
+  checked: '2026-12-13'
+  checked_for: 31.0.1@v1.1.0
+we_checked: 62f287386617
