@@ -29,3 +29,12 @@ downloads:
   url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/Deemix-win32-x64-0.5.3.zip
 - name: deemix_0.5.3_amd64.deb
   url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/deemix_0.5.3_amd64.deb
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 37.2.6
+  source: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/deemix_0.5.3_amd64.deb
+  found_in: deemix_0.5.3_amd64.deb
+  checked: '2026-12-14'
+  checked_for: 37.2.6@deemix-gui@0.5.3

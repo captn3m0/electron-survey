@@ -46,6 +46,8 @@ downloads:
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-windows-x64-setup.exe
 - name: iptvnator-0.26.0-windows-x64-setup.exe.blockmap
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-windows-x64-setup.exe.blockmap
+- name: iptvnator-tv-webos-0.26.0.ipk
+  url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-tv-webos-0.26.0.ipk
 - name: latest-linux-arm.yml
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/latest-linux-arm.yml
 - name: latest-linux-arm64.yml
@@ -69,7 +71,7 @@ evidence:
   found_in: iptvnator-0.26.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-12'
+last_commit: '2026-12-14'
 prefer: homebrew
 prefer_reason: cask iptvnator ships the vendor's own macOS build, so its binary shows
   the Electron actually released

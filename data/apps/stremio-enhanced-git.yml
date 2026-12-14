@@ -8,62 +8,62 @@ additionalAUR:
 - stremio-enhanced-git
 electron: 45.4.1
 method: which-electron-rg
-latest: v1.3.0
-src: https://github.com/REVENGE977/stremio-enhanced/archive/refs/tags/v1.3.0.zip
+latest: v1.3.1
+src: https://github.com/REVENGE977/stremio-enhanced/archive/refs/tags/v1.3.1.zip
 downloads:
 - name: linux-arm64-unpacked.zip
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/linux-arm64-unpacked.zip
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/linux-arm64-unpacked.zip
 - name: linux-unpacked.zip
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/linux-unpacked.zip
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/linux-unpacked.zip
 - name: mac-arm64.zip
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/mac-arm64.zip
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/mac-arm64.zip
 - name: mac-unpacked.zip
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/mac-unpacked.zip
-- name: stremio-enhanced-1.3.0-aarch64.flatpak
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/stremio-enhanced-1.3.0-aarch64.flatpak
-- name: stremio-enhanced-1.3.0-x86_64.flatpak
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/stremio-enhanced-1.3.0-x86_64.flatpak
-- name: Stremio.Enhanced-1.3.0-arm64.AppImage
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0-arm64.AppImage
-- name: Stremio.Enhanced-1.3.0-arm64.dmg
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0-arm64.dmg
-- name: Stremio.Enhanced-1.3.0.AppImage
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0.AppImage
-- name: Stremio.Enhanced-1.3.0.dmg
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0.dmg
-- name: Stremio.Enhanced.Setup.1.3.0.exe
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced.Setup.1.3.0.exe
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/mac-unpacked.zip
+- name: stremio-enhanced-1.3.1-arm64.tar.gz
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/stremio-enhanced-1.3.1-arm64.tar.gz
+- name: stremio-enhanced-1.3.1.tar.gz
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/stremio-enhanced-1.3.1.tar.gz
+- name: Stremio.Enhanced-1.3.1-arm64.AppImage
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1-arm64.AppImage
+- name: Stremio.Enhanced-1.3.1-arm64.dmg
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1-arm64.dmg
+- name: Stremio.Enhanced-1.3.1.AppImage
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1.AppImage
+- name: Stremio.Enhanced-1.3.1.dmg
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1.dmg
+- name: Stremio.Enhanced.Setup.1.3.1.exe
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced.Setup.1.3.1.exe
 - name: win-unpacked-x64.zip
-  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/win-unpacked-x64.zip
+  url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/win-unpacked-x64.zip
 aur_votes: 10
-last_commit: '2026-12-12'
+last_commit: '2026-12-13'
 aur_downloads:
-- url: https://raw.githubusercontent.com/REVENGE977/stremio-enhanced/v1.3.0/LICENSE.md
+- url: https://raw.githubusercontent.com/REVENGE977/stremio-enhanced/v1.3.1/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
-- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0-arm64.AppImage
-  name: Stremio.Enhanced-1.3.0-arm64.AppImage
+- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1-arm64.AppImage
+  name: Stremio.Enhanced-1.3.1-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0.AppImage
-  name: Stremio.Enhanced-1.3.0.AppImage
+- url: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/Stremio.Enhanced-1.3.1.AppImage
+  name: Stremio.Enhanced-1.3.1.AppImage
   arch: x86_64
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0-arm64.AppImage
-  found_in: Stremio.Enhanced-1.3.0-arm64.AppImage
+  source: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/stremio-enhanced-1.3.1-arm64.tar.gz
+  found_in: stremio-enhanced-1.3.1-arm64.tar.gz
   signal: which-electron rg signal
 aur_bin_versions:
-  stremio-enhanced-bin: 1.3.0-1
+  stremio-enhanced-bin: 1.3.1-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.4.1
-  source: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.0/Stremio.Enhanced-1.3.0-arm64.AppImage
-  found_in: Stremio.Enhanced-1.3.0-arm64.AppImage
-  checked: '2026-12-08'
-  checked_for: 45.4.1@v1.3.0
-we_checked: 514fe742e669
+  source: https://github.com/REVENGE977/stremio-enhanced/releases/download/v1.3.1/stremio-enhanced-1.3.1-arm64.tar.gz
+  found_in: stremio-enhanced-1.3.1-arm64.tar.gz
+  checked: '2026-12-14'
+  checked_for: 45.4.1@v1.3.1
+we_checked: 12b1429e1a53

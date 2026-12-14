@@ -9,7 +9,7 @@ packages:
 aur:
 - gridtracker2
 - gridtracker2-bin
-electron: 35.7.5
+electron: 39.8.10
 method: which-electron-rg
 homebrew: gridtracker2
 downloads:
@@ -33,8 +33,8 @@ aur_downloads:
   source: aur-bin
 evidence:
   kind: binary
-  source: https://download2.gridtracker.org/GridTracker2-2.261130.0-universal-mac.zip
-  found_in: GridTracker2-2.261130.0-universal-mac.zip
+  source: https://download2.gridtracker.org/GridTracker2-2.261211.0-universal-mac.zip
+  found_in: GridTracker2-2.261211.0-universal-mac.zip
   signal: which-electron rg signal
 aur_bin_versions:
   gridtracker2-bin: 2.250914.1-1
@@ -42,9 +42,9 @@ emudhra:
   status: missing
   found: 0
   of: 8
-  electron: 35.7.5
-  source: https://download2.gridtracker.org/GridTracker2-2.261130.0-universal-mac.zip
-  found_in: GridTracker2-2.261130.0-universal-mac.zip
-  checked: '2026-12-09'
-  checked_for: 35.7.5@
-we_checked: 4490a3203586
+  electron: 39.8.10
+  source: https://download2.gridtracker.org/GridTracker2-2.261211.0-universal-mac.zip
+  found_in: GridTracker2-2.261211.0-universal-mac.zip
+  checked: '2026-12-14'
+  checked_for: 39.8.10@
+we_checked: 6852149f5b9b

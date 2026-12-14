@@ -20,7 +20,7 @@ evidence:
   source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.1.0.AppImage
   found_in: Subtitle.Translator-2.1.0.AppImage
   signal: which-electron rg signal
-last_commit: '2026-10-17'
+last_commit: '2026-12-13'
 aur_downloads:
 - url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.0.2.AppImage
   name: Subtitle.Translator-2.0.2.AppImage

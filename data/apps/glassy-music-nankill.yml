@@ -6,60 +6,60 @@ aur:
 - glassy-music-nankill-git
 electron: 45.3.2
 method: which-electron-rg
-latest: v4.3.0
-src: https://github.com/NanKillBro/glassy-music-nankill/archive/refs/tags/v4.3.0.zip
+latest: v4.4.0
+src: https://github.com/NanKillBro/glassy-music-nankill/archive/refs/tags/v4.4.0.zip
 downloads:
-- name: Glassy-Music-4.3.0-arm64.AppImage
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0-arm64.AppImage
-- name: Glassy-Music-4.3.0-arm64.dmg
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0-arm64.dmg
-- name: Glassy-Music-4.3.0-arm64.dmg.blockmap
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0-arm64.dmg.blockmap
-- name: Glassy-Music-4.3.0.AppImage
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0.AppImage
-- name: Glassy-Music-4.3.0.dmg
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0.dmg
-- name: Glassy-Music-4.3.0.dmg.blockmap
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-4.3.0.dmg.blockmap
-- name: glassy-music-nankill-4.3.0-arm64.nsis.7z
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0-arm64.nsis.7z
-- name: glassy-music-nankill-4.3.0-arm64.tar.gz
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0-arm64.tar.gz
-- name: glassy-music-nankill-4.3.0-x64.nsis.7z
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0-x64.nsis.7z
-- name: glassy-music-nankill-4.3.0.aarch64.rpm
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.aarch64.rpm
-- name: glassy-music-nankill-4.3.0.tar.gz
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.tar.gz
-- name: glassy-music-nankill-4.3.0.x86_64.rpm
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.x86_64.rpm
-- name: glassy-music-nankill_4.3.0_amd64.deb
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill_4.3.0_amd64.deb
-- name: glassy-music-nankill_4.3.0_arm64.deb
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill_4.3.0_arm64.deb
-- name: Glassy-Music-Web-Setup-4.3.0.exe
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/Glassy-Music-Web-Setup-4.3.0.exe
+- name: Glassy-Music-4.4.0-arm64.AppImage
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0-arm64.AppImage
+- name: Glassy-Music-4.4.0-arm64.dmg
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0-arm64.dmg
+- name: Glassy-Music-4.4.0-arm64.dmg.blockmap
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0-arm64.dmg.blockmap
+- name: Glassy-Music-4.4.0.AppImage
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0.AppImage
+- name: Glassy-Music-4.4.0.dmg
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0.dmg
+- name: Glassy-Music-4.4.0.dmg.blockmap
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-4.4.0.dmg.blockmap
+- name: glassy-music-nankill-4.4.0-arm64.nsis.7z
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0-arm64.nsis.7z
+- name: glassy-music-nankill-4.4.0-arm64.tar.gz
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0-arm64.tar.gz
+- name: glassy-music-nankill-4.4.0-x64.nsis.7z
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0-x64.nsis.7z
+- name: glassy-music-nankill-4.4.0.aarch64.rpm
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0.aarch64.rpm
+- name: glassy-music-nankill-4.4.0.tar.gz
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0.tar.gz
+- name: glassy-music-nankill-4.4.0.x86_64.rpm
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0.x86_64.rpm
+- name: glassy-music-nankill_4.4.0_amd64.deb
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill_4.4.0_amd64.deb
+- name: glassy-music-nankill_4.4.0_arm64.deb
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill_4.4.0_arm64.deb
+- name: Glassy-Music-Web-Setup-4.4.0.exe
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/Glassy-Music-Web-Setup-4.4.0.exe
 - name: latest-linux-arm64.yml
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/latest-linux-arm64.yml
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/latest-linux.yml
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/latest-mac.yml
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/latest.yml
+  url: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.aarch64.rpm
-  found_in: glassy-music-nankill-4.3.0.aarch64.rpm
+  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0.aarch64.rpm
+  found_in: glassy-music-nankill-4.4.0.aarch64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-12'
+last_commit: '2026-12-13'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.3.2
-  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.3.0/glassy-music-nankill-4.3.0.aarch64.rpm
-  found_in: glassy-music-nankill-4.3.0.aarch64.rpm
-  checked: '2026-12-09'
-  checked_for: 45.3.2@v4.3.0
-we_checked: 5ef05f95e2d3
+  source: https://github.com/NanKillBro/glassy-music-nankill/releases/download/v4.4.0/glassy-music-nankill-4.4.0.aarch64.rpm
+  found_in: glassy-music-nankill-4.4.0.aarch64.rpm
+  checked: '2026-12-14'
+  checked_for: 45.3.2@v4.4.0
+we_checked: da4d29aaacc1

@@ -44,3 +44,12 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   droppoint-bin: 1.2.1-12
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 13.1.8
+  source: https://github.com/GameGodS3/DropPoint/releases/download/v1.2.1/droppoint-1.2.1.x86_64.rpm
+  found_in: droppoint-1.2.1.x86_64.rpm
+  checked: '2026-12-14'
+  checked_for: 13.1.8@v1.2.1

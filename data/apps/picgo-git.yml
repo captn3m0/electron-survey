@@ -14,60 +14,60 @@ additionalAUR:
 - picgo-electron-bin
 electron: 38.7.2
 method: which-electron-rg
-latest: v3.0.5
-src: https://github.com/Molunerfinn/PicGo/archive/refs/tags/v3.0.5.zip
+latest: v3.1.0
+src: https://github.com/Molunerfinn/PicGo/archive/refs/tags/v3.1.0.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/latest-linux-arm64.yml
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/latest-linux.yml
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/latest-mac.yml
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/latest.yml
-- name: PicGo-3.0.5-amd64.deb
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-amd64.deb
-- name: PicGo-3.0.5-amd64.snap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-amd64.snap
-- name: PicGo-3.0.5-arm64.AppImage
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
-- name: PicGo-3.0.5-arm64.deb
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.deb
-- name: PicGo-3.0.5-arm64.dmg
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.dmg
-- name: PicGo-3.0.5-arm64.dmg.blockmap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.dmg.blockmap
-- name: PicGo-3.0.5-arm64.exe
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.exe
-- name: PicGo-3.0.5-arm64.exe.blockmap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.exe.blockmap
-- name: PicGo-3.0.5-ia32.exe
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-ia32.exe
-- name: PicGo-3.0.5-ia32.exe.blockmap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-ia32.exe.blockmap
-- name: PicGo-3.0.5-x64.dmg
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.dmg
-- name: PicGo-3.0.5-x64.dmg.blockmap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.dmg.blockmap
-- name: PicGo-3.0.5-x64.exe
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.exe
-- name: PicGo-3.0.5-x64.exe.blockmap
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.exe.blockmap
-- name: PicGo-3.0.5-x86_64.AppImage
-  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x86_64.AppImage
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/latest.yml
+- name: PicGo-3.1.0-amd64.deb
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-amd64.deb
+- name: PicGo-3.1.0-amd64.snap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-amd64.snap
+- name: PicGo-3.1.0-arm64.AppImage
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.AppImage
+- name: PicGo-3.1.0-arm64.deb
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.deb
+- name: PicGo-3.1.0-arm64.dmg
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.dmg
+- name: PicGo-3.1.0-arm64.dmg.blockmap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.dmg.blockmap
+- name: PicGo-3.1.0-arm64.exe
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.exe
+- name: PicGo-3.1.0-arm64.exe.blockmap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.exe.blockmap
+- name: PicGo-3.1.0-ia32.exe
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-ia32.exe
+- name: PicGo-3.1.0-ia32.exe.blockmap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-ia32.exe.blockmap
+- name: PicGo-3.1.0-x64.dmg
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x64.dmg
+- name: PicGo-3.1.0-x64.dmg.blockmap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x64.dmg.blockmap
+- name: PicGo-3.1.0-x64.exe
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x64.exe
+- name: PicGo-3.1.0-x64.exe.blockmap
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x64.exe.blockmap
+- name: PicGo-3.1.0-x86_64.AppImage
+  url: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-x86_64.AppImage
 evidence:
   kind: binary
-  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
-  found_in: PicGo-3.0.5-arm64.AppImage
+  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.AppImage
+  found_in: PicGo-3.1.0-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-12'
+last_commit: '2026-12-13'
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.7.2
-  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-arm64.AppImage
-  found_in: PicGo-3.0.5-arm64.AppImage
-  checked: '2026-12-11'
-  checked_for: 38.7.2@v3.0.5
-we_checked: b5a52850a436
+  source: https://github.com/Molunerfinn/PicGo/releases/download/v3.1.0/PicGo-3.1.0-arm64.AppImage
+  found_in: PicGo-3.1.0-arm64.AppImage
+  checked: '2026-12-14'
+  checked_for: 38.7.2@v3.1.0
+we_checked: 836e6d0d9b81

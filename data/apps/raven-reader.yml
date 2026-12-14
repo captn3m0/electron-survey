@@ -1,52 +1,52 @@
 id: raven-reader
 repository: https://github.com/hello-efficiency-inc/raven-reader
-latest: v2.0.6
-src: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v2.0.6.zip
+latest: v2.0.7
+src: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v2.0.7.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/latest-linux-arm64.yml
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/latest-linux.yml
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/latest-mac.yml
-- name: raven-reader-2.0.6-arm64.AppImage
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.AppImage
-- name: raven-reader-2.0.6-arm64.dmg
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.dmg
-- name: raven-reader-2.0.6-arm64.dmg.blockmap
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.dmg.blockmap
-- name: raven-reader-2.0.6-arm64.zip
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.zip
-- name: raven-reader-2.0.6-arm64.zip.blockmap
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.zip.blockmap
-- name: raven-reader-2.0.6-x64.dmg
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-x64.dmg
-- name: raven-reader-2.0.6-x64.dmg.blockmap
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-x64.dmg.blockmap
-- name: raven-reader-2.0.6-x64.zip
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-x64.zip
-- name: raven-reader-2.0.6-x64.zip.blockmap
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-x64.zip.blockmap
-- name: raven-reader-2.0.6-x86_64.AppImage
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-x86_64.AppImage
-- name: raven-reader_2.0.6_amd64.deb
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader_2.0.6_amd64.deb
-- name: raven-reader_2.0.6_amd64.snap
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader_2.0.6_amd64.snap
-- name: raven-reader_2.0.6_arm64.deb
-  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader_2.0.6_arm64.deb
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/latest-mac.yml
+- name: raven-reader-2.0.7-arm64.AppImage
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.AppImage
+- name: raven-reader-2.0.7-arm64.dmg
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.dmg
+- name: raven-reader-2.0.7-arm64.dmg.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.dmg.blockmap
+- name: raven-reader-2.0.7-arm64.zip
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.zip
+- name: raven-reader-2.0.7-arm64.zip.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.zip.blockmap
+- name: raven-reader-2.0.7-x64.dmg
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-x64.dmg
+- name: raven-reader-2.0.7-x64.dmg.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-x64.dmg.blockmap
+- name: raven-reader-2.0.7-x64.zip
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-x64.zip
+- name: raven-reader-2.0.7-x64.zip.blockmap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-x64.zip.blockmap
+- name: raven-reader-2.0.7-x86_64.AppImage
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-x86_64.AppImage
+- name: raven-reader_2.0.7_amd64.deb
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader_2.0.7_amd64.deb
+- name: raven-reader_2.0.7_amd64.snap
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader_2.0.7_amd64.snap
+- name: raven-reader_2.0.7_arm64.deb
+  url: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader_2.0.7_arm64.deb
 electron: 44.11.6
-method: src-package-lock
+method: which-electron-rg
 aur:
 - raven-reader
 homebrew: raven-reader
 name: Raven Reader
-electron_src: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v2.0.6.zip
+electron_src: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v2.0.7.zip
 evidence:
-  kind: lockfile
-  found_in: raven-reader-2.0.6/package-lock.json
-  signal: electron pinned in package-lock.json
-  source: https://github.com/hello-efficiency-inc/raven-reader/archive/refs/tags/v2.0.6.zip
+  kind: binary
+  source: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.dmg
+  found_in: raven-reader-2.0.7-arm64.dmg
+  signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 10
 last_commit: '2026-12-13'
@@ -65,7 +65,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.6
-  source: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.6/raven-reader-2.0.6-arm64.AppImage
-  found_in: raven-reader-2.0.6-arm64.AppImage
-  checked: '2026-12-13'
-  checked_for: 44.11.6@v2.0.6
+  source: https://github.com/mrgodhani/raven-reader/releases/download/v2.0.7/raven-reader-2.0.7-arm64.dmg
+  found_in: raven-reader-2.0.7-arm64.dmg
+  checked: '2026-12-14'
+  checked_for: 44.11.6@v2.0.7
+we_checked: 0f1574dbfe8f

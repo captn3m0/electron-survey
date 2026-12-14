@@ -19,3 +19,13 @@ evidence:
   source: https://cdn.posit.co/positron/releases/mac/arm64/Positron-darwin-2026.04.1-10-arm64.zip
   found_in: Positron-darwin-2026.04.1-10-arm64.zip
   signal: which-electron version_file signal
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 1.9.37
+  source: https://cdn.posit.co/positron/releases/mac/arm64/Positron-darwin-2026.04.1-10-arm64.zip
+  found_in: Positron-darwin-2026.04.1-10-arm64.zip
+  checked: '2026-12-14'
+  checked_for: 1.9.37@
+we_checked: 6b80722717dc

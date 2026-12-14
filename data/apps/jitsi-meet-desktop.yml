@@ -24,44 +24,44 @@ packages:
   os: macos
 electron: 45.5.0
 method: which-electron-rg
-latest: v2026.12.0
-src: https://github.com/jitsi/jitsi-meet-electron/archive/refs/tags/v2026.12.0.zip
+latest: v2026.12.1
+src: https://github.com/jitsi/jitsi-meet-electron/archive/refs/tags/v2026.12.1.zip
 downloads:
 - name: jitsi-meet-amd64.deb
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-amd64.deb
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-amd64.deb
 - name: jitsi-meet-arm64.AppImage
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-arm64.AppImage
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.AppImage
 - name: jitsi-meet-arm64.deb
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-arm64.deb
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.deb
 - name: jitsi-meet-x86_64.AppImage
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-x86_64.AppImage
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-x86_64.AppImage
 - name: jitsi-meet.dmg
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.dmg
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.dmg
 - name: jitsi-meet.dmg.blockmap
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.dmg.blockmap
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.dmg.blockmap
 - name: jitsi-meet.exe
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.exe
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.exe
 - name: jitsi-meet.exe.blockmap
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.exe.blockmap
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.exe.blockmap
 - name: jitsi-meet.zip
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.zip
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.zip
 - name: jitsi-meet.zip.blockmap
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet.zip.blockmap
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.zip.blockmap
 - name: latest-linux-arm64.yml
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/latest-linux-arm64.yml
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/latest-linux.yml
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/latest-mac.yml
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/latest.yml
-last_commit: '2026-12-12'
+  url: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/latest.yml
+last_commit: '2026-12-13'
 aur:
 - jitsi-nightly
 aur_votes: 1
 evidence:
   kind: binary
-  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-arm64.AppImage
+  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.AppImage
   found_in: jitsi-meet-arm64.AppImage
   signal: which-electron rg signal
 emudhra:
@@ -69,8 +69,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.5.0
-  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-arm64.AppImage
+  source: https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.AppImage
   found_in: jitsi-meet-arm64.AppImage
-  checked: '2026-12-13'
-  checked_for: 45.5.0@v2026.12.0
-we_checked: 9ddf3180d429
+  checked: '2026-12-14'
+  checked_for: 45.5.0@v2026.12.1
+we_checked: dc959f4d34cf

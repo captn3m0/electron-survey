@@ -38,3 +38,12 @@ evidence:
   reconstructed: true
 aur_votes: 1
 last_commit: '2024-09-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 11.0.3
+  source: https://github.com/devhubapp/devhub/releases/download/v0.102.0/DevHub-0.102.0.AppImage
+  found_in: DevHub-0.102.0.AppImage
+  checked: '2026-12-14'
+  checked_for: 11.0.3@v0.102.0
