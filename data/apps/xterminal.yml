@@ -21,7 +21,7 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  xterminal-bin: 5.12.18-1
+  xterminal-bin: 5.12.18-2
 emudhra:
   status: missing
   found: 0

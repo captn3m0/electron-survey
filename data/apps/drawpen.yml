@@ -49,12 +49,12 @@ evidence:
 brew_installs: 100
 last_commit: '2026-12-11'
 aur_downloads:
-- url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.62/drawpen-0.0.62-1.x86_64.rpm
-  name: drawpen-0.0.62-1.x86_64.rpm
+- url: https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.65/drawpen-0.0.65-1.x86_64.rpm
+  name: drawpen-0.0.65-1.x86_64.rpm
   arch: any
   source: aur-bin
 aur_bin_versions:
-  drawpen-bin: 0.0.62-1
+  drawpen-bin: 0.0.65-1
 emudhra:
   status: blocked
   found: 8

@@ -18,12 +18,12 @@ evidence:
   source: https://github.com/clockley/EjaxMediaSystem/releases/download/6.5.2/EMS.Media.System-6.5.2.AppImage
   found_in: EMS.Media.System-6.5.2.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-13'
+last_commit: '2026-12-14'
 aur_downloads:
-- url: https://github.com/clockley/EjaxMediaSystem/releases/download/6.6.0/EMS.Media.System-6.6.0.AppImage
-  name: EMS.Media.System-6.6.0.AppImage
+- url: https://github.com/clockley/EjaxMediaSystem/releases/download/6.6.1/EMS.Media.System-6.6.1.AppImage
+  name: EMS.Media.System-6.6.1.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  emsmediasystem-bin: 6.6.0-1
+  emsmediasystem-bin: 6.6.1-1
 we_checked: 3ab78e008970

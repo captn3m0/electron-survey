@@ -11,16 +11,16 @@ evidence:
   found_in: lyricistant-linux_arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.4.7/lyricistant-linux_arm64.AppImage
+- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
   name: lyricistant-linux_arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.4.7/lyricistant-linux_x86_64.AppImage
+- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_x86_64.AppImage
   name: lyricistant-linux_x86_64.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  lyricistant-bin: 3.4.7-2
+  lyricistant-bin: 3.5.1-1
 emudhra:
   status: missing
   found: 0

@@ -11,14 +11,14 @@ evidence:
   found_in: pdmaas-pro-bin
   signal: depends on electron29; reported as the newest 29.x release (29.4.6)
 aur_downloads:
-- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/pdmaas-pro/PDMaas-Pro-linux_arm64_v2.3.3.deb
-  name: PDMaas-Pro-linux_arm64_v2.3.3.deb
+- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/pdmaas-pro/PDMaas-Pro-linux_arm64_v2.3.5.deb
+  name: PDMaas-Pro-linux_arm64_v2.3.5.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/pdmaas-pro/PDMaas-Pro-linux_amd64_v2.3.3.deb
-  name: PDMaas-Pro-linux_amd64_v2.3.3.deb
+- url: https://github.com/zxp19821005/My_AUR_Files/releases/download/pdmaas-pro/PDMaas-Pro-linux_amd64_v2.3.5.deb
+  name: PDMaas-Pro-linux_amd64_v2.3.5.deb
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p2:urls:f6b05656f066
 aur_bin_versions:
-  pdmaas-pro-bin: 2.3.3-1
+  pdmaas-pro-bin: 2.3.5-1

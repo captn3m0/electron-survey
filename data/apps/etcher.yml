@@ -19,7 +19,7 @@ prefer_reason: no usable cask; the AUR -bin package (balena-etcher-bin) repackag
   the vendor binary
 pinned:
 - repository
-last_commit: '2026-12-07'
+last_commit: '2026-12-14'
 latest: v2.1.12
 src: https://github.com/balena-io/etcher/archive/refs/tags/v2.1.12.zip
 downloads:

@@ -11,12 +11,12 @@ evidence:
   found_in: Image.MetaHub-0.24.1.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.1/Image.MetaHub-0.24.1.AppImage
-  name: Image.MetaHub-0.24.1.AppImage
+- url: https://github.com/LuqP2/Image-MetaHub/releases/download/v0.24.2/Image.MetaHub-0.24.2.AppImage
+  name: Image.MetaHub-0.24.2.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  image-metahub-bin: 0.24.1-1
+  image-metahub-bin: 0.24.2-1
 emudhra:
   status: blocked
   found: 8
