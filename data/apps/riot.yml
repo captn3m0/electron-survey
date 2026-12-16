@@ -13,21 +13,21 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 44.10.2
-  source: https://packages.element.io/desktop/update/macos/Element-1.12.36-universal-mac.zip
-  found_in: Element-1.12.36-universal-mac.zip
-  checked: '2026-12-03'
-  checked_for: 44.10.2@
-we_checked: 1adf0b73ad98
+  electron: 45.6.1
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.37-universal-mac.zip
+  found_in: Element-1.12.37-universal-mac.zip
+  checked: '2026-12-16'
+  checked_for: 45.6.1@
+we_checked: 6ee0e20e6699
 src: https://github.com/element-hq/element-web/archive/refs/heads/develop.zip
-electron: 44.10.2
+electron: 45.6.1
 method: which-electron-rg
 electron_src: https://github.com/element-hq/element-web/archive/refs/heads/develop.zip
 electron_src_commit: '2026-11-24'
 evidence:
   kind: binary
-  source: https://packages.element.io/desktop/update/macos/Element-1.12.36-universal-mac.zip
-  found_in: Element-1.12.36-universal-mac.zip
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.37-universal-mac.zip
+  found_in: Element-1.12.37-universal-mac.zip
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask element ships the vendor's own macOS build, so its binary shows

@@ -26,39 +26,39 @@ packages:
 homebrew: microsoft-azure-storage-explorer
 downloads:
 - name: ReleaseNotes.md
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/ReleaseNotes.md
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/ReleaseNotes.md
 - name: StorageExplorer-darwin-arm64.pkg
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-arm64.pkg
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.pkg
 - name: StorageExplorer-darwin-arm64.zip
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-arm64.zip
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.zip
 - name: StorageExplorer-darwin-x64.pkg
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-x64.pkg
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-x64.pkg
 - name: StorageExplorer-darwin-x64.zip
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-x64.zip
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-x64.zip
 - name: StorageExplorer-linux-x64.tar.gz
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-linux-x64.tar.gz
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-linux-x64.tar.gz
 - name: StorageExplorer-windows-arm64.exe
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-windows-arm64.exe
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-windows-arm64.exe
 - name: StorageExplorer-windows-x64.exe
-  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-windows-x64.exe
-electron: 43.8.4
+  url: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-windows-x64.exe
+electron: 45.5.0
 method: which-electron-rg
-latest: v1.47.1
-src: https://github.com/microsoft/AzureStorageExplorer/archive/refs/tags/v1.47.1.zip
+latest: v1.48.0
+src: https://github.com/microsoft/AzureStorageExplorer/archive/refs/tags/v1.48.0.zip
 evidence:
   kind: binary
-  source: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-arm64.zip
+  source: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.zip
   found_in: StorageExplorer-darwin-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-11-21'
+last_commit: '2026-12-15'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.4
-  source: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.47.1/StorageExplorer-darwin-arm64.zip
+  electron: 45.5.0
+  source: https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.zip
   found_in: StorageExplorer-darwin-arm64.zip
-  checked: '2026-12-03'
-  checked_for: 43.8.4@v1.47.1
-we_checked: ab2c117403d0
+  checked: '2026-12-16'
+  checked_for: 45.5.0@v1.48.0
+we_checked: d3fcb95eb13b

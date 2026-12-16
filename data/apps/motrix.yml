@@ -18,7 +18,7 @@ packages:
   arch: x64
 aur:
 - motrix-git
-electron: 45.5.0
+electron: 45.7.0
 method: which-electron-rg
 homebrew: motrix
 downloads:
@@ -122,8 +122,8 @@ latest: v2.6.1
 src: https://github.com/agalwood/Motrix/archive/refs/tags/v2.6.1.zip
 evidence:
   kind: binary
-  source: https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-2.5.2-arm64.dmg
-  found_in: Motrix-2.5.2-arm64.dmg
+  source: https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix-2.6.1-arm64.dmg
+  found_in: Motrix-2.6.1-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 10000
@@ -133,9 +133,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.5.0
-  source: https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-2.5.2-arm64.dmg
-  found_in: Motrix-2.5.2-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 45.5.0@v2.5.2
-we_checked: a20ce278f74b
+  electron: 45.7.0
+  source: https://github.com/agalwood/Motrix/releases/download/v2.6.1/Motrix-2.6.1-arm64.dmg
+  found_in: Motrix-2.6.1-arm64.dmg
+  checked: '2026-12-16'
+  checked_for: 45.7.0@v2.6.1
+we_checked: 02e6afc3552b

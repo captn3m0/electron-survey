@@ -7,76 +7,76 @@ aur:
 additionalAUR:
 - lynxhub-bin
 - lynxhub-git
-electron: 45.3.1
+electron: 45.7.0
 method: which-electron-rg
-latest: V3.7.0
-src: https://github.com/KindaBrazy/LynxHub/archive/refs/tags/V3.7.0.zip
+latest: V3.7.2
+src: https://github.com/KindaBrazy/LynxHub/archive/refs/tags/V3.7.2.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/latest-linux-arm64.yml
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/latest-linux.yml
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/latest-mac.yml
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/latest.yml
-- name: LynxHub-V3.7.0-linux-Portable_arm64.AppImage
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux-Portable_arm64.AppImage
-- name: LynxHub-V3.7.0-linux-Portable_x86_64.AppImage
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux-Portable_x86_64.AppImage
-- name: LynxHub-V3.7.0-linux_aarch64.rpm
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_aarch64.rpm
-- name: LynxHub-V3.7.0-linux_amd64.deb
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_amd64.deb
-- name: LynxHub-V3.7.0-linux_arm64.deb
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_arm64.deb
-- name: LynxHub-V3.7.0-linux_arm64.tar.gz
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_arm64.tar.gz
-- name: LynxHub-V3.7.0-linux_x64.tar.gz
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_x64.tar.gz
-- name: LynxHub-V3.7.0-linux_x86_64.rpm
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_x86_64.rpm
-- name: LynxHub-V3.7.0-mac_arm64.dmg
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_arm64.dmg
-- name: LynxHub-V3.7.0-mac_arm64.dmg.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_arm64.dmg.blockmap
-- name: LynxHub-V3.7.0-mac_arm64.zip
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_arm64.zip
-- name: LynxHub-V3.7.0-mac_arm64.zip.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_arm64.zip.blockmap
-- name: LynxHub-V3.7.0-mac_x64.dmg
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_x64.dmg
-- name: LynxHub-V3.7.0-mac_x64.dmg.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_x64.dmg.blockmap
-- name: LynxHub-V3.7.0-mac_x64.zip
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_x64.zip
-- name: LynxHub-V3.7.0-mac_x64.zip.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-mac_x64.zip.blockmap
-- name: LynxHub-V3.7.0-win-Portable_arm64.exe
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win-Portable_arm64.exe
-- name: LynxHub-V3.7.0-win-Portable_x64.exe
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win-Portable_x64.exe
-- name: LynxHub-V3.7.0-win_arm64-Setup.exe
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_arm64-Setup.exe
-- name: LynxHub-V3.7.0-win_arm64-Setup.exe.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_arm64-Setup.exe.blockmap
-- name: LynxHub-V3.7.0-win_x64-Setup.exe
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_x64-Setup.exe
-- name: LynxHub-V3.7.0-win_x64-Setup.exe.blockmap
-  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-win_x64-Setup.exe.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/latest.yml
+- name: LynxHub-V3.7.2-linux-Portable_arm64.AppImage
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux-Portable_arm64.AppImage
+- name: LynxHub-V3.7.2-linux-Portable_x86_64.AppImage
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux-Portable_x86_64.AppImage
+- name: LynxHub-V3.7.2-linux_aarch64.rpm
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_aarch64.rpm
+- name: LynxHub-V3.7.2-linux_amd64.deb
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_amd64.deb
+- name: LynxHub-V3.7.2-linux_arm64.deb
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_arm64.deb
+- name: LynxHub-V3.7.2-linux_arm64.tar.gz
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_arm64.tar.gz
+- name: LynxHub-V3.7.2-linux_x64.tar.gz
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_x64.tar.gz
+- name: LynxHub-V3.7.2-linux_x86_64.rpm
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_x86_64.rpm
+- name: LynxHub-V3.7.2-mac_arm64.dmg
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_arm64.dmg
+- name: LynxHub-V3.7.2-mac_arm64.dmg.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_arm64.dmg.blockmap
+- name: LynxHub-V3.7.2-mac_arm64.zip
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_arm64.zip
+- name: LynxHub-V3.7.2-mac_arm64.zip.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_arm64.zip.blockmap
+- name: LynxHub-V3.7.2-mac_x64.dmg
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_x64.dmg
+- name: LynxHub-V3.7.2-mac_x64.dmg.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_x64.dmg.blockmap
+- name: LynxHub-V3.7.2-mac_x64.zip
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_x64.zip
+- name: LynxHub-V3.7.2-mac_x64.zip.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-mac_x64.zip.blockmap
+- name: LynxHub-V3.7.2-win-Portable_arm64.exe
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win-Portable_arm64.exe
+- name: LynxHub-V3.7.2-win-Portable_x64.exe
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win-Portable_x64.exe
+- name: LynxHub-V3.7.2-win_arm64-Setup.exe
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win_arm64-Setup.exe
+- name: LynxHub-V3.7.2-win_arm64-Setup.exe.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win_arm64-Setup.exe.blockmap
+- name: LynxHub-V3.7.2-win_x64-Setup.exe
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win_x64-Setup.exe
+- name: LynxHub-V3.7.2-win_x64-Setup.exe.blockmap
+  url: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-win_x64-Setup.exe.blockmap
 evidence:
   kind: binary
-  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_aarch64.rpm
-  found_in: LynxHub-V3.7.0-linux_aarch64.rpm
+  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_aarch64.rpm
+  found_in: LynxHub-V3.7.2-linux_aarch64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-14'
+last_commit: '2026-12-15'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.3.1
-  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.0/LynxHub-V3.7.0-linux_aarch64.rpm
-  found_in: LynxHub-V3.7.0-linux_aarch64.rpm
-  checked: '2026-12-10'
-  checked_for: 45.3.1@V3.7.0
-we_checked: 8cb8d32fa2e5
+  electron: 45.7.0
+  source: https://github.com/TheLynxHub/LynxHub/releases/download/V3.7.2/LynxHub-V3.7.2-linux_aarch64.rpm
+  found_in: LynxHub-V3.7.2-linux_aarch64.rpm
+  checked: '2026-12-16'
+  checked_for: 45.7.0@V3.7.2
+we_checked: c2e7648d233d

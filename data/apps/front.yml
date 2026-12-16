@@ -16,16 +16,16 @@ method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://dl.frontapp.com/desktop/builds/3.82.4/Front-3.82.4-arm64.zip
-  found_in: Front-3.82.4-arm64.zip
+  source: https://dl.frontapp.com/desktop/builds/3.84.1/Front-3.84.1-arm64.zip
+  found_in: Front-3.84.1-arm64.zip
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.8.7
-  source: https://dl.frontapp.com/desktop/builds/3.82.4/Front-3.82.4-arm64.zip
-  found_in: Front-3.82.4-arm64.zip
-  checked: '2026-12-03'
+  source: https://dl.frontapp.com/desktop/builds/3.84.1/Front-3.84.1-arm64.zip
+  found_in: Front-3.84.1-arm64.zip
+  checked: '2026-12-16'
   checked_for: 43.8.7@
-we_checked: f345430b5eb4
+we_checked: e469da913a07

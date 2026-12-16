@@ -3,11 +3,11 @@ name: Lyricistant
 website: https://lyricistant.app/
 aur:
 - lyricistant-bin
-electron: 30.0.1
+electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.4.7/lyricistant-linux_arm64.AppImage
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
@@ -22,12 +22,12 @@ aur_downloads:
 aur_bin_versions:
   lyricistant-bin: 3.5.1-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 30.0.1
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.4.7/lyricistant-linux_arm64.AppImage
+  electron: 45.7.0
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
-  checked: '2026-12-10'
-  checked_for: 30.0.1@
-we_checked: 4d323515d7a6
+  checked: '2026-12-16'
+  checked_for: 45.7.0@
+we_checked: dec77881ba6a

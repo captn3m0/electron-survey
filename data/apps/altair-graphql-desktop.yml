@@ -33,51 +33,51 @@ electron: 38.3.0
 method: which-electron-rg
 homebrew: altair-graphql-client
 downloads:
-- name: altair_8.5.13_amd64_linux.deb
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_amd64_linux.deb
-- name: altair_8.5.13_arm64_linux.AppImage
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_linux.AppImage
-- name: altair_8.5.13_arm64_mac.dmg
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.dmg
-- name: altair_8.5.13_arm64_mac.dmg.blockmap
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.dmg.blockmap
-- name: altair_8.5.13_arm64_mac.zip
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
-- name: altair_8.5.13_arm64_mac.zip.blockmap
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip.blockmap
-- name: altair_8.5.13_x64_mac.dmg
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_mac.dmg
-- name: altair_8.5.13_x64_mac.dmg.blockmap
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_mac.dmg.blockmap
-- name: altair_8.5.13_x64_mac.zip
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_mac.zip
-- name: altair_8.5.13_x64_mac.zip.blockmap
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_mac.zip.blockmap
-- name: altair_8.5.13_x64_win.exe
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_win.exe
-- name: altair_8.5.13_x64_win.exe.blockmap
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x64_win.exe.blockmap
-- name: altair_8.5.13_x86_64_linux.AppImage
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x86_64_linux.AppImage
+- name: altair_8.5.15_amd64_linux.deb
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_amd64_linux.deb
+- name: altair_8.5.15_arm64_linux.AppImage
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_linux.AppImage
+- name: altair_8.5.15_arm64_mac.dmg
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.dmg
+- name: altair_8.5.15_arm64_mac.dmg.blockmap
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.dmg.blockmap
+- name: altair_8.5.15_arm64_mac.zip
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.zip
+- name: altair_8.5.15_arm64_mac.zip.blockmap
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.zip.blockmap
+- name: altair_8.5.15_x64_mac.dmg
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_mac.dmg
+- name: altair_8.5.15_x64_mac.dmg.blockmap
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_mac.dmg.blockmap
+- name: altair_8.5.15_x64_mac.zip
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_mac.zip
+- name: altair_8.5.15_x64_mac.zip.blockmap
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_mac.zip.blockmap
+- name: altair_8.5.15_x64_win.exe
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_win.exe
+- name: altair_8.5.15_x64_win.exe.blockmap
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x64_win.exe.blockmap
+- name: altair_8.5.15_x86_64_linux.AppImage
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x86_64_linux.AppImage
 - name: latest-linux-arm64.yml
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/latest-linux-arm64.yml
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/latest-linux.yml
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/latest-mac.yml
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/latest.yml
-latest: v8.5.13
-src: https://github.com/altair-graphql/altair/archive/refs/tags/v8.5.13.zip
+  url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/latest.yml
+latest: v8.5.15
+src: https://github.com/altair-graphql/altair/archive/refs/tags/v8.5.15.zip
 we_tried: we0:v8.5.7
 evidence:
   kind: binary
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
-  found_in: altair_8.5.13_arm64_mac.zip
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.zip
+  found_in: altair_8.5.15_arm64_mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-13'
+last_commit: '2026-12-15'
 aur_downloads:
 - url: https://raw.githubusercontent.com/altair-graphql/altair/v8.5.13/packages/altair-core/LICENSE
   name: LICENSE
@@ -98,8 +98,8 @@ emudhra:
   found: 0
   of: 8
   electron: 38.3.0
-  source: https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_arm64_mac.zip
-  found_in: altair_8.5.13_arm64_mac.zip
-  checked: '2026-12-09'
-  checked_for: 38.3.0@v8.5.13
-we_checked: 9dd526866158
+  source: https://github.com/imolorhe/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.zip
+  found_in: altair_8.5.15_arm64_mac.zip
+  checked: '2026-12-16'
+  checked_for: 38.3.0@v8.5.15
+we_checked: 9eec8f0b0c8f

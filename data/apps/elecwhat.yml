@@ -6,44 +6,44 @@ aur:
 - elecwhat-bin
 electron: 44.11.1
 method: which-electron-rg
-latest: v1.16.2
-src: https://github.com/piec/elecwhat/archive/refs/tags/v1.16.2.zip
+latest: v1.16.4
+src: https://github.com/piec/elecwhat/archive/refs/tags/v1.16.4.zip
 downloads:
-- name: elecwhat-1.16.2.AppImage
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.AppImage
-- name: elecwhat-1.16.2.pacman
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.pacman
-- name: elecwhat-1.16.2.tar.xz
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.tar.xz
-- name: elecwhat-1.16.2.x86_64.flatpak
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.flatpak
-- name: elecwhat-1.16.2.x86_64.rpm
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.rpm
-- name: elecwhat_1.16.2_amd64.deb
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat_1.16.2_amd64.deb
+- name: elecwhat-1.16.4.AppImage
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.AppImage
+- name: elecwhat-1.16.4.pacman
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.pacman
+- name: elecwhat-1.16.4.tar.xz
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.tar.xz
+- name: elecwhat-1.16.4.x86_64.flatpak
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.x86_64.flatpak
+- name: elecwhat-1.16.4.x86_64.rpm
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.x86_64.rpm
+- name: elecwhat_1.16.4_amd64.deb
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat_1.16.4_amd64.deb
 - name: latest-linux.yml
-  url: https://github.com/piec/elecwhat/releases/download/v1.16.2/latest-linux.yml
+  url: https://github.com/piec/elecwhat/releases/download/v1.16.4/latest-linux.yml
 aur_votes: 10
 last_commit: '2026-12-14'
 aur_downloads:
-- url: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.pacman
-  name: elecwhat-1.16.2.pacman
+- url: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.pacman
+  name: elecwhat-1.16.4.pacman
   arch: any
   source: aur-bin
 evidence:
   kind: binary
-  source: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.rpm
-  found_in: elecwhat-1.16.2.x86_64.rpm
+  source: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.x86_64.rpm
+  found_in: elecwhat-1.16.4.x86_64.rpm
   signal: which-electron rg signal
 aur_bin_versions:
-  elecwhat-bin: 1.16.2-1
+  elecwhat-bin: 1.16.4-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.11.1
-  source: https://github.com/piec/elecwhat/releases/download/v1.16.2/elecwhat-1.16.2.x86_64.rpm
-  found_in: elecwhat-1.16.2.x86_64.rpm
-  checked: '2026-12-04'
-  checked_for: 44.11.1@v1.16.2
-we_checked: 5edbbd4f8f32
+  source: https://github.com/piec/elecwhat/releases/download/v1.16.4/elecwhat-1.16.4.x86_64.rpm
+  found_in: elecwhat-1.16.4.x86_64.rpm
+  checked: '2026-12-16'
+  checked_for: 44.11.1@v1.16.4
+we_checked: 0049142cea17

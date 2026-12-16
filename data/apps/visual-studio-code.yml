@@ -93,7 +93,7 @@ packages:
 name: Visual Studio Code
 evidence:
   kind: binary
-  source: https://update.code.visualstudio.com/1.150.0/darwin-arm64/stable
+  source: https://update.code.visualstudio.com/1.151.0/darwin-arm64/stable
   found_in: stable
   signal: which-electron rg signal
 homepage: true
@@ -103,11 +103,11 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.13
-  source: https://update.code.visualstudio.com/1.150.0/darwin-arm64/stable
+  source: https://update.code.visualstudio.com/1.151.0/darwin-arm64/stable
   found_in: stable
-  checked: '2026-12-10'
+  checked: '2026-12-16'
   checked_for: 43.8.13@
-we_checked: bc304e6a2862
+we_checked: 4501ce360f57
 prefer: homebrew
 prefer_reason: cask visual-studio-code ships the vendor's own macOS build, so its
   binary shows the Electron actually released

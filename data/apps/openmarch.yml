@@ -3,11 +3,11 @@ name: Openmarch
 website: http://openmarch.com/
 aur:
 - openmarch-bin
-electron: 40.8.5
+electron: 43.9.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.7/OpenMarch-linux-arm64.AppImage
+  source: https://github.com/OpenMarch/OpenMarch/releases/download/v0.2.0/OpenMarch-linux-arm64.AppImage
   found_in: OpenMarch-linux-arm64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
@@ -23,12 +23,12 @@ aur_downloads:
 aur_bin_versions:
   openmarch-bin: 0.2.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.8.5
-  source: https://github.com/OpenMarch/OpenMarch/releases/download/v0.1.7/OpenMarch-linux-arm64.AppImage
+  electron: 43.9.1
+  source: https://github.com/OpenMarch/OpenMarch/releases/download/v0.2.0/OpenMarch-linux-arm64.AppImage
   found_in: OpenMarch-linux-arm64.AppImage
-  checked: '2026-12-07'
-  checked_for: 40.8.5@
-we_checked: 71de4dfd6a68
+  checked: '2026-12-16'
+  checked_for: 43.9.1@
+we_checked: 78f4b40cf0b1

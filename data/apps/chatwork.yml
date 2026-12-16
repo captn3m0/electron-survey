@@ -6,7 +6,7 @@ downloads:
   name: ChatWork.dmg
   version: 2.21.0
 name: ChatWork
-electron: 43.8.4
+electron: 44.10.2
 method: which-electron-rg
 evidence:
   kind: binary
@@ -18,9 +18,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.4
+  electron: 44.10.2
   source: https://desktop-app.chatwork.com/installer/ChatWork.dmg
   found_in: ChatWork.dmg
-  checked: '2026-12-03'
-  checked_for: 43.8.4@
-we_checked: 9cee2e7878f4
+  checked: '2026-12-16'
+  checked_for: 44.10.2@
+we_checked: aafda9c480b7

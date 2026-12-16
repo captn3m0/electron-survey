@@ -21,112 +21,112 @@ aur:
 - drawio
 homebrew: drawio
 downloads:
-- name: draw.io-32.8.0-windows-installer.exe
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe
-  checksum: 11740353ddb8affe1c5243f346a066b434ccf702c6598ad5caae194b00695d72
-- name: draw.io-32.8.0-windows-installer.exe.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe.blockmap
-  checksum: b57abeab6ffa3910c6ce0cbfb9d27d6cfb42378fadb3e72403272442742b9682
-- name: draw.io-32.8.0-windows.zip
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows.zip
-  checksum: 7cf5cf177099a4e523942cfdfb1192c51c2ab41ca3ca6007f8997255c5c68f8d
-- name: draw.io-32.8.0.msi
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0.msi
-  checksum: 3e260fd0ee5533462b2e075241d8de769c0afe2c8640b7e9ab036ff00bf40bca
-- name: draw.io-arm64-32.8.0-windows-arm64-installer.exe
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0-windows-arm64-installer.exe
-  checksum: 0d5d46d9fa0e4c3adba60a6bf9765155cfdc8e7fbbc147bf36f0a469859d59f7
-- name: draw.io-arm64-32.8.0-windows-arm64-installer.exe.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0-windows-arm64-installer.exe.blockmap
-  checksum: d22f5d7baac55ec47a3052c07af78219db523902efc539d1dea099618be30114
-- name: draw.io-arm64-32.8.0-windows-arm64-no-installer.exe
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0-windows-arm64-no-installer.exe
-  checksum: a9d2f50dba247df5b420584a60ea12f1aac18df076b53b9dd98d08a4e9e718fc
-- name: draw.io-arm64-32.8.0.dmg
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg
-  checksum: 8281abc30a2c7d02ce116b4339e5d542a51a81595f29c415d89e937c63de5303
-- name: draw.io-arm64-32.8.0.dmg.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg.blockmap
-  checksum: 66a65e237579534e3539c24a256542ababd4aac5ebfe2e7fc516aedfec349874
-- name: draw.io-arm64-32.8.0.zip
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.zip
-  checksum: 931555f892626eca65db704833d5b0c8e5ad92eaf2f4943528390b51bedb23a9
-- name: draw.io-arm64-32.8.0.zip.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.zip.blockmap
-  checksum: 80e38c748a47ae3d8e40503eb14041826279e5e8cc56bf4f2ef6ab1c65b3e0b6
-- name: draw.io-universal-32.8.0.dmg
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg
-  checksum: d946eaad93ab51250d02a53e8fc521c700e974977166f7fe7184b94afc40fb18
-- name: draw.io-universal-32.8.0.dmg.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg.blockmap
-  checksum: aa698783cf6bc406bcb7130db1d4dc9d9e1d229e881262ec07607d8b7b40454c
-- name: draw.io-x64-32.8.0.dmg
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.dmg
-  checksum: 8a929d0bedab633783e845ab5ad8d6584d47a39227b1e94a91ed6b84b2a804e3
-- name: draw.io-x64-32.8.0.dmg.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.dmg.blockmap
-  checksum: 16254f87628861007a522b87cccec8adf6ba818c034d2b81260026766992fe87
-- name: draw.io-x64-32.8.0.zip
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.zip
-  checksum: 39be81de211e182c93c22324b5690d78ae2243fa8e56bb0fa022fa54106968ec
-- name: draw.io-x64-32.8.0.zip.blockmap
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-x64-32.8.0.zip.blockmap
-  checksum: 64d7320505f20944b428669ca95ccdea1f3817cad812327c9719c3dcdc5a0bd8
-- name: drawio-aarch64-32.8.0.rpm
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-aarch64-32.8.0.rpm
-  checksum: a6cf2c89684649f05119f81ed294ad9ccb2c678aa04db183106426a5cf573d72
-- name: drawio-amd64-32.8.0.deb
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb
-  checksum: 4c1b6a9a6c9faf6659c856aec830685e7ee0c95ebe2ed22896babe49c1ca468e
-- name: drawio-arm64-32.8.0.AppImage
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.AppImage
-  checksum: 3da7acb278b315fc6ec05ee44110e77e7b937db3d69908e0402544c75adbb2bf
-- name: drawio-arm64-32.8.0.deb
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-arm64-32.8.0.deb
-  checksum: e2392604c1db7094036efa172c966a51b9e60854ea614454c69613051b77786a
-- name: drawio-x86_64-32.8.0.AppImage
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.AppImage
-  checksum: bfbb60f03b23e941130d663b4ece92190ed762d5fe01979031997eb8862953ce
-- name: drawio-x86_64-32.8.0.rpm
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-32.8.0.rpm
-  checksum: 06218d0259b7e6a8cfc95c9d5be7518d63bb95ec097fc36354839f8ca3453594
+- name: draw.io-32.8.8-windows-installer.exe
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows-installer.exe
+  checksum: e9406e20236830d4b5b25599203bc169c7ba661a5d3b31b5d4cb42e35b4af506
+- name: draw.io-32.8.8-windows-installer.exe.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows-installer.exe.blockmap
+  checksum: 7f5898ad40513b7a903a5374f7691eb91a390c0a5a883139e6e3a866d144c12a
+- name: draw.io-32.8.8-windows.zip
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows.zip
+  checksum: 9d0f118cca66b84693951fb59b345bab004f11668eceb80d3e8b839090178329
+- name: draw.io-32.8.8.msi
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8.msi
+  checksum: 247d38de01a18f8af0e01ab90562449c59d6a2fe587dafad179a9744a6b4c4b0
+- name: draw.io-arm64-32.8.8-windows-arm64-installer.exe
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8-windows-arm64-installer.exe
+  checksum: d2eec4c39d35f312f2f9205ac801dd8f1d461d53ba8e281ec7b029ca881700a6
+- name: draw.io-arm64-32.8.8-windows-arm64-installer.exe.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8-windows-arm64-installer.exe.blockmap
+  checksum: 669424846837da4ed2dc4bc2e6ce280c9a6b067bc22060b65b0f870621901504
+- name: draw.io-arm64-32.8.8-windows-arm64-no-installer.exe
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8-windows-arm64-no-installer.exe
+  checksum: 429a0dce4d8d8cc26285d56aa286d38f2920f6ab87441492744b31cbc478d146
+- name: draw.io-arm64-32.8.8.dmg
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.dmg
+  checksum: a805769fcf5bf8a219dc2b042b960f12c7beef1f5c0f8ff9ed28c67d28698260
+- name: draw.io-arm64-32.8.8.dmg.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.dmg.blockmap
+  checksum: 99d4ae3077efa3b7fe031321be63fc31a44100f7eb0ca4806659c26965e2f7be
+- name: draw.io-arm64-32.8.8.zip
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.zip
+  checksum: 79a84c2f34a73ee89cdb9fead61c971fe59bf92f42bab4f9f73bafa2ee1377c7
+- name: draw.io-arm64-32.8.8.zip.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.zip.blockmap
+  checksum: 790e7ad5253c2f988b699155c476c93a5a9ef5ba40f1f2614ae9017f8c86e09e
+- name: draw.io-universal-32.8.8.dmg
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg
+  checksum: 42f7a97de6e1c2f1619e09a08fb00782958861b6645e9a6a81a47c60e4695538
+- name: draw.io-universal-32.8.8.dmg.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg.blockmap
+  checksum: cf1fbdc63244caba915714dd33577629105f3979d3402b224721b02de0eef1c6
+- name: draw.io-x64-32.8.8.dmg
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.dmg
+  checksum: 05269713bed9ab2c813e235a81e6dd5f1355fa537b44bf59f9f29f4493d43d7a
+- name: draw.io-x64-32.8.8.dmg.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.dmg.blockmap
+  checksum: 14f3c1a9380592ee029ab3830b4f8896954e7104fa12f829790bef76ad986600
+- name: draw.io-x64-32.8.8.zip
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.zip
+  checksum: d66ebcded998b7766f2083ab265e2ebda4d76049a4d9e91164ae21ed373370e9
+- name: draw.io-x64-32.8.8.zip.blockmap
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-x64-32.8.8.zip.blockmap
+  checksum: 9e401d3b8f09090505debbabec975d2dad12495a02435e2e1767d714b773e2af
+- name: drawio-aarch64-32.8.8.rpm
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-aarch64-32.8.8.rpm
+  checksum: 53c8c5727a9d2432de47200ace56dc63d2f41cbcf7949eb4b1799ecf3d19be7d
+- name: drawio-amd64-32.8.8.deb
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-amd64-32.8.8.deb
+  checksum: 7860ada2c05ae432295a837f361876e16a54c674ecef9d089aa55825b3093ab5
+- name: drawio-arm64-32.8.8.AppImage
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-arm64-32.8.8.AppImage
+  checksum: f5ec58157fbce19e33bf51cca45e9caf9287e18cc4ae3dc005f93a82e5e69253
+- name: drawio-arm64-32.8.8.deb
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-arm64-32.8.8.deb
+  checksum: cfdb4ec21d81444d02182075a558d570f712f583a0bda753c9b30f666aa94149
+- name: drawio-x86_64-32.8.8.AppImage
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.AppImage
+  checksum: a67314709218cbafe2e78d9afe778e3f55f66b1f88914ea18f9033d8cc24985b
+- name: drawio-x86_64-32.8.8.rpm
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/drawio-x86_64-32.8.8.rpm
+  checksum: 576b58bc5c549d1dd8091f57d8659303d17e84aab321ffaf734cf894fe9b2d8e
 - name: Files-SHA256-Hashes.txt
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/Files-SHA256-Hashes.txt
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/Files-SHA256-Hashes.txt
 - name: latest-arm64.yml
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/latest-arm64.yml
-  checksum: 926ecac9479b81cd5c7fc67807d939b010132ec33407ed77a26c74e065f20e8b
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest-arm64.yml
+  checksum: 933921be02a71a9f64bd334e6193d38c95eb5b0d87f4f67818622fd98eb5f7a1
 - name: latest-linux-arm64.yml
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/latest-linux-arm64.yml
-  checksum: 3385902e09ab4d1f69b57f488c202821218088f6ee4ef901ab25ed8f40791d9b
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest-linux-arm64.yml
+  checksum: bed206d184e0380787bcf1216be90426e7b83d8d4b9e399a210f87f716086f3a
 - name: latest-linux.yml
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/latest-linux.yml
-  checksum: c97724bc2374fa6052e472ef48d82085c6d6e6ae9e6357967fae6a1a803922df
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest-linux.yml
+  checksum: 62d7041d3c8c875716e42885daa1a0cb40df4ba0d2ce67c368f373420ac29683
 - name: latest-mac.yml
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/latest-mac.yml
-  checksum: 9c49b847c756a038a5aa552fd6f4c1a1182bc9ca9e0ef161fd3a4529cfdf1c2c
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest-mac.yml
+  checksum: c067aef59e709dd872979fa30113d5108492ab8ea255f1ef7e874b758364fde9
 - name: latest.yml
-  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/latest.yml
-  checksum: fba37ba13d09225b07bf10cdd4aa5012f4486d62fb5d74d6b93a2cafb4fd8fbf
-electron: 44.12.0
+  url: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/latest.yml
+  checksum: c0d4fa20820684678c691323842ed1314a62c63e4e42388dafba6ae9de8d6464
+electron: 45.7.0
 method: which-electron-rg
-latest: v32.8.0
-src: https://github.com/jgraph/drawio-desktop/archive/refs/tags/v32.8.0.zip
+latest: v32.8.8
+src: https://github.com/jgraph/drawio-desktop/archive/refs/tags/v32.8.8.zip
 evidence:
   kind: binary
-  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg
-  found_in: draw.io-arm64-32.8.0.dmg
+  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.dmg
+  found_in: draw.io-arm64-32.8.8.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
 brew_installs: 10000
-last_commit: '2026-12-03'
+last_commit: '2026-12-15'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 44.12.0
-  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-arm64-32.8.0.dmg
-  found_in: draw.io-arm64-32.8.0.dmg
-  checked: '2026-12-04'
-  checked_for: 44.12.0@v32.8.0
-we_checked: 1531dbdb6b1d
+  electron: 45.7.0
+  source: https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-arm64-32.8.8.dmg
+  found_in: draw.io-arm64-32.8.8.dmg
+  checked: '2026-12-16'
+  checked_for: 45.7.0@v32.8.8
+we_checked: 3e13f945bb2c

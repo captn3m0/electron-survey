@@ -96,6 +96,6 @@ emudhra:
   electron: 21.4.4
   source: https://github.com/gaozhangmin/aliyunpan/releases/download/v3.13.5/XBYDriver-3.13.5-linux-amd64.deb
   found_in: XBYDriver-3.13.5-linux-amd64.deb
-  checked: '2026-12-07'
-  checked_for: 21.4.4@v6.0.4
-we_checked: a41a7eece977
+  checked: '2026-12-16'
+  checked_for: 21.4.4@v6.0.5
+we_checked: 8b4624a8c910

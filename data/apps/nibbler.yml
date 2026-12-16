@@ -4,29 +4,29 @@ website: https://github.com/rooklift/nibbler
 repository: https://github.com/rooklift/nibbler
 aur:
 - nibbler-git
-latest: v2.5.8
-src: https://github.com/rooklift/nibbler/archive/refs/tags/v2.5.8.zip
+latest: v2.5.9
+src: https://github.com/rooklift/nibbler/archive/refs/tags/v2.5.9.zip
 downloads:
-- name: nibbler-2.5.8-linux.zip
-  url: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-linux.zip
-- name: nibbler-2.5.8-windows.zip
-  url: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-windows.zip
+- name: nibbler-2.5.9-linux.zip
+  url: https://github.com/rooklift/nibbler/releases/download/v2.5.9/nibbler-2.5.9-linux.zip
+- name: nibbler-2.5.9-windows.zip
+  url: https://github.com/rooklift/nibbler/releases/download/v2.5.9/nibbler-2.5.9-windows.zip
 electron: 9.4.4
 method: which-electron-version_file
 aur_votes: 1
-last_commit: '2026-11-19'
+last_commit: '2026-12-15'
 evidence:
   kind: binary
-  source: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-linux.zip
-  found_in: nibbler-2.5.8-linux.zip
+  source: https://github.com/rooklift/nibbler/releases/download/v2.5.9/nibbler-2.5.9-linux.zip
+  found_in: nibbler-2.5.9-linux.zip
   signal: which-electron version_file signal (2 signals agreed)
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 9.4.4
-  source: https://github.com/rooklift/nibbler/releases/download/v2.5.8/nibbler-2.5.8-linux.zip
-  found_in: nibbler-2.5.8-linux.zip
-  checked: '2026-12-07'
-  checked_for: 9.4.4@v2.5.8
-we_checked: 8e101b97677e
+  source: https://github.com/rooklift/nibbler/releases/download/v2.5.9/nibbler-2.5.9-linux.zip
+  found_in: nibbler-2.5.9-linux.zip
+  checked: '2026-12-16'
+  checked_for: 9.4.4@v2.5.9
+we_checked: ecb6d7ce8c51

@@ -34,7 +34,7 @@ evidence:
   source: https://github.com/thejoaov/tray-link/releases/download/v2.3.0/tray-link-2.3.0-1.x86_64.rpm
   found_in: tray-link-2.3.0-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-14'
+last_commit: '2026-12-16'
 aur_downloads:
 - url: https://raw.githubusercontent.com/thejoaov/tray-link/v3.2.0/LICENSE.md
   name: LICENSE.md

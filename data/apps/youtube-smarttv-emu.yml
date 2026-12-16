@@ -13,6 +13,8 @@ downloads:
   url: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/v1.2.0/youtube-smarttv-emu-1.2.0-arm64.AppImage
 - name: youtube-smarttv-emu-1.2.0-arm64.dmg
   url: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/v1.2.0/youtube-smarttv-emu-1.2.0-arm64.dmg
+- name: youtube-smarttv-emu-1.2.0.AppImage
+  url: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/v1.2.0/youtube-smarttv-emu-1.2.0.AppImage
 evidence:
   kind: binary
   source: https://github.com/platevoltage/youtube-smarttv-emu/releases/download/1.1.0/youtube-smarttv-emu-1.1.0.x86_64.rpm

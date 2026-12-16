@@ -86,7 +86,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-14'
+last_commit: '2026-12-15'
 aur_downloads:
 - url: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_linux_arm64.AppImage
   name: notesnook_linux_arm64.AppImage
@@ -105,6 +105,6 @@ emudhra:
   electron: 37.10.3
   source: https://github.com/streetwriters/notesnook/releases/download/v3.4.15/notesnook_mac_arm64.dmg
   found_in: notesnook_mac_arm64.dmg
-  checked: '2026-12-13'
+  checked: '2026-12-16'
   checked_for: 37.10.3@v3.4.15
-we_checked: 9c2f45ec3e5b
+we_checked: 791b19f87928

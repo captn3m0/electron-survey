@@ -31,16 +31,16 @@ brew_installs: 10
 last_commit: '2026-12-14'
 evidence:
   kind: binary
-  source: https://github.com/amieso/electron-releases/releases/download/v261210.0.0/Amie-261210.0.0-arm64-mac.zip
-  found_in: Amie-261210.0.0-arm64-mac.zip
+  source: https://github.com/amieso/electron-releases/releases/download/v261214.0.0/Amie-261214.0.0-arm64-mac.zip
+  found_in: Amie-261214.0.0-arm64-mac.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.7.1
-  source: https://github.com/amieso/electron-releases/releases/download/v261210.0.0/Amie-261210.0.0-arm64-mac.zip
-  found_in: Amie-261210.0.0-arm64-mac.zip
-  checked: '2026-12-11'
-  checked_for: 38.7.1@v261210.0.0
-we_checked: 321ddeb0d64a
+  source: https://github.com/amieso/electron-releases/releases/download/v261214.0.0/Amie-261214.0.0-arm64-mac.zip
+  found_in: Amie-261214.0.0-arm64-mac.zip
+  checked: '2026-12-16'
+  checked_for: 38.7.1@v261214.0.0
+we_checked: 337ca7a59d64

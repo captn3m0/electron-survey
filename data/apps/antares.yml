@@ -59,7 +59,7 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/antares-sql/antares/archive/refs/tags/v1.0.0.zip
 aur_votes: 1
-last_commit: '2026-12-14'
+last_commit: '2026-12-15'
 aur_downloads:
 - url: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-linux_amd64.deb
   name: Antares-1.0.0-linux_amd64.deb
@@ -72,11 +72,11 @@ aur_downloads:
 aur_bin_versions:
   antares-sql-bin: 1.0.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 30.0.8
-  source: https://github.com/antares-sql/antares/releases/download/v0.7.35/Antares-0.7.35-linux_arm64.AppImage
-  found_in: Antares-0.7.35-linux_arm64.AppImage
-  checked: '2026-12-07'
-  checked_for: 30.0.8@v0.7.35
+  electron: 45.3.4
+  source: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-linux_arm64.AppImage
+  found_in: Antares-1.0.0-linux_arm64.AppImage
+  checked: '2026-12-16'
+  checked_for: 45.3.4@v1.0.0
