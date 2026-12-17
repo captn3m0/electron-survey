@@ -60,4 +60,4 @@ evidence:
   found_in: mediago-3.6.0/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
   source: https://github.com/caorushizi/mediago/archive/refs/tags/v3.6.0.zip
-last_commit: '2026-12-14'
+last_commit: '2026-12-16'

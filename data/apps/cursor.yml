@@ -53,13 +53,13 @@ downloads:
 we_tried: we1.2.1:urls:df767f3ea373
 evidence:
   kind: binary
-  source: https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/x64/deb/amd64/deb/cursor_3.34.23_amd64.deb
-  found_in: cursor_3.34.23_amd64.deb
+  source: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
+  found_in: cursor_3.35.4_amd64.deb
   signal: which-electron rg signal
 homepage: true
 aur_downloads:
-- url: https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/x64/deb/amd64/deb/cursor_3.34.23_amd64.deb
-  name: cursor_3.34.23_amd64.deb
+- url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
+  name: cursor_3.35.4_amd64.deb
   arch: any
   source: aur-bin
 - url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.sh
@@ -70,27 +70,23 @@ aur_downloads:
   name: code.mjs
   arch: any
   source: aur-bin
-- url: https://downloads.cursor.com/production/a89e62f98472d4db3947d2db9fc07c5273e206e1/linux/x64/deb/amd64/deb/cursor_3.35.3_amd64.deb
-  name: cursor_3.35.3_amd64.deb
-  arch: x86_64
-  source: aur-bin
-- url: https://downloads.cursor.com/production/a89e62f98472d4db3947d2db9fc07c5273e206e1/linux/arm64/deb/arm64/deb/cursor_3.35.3_arm64.deb
-  name: cursor_3.35.3_arm64.deb
+- url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/arm64/deb/arm64/deb/cursor_3.35.4_arm64.deb
+  name: cursor_3.35.4_arm64.deb
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  cursor-bin: 3.34.23-1
-  cursor-early-access-bin: 3.35.3-1
+  cursor-bin: 3.35.4-1
+  cursor-early-access-bin: 3.35.4-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.8.9
-  source: https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/x64/deb/amd64/deb/cursor_3.34.23_amd64.deb
-  found_in: cursor_3.34.23_amd64.deb
-  checked: '2026-12-16'
+  source: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
+  found_in: cursor_3.35.4_amd64.deb
+  checked: '2026-12-17'
   checked_for: 43.8.9@
-we_checked: 3f78c82d28e1
+we_checked: 46ed6b512006
 prefer: homebrew
 prefer_reason: cask cursor ships the vendor's own macOS build, so its binary shows
   the Electron actually released

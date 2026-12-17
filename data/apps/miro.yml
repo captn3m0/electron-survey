@@ -31,6 +31,6 @@ emudhra:
   electron: 43.8.3
   source: https://desktop.miro.com/platforms/darwin-arm64/Install-Miro.dmg
   found_in: Install-Miro.dmg
-  checked: '2026-12-16'
+  checked: '2026-12-17'
   checked_for: 43.8.3@
-we_checked: 9bfd11c7d01a
+we_checked: 050012faa97e

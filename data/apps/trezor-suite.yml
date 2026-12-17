@@ -16,60 +16,60 @@ aur:
 - trezor-suite-bin
 electron: 44.11.2
 method: which-electron-rg
-latest: v26.11.2
-src: https://github.com/trezor/trezor-suite/archive/refs/tags/v26.11.2.zip
+latest: v26.12.1
+src: https://github.com/trezor/trezor-suite/archive/refs/tags/v26.12.1.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/latest-linux-arm64.yml
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/latest-linux.yml
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/latest-mac.yml
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/latest.yml
-- name: Trezor-Suite-26.11.2-linux-arm64.AppImage
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-arm64.AppImage
-- name: Trezor-Suite-26.11.2-linux-arm64.AppImage.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-arm64.AppImage.asc
-- name: Trezor-Suite-26.11.2-linux-x86_64.AppImage
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-x86_64.AppImage
-- name: Trezor-Suite-26.11.2-linux-x86_64.AppImage.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-linux-x86_64.AppImage.asc
-- name: Trezor-Suite-26.11.2-mac-arm64.dmg
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.dmg
-- name: Trezor-Suite-26.11.2-mac-arm64.dmg.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.dmg.asc
-- name: Trezor-Suite-26.11.2-mac-arm64.dmg.blockmap
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.dmg.blockmap
-- name: Trezor-Suite-26.11.2-mac-arm64.zip
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.zip
-- name: Trezor-Suite-26.11.2-mac-arm64.zip.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.zip.asc
-- name: Trezor-Suite-26.11.2-mac-arm64.zip.blockmap
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-arm64.zip.blockmap
-- name: Trezor-Suite-26.11.2-mac-x64.dmg
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.dmg
-- name: Trezor-Suite-26.11.2-mac-x64.dmg.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.dmg.asc
-- name: Trezor-Suite-26.11.2-mac-x64.dmg.blockmap
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.dmg.blockmap
-- name: Trezor-Suite-26.11.2-mac-x64.zip
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.zip
-- name: Trezor-Suite-26.11.2-mac-x64.zip.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.zip.asc
-- name: Trezor-Suite-26.11.2-mac-x64.zip.blockmap
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-mac-x64.zip.blockmap
-- name: Trezor-Suite-26.11.2-win-x64.exe
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-win-x64.exe
-- name: Trezor-Suite-26.11.2-win-x64.exe.asc
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-win-x64.exe.asc
-- name: Trezor-Suite-26.11.2-win-x64.exe.blockmap
-  url: https://github.com/trezor/trezor-suite/releases/download/v26.11.2/Trezor-Suite-26.11.2-win-x64.exe.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/latest.yml
+- name: Trezor-Suite-26.12.1-linux-arm64.AppImage
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-arm64.AppImage
+- name: Trezor-Suite-26.12.1-linux-arm64.AppImage.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-arm64.AppImage.asc
+- name: Trezor-Suite-26.12.1-linux-x86_64.AppImage
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-x86_64.AppImage
+- name: Trezor-Suite-26.12.1-linux-x86_64.AppImage.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-linux-x86_64.AppImage.asc
+- name: Trezor-Suite-26.12.1-mac-arm64.dmg
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.dmg
+- name: Trezor-Suite-26.12.1-mac-arm64.dmg.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.dmg.asc
+- name: Trezor-Suite-26.12.1-mac-arm64.dmg.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.dmg.blockmap
+- name: Trezor-Suite-26.12.1-mac-arm64.zip
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.zip
+- name: Trezor-Suite-26.12.1-mac-arm64.zip.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.zip.asc
+- name: Trezor-Suite-26.12.1-mac-arm64.zip.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-arm64.zip.blockmap
+- name: Trezor-Suite-26.12.1-mac-x64.dmg
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.dmg
+- name: Trezor-Suite-26.12.1-mac-x64.dmg.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.dmg.asc
+- name: Trezor-Suite-26.12.1-mac-x64.dmg.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.dmg.blockmap
+- name: Trezor-Suite-26.12.1-mac-x64.zip
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.zip
+- name: Trezor-Suite-26.12.1-mac-x64.zip.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.zip.asc
+- name: Trezor-Suite-26.12.1-mac-x64.zip.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-mac-x64.zip.blockmap
+- name: Trezor-Suite-26.12.1-win-x64.exe
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-win-x64.exe
+- name: Trezor-Suite-26.12.1-win-x64.exe.asc
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-win-x64.exe.asc
+- name: Trezor-Suite-26.12.1-win-x64.exe.blockmap
+  url: https://github.com/trezor/trezor-suite/releases/download/v26.12.1/Trezor-Suite-26.12.1-win-x64.exe.blockmap
 homebrew: trezor-suite
 evidence:
   kind: binary
-  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.11.2-mac-arm64.dmg
-  found_in: Trezor-Suite-26.11.2-mac-arm64.dmg
+  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.12.1-mac-arm64.dmg
+  found_in: Trezor-Suite-26.12.1-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -108,8 +108,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.2
-  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.11.2-mac-arm64.dmg
-  found_in: Trezor-Suite-26.11.2-mac-arm64.dmg
-  checked: '2026-12-12'
-  checked_for: 44.11.2@v26.11.2
-we_checked: 85aaeb12dbc8
+  source: https://data.trezor.io/suite/releases/desktop/latest/Trezor-Suite-26.12.1-mac-arm64.dmg
+  found_in: Trezor-Suite-26.12.1-mac-arm64.dmg
+  checked: '2026-12-17'
+  checked_for: 44.11.2@v26.12.1
+we_checked: 9ef44ad1f823

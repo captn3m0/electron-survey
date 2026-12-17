@@ -42,13 +42,13 @@ packages:
 electron_src: https://github.com/desktop/desktop/archive/refs/tags/release-3.6.3.zip
 evidence:
   kind: binary
-  source: https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktop-arm64.zip
+  source: https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktop-arm64.zip
   found_in: GitHubDesktop-arm64.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
 brew_installs: 10000
-last_commit: '2026-12-15'
+last_commit: '2026-12-17'
 aur_downloads:
 - url: https://github.com/shiftkey/desktop/releases/download/release-3.4.13-linux1/GitHubDesktop-linux-amd64-3.4.13-linux1.deb
   name: GitHubDesktop-linux-amd64-3.4.13-linux1.deb
@@ -90,8 +90,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.2
-  source: https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktop-arm64.zip
+  source: https://desktop.githubusercontent.com/releases/4.0.1-53be01da/GitHubDesktop-arm64.zip
   found_in: GitHubDesktop-arm64.zip
-  checked: '2026-12-12'
+  checked: '2026-12-17'
   checked_for: 44.11.2@release-4.0.0
-we_checked: 085f28395812
+we_checked: fc250817b7c3

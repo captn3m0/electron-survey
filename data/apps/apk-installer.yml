@@ -6,20 +6,27 @@ aur:
 - apk-installer
 electron: 10.0.0
 method: which-electron-fingerprint
-latest: 1.6.0
-src: https://github.com/zhujiaming/apk-installer/archive/refs/tags/1.6.0.zip
+latest: v2.1.1
+src: https://github.com/zhujiaming/apk-installer/archive/refs/tags/v2.1.1.zip
 downloads:
-- name: Apk.Installer-1.6.0.dmg
-  url: https://github.com/zhujiaming/apk-installer/releases/download/1.6.0/Apk.Installer-1.6.0.dmg
-- name: Apk.Installer.Setup.1.6.0.exe
-  url: https://github.com/zhujiaming/apk-installer/releases/download/1.6.0/Apk.Installer.Setup.1.6.0.exe
+- name: Apk-Installer-2.1.1-macos-arm64.dmg
+  url: https://github.com/zhujiaming/apk-installer/releases/download/v2.1.1/Apk-Installer-2.1.1-macos-arm64.dmg
+  checksum: 00bbd45c53d8ccf58a2d6b858262f7b1a7d7f2759f5433f590b6f0e178c28f38
+- name: Apk-Installer-2.1.1-macos-x64.dmg
+  url: https://github.com/zhujiaming/apk-installer/releases/download/v2.1.1/Apk-Installer-2.1.1-macos-x64.dmg
+  checksum: e4667c5ac64017dcd5623e0c0b1734989d47a9616fcc83961a33377d55d470ea
+- name: Apk-Installer-2.1.1-windows-x64.exe
+  url: https://github.com/zhujiaming/apk-installer/releases/download/v2.1.1/Apk-Installer-2.1.1-windows-x64.exe
+  checksum: e8e6c566778648dbdabdb567df3b2f835c37089c124a90f3f1575bbb6c1b4ae5
+- name: SHA256SUMS.txt
+  url: https://github.com/zhujiaming/apk-installer/releases/download/v2.1.1/SHA256SUMS.txt
 we_tried: we0:1.6.0
 evidence:
   kind: binary
   source: https://github.com/zhujiaming/apk-installer/releases/download/1.6.0/Apk.Installer-1.6.0.dmg
   found_in: Apk.Installer-1.6.0.dmg
   signal: which-electron fingerprint signal
-last_commit: '2023-06-06'
+last_commit: '2026-12-16'
 emudhra:
   status: missing
   found: 0
@@ -29,4 +36,4 @@ emudhra:
   found_in: Apk.Installer-1.6.0.dmg
   checked: '2026-12-07'
   checked_for: 10.0.0@1.6.0
-we_checked: 087ea8c01e30
+we_checked: e911041dbaba

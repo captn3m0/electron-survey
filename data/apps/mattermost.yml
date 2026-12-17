@@ -1,75 +1,75 @@
 id: mattermost
 repository: https://github.com/mattermost/desktop
 website: https://about.mattermost.com/downloads/
-latest: v6.4.2
-src: https://github.com/mattermost/desktop/archive/refs/tags/v6.4.2.zip
+latest: v6.4.3
+src: https://github.com/mattermost/desktop/archive/refs/tags/v6.4.3.zip
 downloads:
 - name: builder-debug.yml
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/builder-debug.yml
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/builder-debug.yml
 - name: builder-debug.yml.1
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/builder-debug.yml.1
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/builder-debug.yml.1
 - name: builder-debug.yml.2
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/builder-debug.yml.2
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/builder-debug.yml.2
 - name: latest-linux-arm64.yml
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/latest-linux-arm64.yml
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/latest-linux.yml
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/latest-mac.yml
-- name: mattermost-desktop-6.4.2-linux-aarch64.flatpak
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-aarch64.flatpak
-- name: mattermost-desktop-6.4.2-linux-aarch64.rpm
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-aarch64.rpm
-- name: mattermost-desktop-6.4.2-linux-arm64.AppImage
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-arm64.AppImage
-- name: mattermost-desktop-6.4.2-linux-arm64.tar.gz
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-arm64.tar.gz
-- name: mattermost-desktop-6.4.2-linux-x64.tar.gz
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x64.tar.gz
-- name: mattermost-desktop-6.4.2-linux-x86_64.AppImage
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x86_64.AppImage
-- name: mattermost-desktop-6.4.2-linux-x86_64.flatpak
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x86_64.flatpak
-- name: mattermost-desktop-6.4.2-linux-x86_64.rpm
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-linux-x86_64.rpm
-- name: mattermost-desktop-6.4.2-mac-arm64.dmg
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-arm64.dmg
-- name: mattermost-desktop-6.4.2-mac-arm64.dmg.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-arm64.dmg.blockmap
-- name: mattermost-desktop-6.4.2-mac-arm64.zip
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-arm64.zip
-- name: mattermost-desktop-6.4.2-mac-arm64.zip.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-arm64.zip.blockmap
-- name: mattermost-desktop-6.4.2-mac-universal.dmg
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-universal.dmg
-- name: mattermost-desktop-6.4.2-mac-universal.dmg.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-universal.dmg.blockmap
-- name: mattermost-desktop-6.4.2-mac-universal.zip
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-universal.zip
-- name: mattermost-desktop-6.4.2-mac-universal.zip.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-universal.zip.blockmap
-- name: mattermost-desktop-6.4.2-mac-x64.dmg
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-x64.dmg
-- name: mattermost-desktop-6.4.2-mac-x64.dmg.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-x64.dmg.blockmap
-- name: mattermost-desktop-6.4.2-mac-x64.zip
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-x64.zip
-- name: mattermost-desktop-6.4.2-mac-x64.zip.blockmap
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-mac-x64.zip.blockmap
-- name: mattermost-desktop-6.4.2-win-arm64.msi
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-arm64.msi
-- name: mattermost-desktop-6.4.2-win-arm64.zip
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-arm64.zip
-- name: mattermost-desktop-6.4.2-win-x64.msi
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-x64.msi
-- name: mattermost-desktop-6.4.2-win-x64.zip
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop-6.4.2-win-x64.zip
-- name: mattermost-desktop_6.4.2-1_amd64.deb
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop_6.4.2-1_amd64.deb
-- name: mattermost-desktop_6.4.2-1_arm64.deb
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/mattermost-desktop_6.4.2-1_arm64.deb
-- name: sbom-desktop-v6.4.2.json
-  url: https://github.com/mattermost/desktop/releases/download/v6.4.2/sbom-desktop-v6.4.2.json
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/latest-mac.yml
+- name: mattermost-desktop-6.4.3-linux-aarch64.flatpak
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-aarch64.flatpak
+- name: mattermost-desktop-6.4.3-linux-aarch64.rpm
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-aarch64.rpm
+- name: mattermost-desktop-6.4.3-linux-arm64.AppImage
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-arm64.AppImage
+- name: mattermost-desktop-6.4.3-linux-arm64.tar.gz
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-arm64.tar.gz
+- name: mattermost-desktop-6.4.3-linux-x64.tar.gz
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-x64.tar.gz
+- name: mattermost-desktop-6.4.3-linux-x86_64.AppImage
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-x86_64.AppImage
+- name: mattermost-desktop-6.4.3-linux-x86_64.flatpak
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-x86_64.flatpak
+- name: mattermost-desktop-6.4.3-linux-x86_64.rpm
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-linux-x86_64.rpm
+- name: mattermost-desktop-6.4.3-mac-arm64.dmg
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-arm64.dmg
+- name: mattermost-desktop-6.4.3-mac-arm64.dmg.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-arm64.dmg.blockmap
+- name: mattermost-desktop-6.4.3-mac-arm64.zip
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-arm64.zip
+- name: mattermost-desktop-6.4.3-mac-arm64.zip.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-arm64.zip.blockmap
+- name: mattermost-desktop-6.4.3-mac-universal.dmg
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-universal.dmg
+- name: mattermost-desktop-6.4.3-mac-universal.dmg.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-universal.dmg.blockmap
+- name: mattermost-desktop-6.4.3-mac-universal.zip
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-universal.zip
+- name: mattermost-desktop-6.4.3-mac-universal.zip.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-universal.zip.blockmap
+- name: mattermost-desktop-6.4.3-mac-x64.dmg
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-x64.dmg
+- name: mattermost-desktop-6.4.3-mac-x64.dmg.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-x64.dmg.blockmap
+- name: mattermost-desktop-6.4.3-mac-x64.zip
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-x64.zip
+- name: mattermost-desktop-6.4.3-mac-x64.zip.blockmap
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-mac-x64.zip.blockmap
+- name: mattermost-desktop-6.4.3-win-arm64.msi
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-arm64.msi
+- name: mattermost-desktop-6.4.3-win-arm64.zip
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-arm64.zip
+- name: mattermost-desktop-6.4.3-win-x64.msi
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-x64.msi
+- name: mattermost-desktop-6.4.3-win-x64.zip
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop-6.4.3-win-x64.zip
+- name: mattermost-desktop_6.4.3-1_amd64.deb
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop_6.4.3-1_amd64.deb
+- name: mattermost-desktop_6.4.3-1_arm64.deb
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/mattermost-desktop_6.4.3-1_arm64.deb
+- name: sbom-desktop-v6.4.3.json
+  url: https://github.com/mattermost/desktop/releases/download/v6.4.3/sbom-desktop-v6.4.3.json
 electron: 45.2.1
 method: which-electron-rg
 homebrew: mattermost
@@ -82,11 +82,11 @@ name: Mattermost
 electron_src: https://github.com/mattermost/desktop/archive/refs/tags/v6.4.1.zip
 evidence:
   kind: binary
-  source: https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-mac-arm64.zip
-  found_in: mattermost-desktop-6.4.2-mac-arm64.zip
+  source: https://releases.mattermost.com/desktop/6.4.3/mattermost-desktop-6.4.3-mac-arm64.zip
+  found_in: mattermost-desktop-6.4.3-mac-arm64.zip
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 prefer: homebrew
 prefer_reason: cask mattermost ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -95,8 +95,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.2.1
-  source: https://releases.mattermost.com/desktop/6.4.2/mattermost-desktop-6.4.2-mac-arm64.zip
-  found_in: mattermost-desktop-6.4.2-mac-arm64.zip
-  checked: '2026-12-16'
-  checked_for: 45.2.1@v6.4.2
-we_checked: 9158a8ffcdd7
+  source: https://releases.mattermost.com/desktop/6.4.3/mattermost-desktop-6.4.3-mac-arm64.zip
+  found_in: mattermost-desktop-6.4.3-mac-arm64.zip
+  checked: '2026-12-17'
+  checked_for: 45.2.1@v6.4.3
+we_checked: d37b1fc05b53

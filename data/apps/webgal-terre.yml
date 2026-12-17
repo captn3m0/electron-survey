@@ -25,7 +25,7 @@ packages:
   arch: arm64
 aur:
 - webgal-terre-bin
-electron: 29.3.3
+electron: 42.11.18
 method: which-electron-rg
 latest: 4.7.0
 src: https://github.com/OpenWebGAL/WebGAL_Terre/archive/refs/tags/4.7.0.zip
@@ -46,8 +46,8 @@ downloads:
   url: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Windows_Setup_4.7.0.exe
 evidence:
   kind: binary
-  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
-  found_in: WebGAL_Terre_Linux_Arm64_4.6.7.zip
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Linux_4.7.0.zip
+  found_in: WebGAL_Terre_Linux_4.7.0.zip
   signal: which-electron rg signal
 last_commit: '2026-12-13'
 aur_downloads:
@@ -66,12 +66,12 @@ aur_downloads:
 aur_bin_versions:
   webgal-terre-bin: 4.7.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 29.3.3
-  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.6.7/WebGAL_Terre_Linux_Arm64_4.6.7.zip
-  found_in: WebGAL_Terre_Linux_Arm64_4.6.7.zip
-  checked: '2026-12-13'
-  checked_for: 29.3.3@4.7.0
-we_checked: 332a703805be
+  electron: 42.11.18
+  source: https://github.com/OpenWebGAL/WebGAL_Terre/releases/download/4.7.0/WebGAL_Terre_Linux_4.7.0.zip
+  found_in: WebGAL_Terre_Linux_4.7.0.zip
+  checked: '2026-12-17'
+  checked_for: 42.11.18@4.7.0
+we_checked: dbd25186d712

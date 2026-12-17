@@ -32,7 +32,7 @@ evidence:
   source: https://github.com/ShotHeadman/mdcz/releases/download/v0.24.2/MDCz-0.24.2-linux-x86_64.AppImage
   found_in: MDCz-0.24.2-linux-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-15'
+last_commit: '2026-12-16'
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
 emudhra:

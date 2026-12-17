@@ -99,7 +99,7 @@ evidence:
   source: https://github.com/anomalyco/opencode/releases/download/v2.5.1/opencode-desktop-linux-aarch64.rpm
   found_in: opencode-desktop-linux-aarch64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 emudhra:
   status: blocked
   found: 8

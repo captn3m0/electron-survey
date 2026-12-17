@@ -39,77 +39,112 @@ aur:
 - prospect-mail
 electron: 44.10.0
 method: which-electron-rg
-latest: v1.3.2
-src: https://github.com/julian-alarcon/prospect-mail/archive/refs/tags/v1.3.2.zip
+latest: v1.3.3
+src: https://github.com/julian-alarcon/prospect-mail/archive/refs/tags/v1.3.3.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/latest-linux-arm64.yml
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/latest-linux-arm64.yml
+  checksum: d5c5abad6c6b8397b682c65147542de491802cb1548eff779356db989216e6e7
 - name: latest-linux.yml
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/latest-linux.yml
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/latest-linux.yml
+  checksum: a59150074b24e34232db0e0f2db37ba8c1d5e38dfda60d80170e25d4f498ee47
 - name: latest-mac.yml
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/latest-mac.yml
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/latest-mac.yml
+  checksum: e5a278ec601c648cbc800bffb4d220e3d4ac7aa0bdf94a971031a3f5fe7da642
 - name: latest.yml
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/latest.yml
-- name: Prospect-Mail-1.3.2-aarch64.flatpak
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-aarch64.flatpak
-- name: prospect-mail-1.3.2-aarch64.pacman
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2-aarch64.pacman
-- name: Prospect-Mail-1.3.2-arm64-mac.zip
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-arm64-mac.zip
-- name: Prospect-Mail-1.3.2-arm64.AppImage
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-arm64.AppImage
-- name: Prospect-Mail-1.3.2-arm64.dmg
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-arm64.dmg
-- name: Prospect-Mail-1.3.2-arm64.msi
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-arm64.msi
-- name: prospect-mail-1.3.2-arm64.tar.gz
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2-arm64.tar.gz
-- name: Prospect-Mail-1.3.2-mac.zip
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-mac.zip
-- name: Prospect-Mail-1.3.2-x86_64.flatpak
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2-x86_64.flatpak
-- name: prospect-mail-1.3.2.aarch64.rpm
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.aarch64.rpm
-- name: Prospect-Mail-1.3.2.AppImage
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2.AppImage
-- name: Prospect-Mail-1.3.2.dmg
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2.dmg
-- name: Prospect-Mail-1.3.2.msi
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-1.3.2.msi
-- name: prospect-mail-1.3.2.pacman
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.pacman
-- name: prospect-mail-1.3.2.tar.gz
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.tar.gz
-- name: prospect-mail-1.3.2.x86_64.rpm
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.x86_64.rpm
-- name: Prospect-Mail-Setup-1.3.2.exe
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect-Mail-Setup-1.3.2.exe
-- name: prospect-mail_1.3.2_amd64.deb
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail_1.3.2_amd64.deb
-- name: prospect-mail_1.3.2_amd64.snap
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail_1.3.2_amd64.snap
-- name: prospect-mail_1.3.2_arm64.deb
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail_1.3.2_arm64.deb
-- name: prospect-mail_1.3.2_arm64.snap
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail_1.3.2_arm64.snap
-- name: Prospect.Mail-1.3.2-arm64-mac.zip.blockmap
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect.Mail-1.3.2-arm64-mac.zip.blockmap
-- name: Prospect.Mail-1.3.2-mac.zip.blockmap
-  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/Prospect.Mail-1.3.2-mac.zip.blockmap
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/latest.yml
+  checksum: 124d76cba9130170978acb9d9a9b0a88e48926061b5d6dd0126e50a4955b2609
+- name: Prospect-Mail-1.3.3-aarch64.flatpak
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-aarch64.flatpak
+  checksum: bcb89e89c86149b3a42caeccd610a8ef114bbbd7d46736042dc2c20a57c9a57e
+- name: prospect-mail-1.3.3-aarch64.pacman
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3-aarch64.pacman
+  checksum: 14746c3aa379a23db29bcec10f30b4931cb03178bbf2b1c41de839db7b384252
+- name: Prospect-Mail-1.3.3-arm64-mac.zip
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-arm64-mac.zip
+  checksum: 3eaeae46c62b8029c1f00923d5aa2d2a364935d451a87f95af9b3c3e5d678c3c
+- name: Prospect-Mail-1.3.3-arm64.AppImage
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-arm64.AppImage
+  checksum: d2560c95f45a12ac4eb534e10ab327a7528b893754819f93991859b5baa4b3e2
+- name: Prospect-Mail-1.3.3-arm64.dmg
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-arm64.dmg
+  checksum: d07b11cd02fef370e0c1287971f60243ba46b811bfbb53503506085749400936
+- name: Prospect-Mail-1.3.3-arm64.msi
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-arm64.msi
+  checksum: 9ab8b4dd9f02cbd36888d63442cdefa325b952fbfa883ace1f78a0a4eb9ff4b4
+- name: prospect-mail-1.3.3-arm64.tar.gz
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3-arm64.tar.gz
+  checksum: 658295101fc8fad138dd55ab980b1fd445db48a774fe82f4a55c81100126c2a8
+- name: Prospect-Mail-1.3.3-mac.zip
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-mac.zip
+  checksum: 2713ad7206bdb52adf4ff50fb4b410ef36b98fc24e40269de65744df51b21dfd
+- name: Prospect-Mail-1.3.3-x86_64.flatpak
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3-x86_64.flatpak
+  checksum: 3718cd9139a955873e199f4cf4b242ed8474448a19a70bb45c64aadf28b4300c
+- name: prospect-mail-1.3.3.aarch64.rpm
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.aarch64.rpm
+  checksum: 35c26d9362e7b91990d90798309753bd8250c1d6679838f9f8e691e7f0a272a5
+- name: Prospect-Mail-1.3.3.AppImage
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3.AppImage
+  checksum: a84cf50c617875e37d44e375a4ef7e6d8faae61fbf241694ef25adcd2ad50ad3
+- name: Prospect-Mail-1.3.3.dmg
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3.dmg
+  checksum: 88d5d8c3d8e2097b1e543e14de53bbfe53f6a7c27f2933553c023b18ee790e93
+- name: Prospect-Mail-1.3.3.msi
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-1.3.3.msi
+  checksum: adbc742ffb060064edea2abd48a14c2b6bf530444878277b2597970e2a2e5bf0
+- name: prospect-mail-1.3.3.pacman
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.pacman
+  checksum: a1b14e5463ad30a19237fed39814363185fb0267a3d8b70b0900e5098cb3519f
+- name: prospect-mail-1.3.3.tar.gz
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.tar.gz
+  checksum: 5271b5b3cefd68e643edf06f3217127721d2550ba59b5bdcbcd2919bdfe7f9bd
+- name: prospect-mail-1.3.3.x86_64.rpm
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.x86_64.rpm
+  checksum: c91d9206befe4f0da416fd9aa9d2271375d7ee0d426866b915f515b6f82920f8
+- name: Prospect-Mail-Setup-1.3.3.exe
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect-Mail-Setup-1.3.3.exe
+  checksum: 34a4c5611a316c83543720ffdf0b3a899d9e8dfcbc64ec688488185c340eba8e
+- name: prospect-mail.cdx.json
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail.cdx.json
+  checksum: 2bb90236a7917323ba2414670d008c730884d120fa5ad8bb0d287d8216fccbde
+- name: prospect-mail_1.3.3_amd64.deb
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail_1.3.3_amd64.deb
+  checksum: b3cc79e1e31278275c6aad8035af52301a9465171d29616e0b5e8601123712d8
+- name: prospect-mail_1.3.3_amd64.snap
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail_1.3.3_amd64.snap
+  checksum: d67c1e0b673394a135675ec7d02667b99d2973f1c6dc37e7b089d6a8ae185cad
+- name: prospect-mail_1.3.3_arm64.deb
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail_1.3.3_arm64.deb
+  checksum: dec982fbb9df8164a8543af14317e2c6e37d15ef8ea902a4103b5f6b9187e37a
+- name: prospect-mail_1.3.3_arm64.snap
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail_1.3.3_arm64.snap
+  checksum: a58d5e5414845bdd8aadee03b0b41afd50d89abe5fbfecac82d1c78ea637fec8
+- name: Prospect.Mail-1.3.3-arm64-mac.zip.blockmap
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect.Mail-1.3.3-arm64-mac.zip.blockmap
+  checksum: 071c3451cbec22371183cf6fdd6690983a3cc43e22dcf5f128ce1c184b778190
+- name: Prospect.Mail-1.3.3-mac.zip.blockmap
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/Prospect.Mail-1.3.3-mac.zip.blockmap
+  checksum: fb32ecb9eb3de43d2ce7f39cd1e829902baac1755dde77aee12b0574ca417939
+- name: SHA256SUMS
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/SHA256SUMS
+- name: THIRD_PARTY_LICENSES.md
+  url: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/THIRD_PARTY_LICENSES.md
+  checksum: 5702a10ab0e6522697070a3cc675268f24796030e820234d5809cc1e72b67b78
 evidence:
   kind: binary
-  source: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.aarch64.rpm
-  found_in: prospect-mail-1.3.2.aarch64.rpm
+  source: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.aarch64.rpm
+  found_in: prospect-mail-1.3.3.aarch64.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-15'
+last_commit: '2026-12-16'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.2/prospect-mail-1.3.2.aarch64.rpm
-  found_in: prospect-mail-1.3.2.aarch64.rpm
-  checked: '2026-12-07'
-  checked_for: 44.10.0@v1.3.2
-we_checked: f53526f41c3e
+  source: https://github.com/julian-alarcon/prospect-mail/releases/download/v1.3.3/prospect-mail-1.3.3.aarch64.rpm
+  found_in: prospect-mail-1.3.3.aarch64.rpm
+  checked: '2026-12-17'
+  checked_for: 44.10.0@v1.3.3
+we_checked: 408c9a05cfdd

@@ -6,29 +6,29 @@ aur:
 - tray-link-bin
 electron: 33.2.0
 method: which-electron-rg
-latest: v3.2.0
-src: https://github.com/thejoaov/tray-link/archive/refs/tags/v3.2.0.zip
+latest: v3.3.0
+src: https://github.com/thejoaov/tray-link/archive/refs/tags/v3.3.0.zip
 downloads:
 - name: latest-windows.json
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/latest-windows.json
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/latest-windows.json
 - name: latest.json
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/latest.json
-- name: tray-link-3.2.0-1.aarch64.rpm
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link-3.2.0-1.aarch64.rpm
-- name: tray-link-3.2.0-1.x86_64.rpm
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link-3.2.0-1.x86_64.rpm
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/latest.json
+- name: tray-link-3.3.0-1.aarch64.rpm
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link-3.3.0-1.aarch64.rpm
+- name: tray-link-3.3.0-1.x86_64.rpm
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link-3.3.0-1.x86_64.rpm
 - name: Tray-Link-macOS-universal.app.tar.gz
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/Tray-Link-macOS-universal.app.tar.gz
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/Tray-Link-macOS-universal.app.tar.gz
 - name: Tray-Link-macOS-universal.zip
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/Tray-Link-macOS-universal.zip
-- name: tray-link_3.2.0_amd64.deb
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link_3.2.0_amd64.deb
-- name: tray-link_3.2.0_arm64.deb
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link_3.2.0_arm64.deb
-- name: Tray.Link-3.2.0.Setup.exe
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/Tray.Link-3.2.0.Setup.exe
-- name: Tray.Link-darwin-universal-3.2.0.zip
-  url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/Tray.Link-darwin-universal-3.2.0.zip
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/Tray-Link-macOS-universal.zip
+- name: tray-link_3.3.0_amd64.deb
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link_3.3.0_amd64.deb
+- name: tray-link_3.3.0_arm64.deb
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link_3.3.0_arm64.deb
+- name: Tray.Link-3.3.0.Setup.exe
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/Tray.Link-3.3.0.Setup.exe
+- name: Tray.Link-darwin-universal-3.3.0.zip
+  url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/Tray.Link-darwin-universal-3.3.0.zip
 evidence:
   kind: binary
   source: https://github.com/thejoaov/tray-link/releases/download/v2.3.0/tray-link-2.3.0-1.x86_64.rpm
@@ -36,18 +36,18 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-12-16'
 aur_downloads:
-- url: https://raw.githubusercontent.com/thejoaov/tray-link/v3.2.0/LICENSE.md
+- url: https://raw.githubusercontent.com/thejoaov/tray-link/v3.3.0/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
-- url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link_3.2.0_arm64.deb
-  name: tray-link_3.2.0_arm64.deb
+- url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link_3.3.0_arm64.deb
+  name: tray-link_3.3.0_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/thejoaov/tray-link/releases/download/v3.2.0/tray-link_3.2.0_amd64.deb
-  name: tray-link_3.2.0_amd64.deb
+- url: https://github.com/thejoaov/tray-link/releases/download/v3.3.0/tray-link_3.3.0_amd64.deb
+  name: tray-link_3.3.0_amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  tray-link-bin: 3.2.0-1
-we_checked: 8b16c899f9e6
+  tray-link-bin: 3.3.0-1
+we_checked: 4cbe7eafdc23
