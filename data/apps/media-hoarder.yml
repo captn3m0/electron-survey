@@ -4,96 +4,96 @@ website: https://github.com/theMK2k/Media-Hoarder
 repository: https://github.com/theMK2k/Media-Hoarder
 aur:
 - media-hoarder-bin
-electron: 40.8.0
+electron: 45.2.3
 method: which-electron-rg
-latest: v1.5.5
-src: https://github.com/theMK2k/Media-Hoarder/archive/refs/tags/v1.5.5.zip
+latest: v1.6.0
+src: https://github.com/theMK2k/Media-Hoarder/archive/refs/tags/v1.6.0.zip
 downloads:
-- name: media-hoarder-1.5.5-linux-x64-portable.zip
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64-portable.zip
-  checksum: 4dd3faec2bf05eaa5f7757df56256e8915fe809ca30f7bb815bd46f98502726b
-- name: media-hoarder-1.5.5-linux-x64-portable.zip.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64-portable.zip.sha256
-- name: media-hoarder-1.5.5-linux-x64.apk
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.apk
-  checksum: dfd39fbd1535ac9dad1cf13444dd593c4274ab06ada7be84893b2703ac3246bf
-- name: media-hoarder-1.5.5-linux-x64.apk.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.apk.sha256
-- name: media-hoarder-1.5.5-linux-x64.AppImage
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.AppImage
-  checksum: e13d3d796a8551a03ed03016467b9bb4446f852d37c4630ae149c3f985262338
-- name: media-hoarder-1.5.5-linux-x64.AppImage.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.AppImage.sha256
-- name: media-hoarder-1.5.5-linux-x64.deb
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.deb
-  checksum: 305d1b1b8957e5269a102cd2e0c9aed7cf7e2f3ec28aeee4939c10623a983dd6
-- name: media-hoarder-1.5.5-linux-x64.deb.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.deb.sha256
-- name: media-hoarder-1.5.5-linux-x64.flatpak
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.flatpak
-  checksum: 419bcdc4286bb681f211433573ae2cb21bc880fd47d99f5f33c266481fd28ea7
-- name: media-hoarder-1.5.5-linux-x64.flatpak.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.flatpak.sha256
-- name: media-hoarder-1.5.5-linux-x64.freebsd
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.freebsd
-  checksum: f9d9cae7d9e8367a52757268c16946510939e1dd928be824bb5b01521af84e64
-- name: media-hoarder-1.5.5-linux-x64.freebsd.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.freebsd.sha256
-- name: media-hoarder-1.5.5-linux-x64.pacman
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.pacman
-  checksum: 7904a691ded4a5fbf0b2327e40757b28690199241e835f21f1f746bdaf953cc0
-- name: media-hoarder-1.5.5-linux-x64.pacman.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.pacman.sha256
-- name: media-hoarder-1.5.5-linux-x64.rpm
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.rpm
-  checksum: f2d8fe0993e0af7d5a1eaee58736a83772e69b4f3767ba9f7568babdb5a2cecf
-- name: media-hoarder-1.5.5-linux-x64.rpm.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.rpm.sha256
-- name: media-hoarder-1.5.5-linux-x64.snap
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.snap
-  checksum: f9f66ee1dc47a3b19628b4fc5f3feb46130500ea297923bba8d52f34d9a301b9
-- name: media-hoarder-1.5.5-linux-x64.snap.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.snap.sha256
-- name: media-hoarder-1.5.5-mac-universal.dmg
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-mac-universal.dmg
-  checksum: 9a241ad45496db43683661b28b0376e25a7325e4c35b9de0d889076e3846f86b
-- name: media-hoarder-1.5.5-mac-universal.dmg.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-mac-universal.dmg.sha256
-- name: media-hoarder-1.5.5-win-x64-portable.zip
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-win-x64-portable.zip
-  checksum: 1b123bbdc4a84323c18bd3455598c2d5c7d4d751a6151ae648d5bfec2d873db3
-- name: media-hoarder-1.5.5-win-x64-portable.zip.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-win-x64-portable.zip.sha256
-- name: media-hoarder-1.5.5-win-x64-setup.exe
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-win-x64-setup.exe
-  checksum: 29acd8cc6668b9080d4252bd01fbd1daa79f1570dd75b6dda52700174337ec6b
-- name: media-hoarder-1.5.5-win-x64-setup.exe.sha256
-  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-win-x64-setup.exe.sha256
+- name: media-hoarder-1.6.0-linux-x64-portable.zip
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64-portable.zip
+  checksum: 511703177720d77937ad12ac8c37ae016d54954e9844d85a5dfc3cb5cc55e304
+- name: media-hoarder-1.6.0-linux-x64-portable.zip.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64-portable.zip.sha256
+- name: media-hoarder-1.6.0-linux-x64.apk
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.apk
+  checksum: 2fcabc8026f783917369c58496ab6599cf750509bd529b45049deaf16cc28f72
+- name: media-hoarder-1.6.0-linux-x64.apk.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.apk.sha256
+- name: media-hoarder-1.6.0-linux-x64.AppImage
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.AppImage
+  checksum: 34417046786ff295f48bfea513856a9a8ac351b5471f80688c59aa2d7131fd9d
+- name: media-hoarder-1.6.0-linux-x64.AppImage.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.AppImage.sha256
+- name: media-hoarder-1.6.0-linux-x64.deb
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.deb
+  checksum: 12a034ff59acb6fcbe8f34950c4cdac48b8d518c15e5ee0f00c4617b76b359a7
+- name: media-hoarder-1.6.0-linux-x64.deb.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.deb.sha256
+- name: media-hoarder-1.6.0-linux-x64.flatpak
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.flatpak
+  checksum: f583f8149c5b860de0de7dce15c996d93b523ec7164ac70238726d4e86135c17
+- name: media-hoarder-1.6.0-linux-x64.flatpak.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.flatpak.sha256
+- name: media-hoarder-1.6.0-linux-x64.freebsd
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.freebsd
+  checksum: 114196136efb84d5b8dd1353a7d079ca519fa9f63f23fd70317d7b21fe9aace0
+- name: media-hoarder-1.6.0-linux-x64.freebsd.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.freebsd.sha256
+- name: media-hoarder-1.6.0-linux-x64.pacman
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.pacman
+  checksum: f1d2d14dcc9d3d5a2dc69122ad2718406ea43395466103be74421a5127434ff3
+- name: media-hoarder-1.6.0-linux-x64.pacman.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.pacman.sha256
+- name: media-hoarder-1.6.0-linux-x64.rpm
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.rpm
+  checksum: bc3d490742bcc74a205288dc1bf2fdbd8d9a2b19431bf8acc0ca11d777e7192e
+- name: media-hoarder-1.6.0-linux-x64.rpm.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.rpm.sha256
+- name: media-hoarder-1.6.0-linux-x64.snap
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.snap
+  checksum: 1f264a35f023ec1ec57659eb2640b2938b9978e6f1cdd506e387cf0ac668c423
+- name: media-hoarder-1.6.0-linux-x64.snap.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.snap.sha256
+- name: media-hoarder-1.6.0-mac-universal.dmg
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-mac-universal.dmg
+  checksum: e54822ad900918ed7afd49ee1c97a4327580bbf02b352a5c8f2f52eada544c56
+- name: media-hoarder-1.6.0-mac-universal.dmg.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-mac-universal.dmg.sha256
+- name: media-hoarder-1.6.0-win-x64-portable.zip
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-win-x64-portable.zip
+  checksum: 5707e91bda75abe349ce4cfb47b329a7fb28db6994b64f0a2c28562792470498
+- name: media-hoarder-1.6.0-win-x64-portable.zip.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-win-x64-portable.zip.sha256
+- name: media-hoarder-1.6.0-win-x64-setup.exe
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-win-x64-setup.exe
+  checksum: 9c0e6a48e7733b88952c4eb3d03bd1000c6dab7cf36159010d20bb6916d276ce
+- name: media-hoarder-1.6.0-win-x64-setup.exe.sha256
+  url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-win-x64-setup.exe.sha256
 evidence:
   kind: binary
-  source: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.rpm
-  found_in: media-hoarder-1.5.5-linux-x64.rpm
+  source: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.rpm
+  found_in: media-hoarder-1.6.0-linux-x64.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-11-19'
+last_commit: '2026-12-17'
 aur_downloads:
-- url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.pacman
-  name: media-hoarder-1.5.5-linux-x64.pacman
+- url: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.pacman
+  name: media-hoarder-1.6.0-linux-x64.pacman
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/theMK2k/Media-Hoarder/v1.5.5/LICENSE.md
+- url: https://raw.githubusercontent.com/theMK2k/Media-Hoarder/v1.6.0/LICENSE.md
   name: LICENSE.md
   arch: any
   source: aur-bin
 aur_bin_versions:
-  media-hoarder-bin: 1.5.5-1
+  media-hoarder-bin: 1.6.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.8.0
-  source: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.5.5/media-hoarder-1.5.5-linux-x64.rpm
-  found_in: media-hoarder-1.5.5-linux-x64.rpm
-  checked: '2026-12-05'
-  checked_for: 40.8.0@v1.5.5
-we_checked: c2383e4059f8
+  electron: 45.2.3
+  source: https://github.com/theMK2k/Media-Hoarder/releases/download/v1.6.0/media-hoarder-1.6.0-linux-x64.rpm
+  found_in: media-hoarder-1.6.0-linux-x64.rpm
+  checked: '2026-12-18'
+  checked_for: 45.2.3@v1.6.0
+we_checked: 86ba920f215e

@@ -25,16 +25,12 @@ evidence:
 aur_votes: 1
 brew_installs: 1000
 aur_downloads:
-- url: https://github.com/requestly/http-interceptor-desktop-app/releases/download/v26.6.29/Requestly-26.6.29.AppImage
-  name: Requestly-26.6.29.AppImage
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/requestly/http-interceptor-desktop-app/v26.6.29/src/loadingScreen/index.html
-  name: index.html
+- url: https://github.com/requestly/http-interceptor-desktop-app/releases/download/v26.12.16/Requestly-26.12.16.AppImage
+  name: Requestly-26.12.16.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  requestly-bin: 26.6.29-1
+  requestly-bin: 26.12.16-1
 emudhra:
   status: blocked
   found: 8
@@ -42,6 +38,6 @@ emudhra:
   electron: 43.8.4
   source: https://github.com/requestly/requestly-desktop-app/releases/download/v26.12.16/Requestly-26.12.16-arm64.dmg
   found_in: Requestly-26.12.16-arm64.dmg
-  checked: '2026-12-17'
+  checked: '2026-12-18'
   checked_for: 43.8.4@
-we_checked: 786f75e4ae68
+we_checked: 1f1b69495bc7

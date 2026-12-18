@@ -37,7 +37,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Airdrop Tool](https://github.com/BTS-CM/airdrop_tool) [[repo]](https://github.com/BTS-CM/airdrop_tool) *(unmaintained)* | 26.6.3 ⚠️ | 3y ago | which-electron-rg |
 | [Airi](https://airi.moeru.ai/docs/) | 43.8.4 | 1mo ago | which-electron-rg |
 | [Airtame](https://www.airtame.com) | 29.1.0 ⚠️ | 2y 10mo ago | which-electron-rg |
-| [Akiflow](https://akiflow.com) | 45.3.3 | 1mo ago | which-electron-rg |
+| [Akiflow](https://akiflow.com) | 45.6.2 | 9d ago | which-electron-rg |
 | [Akuse](https://github.com/akuse-app/Akuse) [[repo]](https://github.com/akuse-app/Akuse) *(unmaintained)* | 26.6.10 ⚠️ | 2y 10mo ago | which-electron-rg |
 | [Albert Launcher](https://www.producthunt.com/posts/albert-launcher) | 31.7.7 ⚠️ | 1y 11mo ago | aur-depends |
 | [Albumate](https://github.com/wladimiiir/albumate) [[repo]](https://github.com/wladimiiir/albumate) | 31.7.0 ⚠️ | 2y 2mo ago | which-electron-rg |
@@ -77,7 +77,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Any Listen](https://github.com/any-listen/any-listen-desktop) [[repo]](https://github.com/any-listen/any-listen-desktop) | 43.8.13 | 23d ago | which-electron-rg |
 | [Any Sync](https://github.com/easyhutu/any-sync-gui) [[repo]](https://github.com/easyhutu/any-sync-gui) | 25.3.2 ⚠️ | 3y 5mo ago | which-electron-rg |
 | [Anythingllm](https://anythingllm.com/) | 43.8.11 | 29d ago | which-electron-rg |
-| [Anytype](https://anytype.io/) | 43.7.3 | 3mo ago | which-electron-rg |
+| [Anytype](https://anytype.io/) | 45.5.0 | 23d ago | which-electron-rg |
 | [Ao](https://klaussinani.github.io/ao) | 4.2.2 ⚠️ | 7y 8mo ago | which-electron-fingerprint |
 | [Apiflow](https://apiflow.cn/) | 32.3.3 ⚠️ | 1y 9mo ago | aur-depends |
 | [Apifox](https://apifox.com/) | 37.7.0 ⚠️ | 1y 2mo ago | which-electron-rg |
@@ -239,7 +239,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Cherry Studio](https://cherry-ai.com/) | 45.2.2 | 1mo ago | which-electron-rg |
 | [Chess](https://github.com/tkmxqrdxddd/chess-electron) [[repo]](https://github.com/tkmxqrdxddd/chess-electron) | 43.3.0 | 4mo ago | src-package-lock |
 | [Chia](https://www.chia.net/) | 43.8.1 | 1mo ago | which-electron-rg |
-| [Chirpity](https://chirpity.mattkirkland.co.uk/) | 43.8.4 | 1mo ago | which-electron-rg |
+| [Chirpity](https://chirpity.mattkirkland.co.uk/) | 43.10.0 | 1d ago | which-electron-rg |
 | [Chrolog](https://github.com/Lukylix/Chrolog-Legacy) [[repo]](https://github.com/Lukylix/Chrolog-Legacy) | 28.2.1 ⚠️ | 2y 11mo ago | which-electron-rg |
 | [Chrome Remote](https://github.com/mikepruett3/chrome-remote-desktop) [[repo]](https://github.com/mikepruett3/chrome-remote-desktop) | 23.3.12 ⚠️ | 3y 5mo ago | which-electron-rg |
 | [Chronos Timetracker](https://github.com/web-pal/chronos-timetracker) [[repo]](https://github.com/web-pal/chronos-timetracker) | 27.0.0 ⚠️ | 3y 2mo ago | which-electron-rg |
@@ -309,7 +309,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [CryptoARM GOST](https://cryptoarm.ru/cryptoarm-gost/) [[repo]](https://github.com/TrustedRu/CryptoARMGOST) | 7.1.13 ⚠️ | 6y 11mo ago | src-package-lock |
 | [Csgo Checker](https://github.com/dumbasPL/csgo-checker) [[repo]](https://github.com/dumbasPL/csgo-checker) | 25.5.0 ⚠️ | 3y 4mo ago | which-electron-rg |
 | [Ctool](https://ctool.dev) | 26.1.0 ⚠️ | 3y 4mo ago | which-electron-rg |
-| [Cuby](https://github.com/Cuby-Project/Cuby-Client) [[repo]](https://github.com/Cuby-Project/Cuby-Client) | 26.3.0 ⚠️ | 3y 2mo ago | which-electron-rg |
+| [Cuby](https://github.com/Cuby-Project/Cuby-Client) [[repo]](https://github.com/Cuby-Project/Cuby-Client) | 26.3.0 ⚠️ | 3y 3mo ago | which-electron-rg |
 | [Cubytext](https://github.com/vincentdchan/CubyText) [[repo]](https://github.com/vincentdchan/CubyText) | 19.0.10 ⚠️ | 4y 5mo ago | which-electron-rg |
 | [Currency Converter](https://github.com/manxlr/currency-converter) [[repo]](https://github.com/manxlr/currency-converter) | 33.4.11 ⚠️ | 1y 8mo ago | aur-depends |
 | [CurseForge](https://curseforge.overwolf.com/) | 44.11.3 | 1mo ago | which-electron-rg |
@@ -375,7 +375,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Dida](https://dida365.com/home) [[repo]](https://github.com/jialeens/dida) | 9.4.4 ⚠️ | 5y 10mo ago | src-range-guess |
 | [Differon](https://github.com/wolfdenpublishing/differon) [[repo]](https://github.com/wolfdenpublishing/differon) | 29.4.6 ⚠️ | 2y 4mo ago | aur-depends |
 | [Dilidili](https://github.com/Darcrandex/dilidili) [[repo]](https://github.com/Darcrandex/dilidili) | 30.0.8 ⚠️ | 2y 7mo ago | which-electron-rg |
-| [Discord](https://discord.com/) | 44.12.0 | 15d ago | which-electron-rg |
+| [Discord](https://discord.com/) | 44.12.0 | 16d ago | which-electron-rg |
 | [Discord Account Manager](https://github.com/Bherl1/DiscordAccMgr) [[repo]](https://github.com/Bherl1/DiscordAccMgr) | 29.4.6 ⚠️ | 2y 4mo ago | aur-depends |
 | [Distributionz](https://github.com/TheDome/DistributionZ) [[repo]](https://github.com/TheDome/DistributionZ) | 21.2.0 ⚠️ | 4y 2mo ago | which-electron-rg |
 | [Ditto++](https://github.com/RubinderS/DittoPlusPlus/) [[repo]](https://github.com/RubinderS/DittoPlusPlus/) | 13.1.7 ⚠️ | 5y 6mo ago | src-package-lock |
@@ -508,7 +508,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Ffmpeg UI](https://github.com/VenRoot/ffmpeg-ui) [[repo]](https://github.com/VenRoot/ffmpeg-ui) | 42.7.0 ⚠️ | 5mo ago | aur-depends |
 | [Ficus](https://ficus.world/) | 13.6.9 ⚠️ | 4y 11mo ago | aur-depends |
 | [Fifo](https://fifo.snaildos.com) [[repo]](https://github.com/snaildos/Fifo-Browser) | 20.3.12 ⚠️ | 3y 10mo ago |  |
-| [Figma](https://www.figma.com/) | 44.11.5 | 29d ago | which-electron-rg |
+| [Figma](https://www.figma.com/) | 45.8.0 | 1d ago | which-electron-rg |
 | [Figma for Linux](https://github.com/Figma-Linux/figma-linux) [[repo]](https://github.com/Figma-Linux/figma-linux) | 30.5.1 ⚠️ | 2y 3mo ago | which-electron-rg |
 | [Filen](https://filen.io/) | 43.8.12 | 29d ago | which-electron-rg |
 | [Fina](https://github.com/britors/Fina) [[repo]](https://github.com/britors/Fina) | 34.5.8 ⚠️ | 1y 6mo ago | which-electron-rg |
@@ -578,7 +578,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Gameclock](https://github.com/Didiloy/GameClock) [[repo]](https://github.com/Didiloy/GameClock) | 29.4.6 ⚠️ | 2y 4mo ago | which-electron-rg |
 | [Garuda Rani](https://gitlab.com/garuda-linux/applications/rani) | 39.8.10 ⚠️ | 7mo ago | aur-depends |
 | [Gatha](https://github.com/Neiums/Gatha) [[repo]](https://github.com/Neiums/Gatha) | 39.8.10 ⚠️ | 7mo ago | aur-depends |
-| [Gather](https://gather.town/) [[repo]](https://github.com/gathertown/gather-town-desktop-releases) | 45.6.0 | 15d ago | which-electron-rg |
+| [Gather](https://gather.town/) [[repo]](https://github.com/gathertown/gather-town-desktop-releases) | 45.6.0 | 16d ago | which-electron-rg |
 | [Gaucho](https://angrykoala.github.io/gaucho/) [[repo]](https://github.com/angrykoala/gaucho) | 13.1.9 ⚠️ | 5y 5mo ago | src-package-lock |
 | [Gchat](https://github.com/dcrousso/GChat) [[repo]](https://github.com/dcrousso/GChat) | 23.2.0 ⚠️ | 3y 9mo ago | which-electron-rg |
 | [Gdlauncher](https://gdevs.io) [[repo]](https://github.com/gorilla-devs/GDLauncher) *(unmaintained)* | 36.9.5 ⚠️ | 1y 2mo ago | aur-depends |
@@ -615,7 +615,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Godot Launcher](https://godotlauncher.org/) | 43.8.5 | 1mo ago | which-electron-rg |
 | [Godspeed](https://godspeedapp.com/) | 43.0.0 | 5mo ago | which-electron-rg |
 | [Gomoon](https://gomoon.top/) | 29.4.6 ⚠️ | 2y 4mo ago | aur-depends |
-| [Goofcord](https://github.com/Milkshiift/GoofCord) [[repo]](https://github.com/Milkshiift/GoofCord) | 45.6.0 | 15d ago | which-electron-rg |
+| [Goofcord](https://github.com/Milkshiift/GoofCord) [[repo]](https://github.com/Milkshiift/GoofCord) | 45.6.0 | 16d ago | which-electron-rg |
 | [Google Calender Widget](https://github.com/p32929/google-calender-widget) [[repo]](https://github.com/p32929/google-calender-widget) | 38.8.6 ⚠️ | 9mo ago | which-electron-rg |
 | [Google Docs](https://github.com/Comp-Labs/Google-Docs) [[repo]](https://github.com/Comp-Labs/Google-Docs) | 21.2.3 ⚠️ | 4y 1mo ago | which-electron-rg |
 | [Google Messages](https://gitlab.com/linuxbombay/googlemessages) | 39.2.7 ⚠️ | 1y ago | which-electron-rg |
@@ -830,7 +830,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [LightProxy](https://github.com/alibaba/lightproxy) [[repo]](https://github.com/alibaba/lightproxy) | 10.1.5 ⚠️ | 6y 2mo ago |  |
 | [Lightrail Core](https://lightrail.ai/) | 24.8.3 ⚠️ | 3y 3mo ago | which-electron-rg |
 | [Liground](https://ml-research.github.io/liground.github.io/) | 25.9.8 ⚠️ | 3y ago | which-electron-rg |
-| [Linear](https://linear.app/download) | 44.12.0 | 15d ago | which-electron-rg |
+| [Linear](https://linear.app/download) | 44.12.0 | 16d ago | which-electron-rg |
 | [Linkandroid](https://linkandroid.com/) | 45.4.1 | 29d ago | which-electron-rg |
 | [Linux Sensor Tray](https://github.com/Mindsaver/linux-sensor-tray) [[repo]](https://github.com/Mindsaver/linux-sensor-tray) | 41.5.0 ⚠️ | 7mo ago | which-electron-rg |
 | [Linux Wallpaper Engine UX](https://github.com/jagrat7/linux-wallpaper-engine) [[repo]](https://github.com/jagrat7/linux-wallpaper-engine) | 39.7.0 ⚠️ | 9mo ago | which-electron-rg |
@@ -856,7 +856,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Loom](https://www.loom.com) | 43.8.3 | 1mo ago | which-electron-rg |
 | [Loopy](https://github.com/jchu634/loopy-desktop) [[repo]](https://github.com/jchu634/loopy-desktop) | 21.4.4 ⚠️ | 3y 9mo ago | aur-depends |
 | [LosslessCut](https://github.com/mifi/lossless-cut) [[repo]](https://github.com/mifi/lossless-cut) | 42.11.15 ⚠️ | 2mo ago | which-electron-rg |
-| [Lucashazardous Music Player](https://github.com/LucasHazardous/music-player) [[repo]](https://github.com/LucasHazardous/music-player) *(unmaintained)* | 26.3.0 ⚠️ | 3y 2mo ago | which-electron-rg |
+| [Lucashazardous Music Player](https://github.com/LucasHazardous/music-player) [[repo]](https://github.com/LucasHazardous/music-player) *(unmaintained)* | 26.3.0 ⚠️ | 3y 3mo ago | which-electron-rg |
 | [Lumen](https://github.com/L-U-M-E-N/lumen-desktop) [[repo]](https://github.com/L-U-M-E-N/lumen-desktop) *(unmaintained)* | 25.3.0 ⚠️ | 3y 5mo ago | which-electron-rg |
 | [Lumi](https://lumi.education) | 34.5.8 ⚠️ | 1y 6mo ago | aur-depends |
 | [Luminary](https://jakedoesdev.com/) | 28.3.3 ⚠️ | 2y 7mo ago | which-electron-rg |
@@ -904,7 +904,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Mdcz](https://github.com/ShotHeadman/mdcz) [[repo]](https://github.com/ShotHeadman/mdcz) | 39.8.9 ⚠️ | 8mo ago | which-electron-rg |
 | [Mdview](https://github.com/c3er/mdview) [[repo]](https://github.com/c3er/mdview) | 40.6.1 ⚠️ | 9mo ago | which-electron-rg |
 | [Mechakeys](https://v2.robolab.io) | 12.2.3 ⚠️ | 5y 1mo ago | which-electron-rg |
-| [Media Hoarder](https://github.com/theMK2k/Media-Hoarder) [[repo]](https://github.com/theMK2k/Media-Hoarder) | 40.8.0 ⚠️ | 9mo ago | which-electron-rg |
+| [Media Hoarder](https://github.com/theMK2k/Media-Hoarder) [[repo]](https://github.com/theMK2k/Media-Hoarder) | 45.2.3 | 1mo ago | which-electron-rg |
 | [Media Player](https://github.com/cesar-al-dev/media-player-electron) [[repo]](https://github.com/cesar-al-dev/media-player-electron) | 26.6.10 ⚠️ | 2y 10mo ago | aur-depends |
 | [Mediago](https://github.com/caorushizi/mediago) [[repo]](https://github.com/caorushizi/mediago) | 43.8.3 | 1mo ago | src-pnpm-lock |
 | [Medikojs Client](https://github.com/rafalhogent/medikoJs) [[repo]](https://github.com/rafalhogent/medikoJs) | 32.3.3 ⚠️ | 1y 9mo ago | aur-depends |
@@ -951,7 +951,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [MoeKoe Music](https://github.com/MoeKoeMusic/MoeKoeMusic) [[repo]](https://github.com/MoeKoeMusic/MoeKoeMusic) | 42.11.18 ⚠️ | 1mo ago | which-electron-rg |
 | [Moebius](https://github.com/blocktronics/moebius) [[repo]](https://github.com/blocktronics/moebius) | 8.5.2 ⚠️ | 6y 3mo ago | which-electron-fingerprint |
 | [Molotov](https://www.molotov.tv/) | 34.0.0 ⚠️ | 1y 11mo ago | which-electron-rg |
-| [MongoDB Compass](https://mongodb.com/compass) [[repo]](https://github.com/mongodb-js/compass) | 45.6.0 | 15d ago | which-electron-rg |
+| [MongoDB Compass](https://mongodb.com/compass) [[repo]](https://github.com/mongodb-js/compass) | 45.6.0 | 16d ago | which-electron-rg |
 | [Mongobench](https://github.com/ByteExceptionM/MongoBench) [[repo]](https://github.com/ByteExceptionM/MongoBench) | 42.11.15 ⚠️ | 2mo ago | src-package-lock |
 | [Mongotron](https://github.com/officert/mongotron) [[repo]](https://github.com/officert/mongotron) | 0.36.0 ⚠️ |  | which-electron-version_file |
 | [Monit](https://monit.fzf404.art/) | 21.4.4 ⚠️ | 3y 9mo ago | which-electron-rg |
@@ -1037,7 +1037,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Notejoy](https://notejoy.com) | 16.0.7 ⚠️ | 5y ago | which-electron-rg |
 | [Notely](https://github.com/Bilal-Belli/Notely) [[repo]](https://github.com/Bilal-Belli/Notely) | 27.3.11 ⚠️ | 2y 8mo ago | aur-depends |
 | [Noteminder](https://github.com/hypn05/NoteMinder) [[repo]](https://github.com/hypn05/NoteMinder) | 27.3.11 ⚠️ | 2y 8mo ago | which-electron-rg |
-| [Notes Nc](https://github.com/mscharley/notes-nc) [[repo]](https://github.com/mscharley/notes-nc) | 26.3.0 ⚠️ | 3y 2mo ago | which-electron-rg |
+| [Notes Nc](https://github.com/mscharley/notes-nc) [[repo]](https://github.com/mscharley/notes-nc) | 26.3.0 ⚠️ | 3y 3mo ago | which-electron-rg |
 | [Notesnook](https://notesnook.com/) [[repo]](https://github.com/streetwriters/notesnook) | 37.10.3 ⚠️ | 1y ago | which-electron-rg |
 | [Notifica Task](https://notifica-task.lovable.app/) | 30.5.1 ⚠️ | 2y 3mo ago | aur-depends |
 | [Notion](https://www.notion.so/) | 45.3.1 | 1mo ago | which-electron-rg |
@@ -1131,7 +1131,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Patchbay](https://github.com/ssbc/patchbay) [[repo]](https://github.com/ssbc/patchbay) | 4.2.6 ⚠️ | 7y 6mo ago | which-electron-version_file |
 | [Patchwork](https://www.scuttlebutt.nz/) [[repo]](https://github.com/ssbc/patchwork) *(unmaintained)* | 11.3.0 ⚠️ | 5y 10mo ago | src-package-lock |
 | [Pause](https://github.com/Thomsch/pause) [[repo]](https://github.com/Thomsch/pause) | 27.1.0 ⚠️ | 3y 1mo ago | which-electron-rg |
-| [Pawtop](https://github.com/enzomtpYT/Pawtop) [[repo]](https://github.com/enzomtpYT/Pawtop) | 45.3.2 | 1mo ago | which-electron-rg |
+| [Pawtop](https://github.com/enzomtpYT/Pawtop) [[repo]](https://github.com/enzomtpYT/Pawtop) | 45.6.1 | 14d ago | which-electron-rg |
 | [Pdfkit](https://github.com/gianlu15/PDFkit) [[repo]](https://github.com/gianlu15/PDFkit) | 35.4.0 ⚠️ | 1y 7mo ago | which-electron-rg |
 | [Pdmaas Pro](https://www.yonsum.com/) | 29.4.6 ⚠️ | 2y 4mo ago | aur-depends |
 | [Pdmaner Final](https://github.com/mybolide/pdmaner-final-release) [[repo]](https://github.com/mybolide/pdmaner-final-release) | 13.1.7 ⚠️ | 5y 6mo ago | src-yarn-lock |
@@ -1286,7 +1286,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Reor](https://reorproject.org/) | 35.7.5 ⚠️ | 1y 4mo ago | aur-depends |
 | [Repath Studio](https://repath.studio/) | 45.6.2 | 9d ago | which-electron-rg |
 | [Replit](https://replit.com/desktop) | 46.0.0 ⚠️ |  | which-electron-rg |
-| [Replugged](https://github.com/replugged-org/replugged) [[repo]](https://github.com/replugged-org/replugged) | 19.1.9 ⚠️ | 4y 1mo ago | aur-depends |
+| [Replugged](https://github.com/replugged-org/replugged) [[repo]](https://github.com/replugged-org/replugged) *(unmaintained)* | 19.1.9 ⚠️ | 4y 1mo ago | aur-depends |
 | [Requestly](https://requestly.com/) | 43.8.4 | 1mo ago | which-electron-rg |
 | [Requesto](https://requesto.com.au/) | 42.7.0 ⚠️ | 5mo ago | aur-depends |
 | [Responsively App](https://responsively.app) [[repo]](https://github.com/responsively-org/responsively-app) | 44.12.1 | 14d ago | which-electron-rg |
@@ -1356,7 +1356,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Shuttle](https://github.com/ShuttleBrowser/Shuttle) [[repo]](https://github.com/ShuttleBrowser/Shuttle) *(unmaintained)* | 4.0.1 ⚠️ | 8y ago | src-package-lock |
 | [Shutu Client](https://shutu.cn) | 21.2.0 ⚠️ | 4y 2mo ago | which-electron-rg |
 | [SiYuan](https://b3log.org/siyuan/) [[repo]](https://github.com/siyuan-note/siyuan) | 44.11.5 | 29d ago | which-electron-rg |
-| [Signal](https://signal.org) [[repo]](https://github.com/signalapp/Signal-Desktop) | 45.4.1 | 29d ago | which-electron-rg |
+| [Signal](https://signal.org) [[repo]](https://github.com/signalapp/Signal-Desktop) | 45.8.0 | 1d ago | which-electron-rg |
 | [Siki](https://sikiapp.net) | 38.8.6 ⚠️ | 9mo ago | aur-depends |
 | [Silence Speedup](https://vincenzopadula.altervista.org/silence-speedup/) | 34.5.4 ⚠️ | 1y 7mo ago | which-electron-rg |
 | [Silex website builder](https://www.silex.me/) [[repo]](https://github.com/silexlabs/silex-desktop/) *(unmaintained)* | 10.1.5 ⚠️ | 6y 2mo ago | src-package-lock |
@@ -1376,7 +1376,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Simplexity AI](https://github.com/inulute/simplexity-ai-app) [[repo]](https://github.com/inulute/simplexity-ai-app) | 33.0.2 ⚠️ | 2y 2mo ago | which-electron-rg |
 | [Singland](https://github.com/net-breaker/sing-land) [[repo]](https://github.com/net-breaker/sing-land) | 23.3.13 ⚠️ | 3y 4mo ago | aur-depends |
 | [Sixgrid](https://github.com/SixGrid/sixgrid) [[repo]](https://github.com/SixGrid/sixgrid) | 28.2.0 ⚠️ | 2y 11mo ago | which-electron-rg |
-| [Slack](https://slack.com) | 45.6.0 | 15d ago | which-electron-rg |
+| [Slack](https://slack.com) | 45.6.0 | 16d ago | which-electron-rg |
 | [Slack On Keys](https://github.com/yakshaG/slack-on-keys) [[repo]](https://github.com/yakshaG/slack-on-keys) | 24.1.1 ⚠️ | 3y 8mo ago | which-electron-rg |
 | [Slacky](https://github.com/andirsun/Slacky) [[repo]](https://github.com/andirsun/Slacky) | 42.9.0 ⚠️ | 4mo ago | which-electron-rg |
 | [Slimevr Server](https://github.com/SlimeVR/SlimeVR-Server) [[repo]](https://github.com/SlimeVR/SlimeVR-Server) | 40.9.1 ⚠️ | 8mo ago | src-pnpm-lock |
@@ -1566,7 +1566,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Tunlookup](https://thephucit.github.io/tunlookup/) [[repo]](https://github.com/thephucit/tunlookup) | 33.2.1 ⚠️ | 2y 1mo ago | which-electron-rg |
 | [TurboWarp Desktop](https://desktop.turbowarp.org/) [[repo]](https://github.com/TurboWarp/desktop) | 43.8.4 | 1mo ago | which-electron-rg |
 | [Tusk](https://klaudiosinani.com/tusk/) [[repo]](https://github.com/klaudiosinani/tusk) | 4.2.2 ⚠️ | 7y 8mo ago | src-yarn-lock |
-| [Tuta (Tutanota)](https://tuta.com/download) | 45.4.1 | 29d ago | which-electron-rg |
+| [Tuta (Tutanota)](https://tuta.com/download) | 45.7.0 | 8d ago | which-electron-rg |
 | [Tuxedo Control Center](https://github.com/tuxedocomputers/tuxedo-control-center) [[repo]](https://github.com/tuxedocomputers/tuxedo-control-center) | 41.10.2 ⚠️ | 5mo ago | aur-depends |
 | [Twinkle Tray](https://twinkletray.com/) [[repo]](https://github.com/xanderfrangos/twinkle-tray) | 39.2.7 ⚠️ | 1y ago | src-package-lock |
 | [Typesense Dashboard](https://github.com/bfritscher/typesense-dashboard) [[repo]](https://github.com/bfritscher/typesense-dashboard) | 43.2.0 | 4mo ago | src-package-lock |
@@ -1735,7 +1735,7 @@ Apps with detected Electron version: 1808 / 1947 tracked (2052 known, 105 out of
 | [Zenvpn](https://zenvpn.net) | 25.9.8 ⚠️ | 3y ago | aur-depends |
 | [Zeplin](https://zeplin.io) | 43.4.1 | 4mo ago | which-electron-rg |
 | [Zerochess](https://github.com/OscarDavilaSampedro/zerochess) [[repo]](https://github.com/OscarDavilaSampedro/zerochess) | 27.3.11 ⚠️ | 2y 8mo ago | aur-depends |
-| [Zettlr](https://www.zettlr.com/) [[repo]](https://github.com/zettlr/zettlr) | 44.12.0 | 15d ago | which-electron-rg |
+| [Zettlr](https://www.zettlr.com/) [[repo]](https://github.com/zettlr/zettlr) | 44.12.0 | 16d ago | which-electron-rg |
 | [Zhiximind](https://www.zhixi.com) | 22.3.27 ⚠️ | 3y 2mo ago | which-electron-rg |
 | [Zima Linux Client](https://github.com/chicohaager/zima-linux-client) [[repo]](https://github.com/chicohaager/zima-linux-client) | 43.8.4 | 1mo ago | which-electron-rg |
 | [Znote](https://znote.io) [[repo]](https://github.com/alagrede/znote-app) | 36.9.5 ⚠️ | 1y 2mo ago | which-electron-rg |

@@ -4,6 +4,8 @@ website: https://github.com/4gray/iptvnator
 latest: v0.26.0
 src: https://github.com/4gray/iptvnator/archive/refs/tags/v0.26.0.zip
 downloads:
+- name: ffmpeg-6.1.6.tar.xz
+  url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/ffmpeg-6.1.6.tar.xz
 - name: iptvnator-0.26.0-linux-amd64.deb
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-linux-amd64.deb
 - name: iptvnator-0.26.0-linux-amd64.snap
@@ -46,6 +48,8 @@ downloads:
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-windows-x64-setup.exe
 - name: iptvnator-0.26.0-windows-x64-setup.exe.blockmap
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-windows-x64-setup.exe.blockmap
+- name: iptvnator-tv-shell-0.1.0-869f294.apk
+  url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-tv-shell-0.1.0-869f294.apk
 - name: iptvnator-tv-webos-0.26.0.ipk
   url: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-tv-webos-0.26.0.ipk
 - name: latest-linux-arm.yml
@@ -71,7 +75,7 @@ evidence:
   found_in: iptvnator-0.26.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 prefer: homebrew
 prefer_reason: cask iptvnator ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -82,8 +86,8 @@ emudhra:
   electron: 43.9.1
   source: https://github.com/4gray/iptvnator/releases/download/v0.26.0/iptvnator-0.26.0-mac-arm64.dmg
   found_in: iptvnator-0.26.0-mac-arm64.dmg
-  checked: '2026-12-11'
+  checked: '2026-12-18'
   checked_for: 43.9.1@v0.26.0
-we_checked: 3834f6ea9f3d
+we_checked: 6354ef897e5e
 aur:
 - iptvnator

@@ -13,56 +13,56 @@ additionalAUR:
 - bilibili-linux-git
 electron: 45.5.0
 method: which-electron-rg
-latest: v1.21.1-1
-src: https://github.com/msojocs/bilibili-linux/archive/refs/tags/v1.21.1-1.zip
+latest: v1.21.2-1
+src: https://github.com/msojocs/bilibili-linux/archive/refs/tags/v1.21.2-1.zip
 downloads:
-- name: bilibili-1.21.1-arm64.AppImage
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1-arm64.AppImage
-- name: bilibili-1.21.1-arm64.exe
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1-arm64.exe
-- name: bilibili-1.21.1-x64.exe
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1-x64.exe
-- name: bilibili-1.21.1-x86_64.AppImage
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1-x86_64.AppImage
-- name: bilibili-1.21.1.aarch64.rpm
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1.aarch64.rpm
-- name: bilibili-1.21.1.exe
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1.exe
-- name: bilibili-1.21.1.x86_64.rpm
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1.x86_64.rpm
-- name: bilibili-asar-v1.21.1-1.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-asar-v1.21.1-1.tar.gz
-- name: bilibili-v1.21.1-1-arm64.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-v1.21.1-1-arm64.tar.gz
-- name: bilibili-v1.21.1-1-loong64.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-v1.21.1-1-loong64.tar.gz
-- name: bilibili-v1.21.1-1-loongarch64.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-v1.21.1-1-loongarch64.tar.gz
-- name: bilibili-v1.21.1-1-x64.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-v1.21.1-1-x64.tar.gz
-- name: extensions-v1.21.1-1.tar.gz
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/extensions-v1.21.1-1.tar.gz
-- name: io.github.msojocs.bilibili_1.21.1-1_amd64.deb
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/io.github.msojocs.bilibili_1.21.1-1_amd64.deb
-- name: io.github.msojocs.bilibili_1.21.1-1_arm64.deb
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/io.github.msojocs.bilibili_1.21.1-1_arm64.deb
-- name: io.github.msojocs.bilibili_1.21.1-1_loong64.deb
-  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/io.github.msojocs.bilibili_1.21.1-1_loong64.deb
+- name: bilibili-1.21.2-arm64.AppImage
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2-arm64.AppImage
+- name: bilibili-1.21.2-arm64.exe
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2-arm64.exe
+- name: bilibili-1.21.2-x64.exe
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2-x64.exe
+- name: bilibili-1.21.2-x86_64.AppImage
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2-x86_64.AppImage
+- name: bilibili-1.21.2.aarch64.rpm
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2.aarch64.rpm
+- name: bilibili-1.21.2.exe
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2.exe
+- name: bilibili-1.21.2.x86_64.rpm
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2.x86_64.rpm
+- name: bilibili-asar-v1.21.2-1.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-asar-v1.21.2-1.tar.gz
+- name: bilibili-v1.21.2-1-arm64.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-v1.21.2-1-arm64.tar.gz
+- name: bilibili-v1.21.2-1-loong64.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-v1.21.2-1-loong64.tar.gz
+- name: bilibili-v1.21.2-1-loongarch64.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-v1.21.2-1-loongarch64.tar.gz
+- name: bilibili-v1.21.2-1-x64.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-v1.21.2-1-x64.tar.gz
+- name: extensions-v1.21.2-1.tar.gz
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/extensions-v1.21.2-1.tar.gz
+- name: io.github.msojocs.bilibili_1.21.2-1_amd64.deb
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/io.github.msojocs.bilibili_1.21.2-1_amd64.deb
+- name: io.github.msojocs.bilibili_1.21.2-1_arm64.deb
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/io.github.msojocs.bilibili_1.21.2-1_arm64.deb
+- name: io.github.msojocs.bilibili_1.21.2-1_loong64.deb
+  url: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/io.github.msojocs.bilibili_1.21.2-1_loong64.deb
 we_tried: we0:v1.17.9-1
 evidence:
   kind: binary
-  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1.aarch64.rpm
-  found_in: bilibili-1.21.1.aarch64.rpm
+  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2.aarch64.rpm
+  found_in: bilibili-1.21.2.aarch64.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.5.0
-  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.1-1/bilibili-1.21.1.aarch64.rpm
-  found_in: bilibili-1.21.1.aarch64.rpm
-  checked: '2026-12-13'
-  checked_for: 45.5.0@v1.21.1-1
-we_checked: bfdccac448b4
+  source: https://github.com/msojocs/bilibili-linux/releases/download/v1.21.2-1/bilibili-1.21.2.aarch64.rpm
+  found_in: bilibili-1.21.2.aarch64.rpm
+  checked: '2026-12-18'
+  checked_for: 45.5.0@v1.21.2-1
+we_checked: 49f912db26bc

@@ -19,7 +19,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 repository: https://github.com/Automattic/wp-desktop
-last_commit: '2026-12-08'
+last_commit: '2026-12-17'
 latest: v8.2.7
 src: https://github.com/Automattic/wp-desktop/archive/refs/tags/v8.2.7.zip
 downloads:

@@ -79,20 +79,20 @@ aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-12-15'
 aur_downloads:
-- url: https://raw.githubusercontent.com/altair-graphql/altair/v8.5.13/packages/altair-core/LICENSE
+- url: https://raw.githubusercontent.com/altair-graphql/altair/v8.5.15/packages/altair-core/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_arm64_linux.AppImage
-  name: altair_8.5.13_arm64_linux.AppImage
+- url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_arm64_linux.AppImage
+  name: altair_8.5.15_arm64_linux.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/altair-graphql/altair/releases/download/v8.5.13/altair_8.5.13_x86_64_linux.AppImage
-  name: altair_8.5.13_x86_64_linux.AppImage
+- url: https://github.com/altair-graphql/altair/releases/download/v8.5.15/altair_8.5.15_x86_64_linux.AppImage
+  name: altair_8.5.15_x86_64_linux.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  altair-bin: 8.5.13-1
+  altair-bin: 8.5.15-1
 emudhra:
   status: missing
   found: 0
@@ -100,6 +100,6 @@ emudhra:
   electron: 38.3.0
   source: https://github.com/imolorhe/altair/releases/download/v8.5.15/altair_8.5.15_arm64_mac.zip
   found_in: altair_8.5.15_arm64_mac.zip
-  checked: '2026-12-16'
+  checked: '2026-12-18'
   checked_for: 38.3.0@v8.5.15
-we_checked: 9eec8f0b0c8f
+we_checked: c7f684011964

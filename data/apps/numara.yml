@@ -12,20 +12,20 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://raw.githubusercontent.com/bornova/numara-calculator/v8.2.1/LICENSE
+- url: https://raw.githubusercontent.com/bornova/numara-calculator/v8.2.2/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://github.com/bornova/numara-calculator/releases/download/v8.2.1/Numara-8.2.1-arm64.deb
-  name: Numara-8.2.1-arm64.deb
+- url: https://github.com/bornova/numara-calculator/releases/download/v8.2.2/Numara-8.2.2-arm64.deb
+  name: Numara-8.2.2-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/bornova/numara-calculator/releases/download/v8.2.1/Numara-8.2.1-amd64.deb
-  name: Numara-8.2.1-amd64.deb
+- url: https://github.com/bornova/numara-calculator/releases/download/v8.2.2/Numara-8.2.2-amd64.deb
+  name: Numara-8.2.2-amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  numara-bin: 8.2.1-1
+  numara-bin: 8.2.2-1
 homebrew: numara
 brew_installs: 10
 emudhra:
@@ -35,6 +35,6 @@ emudhra:
   electron: 45.7.0
   source: https://github.com/bornova/numara-calculator/releases/download/v8.2.2/Numara-8.2.2-arm64.dmg
   found_in: Numara-8.2.2-arm64.dmg
-  checked: '2026-12-17'
+  checked: '2026-12-18'
   checked_for: 45.7.0@
-we_checked: 3fcc851b644b
+we_checked: 254ff0d67316

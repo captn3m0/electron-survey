@@ -34,7 +34,7 @@ evidence:
   source: https://github.com/wcpos/electron/releases/download/v2.0.9/woocommerce-pos-2.0.9-1.x86_64.rpm
   found_in: woocommerce-pos-2.0.9-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-11'
+last_commit: '2026-12-17'
 emudhra:
   status: blocked
   found: 8

@@ -8,17 +8,17 @@ name: Riot
 aur_votes: 10
 brew_installs: 1000
 repository_path: apps/desktop
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.6.1
-  source: https://packages.element.io/desktop/update/macos/Element-1.12.37-universal-mac.zip
-  found_in: Element-1.12.37-universal-mac.zip
-  checked: '2026-12-16'
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.38-universal-mac.zip
+  found_in: Element-1.12.38-universal-mac.zip
+  checked: '2026-12-18'
   checked_for: 45.6.1@
-we_checked: 6ee0e20e6699
+we_checked: 9e1a9e296caa
 src: https://github.com/element-hq/element-web/archive/refs/heads/develop.zip
 electron: 45.6.1
 method: which-electron-rg
@@ -26,11 +26,12 @@ electron_src: https://github.com/element-hq/element-web/archive/refs/heads/devel
 electron_src_commit: '2026-11-24'
 evidence:
   kind: binary
-  source: https://packages.element.io/desktop/update/macos/Element-1.12.37-universal-mac.zip
-  found_in: Element-1.12.37-universal-mac.zip
+  source: https://packages.element.io/desktop/update/macos/Element-1.12.38-universal-mac.zip
+  found_in: Element-1.12.38-universal-mac.zip
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask element ships the vendor's own macOS build, so its binary shows
   the Electron actually released
 pinned:
 - repository
+homepage: true

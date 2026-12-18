@@ -1,137 +1,133 @@
 id: dbgate
 repository: https://github.com/dbgate/dbgate
 website: https://dbgate.org
-latest: v7.3.7
-src: https://github.com/dbgate/dbgate/archive/refs/tags/v7.3.7.zip
+latest: v7.4.0
+src: https://github.com/dbgate/dbgate/archive/refs/tags/v7.4.0.zip
 downloads:
 - name: cloud-build.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/cloud-build.zip
-- name: dbgate-7.3.7-linux_amd64.deb
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_amd64.deb
-- name: dbgate-7.3.7-linux_arm64.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_arm64.AppImage
-- name: dbgate-7.3.7-linux_x64.tar.gz
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_x64.tar.gz
-- name: dbgate-7.3.7-linux_x86_64.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_x86_64.AppImage
-- name: dbgate-7.3.7-mac_arm64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_arm64.dmg
-- name: dbgate-7.3.7-mac_arm64.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_arm64.dmg.blockmap
-- name: dbgate-7.3.7-mac_arm64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_arm64.zip
-- name: dbgate-7.3.7-mac_arm64.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_arm64.zip.blockmap
-- name: dbgate-7.3.7-mac_universal.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg
-- name: dbgate-7.3.7-mac_universal.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg.blockmap
-- name: dbgate-7.3.7-mac_universal.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.zip
-- name: dbgate-7.3.7-mac_universal.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.zip.blockmap
-- name: dbgate-7.3.7-mac_x64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_x64.dmg
-- name: dbgate-7.3.7-mac_x64.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_x64.dmg.blockmap
-- name: dbgate-7.3.7-mac_x64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_x64.zip
-- name: dbgate-7.3.7-mac_x64.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_x64.zip.blockmap
-- name: dbgate-7.3.7-win.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win.exe
-- name: dbgate-7.3.7-win.exe.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win.exe.blockmap
-- name: dbgate-7.3.7-win_arm64.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_arm64.exe
-- name: dbgate-7.3.7-win_arm64.exe.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_arm64.exe.blockmap
-- name: dbgate-7.3.7-win_arm64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_arm64.zip
-- name: dbgate-7.3.7-win_x64.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.exe
-- name: dbgate-7.3.7-win_x64.exe.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.exe.blockmap
-- name: dbgate-7.3.7-win_x64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-win_x64.zip
-- name: dbgate-latest-arm64.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest-arm64.AppImage
-- name: dbgate-latest-arm64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest-arm64.dmg
-- name: dbgate-latest-x64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest-x64.dmg
-- name: dbgate-latest.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.AppImage
-- name: dbgate-latest.deb
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.deb
-- name: dbgate-latest.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.dmg
-- name: dbgate-latest.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.exe
-- name: dbgate-latest.snap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-latest.snap
-- name: dbgate-pad.xml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-pad.xml
-- name: dbgate-premium-7.3.7-linux_x86_64.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-linux_x86_64.AppImage
-- name: dbgate-premium-7.3.7-mac_arm64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_arm64.dmg
-- name: dbgate-premium-7.3.7-mac_arm64.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_arm64.dmg.blockmap
-- name: dbgate-premium-7.3.7-mac_arm64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_arm64.zip
-- name: dbgate-premium-7.3.7-mac_arm64.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_arm64.zip.blockmap
-- name: dbgate-premium-7.3.7-mac_universal.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_universal.dmg
-- name: dbgate-premium-7.3.7-mac_universal.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_universal.dmg.blockmap
-- name: dbgate-premium-7.3.7-mac_universal.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_universal.zip
-- name: dbgate-premium-7.3.7-mac_universal.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_universal.zip.blockmap
-- name: dbgate-premium-7.3.7-mac_x64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_x64.dmg
-- name: dbgate-premium-7.3.7-mac_x64.dmg.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_x64.dmg.blockmap
-- name: dbgate-premium-7.3.7-mac_x64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_x64.zip
-- name: dbgate-premium-7.3.7-mac_x64.zip.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-mac_x64.zip.blockmap
-- name: dbgate-premium-7.3.7-win_x64.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-win_x64.exe
-- name: dbgate-premium-7.3.7-win_x64.exe.blockmap
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-7.3.7-win_x64.exe.blockmap
-- name: dbgate-premium-latest-arm64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest-arm64.dmg
-- name: dbgate-premium-latest-x64.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest-x64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/cloud-build.zip
+- name: dbgate-premium-7.4.0-linux_x86_64.AppImage
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-linux_x86_64.AppImage
 - name: dbgate-premium-latest.AppImage
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest.AppImage
-- name: dbgate-premium-latest.dmg
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest.dmg
-- name: dbgate-premium-latest.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-premium-latest.exe
-- name: dbgate-windows-latest-arm64.exe
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-windows-latest-arm64.exe
-- name: dbgate-windows-latest-arm64.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-windows-latest-arm64.zip
-- name: dbgate-windows-latest.zip
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-windows-latest.zip
-- name: latest-linux-arm64.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/latest-linux-arm64.yml
-- name: latest-linux.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/latest-linux.yml
-- name: latest-mac.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/latest-mac.yml
-- name: latest.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/latest.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest.AppImage
 - name: premium-linux.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/premium-linux.yml
-- name: premium-mac.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/premium-mac.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/premium-linux.yml
+- name: dbgate-7.4.0-linux_arm64.AppImage
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-linux_arm64.AppImage
+- name: dbgate-7.4.0-linux_amd64.deb
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-linux_amd64.deb
+- name: dbgate-7.4.0-linux_x64.tar.gz
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-linux_x64.tar.gz
+- name: dbgate-7.4.0-linux_x86_64.AppImage
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-linux_x86_64.AppImage
+- name: latest-linux-arm64.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/latest-linux-arm64.yml
+- name: dbgate-latest.AppImage
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest.AppImage
+- name: dbgate-latest.snap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest.snap
+- name: dbgate-latest-arm64.AppImage
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest-arm64.AppImage
+- name: latest-linux.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/latest-linux.yml
+- name: dbgate-latest.deb
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest.deb
+- name: dbgate-premium-7.4.0-win_x64.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-win_x64.exe
+- name: dbgate-premium-7.4.0-win_x64.exe.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-win_x64.exe.blockmap
 - name: premium.yml
-  url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/premium.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/premium.yml
+- name: dbgate-premium-latest.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest.exe
+- name: dbgate-7.4.0-win.exe.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win.exe.blockmap
+- name: dbgate-7.4.0-win_x64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_x64.zip
+- name: dbgate-7.4.0-win_arm64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_arm64.zip
+- name: latest.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/latest.yml
+- name: dbgate-latest.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest.exe
+- name: dbgate-7.4.0-win_arm64.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_arm64.exe
+- name: dbgate-7.4.0-win_x64.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_x64.exe
+- name: dbgate-windows-latest-arm64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-windows-latest-arm64.zip
+- name: dbgate-windows-latest-arm64.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-windows-latest-arm64.exe
+- name: dbgate-7.4.0-win_arm64.exe.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_arm64.exe.blockmap
+- name: dbgate-pad.xml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-pad.xml
+- name: dbgate-windows-latest.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-windows-latest.zip
+- name: dbgate-7.4.0-win_x64.exe.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win_x64.exe.blockmap
+- name: dbgate-7.4.0-win.exe
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-win.exe
+- name: dbgate-premium-7.4.0-mac_arm64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_arm64.dmg
+- name: dbgate-premium-7.4.0-mac_arm64.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_arm64.dmg.blockmap
+- name: dbgate-premium-7.4.0-mac_universal.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_universal.dmg
+- name: dbgate-premium-7.4.0-mac_arm64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_arm64.zip
+- name: dbgate-premium-7.4.0-mac_arm64.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_arm64.zip.blockmap
+- name: dbgate-premium-7.4.0-mac_universal.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_universal.dmg.blockmap
+- name: dbgate-premium-7.4.0-mac_universal.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_universal.zip
+- name: dbgate-premium-7.4.0-mac_universal.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_universal.zip.blockmap
+- name: dbgate-premium-7.4.0-mac_x64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_x64.dmg
+- name: dbgate-premium-7.4.0-mac_x64.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_x64.dmg.blockmap
+- name: dbgate-premium-7.4.0-mac_x64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_x64.zip
+- name: premium-mac.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/premium-mac.yml
+- name: dbgate-premium-latest-arm64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest-arm64.dmg
+- name: dbgate-premium-latest.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest.dmg
+- name: dbgate-premium-latest-x64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-latest-x64.dmg
+- name: dbgate-premium-7.4.0-mac_x64.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-premium-7.4.0-mac_x64.zip.blockmap
+- name: dbgate-7.4.0-mac_arm64.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_arm64.dmg.blockmap
+- name: dbgate-7.4.0-mac_arm64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_arm64.zip
+- name: latest-mac.yml
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/latest-mac.yml
+- name: dbgate-7.4.0-mac_x64.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_x64.dmg.blockmap
+- name: dbgate-7.4.0-mac_arm64.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_arm64.zip.blockmap
+- name: dbgate-latest.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest.dmg
+- name: dbgate-7.4.0-mac_x64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_x64.dmg
+- name: dbgate-7.4.0-mac_universal.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg
+- name: dbgate-7.4.0-mac_universal.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.zip
+- name: dbgate-latest-arm64.dmg
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-latest-arm64.dmg
+- name: dbgate-7.4.0-mac_universal.dmg.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg.blockmap
+- name: dbgate-7.4.0-mac_x64.zip
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_x64.zip
+- name: dbgate-7.4.0-mac_x64.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_x64.zip.blockmap
+- name: dbgate-7.4.0-mac_universal.zip.blockmap
+  url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.zip.blockmap
 electron: 44.7.2
 method: which-electron-rg
 aur:
@@ -147,18 +143,18 @@ packages:
 electron_src: https://github.com/dbgate/dbgate/archive/refs/tags/v7.3.7.zip
 evidence:
   kind: binary
-  source: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg
-  found_in: dbgate-7.3.7-mac_universal.dmg
+  source: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg
+  found_in: dbgate-7.4.0-mac_universal.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 aur_downloads:
-- url: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-linux_amd64.deb
-  name: dbgate-7.3.7-linux_amd64.deb
+- url: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-linux_amd64.deb
+  name: dbgate-7.4.0-linux_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/dbgate/dbgate/v7.3.7/LICENSE
+- url: https://raw.githubusercontent.com/dbgate/dbgate/v7.4.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
@@ -167,14 +163,14 @@ prefer: homebrew
 prefer_reason: cask dbgate ships the vendor's own macOS build, so its binary shows
   the Electron actually released
 aur_bin_versions:
-  dbgate-bin: 7.3.7-1
+  dbgate-bin: 7.4.0-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 44.7.2
-  source: https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg
-  found_in: dbgate-7.3.7-mac_universal.dmg
-  checked: '2026-12-03'
-  checked_for: 44.7.2@v7.3.7
-we_checked: ecd803275ebf
+  source: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg
+  found_in: dbgate-7.4.0-mac_universal.dmg
+  checked: '2026-12-18'
+  checked_for: 44.7.2@v7.4.0
+we_checked: af0980d08171

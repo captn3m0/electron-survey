@@ -58,30 +58,30 @@ latest: v1.14.3
 src: https://github.com/oxen-io/session-desktop/archive/refs/tags/v1.14.3.zip
 evidence:
   kind: binary
-  source: https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-mac-arm64-1.19.0.dmg
-  found_in: session-desktop-mac-arm64-1.19.0.dmg
+  source: https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-mac-arm64-1.19.1.dmg
+  found_in: session-desktop-mac-arm64-1.19.1.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 1000
 last_commit: '2025-03-20'
 aur_downloads:
-- url: https://github.com/session-foundation/session-desktop/releases/download/v1.18.5/session-desktop-linux-amd64-1.18.5.deb
-  name: session-desktop-linux-amd64-1.18.5.deb
+- url: https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-linux-amd64-1.19.1.deb
+  name: session-desktop-linux-amd64-1.19.1.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  session-desktop-bin: 1.18.5-1
+  session-desktop-bin: 1.19.1-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 40.0.0
-  source: https://github.com/session-foundation/session-desktop/releases/download/v1.19.0/session-desktop-mac-arm64-1.19.0.dmg
-  found_in: session-desktop-mac-arm64-1.19.0.dmg
-  checked: '2026-12-16'
+  source: https://github.com/session-foundation/session-desktop/releases/download/v1.19.1/session-desktop-mac-arm64-1.19.1.dmg
+  found_in: session-desktop-mac-arm64-1.19.1.dmg
+  checked: '2026-12-18'
   checked_for: 40.0.0@v1.14.3
-we_checked: 6b96b664f397
+we_checked: f7f7fc7a0168
 unmaintained: true
 unmaintained_reason: repository archived upstream
 unmaintained_source: https://github.com/oxen-io/session-desktop

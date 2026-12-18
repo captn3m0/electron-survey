@@ -17,8 +17,8 @@ downloads:
   version: 0.1.110
 evidence:
   kind: binary
-  source: https://github.com/getpaseo/paseo/releases/download/v0.21.5/Paseo-0.21.5-arm64.dmg
-  found_in: Paseo-0.21.5-arm64.dmg
+  source: https://github.com/getpaseo/paseo/releases/download/v0.21.6/Paseo-0.21.6-arm64.dmg
+  found_in: Paseo-0.21.6-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 10000
@@ -28,8 +28,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.12.2
-  source: https://github.com/getpaseo/paseo/releases/download/v0.21.5/Paseo-0.21.5-arm64.dmg
-  found_in: Paseo-0.21.5-arm64.dmg
-  checked: '2026-12-16'
+  source: https://github.com/getpaseo/paseo/releases/download/v0.21.6/Paseo-0.21.6-arm64.dmg
+  found_in: Paseo-0.21.6-arm64.dmg
+  checked: '2026-12-18'
   checked_for: 44.12.2@
-we_checked: 0504a3d6fe11
+we_checked: 9dbfb5c2d56e

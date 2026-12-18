@@ -18,3 +18,7 @@ evidence:
   signal: depends on electron19; reported as the newest 19.x release (19.1.9)
 aur_votes: 1
 last_commit: '2026-12-09'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/replugged-org/replugged
+unmaintained_checked: '2026-12-18'

@@ -31,6 +31,6 @@ emudhra:
   electron: 40.8.5
   source: https://github.com/Beaver-Notes/Beaver-Notes/releases/download/4.4.0/Beaver-notes-4.4.0-universal.dmg
   found_in: Beaver-notes-4.4.0-universal.dmg
-  checked: '2026-12-03'
+  checked: '2026-12-18'
   checked_for: 40.8.5@
-we_checked: 3bf5e6ecbf97
+we_checked: 1d1290106754

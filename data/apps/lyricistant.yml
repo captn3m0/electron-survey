@@ -7,27 +7,27 @@ electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
+- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_arm64.AppImage
   name: lyricistant-linux_arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_x86_64.AppImage
+- url: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_x86_64.AppImage
   name: lyricistant-linux_x86_64.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  lyricistant-bin: 3.5.1-1
+  lyricistant-bin: 3.5.2-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.7.0
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.1/lyricistant-linux_arm64.AppImage
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
-  checked: '2026-12-16'
+  checked: '2026-12-18'
   checked_for: 45.7.0@
-we_checked: dec77881ba6a
+we_checked: 8887f41a3946

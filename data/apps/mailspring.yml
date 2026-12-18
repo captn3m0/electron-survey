@@ -60,16 +60,16 @@ aur_votes: 100
 brew_installs: 100
 last_commit: '2026-12-17'
 aur_downloads:
-- url: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/mailspring-1.26.2-0.1.aarch64.rpm
-  name: mailspring-1.26.2-0.1.aarch64.rpm
+- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-arm64.deb
+  name: mailspring-2.0.2-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Foundry376/Mailspring/releases/download/1.26.2/mailspring-1.26.2-0.1.x86_64.rpm
-  name: mailspring-1.26.2-0.1.x86_64.rpm
+- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-amd64.deb
+  name: mailspring-2.0.2-amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  mailspring-bin: 1.26.2-1
+  mailspring-bin: 2.0.2-1
 emudhra:
   status: blocked
   found: 8
@@ -77,6 +77,6 @@ emudhra:
   electron: 45.6.1
   source: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring-AppleSilicon.zip
   found_in: Mailspring-AppleSilicon.zip
-  checked: '2026-12-16'
+  checked: '2026-12-18'
   checked_for: 45.6.1@2.0.2
-we_checked: 7a2f5e724de6
+we_checked: aae6cac6152e

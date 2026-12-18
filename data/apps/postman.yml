@@ -83,9 +83,9 @@ emudhra:
   electron: 38.8.6
   source: https://dl.pstmn.io/download/version/12.40.4/linux64
   found_in: linux64
-  checked: '2026-12-17'
+  checked: '2026-12-18'
   checked_for: 38.8.6@
-we_checked: c49f6178e7ef
+we_checked: 22177c609da3
 prefer: homebrew
 prefer_reason: cask postman ships the vendor's own macOS build; the AUR Electron dependency
   was an older major

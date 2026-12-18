@@ -23,25 +23,25 @@ downloads:
   url: https://github.com/TaratorMusic/TaratorMusic/releases/download/1.10.0/TaratorMusic.exe
 evidence:
   kind: binary
-  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
+  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.10.0/TaratorMusic.AppImage
   found_in: TaratorMusic.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 last_commit: '2026-12-16'
 aur_downloads:
-- url: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
+- url: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.10.0/TaratorMusic.AppImage
   name: TaratorMusic.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  taratormusic-bin: 1.9.9-1
+  taratormusic-bin: 1.10.0-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 40.10.6
-  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.9.9/TaratorMusic.AppImage
+  source: https://github.com/Victiniiiii/TaratorMusic/releases/download/1.10.0/TaratorMusic.AppImage
   found_in: TaratorMusic.AppImage
-  checked: '2026-12-16'
+  checked: '2026-12-18'
   checked_for: 40.10.6@1.10.0
-we_checked: b45f8bdf8dd8
+we_checked: 26dedc2dc77f

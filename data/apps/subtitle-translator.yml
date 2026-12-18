@@ -10,28 +10,28 @@ latest: 2.2.0
 src: https://github.com/gnehs/subtitle-translator-electron/archive/refs/tags/2.2.0.zip
 downloads:
 - name: subtitle-translator_2.2.0.dmg
-  url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/subtitle-translator_2.2.0.dmg
+  url: https://github.com/gnehs/subtitle-translator/releases/download/2.2.0/subtitle-translator_2.2.0.dmg
 - name: subtitle-translator_2.2.0.exe
-  url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/subtitle-translator_2.2.0.exe
+  url: https://github.com/gnehs/subtitle-translator/releases/download/2.2.0/subtitle-translator_2.2.0.exe
 - name: Subtitle.Translator-2.2.0.AppImage
-  url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/Subtitle.Translator-2.2.0.AppImage
+  url: https://github.com/gnehs/subtitle-translator/releases/download/2.2.0/Subtitle.Translator-2.2.0.AppImage
 evidence:
   kind: binary
   source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/Subtitle.Translator-2.2.0.AppImage
   found_in: Subtitle.Translator-2.2.0.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-16'
+last_commit: '2026-12-17'
 aur_downloads:
-- url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.1.0/Subtitle.Translator-2.0.2.AppImage
-  name: Subtitle.Translator-2.0.2.AppImage
+- url: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/Subtitle.Translator-2.2.0.AppImage
+  name: Subtitle.Translator-2.2.0.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/gnehs/subtitle-translator-electron/2.1.0/LICENSE
+- url: https://raw.githubusercontent.com/gnehs/subtitle-translator-electron/2.2.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  subtitle-translator-electron-bin: 2.1.0-1
+  subtitle-translator-electron-bin: 2.2.0-1
 emudhra:
   status: missing
   found: 0
@@ -39,6 +39,6 @@ emudhra:
   electron: 43.2.0
   source: https://github.com/gnehs/subtitle-translator-electron/releases/download/2.2.0/Subtitle.Translator-2.2.0.AppImage
   found_in: Subtitle.Translator-2.2.0.AppImage
-  checked: '2026-12-17'
+  checked: '2026-12-18'
   checked_for: 43.2.0@2.2.0
-we_checked: 9f10cede1eba
+we_checked: 11678e1363b9

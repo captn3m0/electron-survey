@@ -4,70 +4,70 @@ website: https://github.com/enzomtpYT/Pawtop
 repository: https://github.com/enzomtpYT/Pawtop
 aur:
 - pawtop
-electron: 45.3.2
+electron: 45.6.1
 method: which-electron-rg
-latest: v3.3.4
-src: https://github.com/enzomtpYT/Pawtop/archive/refs/tags/v3.3.4.zip
+latest: v3.3.6
+src: https://github.com/enzomtpYT/Pawtop/archive/refs/tags/v3.3.6.zip
 downloads:
 - name: io.github.enzomtpyt.pawtop.metainfo.xml
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/io.github.enzomtpyt.pawtop.metainfo.xml
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/io.github.enzomtpyt.pawtop.metainfo.xml
 - name: latest-linux-arm64.yml
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/latest-linux-arm64.yml
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/latest-linux.yml
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/latest-mac.yml
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/latest.yml
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/latest.yml
 - name: node_modules-arm64.tar.gz
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/node_modules-arm64.tar.gz
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/node_modules-arm64.tar.gz
 - name: node_modules-x64.tar.gz
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/node_modules-x64.tar.gz
-- name: Pawtop-3.3.4-arm64-win.zip
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-arm64-win.zip
-- name: Pawtop-3.3.4-arm64.AppImage
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-arm64.AppImage
-- name: pawtop-3.3.4-arm64.tar.gz
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4-arm64.tar.gz
-- name: Pawtop-3.3.4-universal-mac.zip
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-universal-mac.zip
-- name: Pawtop-3.3.4-universal-mac.zip.blockmap
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-universal-mac.zip.blockmap
-- name: Pawtop-3.3.4-universal.dmg
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-universal.dmg
-- name: Pawtop-3.3.4-universal.dmg.blockmap
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-universal.dmg.blockmap
-- name: Pawtop-3.3.4-win.zip
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4-win.zip
-- name: pawtop-3.3.4.aarch64.rpm
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.aarch64.rpm
-- name: Pawtop-3.3.4.AppImage
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-3.3.4.AppImage
-- name: pawtop-3.3.4.tar.gz
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.tar.gz
-- name: pawtop-3.3.4.x86_64.rpm
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.x86_64.rpm
-- name: Pawtop-Setup-3.3.4.exe
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-Setup-3.3.4.exe
-- name: Pawtop-Setup-3.3.4.exe.blockmap
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/Pawtop-Setup-3.3.4.exe.blockmap
-- name: pawtop_3.3.4_amd64.deb
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop_3.3.4_amd64.deb
-- name: pawtop_3.3.4_arm64.deb
-  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop_3.3.4_arm64.deb
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/node_modules-x64.tar.gz
+- name: Pawtop-3.3.6-arm64-win.zip
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-arm64-win.zip
+- name: Pawtop-3.3.6-arm64.AppImage
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-arm64.AppImage
+- name: pawtop-3.3.6-arm64.tar.gz
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6-arm64.tar.gz
+- name: Pawtop-3.3.6-universal-mac.zip
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-universal-mac.zip
+- name: Pawtop-3.3.6-universal-mac.zip.blockmap
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-universal-mac.zip.blockmap
+- name: Pawtop-3.3.6-universal.dmg
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-universal.dmg
+- name: Pawtop-3.3.6-universal.dmg.blockmap
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-universal.dmg.blockmap
+- name: Pawtop-3.3.6-win.zip
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6-win.zip
+- name: pawtop-3.3.6.aarch64.rpm
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6.aarch64.rpm
+- name: Pawtop-3.3.6.AppImage
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-3.3.6.AppImage
+- name: pawtop-3.3.6.tar.gz
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6.tar.gz
+- name: pawtop-3.3.6.x86_64.rpm
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6.x86_64.rpm
+- name: Pawtop-Setup-3.3.6.exe
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-Setup-3.3.6.exe
+- name: Pawtop-Setup-3.3.6.exe.blockmap
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/Pawtop-Setup-3.3.6.exe.blockmap
+- name: pawtop_3.3.6_amd64.deb
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop_3.3.6_amd64.deb
+- name: pawtop_3.3.6_arm64.deb
+  url: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop_3.3.6_arm64.deb
 evidence:
   kind: binary
-  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.aarch64.rpm
-  found_in: pawtop-3.3.4.aarch64.rpm
+  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6.aarch64.rpm
+  found_in: pawtop-3.3.6.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-05'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.3.2
-  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.4/pawtop-3.3.4.aarch64.rpm
-  found_in: pawtop-3.3.4.aarch64.rpm
-  checked: '2026-12-11'
-  checked_for: 45.3.2@v3.3.4
-we_checked: fb4b5c1ac290
+  electron: 45.6.1
+  source: https://github.com/enzomtpYT/Pawtop/releases/download/v3.3.6/pawtop-3.3.6.aarch64.rpm
+  found_in: pawtop-3.3.6.aarch64.rpm
+  checked: '2026-12-18'
+  checked_for: 45.6.1@v3.3.6
+we_checked: ecf2e80a9226
