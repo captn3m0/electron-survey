@@ -131,27 +131,27 @@ latest: desktop-v2026.11.2
 src: https://github.com/bitwarden/clients/archive/refs/tags/desktop-v2026.11.2.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-18'
+last_commit: '2026-12-19'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal.dmg
   found_in: bit-Bitwarden-2026.11.2-universal.dmg
   signal: which-electron rg signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/bitwarden/clients/refs/tags/desktop-v2026.11.1/LICENSE_BITWARDEN.txt
+- url: https://raw.githubusercontent.com/bitwarden/clients/refs/tags/desktop-v2026.11.2/LICENSE_BITWARDEN.txt
   name: LICENSE_BITWARDEN.txt
   arch: any
   source: aur-bin
-- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-Bitwarden-2026.11.1-amd64.deb
-  name: bit-Bitwarden-2026.11.1-amd64.deb
+- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-amd64.deb
+  name: bit-Bitwarden-2026.11.2-amd64.deb
   arch: x86_64
   source: aur-bin
-- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.1/bit-bitwarden_2026.11.1_arm64.tar.gz
-  name: bit-bitwarden_2026.11.1_arm64.tar.gz
+- url: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-bitwarden_2026.11.2_arm64.tar.gz
+  name: bit-bitwarden_2026.11.2_arm64.tar.gz
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  bitwarden-bin: 2026.11.1-1
+  bitwarden-bin: 2026.11.2-1
 we_checked: f24f1b643d14
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows

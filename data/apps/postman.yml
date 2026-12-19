@@ -48,11 +48,11 @@ homepage: true
 aur_votes: 100
 brew_installs: 100000
 aur_downloads:
-- url: https://dl.pstmn.io/download/version/12.40.4/linux64
+- url: https://dl.pstmn.io/download/version/12.41.3/linux64
   name: linux64
   arch: x86_64
   source: aur-bin
-- url: https://dl.pstmn.io/download/version/12.40.4/linux_arm64
+- url: https://dl.pstmn.io/download/version/12.41.3/linux_arm64
   name: linux_arm64
   arch: aarch64
   source: aur-bin
@@ -90,7 +90,7 @@ prefer: homebrew
 prefer_reason: cask postman ships the vendor's own macOS build; the AUR Electron dependency
   was an older major
 aur_bin_versions:
-  postman-bin: 12.40.4-1
+  postman-bin: 12.41.3-1
   postman-electron-bin: 11.10.0-1
   postman-live-bin: 12.7.5-1
   postman9-bin: 9.31.32-1

@@ -11,8 +11,8 @@ evidence:
   source: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
   found_in: KliveIdeSetup-0.70.0-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-14'
-src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.70.0.zip
+last_commit: '2026-12-18'
+src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.71.0.zip
 aur_downloads:
 - url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.70.0/LICENSE
   name: LICENSE
@@ -26,28 +26,28 @@ aur_downloads:
   name: KliveIdeSetup-0.70.0-x86_64.AppImage
   arch: x86_64
   source: aur-bin
-latest: v0.70.0
+latest: v0.71.0
 downloads:
-- name: KliveIde-Portable-0.70.0-x64.zip
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIde-Portable-0.70.0-x64.zip
-  checksum: d92a2e145e68ea91b3730168a412f34c9b89aaebe45f5f2839ec38455926dcb0
-- name: KliveIdeSetup-0.70.0-arm64.AppImage
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
-  checksum: 647a362e960b541cfefb6d92cf78115e13eaf7f7a8704ac593810d0a7418b84c
-- name: KliveIdeSetup-0.70.0-arm64.pkg
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.pkg
-  checksum: a5658ff429c6183d2ef118ba4cb93db04ec1e63e27b8a546029507efbfa5f6e4
-- name: KliveIdeSetup-0.70.0-x64.exe
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-x64.exe
-  checksum: ccd448330b31e09b2af843cfa31795d985ebdb73c789c1ba4e98e49d2c4a5251
-- name: KliveIdeSetup-0.70.0-x64.pkg
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-x64.pkg
-  checksum: c0c3c01fec7b50a970c05767635ccc4146257257dab9161630f897d4a42ad06c
-- name: KliveIdeSetup-0.70.0-x86_64.AppImage
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-x86_64.AppImage
-  checksum: fed9caf82d7e539d2b70069b028a735278249401031842d017d237e8a3715cd6
+- name: KliveIde-Portable-0.71.0-x64.zip
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIde-Portable-0.71.0-x64.zip
+  checksum: 507587093d858a98c7b1354c0c694ba2f1da8be344cfc8a16e4f0bcdbad0de60
+- name: KliveIdeSetup-0.71.0-arm64.AppImage
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIdeSetup-0.71.0-arm64.AppImage
+  checksum: 35491d717a20cf893b306171d4030778fa79d32dcb44b5f5a38e3a4a49194b56
+- name: KliveIdeSetup-0.71.0-arm64.pkg
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIdeSetup-0.71.0-arm64.pkg
+  checksum: 92b81fadb7c329bc0d03896065916a14bf1c5ef40d55c478c47dc59e0b267b40
+- name: KliveIdeSetup-0.71.0-x64.exe
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIdeSetup-0.71.0-x64.exe
+  checksum: 679d939da8ae8f9e246f482cdd2533f53647cae861952a681d07459c11b195c5
+- name: KliveIdeSetup-0.71.0-x64.pkg
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIdeSetup-0.71.0-x64.pkg
+  checksum: e8077577cf576d71686da6816dd336893877d1d0c29daad07a7a24d3ac645d76
+- name: KliveIdeSetup-0.71.0-x86_64.AppImage
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/KliveIdeSetup-0.71.0-x86_64.AppImage
+  checksum: f28b6d7df0228e668485e260bc8a1edde19e7a48a553e8263476c7c2e2820416
 - name: SHA256SUMS.txt
-  url: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/SHA256SUMS.txt
+  url: https://github.com/Dotneteer/kliveide/releases/download/v0.71.0/SHA256SUMS.txt
 aur_bin_versions:
   klive-ide-bin: 0.70.0-1
 emudhra:

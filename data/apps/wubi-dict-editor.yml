@@ -6,31 +6,31 @@ aur:
 - wubi-dict-editor
 electron: 28.3.3
 method: which-electron-rg
-latest: v1.5.3
-src: https://github.com/KyleBing/wubi-dict-editor/archive/refs/tags/v1.5.3.zip
+latest: v1.5.4
+src: https://github.com/KyleBing/wubi-dict-editor/archive/refs/tags/v1.5.4.zip
 downloads:
-- name: -darwin-arm64-1.5.3.zip
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/-darwin-arm64-1.5.3.zip
-- name: -darwin-x64-1.5.3.zip
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/-darwin-x64-1.5.3.zip
-- name: -linux-x64-1.5.3.zip
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/-linux-x64-1.5.3.zip
+- name: -darwin-arm64-1.5.4.zip
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/-darwin-arm64-1.5.4.zip
+- name: -darwin-x64-1.5.4.zip
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/-darwin-x64-1.5.4.zip
+- name: -linux-x64-1.5.4.zip
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/-linux-x64-1.5.4.zip
 - name: -Setup.exe
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/-Setup.exe
-- name: -win32-x64-1.5.3.zip
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/-win32-x64-1.5.3.zip
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/-Setup.exe
+- name: -win32-x64-1.5.4.zip
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/-win32-x64-1.5.4.zip
 - name: RELEASES
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/RELEASES
-- name: wubi-dict-editor_1.5.3_amd64.deb
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/wubi-dict-editor_1.5.3_amd64.deb
-- name: WubiDictEditor-1.5.3-full.nupkg
-  url: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/WubiDictEditor-1.5.3-full.nupkg
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/RELEASES
+- name: wubi-dict-editor_1.5.4_amd64.deb
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/wubi-dict-editor_1.5.4_amd64.deb
+- name: WubiDictEditor-1.5.4-full.nupkg
+  url: https://github.com/KyleBing/wubi-dict-editor/releases/download/v1.5.4/WubiDictEditor-1.5.4-full.nupkg
 evidence:
   kind: binary
   source: https://github.com/magenta-maple/wubi-dict-editor/releases/download/v1.5.3/wubi-dict-editor_1.5.3_amd64.deb
   found_in: wubi-dict-editor_1.5.3_amd64.deb
   signal: which-electron rg signal
-last_commit: '2026-12-08'
+last_commit: '2026-12-19'
 emudhra:
   status: missing
   found: 0
@@ -41,3 +41,7 @@ emudhra:
   checked: '2026-12-13'
   checked_for: 28.3.3@v1.5.3
 we_checked: d41f78225ea4
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/KyleBing/wubi-dict-editor
+unmaintained_checked: '2026-12-19'

@@ -13,16 +13,16 @@ evidence:
   found_in: dashplayer_6.32.1_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.32.1/dashplayer_6.32.1_amd64.deb
-  name: dashplayer_6.32.1_amd64.deb
+- url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.33.0/dashplayer_6.33.0_amd64.deb
+  name: dashplayer_6.33.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v6.32.1/LICENSE
+- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v6.33.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  dash-player-bin: 6.32.1-1
+  dash-player-bin: 6.33.0-1
 emudhra:
   status: blocked
   found: 8

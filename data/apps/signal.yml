@@ -1,8 +1,8 @@
 id: signal
 repository: https://github.com/signalapp/Signal-Desktop
 website: https://signal.org
-latest: v8.39.1
-src: https://github.com/signalapp/Signal-Desktop/archive/refs/tags/v8.39.1.zip
+latest: v8.39.3
+src: https://github.com/signalapp/Signal-Desktop/archive/refs/tags/v8.39.3.zip
 electron: 45.8.0
 method: which-electron-rg
 aur:
@@ -41,7 +41,7 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-12-17'
+last_commit: '2026-12-18'
 prefer: homebrew
 prefer_reason: cask signal ships the vendor's own macOS build, so its binary shows
   the Electron actually released

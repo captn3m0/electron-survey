@@ -58,7 +58,7 @@ evidence:
 homepage: true
 aur_votes: 100
 brew_installs: 100
-last_commit: '2026-12-17'
+last_commit: '2026-12-18'
 aur_downloads:
 - url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-arm64.deb
   name: mailspring-2.0.2-arm64.deb

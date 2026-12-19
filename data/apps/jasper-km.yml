@@ -6,31 +6,31 @@ aur:
 - jasper-km-bin
 electron: 45.6.1
 method: which-electron-rg
-latest: v1.3.18
-src: https://github.com/cjmalloy/jasper-app/archive/refs/tags/v1.3.18.zip
+latest: v1.3.20
+src: https://github.com/cjmalloy/jasper-app/archive/refs/tags/v1.3.20.zip
 downloads:
 - name: builder-debug.yml
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/builder-debug.yml
-- name: Jasper-1.3.18-arm64.dmg
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18-arm64.dmg
-- name: Jasper-1.3.18-arm64.dmg.blockmap
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18-arm64.dmg.blockmap
-- name: Jasper-1.3.18.AppImage
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
-- name: Jasper-1.3.18.dmg
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.dmg
-- name: Jasper-1.3.18.dmg.blockmap
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.dmg.blockmap
-- name: Jasper.Setup.1.3.18.exe
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper.Setup.1.3.18.exe
-- name: Jasper.Setup.1.3.18.exe.blockmap
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper.Setup.1.3.18.exe.blockmap
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/builder-debug.yml
+- name: Jasper-1.3.20-arm64.dmg
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20-arm64.dmg
+- name: Jasper-1.3.20-arm64.dmg.blockmap
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20-arm64.dmg.blockmap
+- name: Jasper-1.3.20.AppImage
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.AppImage
+- name: Jasper-1.3.20.dmg
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.dmg
+- name: Jasper-1.3.20.dmg.blockmap
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.dmg.blockmap
+- name: Jasper.Setup.1.3.20.exe
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper.Setup.1.3.20.exe
+- name: Jasper.Setup.1.3.20.exe.blockmap
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper.Setup.1.3.20.exe.blockmap
 - name: latest-linux.yml
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/latest-linux.yml
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/latest-mac.yml
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/latest.yml
+  url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/latest.yml
 evidence:
   kind: binary
   source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
@@ -38,16 +38,16 @@ evidence:
   signal: which-electron rg signal
 last_commit: '2026-12-18'
 aur_downloads:
-- url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.18/Jasper-1.3.18.AppImage
+- url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.19/Jasper-1.3.18.AppImage
   name: Jasper-1.3.18.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/cjmalloy/jasper-app/v1.3.18/LICENSE
+- url: https://raw.githubusercontent.com/cjmalloy/jasper-app/v1.3.19/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  jasper-km-bin: 1.3.18-1
+  jasper-km-bin: 1.3.19-1
 emudhra:
   status: blocked
   found: 8

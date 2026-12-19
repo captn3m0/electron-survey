@@ -58,8 +58,8 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 aur_downloads:
-- url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
-  name: cursor_3.35.4_amd64.deb
+- url: https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/deb/amd64/deb/cursor_3.35.11_amd64.deb
+  name: cursor_3.35.11_amd64.deb
   arch: any
   source: aur-bin
 - url: https://gitlab.archlinux.org/archlinux/packaging/packages/code/-/raw/main/code.sh
@@ -70,13 +70,13 @@ aur_downloads:
   name: code.mjs
   arch: any
   source: aur-bin
-- url: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/arm64/deb/arm64/deb/cursor_3.35.4_arm64.deb
-  name: cursor_3.35.4_arm64.deb
+- url: https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/arm64/deb/arm64/deb/cursor_3.35.11_arm64.deb
+  name: cursor_3.35.11_arm64.deb
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  cursor-bin: 3.35.4-1
-  cursor-early-access-bin: 3.35.4-1
+  cursor-bin: 3.35.11-1
+  cursor-early-access-bin: 3.35.11-1
 emudhra:
   status: blocked
   found: 8

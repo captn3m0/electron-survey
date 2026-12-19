@@ -39,8 +39,8 @@ electron: 43.8.4
 method: which-electron-rg
 latest: v4.16.1
 src: https://github.com/cpvalente/ontime/archive/refs/tags/v4.16.1.zip
-brew_installs: 10
-last_commit: '2026-12-13'
+brew_installs: 100
+last_commit: '2026-12-18'
 evidence:
   kind: binary
   source: https://github.com/cpvalente/ontime/releases/download/v4.16.1/ontime-macOS-arm64.dmg

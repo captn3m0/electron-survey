@@ -11,16 +11,16 @@ evidence:
   found_in: backend.ai-desktop-26.10.2-linux-arm64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.2/backend.ai-desktop-26.10.2-linux-arm64.deb
-  name: backend.ai-desktop-26.10.2-linux-arm64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
+  name: backend.ai-desktop-26.10.3-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.2/backend.ai-desktop-26.10.2-linux-x64.deb
-  name: backend.ai-desktop-26.10.2-linux-x64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-x64.deb
+  name: backend.ai-desktop-26.10.3-linux-x64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  backend-ai-desktop-bin: 26.10.2-1
+  backend-ai-desktop-bin: 26.10.3-1
 emudhra:
   status: blocked
   found: 8
