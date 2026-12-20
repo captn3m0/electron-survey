@@ -11,7 +11,7 @@ evidence:
   source: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
   found_in: KliveIdeSetup-0.70.0-arm64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-18'
+last_commit: '2026-12-19'
 src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.71.0.zip
 aur_downloads:
 - url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.70.0/LICENSE
@@ -57,6 +57,6 @@ emudhra:
   electron: 45.3.1
   source: https://github.com/Dotneteer/kliveide/releases/download/v0.70.0/KliveIdeSetup-0.70.0-arm64.AppImage
   found_in: KliveIdeSetup-0.70.0-arm64.AppImage
-  checked: '2026-12-09'
-  checked_for: 45.3.1@v0.70.0
-we_checked: e87496abe634
+  checked: '2026-12-20'
+  checked_for: 45.3.1@v0.71.0
+we_checked: 11b31510d73f

@@ -7,8 +7,8 @@ electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.2/backend.ai-desktop-26.10.2-linux-arm64.deb
-  found_in: backend.ai-desktop-26.10.2-linux-arm64.deb
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.3-linux-arm64.deb
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
@@ -26,8 +26,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.2/backend.ai-desktop-26.10.2-linux-arm64.deb
-  found_in: backend.ai-desktop-26.10.2-linux-arm64.deb
-  checked: '2026-12-12'
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.3-linux-arm64.deb
+  checked: '2026-12-20'
   checked_for: 44.10.0@
-we_checked: 8ddefc22c5e0
+we_checked: e1d208dd8455

@@ -6,27 +6,25 @@ aur:
 - snippet-notes
 electron: 22.0.0
 method: which-electron-rg
-latest: 0.7.5
-src: https://github.com/xunxun10/snippet-notes/archive/refs/tags/0.7.5.zip
+latest: 0.7.6
+src: https://github.com/xunxun10/snippet-notes/archive/refs/tags/0.7.6.zip
 downloads:
-- name: snippet-notes-linux-arm64-0.7.5.zip
-  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.5/snippet-notes-linux-arm64-0.7.5.zip
-- name: snippet-notes-win32-x64-0.7.5.zip
-  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.5/snippet-notes-win32-x64-0.7.5.zip
+- name: snippet-notes-linux-arm64-0.7.6.zip
+  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
 evidence:
   kind: binary
-  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.5/snippet-notes-linux-arm64-0.7.5.zip
-  found_in: snippet-notes-linux-arm64-0.7.5.zip
+  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
+  found_in: snippet-notes-linux-arm64-0.7.6.zip
   signal: which-electron rg signal
-last_commit: '2026-12-12'
+last_commit: '2026-12-19'
 we_tried: we1.2.1+p1:0.6.2
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 22.0.0
-  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.5/snippet-notes-linux-arm64-0.7.5.zip
-  found_in: snippet-notes-linux-arm64-0.7.5.zip
-  checked: '2026-12-13'
-  checked_for: 22.0.0@0.7.5
-we_checked: bf074973ff99
+  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
+  found_in: snippet-notes-linux-arm64-0.7.6.zip
+  checked: '2026-12-20'
+  checked_for: 22.0.0@0.7.6
+we_checked: f926d8157b3e

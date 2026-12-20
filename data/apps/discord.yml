@@ -54,7 +54,7 @@ emudhra:
   found_in: Discord.dmg
   checked: '2026-12-09'
   checked_for: 44.12.0@
-we_checked: cf96ecdd9fc7
+we_checked: 7d2b14e144b6
 prefer: homebrew
 prefer_reason: cask discord ships the vendor's own macOS build, so its binary shows
   the Electron actually released

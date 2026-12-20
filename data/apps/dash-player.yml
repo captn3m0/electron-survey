@@ -9,8 +9,8 @@ electron: 45.2.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.32.1/dashplayer_6.32.1_amd64.deb
-  found_in: dashplayer_6.32.1_amd64.deb
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.33.0/dashplayer_6.33.0_amd64.deb
+  found_in: dashplayer_6.33.0_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/solidSpoon/DashPlayer/releases/download/v6.33.0/dashplayer_6.33.0_amd64.deb
@@ -28,8 +28,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.2.3
-  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.32.1/dashplayer_6.32.1_amd64.deb
-  found_in: dashplayer_6.32.1_amd64.deb
-  checked: '2026-12-14'
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v6.33.0/dashplayer_6.33.0_amd64.deb
+  found_in: dashplayer_6.33.0_amd64.deb
+  checked: '2026-12-20'
   checked_for: 45.2.3@
-we_checked: efda6e371521
+we_checked: c0966111e05a

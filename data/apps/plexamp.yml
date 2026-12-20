@@ -36,6 +36,6 @@ emudhra:
   electron: 41.2.0
   source: https://plexamp.plex.tv/plexamp.plex.tv/desktop/Plexamp-4.13.2.AppImage
   found_in: Plexamp-4.13.2.AppImage
-  checked: '2026-12-17'
+  checked: '2026-12-20'
   checked_for: 41.2.0@
-we_checked: 341af8b6b4cb
+we_checked: bf2e8d8580c7

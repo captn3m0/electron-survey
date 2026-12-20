@@ -24,41 +24,43 @@ aur:
 homebrew: yesplaymusic
 downloads:
 - name: appcast-macos-x64.xml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/appcast-macos-x64.xml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/appcast-macos-x64.xml
 - name: appcast-macos.xml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/appcast-macos.xml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/appcast-macos.xml
 - name: appcast-windows-arm64.xml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/appcast-windows-arm64.xml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/appcast-windows-arm64.xml
 - name: appcast-windows.xml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/appcast-windows.xml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/appcast-windows.xml
 - name: latest-linux.yml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/latest-linux.yml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/latest-mac.yml
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/latest.yml
-- name: YesPlayMusic-3.1.1-linux-arm64.tar.gz
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-linux-arm64.tar.gz
-- name: YesPlayMusic-3.1.1-linux-x64.tar.gz
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-linux-x64.tar.gz
-- name: YesPlayMusic-3.1.1-macos-x64.dmg
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos-x64.dmg
-- name: YesPlayMusic-3.1.1-macos-x64.zip
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos-x64.zip
-- name: YesPlayMusic-3.1.1-macos.dmg
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos.dmg
-- name: YesPlayMusic-3.1.1-macos.zip
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos.zip
-- name: YesPlayMusic-3.1.1-windows-arm64-portable.zip
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-arm64-portable.zip
-- name: YesPlayMusic-3.1.1-windows-arm64-setup.exe
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-arm64-setup.exe
-- name: YesPlayMusic-3.1.1-windows-x64-portable.zip
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip
-- name: YesPlayMusic-3.1.1-windows-x64-setup.exe
-  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-setup.exe
-latest: v3.1.1
-src: https://github.com/qier222/YesPlayMusic/archive/refs/tags/v3.1.1.zip
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/latest.yml
+- name: YesPlayMusic-3.2.0-linux-arm64.tar.gz
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-linux-arm64.tar.gz
+- name: YesPlayMusic-3.2.0-linux-x64.tar.gz
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-linux-x64.tar.gz
+- name: YesPlayMusic-3.2.0-macos-libmpv-source.tar
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-macos-libmpv-source.tar
+- name: YesPlayMusic-3.2.0-macos-x64.dmg
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-macos-x64.dmg
+- name: YesPlayMusic-3.2.0-macos-x64.zip
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-macos-x64.zip
+- name: YesPlayMusic-3.2.0-macos.dmg
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-macos.dmg
+- name: YesPlayMusic-3.2.0-macos.zip
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-macos.zip
+- name: YesPlayMusic-3.2.0-windows-arm64-portable.zip
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-arm64-portable.zip
+- name: YesPlayMusic-3.2.0-windows-arm64-setup.exe
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-arm64-setup.exe
+- name: YesPlayMusic-3.2.0-windows-x64-portable.zip
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-x64-portable.zip
+- name: YesPlayMusic-3.2.0-windows-x64-setup.exe
+  url: https://github.com/qier222/YesPlayMusic/releases/download/v3.2.0/YesPlayMusic-3.2.0-windows-x64-setup.exe
+latest: v3.2.0
+src: https://github.com/qier222/YesPlayMusic/archive/refs/tags/v3.2.0.zip
 electron: 13.6.9
 method: src-yarn-lock
 electron_src: https://github.com/qier222/YesPlayMusic/archive/refs/tags/v0.4.11.zip
@@ -71,19 +73,19 @@ aur_votes: 10
 brew_installs: 100
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
-last_commit: '2026-12-18'
+last_commit: '2026-12-19'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence
 emudhra:
-  status: blocked
-  found: 8
+  status: missing
+  found: 0
   of: 8
-  electron: null
-  source: https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos.dmg
-  found_in: YesPlayMusic-3.1.1-macos.dmg
-  checked: '2026-12-04'
-  checked_for: 13.6.9@v3.1.1
+  electron: 13.6.9
+  source: https://github.com/qier222/YesPlayMusic/releases/download/v0.4.10/YesPlayMusic-0.4.10.AppImage
+  found_in: YesPlayMusic-0.4.10.AppImage
+  checked: '2026-12-20'
+  checked_for: 13.6.9@v3.2.0
 homepage: true

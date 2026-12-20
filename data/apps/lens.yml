@@ -17,8 +17,8 @@ electron: 45.2.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://api.k8slens.dev/binaries/Lens-2026.11.261430-latest-arm64.dmg
-  found_in: Lens-2026.11.261430-latest-arm64.dmg
+  source: https://api.k8slens.dev/binaries/Lens-2026.12.180832-latest-arm64.dmg
+  found_in: Lens-2026.12.180832-latest-arm64.dmg
   signal: which-electron rg signal
 aur_downloads:
 - url: https://api.k8slens.dev/binaries/Lens-2026.9.181013-latest.x86_64.AppImage
@@ -35,8 +35,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.2.3
-  source: https://api.k8slens.dev/binaries/Lens-2026.11.261430-latest-arm64.dmg
-  found_in: Lens-2026.11.261430-latest-arm64.dmg
-  checked: '2026-12-03'
+  source: https://api.k8slens.dev/binaries/Lens-2026.12.180832-latest-arm64.dmg
+  found_in: Lens-2026.12.180832-latest-arm64.dmg
+  checked: '2026-12-20'
   checked_for: 45.2.3@
-we_checked: ff003f7c5b5a
+we_checked: 470658a4f575

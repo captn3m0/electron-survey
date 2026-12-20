@@ -175,6 +175,6 @@ emudhra:
   electron: 44.7.2
   source: https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg
   found_in: dbgate-7.4.0-mac_universal.dmg
-  checked: '2026-12-18'
+  checked: '2026-12-20'
   checked_for: 44.7.2@v7.4.0
-we_checked: af0980d08171
+we_checked: 81edaf7c2bdd

@@ -4,47 +4,56 @@ website: https://github.com/KunAgent/Kun
 repository: https://github.com/KunAgent/Kun
 aur:
 - kun
-electron: 43.1.0
+electron: 45.6.1
 method: which-electron-rg
-latest: v0.4.10
-src: https://github.com/KunAgent/Kun/archive/refs/tags/v0.4.10.zip
+latest: v0.4.11
+src: https://github.com/KunAgent/Kun/archive/refs/tags/v0.4.11.zip
 downloads:
-- name: Kun-0.4.10-linux-amd64.deb
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-linux-amd64.deb
-- name: Kun-0.4.10-linux-arm64.AppImage
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-linux-arm64.AppImage
-- name: Kun-0.4.10-linux-arm64.deb
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-linux-arm64.deb
-- name: Kun-0.4.10-linux-x86_64.AppImage
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-linux-x86_64.AppImage
-- name: Kun-0.4.10-mac-arm64.dmg
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-arm64.dmg
-- name: Kun-0.4.10-mac-arm64.dmg.blockmap
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-arm64.dmg.blockmap
-- name: Kun-0.4.10-mac-arm64.zip
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-arm64.zip
-- name: Kun-0.4.10-mac-x64.dmg
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-x64.dmg
-- name: Kun-0.4.10-mac-x64.dmg.blockmap
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-x64.dmg.blockmap
-- name: Kun-0.4.10-mac-x64.zip
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-mac-x64.zip
-- name: Kun-0.4.10-win-x64.exe
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-win-x64.exe
-- name: Kun-0.4.10-win-x64.exe.blockmap
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/Kun-0.4.10-win-x64.exe.blockmap
+- name: Kun-0.4.11-linux-amd64.deb
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-linux-amd64.deb
+- name: Kun-0.4.11-linux-arm64.AppImage
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-linux-arm64.AppImage
+- name: Kun-0.4.11-linux-arm64.deb
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-linux-arm64.deb
+- name: Kun-0.4.11-linux-x86_64.AppImage
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-linux-x86_64.AppImage
+- name: Kun-0.4.11-mac-arm64.dmg
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.dmg
+- name: Kun-0.4.11-mac-arm64.dmg.blockmap
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.dmg.blockmap
+- name: Kun-0.4.11-mac-arm64.zip
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.zip
+- name: Kun-0.4.11-mac-x64.dmg
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-x64.dmg
+- name: Kun-0.4.11-mac-x64.dmg.blockmap
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-x64.dmg.blockmap
+- name: Kun-0.4.11-mac-x64.zip
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-x64.zip
+- name: Kun-0.4.11-win-x64.exe
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-win-x64.exe
+- name: Kun-0.4.11-win-x64.exe.blockmap
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-win-x64.exe.blockmap
 - name: latest-linux-arm64.yml
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/latest-linux-arm64.yml
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/latest-linux.yml
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/latest-mac.yml
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/KunAgent/Kun/releases/download/v0.4.10/latest.yml
+  url: https://github.com/KunAgent/Kun/releases/download/v0.4.11/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/KunAgent/Kun/releases/download/v0.2.34/Kun-0.2.34-mac-arm64.zip
-  found_in: Kun-0.2.34-mac-arm64.zip
+  source: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.zip
+  found_in: Kun-0.4.11-mac-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-15'
-we_checked: d9618576d45e
+last_commit: '2026-12-19'
+we_checked: 10c3e8355e70
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.6.1
+  source: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.zip
+  found_in: Kun-0.4.11-mac-arm64.zip
+  checked: '2026-12-20'
+  checked_for: 45.6.1@v0.4.11

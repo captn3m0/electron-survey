@@ -36,7 +36,7 @@ aur_bin_versions:
   bitshares-astro-ui-bin: 0.6.30-1
 evidence:
   kind: binary
-  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.30/BTSAstroUI.AppImage
+  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.40/BTSAstroUI.AppImage
   found_in: BTSAstroUI.AppImage
   signal: which-electron rg signal
 emudhra:
@@ -44,8 +44,8 @@ emudhra:
   found: 0
   of: 8
   electron: 44.4.1
-  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.30/BTSAstroUI.AppImage
+  source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.40/BTSAstroUI.AppImage
   found_in: BTSAstroUI.AppImage
-  checked: '2026-12-07'
-  checked_for: 44.4.1@v0.6.30
-we_checked: b9e95938a51c
+  checked: '2026-12-20'
+  checked_for: 44.4.1@v0.6.40
+we_checked: 96aca160a713

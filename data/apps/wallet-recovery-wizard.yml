@@ -27,8 +27,8 @@ downloads:
   url: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-Setup-5.18.0.exe.sha256sum
 evidence:
   kind: binary
-  source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.17.0/Wallet.Recovery.Wizard-5.17.0-arm64.dmg
-  found_in: Wallet.Recovery.Wizard-5.17.0-arm64.dmg
+  source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-5.18.0-arm64.dmg
+  found_in: Wallet.Recovery.Wizard-5.18.0-arm64.dmg
   signal: which-electron rg signal
 last_commit: '2026-12-18'
 aur_downloads:
@@ -43,8 +43,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.2.3
-  source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.17.0/Wallet.Recovery.Wizard-5.17.0-arm64.dmg
-  found_in: Wallet.Recovery.Wizard-5.17.0-arm64.dmg
-  checked: '2026-12-12'
-  checked_for: 45.2.3@v5.17.0
-we_checked: 9cec746c9550
+  source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-5.18.0-arm64.dmg
+  found_in: Wallet.Recovery.Wizard-5.18.0-arm64.dmg
+  checked: '2026-12-20'
+  checked_for: 45.2.3@v5.18.0
+we_checked: d0235200e661

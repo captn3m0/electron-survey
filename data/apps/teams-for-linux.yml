@@ -86,7 +86,7 @@ evidence:
   source: https://github.com/IsmaelMartinez/teams-for-linux/archive/refs/tags/v2.35.0.zip
 homepage: true
 aur_votes: 100
-last_commit: '2026-12-17'
+last_commit: '2026-12-19'
 emudhra:
   status: blocked
   found: 8

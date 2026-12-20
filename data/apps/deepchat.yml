@@ -71,18 +71,18 @@ latest: v1.2.0
 src: https://github.com/ThinkInAIXYZ/deepchat/archive/refs/tags/v1.2.0.zip
 evidence:
   kind: binary
-  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.dmg
-  found_in: DeepChat-1.1.5-mac-arm64.dmg
+  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg
+  found_in: DeepChat-1.2.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
-last_commit: '2026-12-18'
+last_commit: '2026-12-20'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.8.3
-  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-arm64.dmg
-  found_in: DeepChat-1.1.5-mac-arm64.dmg
-  checked: '2026-12-05'
-  checked_for: 43.8.3@v1.1.5
-we_checked: 82d14e9cd9e2
+  source: https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.2.0/DeepChat-1.2.0-mac-arm64.dmg
+  found_in: DeepChat-1.2.0-mac-arm64.dmg
+  checked: '2026-12-20'
+  checked_for: 43.8.3@v1.2.0
+we_checked: d5ef55b3f259

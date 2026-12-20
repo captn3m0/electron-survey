@@ -13,22 +13,22 @@ downloads:
   name: AtomicWallet-2.102.2.dmg
   version: 2.102.2
 we_tried: we0:urls:cb369ca2c7e2
-electron: 43.8.8
+electron: 43.10.1
 method: which-electron-rg
 aur_votes: 10
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://releases.atomicwallet.io/AtomicWallet-2.106.12.dmg
-  found_in: AtomicWallet-2.106.12.dmg
+  source: https://releases.atomicwallet.io/AtomicWallet-2.106.13.dmg
+  found_in: AtomicWallet-2.106.13.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.8
-  source: https://releases.atomicwallet.io/AtomicWallet-2.106.12.dmg
-  found_in: AtomicWallet-2.106.12.dmg
-  checked: '2026-12-03'
-  checked_for: 43.8.8@
-we_checked: f831674a335f
+  electron: 43.10.1
+  source: https://releases.atomicwallet.io/AtomicWallet-2.106.13.dmg
+  found_in: AtomicWallet-2.106.13.dmg
+  checked: '2026-12-20'
+  checked_for: 43.10.1@
+we_checked: 8c500113037a

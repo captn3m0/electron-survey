@@ -9,47 +9,47 @@ additionalAUR:
 - pandora-box-git
 electron: 45.2.1
 method: which-electron-rg
-latest: v1.0.26
-src: https://github.com/snakem982/Pandora-Box/archive/refs/tags/v1.0.26.zip
+latest: v1.0.27
+src: https://github.com/snakem982/Pandora-Box/archive/refs/tags/v1.0.27.zip
 downloads:
-- name: Pandora-Box-v1.0.26-linux-amd64.deb
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.deb
-- name: Pandora-Box-v1.0.26-linux-amd64.pacman
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.pacman
-- name: Pandora-Box-v1.0.26-linux-amd64.rpm
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
-- name: Pandora-Box-v1.0.26-linux-arm64.deb
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-arm64.deb
-- name: Pandora-Box-v1.0.26-linux-arm64.pacman
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-arm64.pacman
-- name: Pandora-Box-v1.0.26-linux-arm64.rpm
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-arm64.rpm
-- name: Pandora-Box-v1.0.26-macos-amd64.dmg
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-macos-amd64.dmg
-- name: Pandora-Box-v1.0.26-macos-arm64.dmg
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-macos-arm64.dmg
-- name: Pandora-Box-v1.0.26-windows-amd64-setup.exe
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-windows-amd64-setup.exe
-- name: Pandora-Box-v1.0.26-windows-amd64.zip
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-windows-amd64.zip
-- name: Pandora-Box-v1.0.26-windows-arm64-setup.exe
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-windows-arm64-setup.exe
-- name: Pandora-Box-v1.0.26-windows-arm64.zip
-  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-windows-arm64.zip
+- name: Pandora-Box-v1.0.27-linux-amd64.deb
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-amd64.deb
+- name: Pandora-Box-v1.0.27-linux-amd64.pacman
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-amd64.pacman
+- name: Pandora-Box-v1.0.27-linux-amd64.rpm
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-amd64.rpm
+- name: Pandora-Box-v1.0.27-linux-arm64.deb
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-arm64.deb
+- name: Pandora-Box-v1.0.27-linux-arm64.pacman
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-arm64.pacman
+- name: Pandora-Box-v1.0.27-linux-arm64.rpm
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-arm64.rpm
+- name: Pandora-Box-v1.0.27-macos-amd64.dmg
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-macos-amd64.dmg
+- name: Pandora-Box-v1.0.27-macos-arm64.dmg
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-macos-arm64.dmg
+- name: Pandora-Box-v1.0.27-windows-amd64-setup.exe
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-windows-amd64-setup.exe
+- name: Pandora-Box-v1.0.27-windows-amd64.zip
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-windows-amd64.zip
+- name: Pandora-Box-v1.0.27-windows-arm64-setup.exe
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-windows-arm64-setup.exe
+- name: Pandora-Box-v1.0.27-windows-arm64.zip
+  url: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-windows-arm64.zip
 evidence:
   kind: binary
-  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
-  found_in: Pandora-Box-v1.0.26-linux-amd64.rpm
+  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-amd64.rpm
+  found_in: Pandora-Box-v1.0.27-linux-amd64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-17'
+last_commit: '2026-12-19'
 we_tried: we1.2.1+p1:v1.0.22
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.2.1
-  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.26/Pandora-Box-v1.0.26-linux-amd64.rpm
-  found_in: Pandora-Box-v1.0.26-linux-amd64.rpm
-  checked: '2026-12-11'
-  checked_for: 45.2.1@v1.0.26
-we_checked: c67a9d99d811
+  source: https://github.com/snakem982/Pandora-Box/releases/download/v1.0.27/Pandora-Box-v1.0.27-linux-amd64.rpm
+  found_in: Pandora-Box-v1.0.27-linux-amd64.rpm
+  checked: '2026-12-20'
+  checked_for: 45.2.1@v1.0.27
+we_checked: 5057e5e36fd8

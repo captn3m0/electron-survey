@@ -7,7 +7,7 @@ electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_arm64.AppImage
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.3/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
   signal: which-electron rg signal
 aur_downloads:
@@ -26,8 +26,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.7.0
-  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.2/lyricistant-linux_arm64.AppImage
+  source: https://github.com/wardellbagby/lyricistant/releases/download/v3.5.3/lyricistant-linux_arm64.AppImage
   found_in: lyricistant-linux_arm64.AppImage
-  checked: '2026-12-18'
+  checked: '2026-12-20'
   checked_for: 45.7.0@
-we_checked: 8887f41a3946
+we_checked: dd736b6feef1

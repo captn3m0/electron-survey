@@ -11,7 +11,7 @@ packages:
   arch: arm64
 brew_installs: 1000
 we_tried: we1.2.1+p1:v20.1.0
-last_commit: '2026-12-18'
+last_commit: '2026-12-19'
 latest: v20.4.0
 src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.4.0.zip
 downloads:
@@ -63,7 +63,7 @@ electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-arm64.dmg
   found_in: superProductivity-arm64.dmg
   signal: which-electron rg signal
 electron_src: https://github.com/super-productivity/super-productivity/archive/refs/tags/v20.2.0.zip
@@ -77,8 +77,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/super-productivity/super-productivity/releases/download/v20.3.2/superProductivity-arm64.dmg
+  source: https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/superProductivity-arm64.dmg
   found_in: superProductivity-arm64.dmg
-  checked: '2026-12-07'
-  checked_for: 44.10.0@v20.3.2
-we_checked: c59ec6b4255e
+  checked: '2026-12-20'
+  checked_for: 44.10.0@v20.4.0
+we_checked: 8d5e1d630aa9

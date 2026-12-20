@@ -152,7 +152,7 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   bitwarden-bin: 2026.11.2-1
-we_checked: f24f1b643d14
+we_checked: 5cc7d95aa85f
 prefer: homebrew
 prefer_reason: cask bitwarden ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -164,5 +164,5 @@ emudhra:
   electron: 45.4.1
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal.dmg
   found_in: bit-Bitwarden-2026.11.2-universal.dmg
-  checked: '2026-12-18'
+  checked: '2026-12-20'
   checked_for: 45.4.1@desktop-v2026.11.2

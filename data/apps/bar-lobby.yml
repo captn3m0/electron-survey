@@ -5,12 +5,12 @@ aur:
 - bar-lobby-bin
 additionalAUR:
 - bar-lobby-git
-electron: 37.3.1
+electron: 45.7.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.17.2/BeyondAllReason-0.17.2.AppImage
-  found_in: BeyondAllReason-0.17.2.AppImage
+  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.18.0/BeyondAllReason-0.18.0.AppImage
+  found_in: BeyondAllReason-0.18.0.AppImage
   signal: which-electron rg signal
 aur_downloads:
 - url: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.18.0/BeyondAllReason-0.18.0.AppImage
@@ -60,12 +60,12 @@ aur_downloads:
 aur_bin_versions:
   bar-lobby-bin: 0.18.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 37.3.1
-  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.17.2/BeyondAllReason-0.17.2.AppImage
-  found_in: BeyondAllReason-0.17.2.AppImage
-  checked: '2026-12-07'
-  checked_for: 37.3.1@
-we_checked: 82c3ec93408e
+  electron: 45.7.0
+  source: https://github.com/beyond-all-reason/bar-lobby/releases/download/v0.18.0/BeyondAllReason-0.18.0.AppImage
+  found_in: BeyondAllReason-0.18.0.AppImage
+  checked: '2026-12-20'
+  checked_for: 45.7.0@
+we_checked: 83c6d9bf7c1b

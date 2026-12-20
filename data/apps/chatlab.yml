@@ -6,38 +6,38 @@ aur:
 - chatlab-desktop
 electron: 35.7.5
 method: which-electron-rg
-latest: v0.37.9
-src: https://github.com/ChatLab/ChatLab/archive/refs/tags/v0.37.9.zip
+latest: v0.38.0
+src: https://github.com/ChatLab/ChatLab/archive/refs/tags/v0.38.0.zip
 downloads:
 - name: builder-debug.yml
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/builder-debug.yml
-- name: ChatLab-0.37.9-arm64.dmg
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.dmg
-- name: ChatLab-0.37.9-arm64.dmg.blockmap
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.dmg.blockmap
-- name: ChatLab-0.37.9-arm64.zip
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.zip
-- name: ChatLab-0.37.9-arm64.zip.blockmap
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.zip.blockmap
-- name: ChatLab-0.37.9-setup.exe
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-setup.exe
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/builder-debug.yml
+- name: ChatLab-0.38.0-arm64.dmg
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.dmg
+- name: ChatLab-0.38.0-arm64.dmg.blockmap
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.dmg.blockmap
+- name: ChatLab-0.38.0-arm64.zip
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.zip
+- name: ChatLab-0.38.0-arm64.zip.blockmap
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.zip.blockmap
+- name: ChatLab-0.38.0-setup.exe
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-setup.exe
 - name: latest-mac.yml
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/latest-mac.yml
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/latest.yml
+  url: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.zip
-  found_in: ChatLab-0.37.9-arm64.zip
+  source: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.zip
+  found_in: ChatLab-0.38.0-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-18'
+last_commit: '2026-12-19'
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 35.7.5
-  source: https://github.com/ChatLab/ChatLab/releases/download/v0.37.9/ChatLab-0.37.9-arm64.zip
-  found_in: ChatLab-0.37.9-arm64.zip
-  checked: '2026-12-08'
-  checked_for: 35.7.5@v0.37.9
-we_checked: 3f413e6ba09e
+  source: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.zip
+  found_in: ChatLab-0.38.0-arm64.zip
+  checked: '2026-12-20'
+  checked_for: 35.7.5@v0.38.0
+we_checked: 1c1b404a9d26

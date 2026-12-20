@@ -53,8 +53,8 @@ downloads:
 we_tried: we1.2.1:urls:df767f3ea373
 evidence:
   kind: binary
-  source: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
-  found_in: cursor_3.35.4_amd64.deb
+  source: https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/deb/amd64/deb/cursor_3.35.11_amd64.deb
+  found_in: cursor_3.35.11_amd64.deb
   signal: which-electron rg signal
 homepage: true
 aur_downloads:
@@ -82,11 +82,11 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.9
-  source: https://downloads.cursor.com/production/212f328bc5d0111a7380463c78912885b648b440/linux/x64/deb/amd64/deb/cursor_3.35.4_amd64.deb
-  found_in: cursor_3.35.4_amd64.deb
-  checked: '2026-12-17'
+  source: https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/deb/amd64/deb/cursor_3.35.11_amd64.deb
+  found_in: cursor_3.35.11_amd64.deb
+  checked: '2026-12-20'
   checked_for: 43.8.9@
-we_checked: 46ed6b512006
+we_checked: 75281fe1529c
 prefer: homebrew
 prefer_reason: cask cursor ships the vendor's own macOS build, so its binary shows
   the Electron actually released

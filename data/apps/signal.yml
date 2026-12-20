@@ -3,7 +3,7 @@ repository: https://github.com/signalapp/Signal-Desktop
 website: https://signal.org
 latest: v8.39.3
 src: https://github.com/signalapp/Signal-Desktop/archive/refs/tags/v8.39.3.zip
-electron: 45.8.0
+electron: 45.8.2
 method: which-electron-rg
 aur:
 - signal-desktop-beta
@@ -35,8 +35,8 @@ name: Signal
 electron_src: https://github.com/signalapp/Signal-Desktop/archive/refs/tags/v8.37.0.zip
 evidence:
   kind: binary
-  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.1.zip
-  found_in: signal-desktop-mac-arm64-8.39.1.zip
+  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.3.zip
+  found_in: signal-desktop-mac-arm64-8.39.3.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -49,9 +49,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.8.0
-  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.1.zip
-  found_in: signal-desktop-mac-arm64-8.39.1.zip
-  checked: '2026-12-18'
-  checked_for: 45.8.0@v8.39.1
-we_checked: cbf55db699c6
+  electron: 45.8.2
+  source: https://updates.signal.org/desktop/signal-desktop-mac-arm64-8.39.3.zip
+  found_in: signal-desktop-mac-arm64-8.39.3.zip
+  checked: '2026-12-20'
+  checked_for: 45.8.2@v8.39.3
+we_checked: 6442910527ef

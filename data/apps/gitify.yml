@@ -1,34 +1,36 @@
 id: gitify
 repository: https://github.com/manosim/gitify
 website: https://www.gitify.io/
-latest: v8.3.0
-src: https://github.com/manosim/gitify/archive/refs/tags/v8.3.0.zip
+latest: v8.4.0
+src: https://github.com/manosim/gitify/archive/refs/tags/v8.4.0.zip
 downloads:
-- name: Gitify-8.3.0-universal-mac.zip
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal-mac.zip
-- name: Gitify-8.3.0-universal-mac.zip.blockmap
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal-mac.zip.blockmap
-- name: Gitify-8.3.0-universal.dmg
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal.dmg
-- name: Gitify-8.3.0-universal.dmg.blockmap
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal.dmg.blockmap
-- name: Gitify-8.3.0.AppImage
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0.AppImage
-- name: gitify-8.3.0.x86_64.rpm
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/gitify-8.3.0.x86_64.rpm
-- name: Gitify-Setup-8.3.0.exe
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-Setup-8.3.0.exe
-- name: Gitify-Setup-8.3.0.exe.blockmap
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-Setup-8.3.0.exe.blockmap
-- name: gitify_8.3.0_amd64.deb
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/gitify_8.3.0_amd64.deb
+- name: config.schema.json
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/config.schema.json
+- name: Gitify-8.4.0-universal-mac.zip
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal-mac.zip
+- name: Gitify-8.4.0-universal-mac.zip.blockmap
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal-mac.zip.blockmap
+- name: Gitify-8.4.0-universal.dmg
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal.dmg
+- name: Gitify-8.4.0-universal.dmg.blockmap
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal.dmg.blockmap
+- name: Gitify-8.4.0.AppImage
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0.AppImage
+- name: gitify-8.4.0.x86_64.rpm
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/gitify-8.4.0.x86_64.rpm
+- name: Gitify-Setup-8.4.0.exe
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-Setup-8.4.0.exe
+- name: Gitify-Setup-8.4.0.exe.blockmap
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-Setup-8.4.0.exe.blockmap
+- name: gitify_8.4.0_amd64.deb
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/gitify_8.4.0_amd64.deb
 - name: latest-linux.yml
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/latest-linux.yml
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/latest-mac.yml
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/latest.yml
-electron: 45.4.1
+  url: https://github.com/gitify-app/gitify/releases/download/v8.4.0/latest.yml
+electron: 45.8.1
 method: which-electron-rg
 aur:
 - gitify
@@ -46,12 +48,12 @@ name: Gitify
 electron_src: https://github.com/manosim/gitify/archive/refs/tags/v7.0.1.zip
 evidence:
   kind: binary
-  source: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal-mac.zip
-  found_in: Gitify-8.3.0-universal-mac.zip
+  source: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal-mac.zip
+  found_in: Gitify-8.4.0-universal-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-17'
+last_commit: '2026-12-19'
 aur_downloads:
 - url: https://github.com/gitify-app/gitify/releases/download/v8.3.0/gitify_8.3.0_amd64.deb
   name: gitify_8.3.0_amd64.deb
@@ -67,9 +69,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.4.1
-  source: https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal-mac.zip
-  found_in: Gitify-8.3.0-universal-mac.zip
-  checked: '2026-12-03'
-  checked_for: 45.4.1@v8.3.0
-we_checked: 8c9976da89c1
+  electron: 45.8.1
+  source: https://github.com/gitify-app/gitify/releases/download/v8.4.0/Gitify-8.4.0-universal-mac.zip
+  found_in: Gitify-8.4.0-universal-mac.zip
+  checked: '2026-12-20'
+  checked_for: 45.8.1@v8.4.0
+we_checked: 49babd628981
