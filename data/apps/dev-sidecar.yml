@@ -84,7 +84,7 @@ evidence:
   source: https://github.com/docmirror/dev-sidecar/releases/download/v2.3.5/DevSidecar-2.3.5-linux-arm64.rpm
   found_in: DevSidecar-2.3.5-linux-arm64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-17'
+last_commit: '2026-12-21'
 emudhra:
   status: blocked
   found: 8

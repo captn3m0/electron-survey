@@ -4,41 +4,43 @@ website: https://github.com/kondoumh/sbe
 repository: https://github.com/kondoumh/sbe
 aur:
 - sbe-bin
-electron: 45.2.3
+electron: 45.7.0
 method: which-electron-rg
-latest: v3.9.3
-src: https://github.com/kondoumh/sbe/archive/refs/tags/v3.9.3.zip
+latest: v3.9.4
+src: https://github.com/kondoumh/sbe/archive/refs/tags/v3.9.4.zip
 downloads:
-- name: sbe-3.9.3-universal.dmg
-  url: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3-universal.dmg
-- name: sbe-3.9.3.AppImage
-  url: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
-- name: sbe.Setup.3.9.3.exe
-  url: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe.Setup.3.9.3.exe
+- name: sbe-3.9.4-universal-mac.zip
+  url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4-universal-mac.zip
+- name: sbe-3.9.4-universal.dmg
+  url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4-universal.dmg
+- name: sbe-3.9.4.AppImage
+  url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
+- name: sbe.Setup.3.9.4.exe
+  url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe.Setup.3.9.4.exe
 evidence:
   kind: binary
-  source: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
-  found_in: sbe-3.9.3.AppImage
+  source: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
+  found_in: sbe-3.9.4.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-14'
+last_commit: '2026-12-20'
 aur_downloads:
-- url: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
-  name: sbe-3.9.3.AppImage
+- url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
+  name: sbe-3.9.4.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/kondoumh/sbe/v3.9.3/LICENSE
+- url: https://raw.githubusercontent.com/kondoumh/sbe/v3.9.4/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  sbe-bin: 3.9.3-1
+  sbe-bin: 3.9.4-1
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.2.3
-  source: https://github.com/kondoumh/sbe/releases/download/v3.9.3/sbe-3.9.3.AppImage
-  found_in: sbe-3.9.3.AppImage
-  checked: '2026-12-11'
-  checked_for: 45.2.3@v3.9.3
-we_checked: c9f663f8a052
+  electron: 45.7.0
+  source: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
+  found_in: sbe-3.9.4.AppImage
+  checked: '2026-12-21'
+  checked_for: 45.7.0@v3.9.4
+we_checked: 7ce901478cba

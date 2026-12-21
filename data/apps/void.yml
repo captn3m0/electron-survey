@@ -17,39 +17,39 @@ method: which-electron-rg
 homebrew: void
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/latest-linux-arm64.yml
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/latest-linux.yml
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/latest-mac.yml
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/latest.yml
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/latest.yml
 - name: Void-amd64.deb
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-amd64.deb
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-amd64.deb
 - name: Void-arm64.AppImage
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-arm64.AppImage
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-arm64.AppImage
 - name: Void-arm64.deb
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-arm64.deb
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-arm64.deb
 - name: Void-arm64.dmg
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-arm64.dmg
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-arm64.dmg
 - name: Void-arm64.zip
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-arm64.zip
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-arm64.zip
 - name: Void-arm64.zip.blockmap
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-arm64.zip.blockmap
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-arm64.zip.blockmap
 - name: Void-Setup.exe
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-Setup.exe
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-Setup.exe
 - name: Void-Setup.exe.blockmap
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-Setup.exe.blockmap
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-Setup.exe.blockmap
 - name: Void-universal.dmg
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-universal.dmg
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-universal.dmg
 - name: Void-x64.dmg
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-x64.dmg
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-x64.dmg
 - name: Void-x64.zip
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-x64.zip
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-x64.zip
 - name: Void-x64.zip.blockmap
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-x64.zip.blockmap
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-x64.zip.blockmap
 - name: Void-x86_64.AppImage
-  url: https://github.com/voideditor/void/releases/download/v0.2.47/Void-x86_64.AppImage
+  url: https://github.com/voideditor/void/releases/download/v0.2.50/Void-x86_64.AppImage
 evidence:
   kind: binary
   source: https://github.com/voideditor/binaries/releases/download/1.99.30044/Void.arm64.1.99.30044.dmg
@@ -57,8 +57,8 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-20'
-src: https://github.com/voideditor/void/archive/refs/tags/v0.2.47.zip
+last_commit: '2026-12-21'
+src: https://github.com/voideditor/void/archive/refs/tags/v0.2.50.zip
 aur_downloads:
 - url: https://github.com/voideditor/binaries/releases/download/1.99.30044/void_1.99.30044_amd64.deb
   name: void_1.99.30044_amd64.deb
@@ -81,7 +81,7 @@ emudhra:
   electron: 34.3.2
   source: https://github.com/voideditor/binaries/releases/download/1.99.30044/Void.arm64.1.99.30044.dmg
   found_in: Void.arm64.1.99.30044.dmg
-  checked: '2026-12-20'
-  checked_for: 34.3.2@v0.2.47
-we_checked: 1c24749c7f3a
-latest: v0.2.47
+  checked: '2026-12-21'
+  checked_for: 34.3.2@v0.2.50
+we_checked: 827c05bbee13
+latest: v0.2.50

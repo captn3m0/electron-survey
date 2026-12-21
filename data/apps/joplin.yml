@@ -1,49 +1,49 @@
 id: joplin
 repository: https://github.com/laurent22/joplin
 website: https://joplinapp.org/
-latest: v3.7.24
-src: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.zip
+latest: v3.7.27
+src: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.27.zip
 downloads:
-- name: Joplin-3.7.24-arm64.DMG
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG
-- name: Joplin-3.7.24-arm64.dmg.blockmap
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.dmg.blockmap
-- name: Joplin-3.7.24-arm64.pkg
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.pkg
-- name: Joplin-3.7.24-arm64.zip
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.zip
-- name: Joplin-3.7.24-arm64.zip.blockmap
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.zip.blockmap
-- name: Joplin-3.7.24-mac.zip
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-mac.zip
-- name: Joplin-3.7.24-mac.zip.blockmap
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-mac.zip.blockmap
-- name: Joplin-3.7.24.AppImage
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.AppImage
-- name: Joplin-3.7.24.AppImage.sha512
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.AppImage.sha512
-- name: Joplin-3.7.24.deb
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.deb
-- name: Joplin-3.7.24.dmg
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.dmg
-- name: Joplin-3.7.24.dmg.blockmap
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.dmg.blockmap
-- name: Joplin-3.7.24.pkg
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.pkg
-- name: Joplin-Setup-3.7.24.exe
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe
-- name: Joplin-Setup-3.7.24.exe.blockmap
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-Setup-3.7.24.exe.blockmap
+- name: Joplin-3.7.27-arm64.DMG
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG
+- name: Joplin-3.7.27-arm64.dmg.blockmap
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.dmg.blockmap
+- name: Joplin-3.7.27-arm64.pkg
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.pkg
+- name: Joplin-3.7.27-arm64.zip
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.zip
+- name: Joplin-3.7.27-arm64.zip.blockmap
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.zip.blockmap
+- name: Joplin-3.7.27-mac.zip
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-mac.zip
+- name: Joplin-3.7.27-mac.zip.blockmap
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-mac.zip.blockmap
+- name: Joplin-3.7.27.AppImage
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.AppImage
+- name: Joplin-3.7.27.AppImage.sha512
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.AppImage.sha512
+- name: Joplin-3.7.27.deb
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.deb
+- name: Joplin-3.7.27.dmg
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.dmg
+- name: Joplin-3.7.27.dmg.blockmap
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.dmg.blockmap
+- name: Joplin-3.7.27.pkg
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.pkg
+- name: Joplin-Setup-3.7.27.exe
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe
+- name: Joplin-Setup-3.7.27.exe.blockmap
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-Setup-3.7.27.exe.blockmap
 - name: JoplinPortable.exe
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/JoplinPortable.exe
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/JoplinPortable.exe
 - name: latest-linux.yml
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest-linux.yml
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/latest-linux.yml
 - name: latest-mac-arm64.yml
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest-mac-arm64.yml
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/latest-mac-arm64.yml
 - name: latest-mac.yml
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest-mac.yml
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/laurent22/joplin/releases/download/v3.7.24/latest.yml
+  url: https://github.com/laurent22/joplin/releases/download/v3.7.27/latest.yml
 electron: 42.11.18
 method: which-electron-rg
 aur:
@@ -74,22 +74,22 @@ name: Joplin
 electron_src: https://github.com/laurent22/joplin/archive/refs/tags/v3.7.24.zip
 evidence:
   kind: binary
-  source: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG
-  found_in: Joplin-3.7.24-arm64.DMG
+  source: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG
+  found_in: Joplin-3.7.27-arm64.DMG
   signal: which-electron rg signal
 homepage: true
 brew_installs: 1000
-last_commit: '2026-12-19'
+last_commit: '2026-12-20'
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 42.11.18
-  source: https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24-arm64.DMG
-  found_in: Joplin-3.7.24-arm64.DMG
-  checked: '2026-12-03'
-  checked_for: 42.11.18@v3.7.24
-we_checked: 10d3e7cb03ea
+  source: https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG
+  found_in: Joplin-3.7.27-arm64.DMG
+  checked: '2026-12-21'
+  checked_for: 42.11.18@v3.7.27
+we_checked: a2c48e278caa
 prefer: homebrew
 prefer_reason: cask joplin ships the vendor's own macOS build, so its binary shows
   the Electron actually released

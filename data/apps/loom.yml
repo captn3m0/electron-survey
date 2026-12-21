@@ -35,7 +35,7 @@ emudhra:
   found_in: Loom-0.392.0-arm64.dmg
   checked: '2026-12-12'
   checked_for: 43.8.3@
-we_checked: b8b4c19159c2
+we_checked: 4129e5a93912
 prefer: homebrew
 prefer_reason: cask loom ships the vendor's own macOS build, so its binary shows the
   Electron actually released

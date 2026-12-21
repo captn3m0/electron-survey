@@ -1,47 +1,47 @@
 id: youtube-music-for-desktop
 repository: https://github.com/Venipa/ytmdesktop2
 website: https://youtube-music.app/
-latest: v1.10.0
-src: https://github.com/Venipa/ytmdesktop2/archive/refs/tags/v1.10.0.zip
+latest: v1.11.0
+src: https://github.com/Venipa/ytmdesktop2/archive/refs/tags/v1.11.0.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/latest-linux-arm64.yml
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/latest-linux.yml
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/latest-mac.yml
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/latest.yml
-- name: YouTube-Music-for-Desktop-1.10.0-arm64-mac.zip
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-arm64-mac.zip
-- name: YouTube-Music-for-Desktop-1.10.0-arm64.AppImage
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-arm64.AppImage
-- name: YouTube-Music-for-Desktop-1.10.0-arm64.dmg
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-arm64.dmg
-- name: YouTube-Music-for-Desktop-1.10.0-arm64.dmg.blockmap
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-arm64.dmg.blockmap
-- name: YouTube-Music-for-Desktop-1.10.0-mac.zip
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-mac.zip
-- name: YouTube-Music-for-Desktop-1.10.0-setup.exe
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-setup.exe
-- name: YouTube-Music-for-Desktop-1.10.0-setup.exe.blockmap
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-setup.exe.blockmap
-- name: YouTube-Music-for-Desktop-1.10.0-x86_64.flatpak
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0-x86_64.flatpak
-- name: YouTube-Music-for-Desktop-1.10.0.AppImage
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0.AppImage
-- name: YouTube-Music-for-Desktop-1.10.0.dmg
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0.dmg
-- name: YouTube-Music-for-Desktop-1.10.0.dmg.blockmap
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop-1.10.0.dmg.blockmap
-- name: YouTube-Music-for-Desktop_1.10.0_amd64.deb
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube-Music-for-Desktop_1.10.0_amd64.deb
-- name: YouTube.Music.for.Desktop-1.10.0-arm64-mac.zip.blockmap
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube.Music.for.Desktop-1.10.0-arm64-mac.zip.blockmap
-- name: YouTube.Music.for.Desktop-1.10.0-mac.zip.blockmap
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/YouTube.Music.for.Desktop-1.10.0-mac.zip.blockmap
-- name: ytmdesktop2-1.10.0.x86_64.rpm
-  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.10.0/ytmdesktop2-1.10.0.x86_64.rpm
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/latest.yml
+- name: YouTube-Music-for-Desktop-1.11.0-arm64-mac.zip
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-arm64-mac.zip
+- name: YouTube-Music-for-Desktop-1.11.0-arm64.AppImage
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-arm64.AppImage
+- name: YouTube-Music-for-Desktop-1.11.0-arm64.dmg
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-arm64.dmg
+- name: YouTube-Music-for-Desktop-1.11.0-arm64.dmg.blockmap
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-arm64.dmg.blockmap
+- name: YouTube-Music-for-Desktop-1.11.0-mac.zip
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-mac.zip
+- name: YouTube-Music-for-Desktop-1.11.0-setup.exe
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-setup.exe
+- name: YouTube-Music-for-Desktop-1.11.0-setup.exe.blockmap
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-setup.exe.blockmap
+- name: YouTube-Music-for-Desktop-1.11.0-x86_64.flatpak
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0-x86_64.flatpak
+- name: YouTube-Music-for-Desktop-1.11.0.AppImage
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0.AppImage
+- name: YouTube-Music-for-Desktop-1.11.0.dmg
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0.dmg
+- name: YouTube-Music-for-Desktop-1.11.0.dmg.blockmap
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop-1.11.0.dmg.blockmap
+- name: YouTube-Music-for-Desktop_1.11.0_amd64.deb
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube-Music-for-Desktop_1.11.0_amd64.deb
+- name: YouTube.Music.for.Desktop-1.11.0-arm64-mac.zip.blockmap
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube.Music.for.Desktop-1.11.0-arm64-mac.zip.blockmap
+- name: YouTube.Music.for.Desktop-1.11.0-mac.zip.blockmap
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/YouTube.Music.for.Desktop-1.11.0-mac.zip.blockmap
+- name: ytmdesktop2-1.11.0.x86_64.rpm
+  url: https://github.com/Venipa/ytmdesktop2/releases/download/v1.11.0/ytmdesktop2-1.11.0.x86_64.rpm
 electron: 43.7.7
 method: which-electron-rg
 aur:
@@ -77,6 +77,6 @@ emudhra:
   electron: 43.7.7
   source: https://github.com/Venipa/ytmdesktop2/releases/download/v1.9.1/YouTube-Music-for-Desktop-1.9.1-arm64.AppImage
   found_in: YouTube-Music-for-Desktop-1.9.1-arm64.AppImage
-  checked: '2026-12-20'
-  checked_for: 43.7.7@v1.10.0
-we_checked: cf37dabc7feb
+  checked: '2026-12-21'
+  checked_for: 43.7.7@v1.11.0
+we_checked: e6437dd16320

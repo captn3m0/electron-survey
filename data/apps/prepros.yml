@@ -15,7 +15,7 @@ downloads:
   name: Prepros-Mac-7.39.0.zip
   version: 7.39.0
 aur_votes: 1
-brew_installs: 10
+brew_installs: 100
 aur_downloads:
 - url: https://downloads.prepros.io/v7/7.40.6/Prepros-7.40.6.deb
   name: Prepros-7.40.6.deb

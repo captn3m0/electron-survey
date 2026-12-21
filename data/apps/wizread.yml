@@ -12,14 +12,14 @@ evidence:
   signal: depends on electron33; reported as the newest 33.x release (33.4.11)
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/wizread/wizread-releases//releases/download/v1.0.21/wizread_1.0.21_amd64.deb
-  name: wizread_1.0.21_amd64.deb
+- url: https://github.com/wizread/wizread-releases//releases/download/v1.0.22/wizread_1.0.22_amd64.deb
+  name: wizread_1.0.22_amd64.deb
   arch: any
   source: aur-bin
 - url: https://wizread.io/tos
   name: tos
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p2:urls:96ca1d584a79
+we_tried: we1.2.1+p2:urls:08b546fd8ace
 aur_bin_versions:
-  wizread-bin: 1.0.21-1
+  wizread-bin: 1.0.22-1

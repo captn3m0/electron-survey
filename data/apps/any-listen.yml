@@ -114,7 +114,7 @@ evidence:
   found_in: any-listen-0.10.1.aarch64.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-03'
+last_commit: '2026-12-20'
 emudhra:
   status: blocked
   found: 8

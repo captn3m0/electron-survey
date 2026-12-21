@@ -75,7 +75,7 @@ evidence:
   found_in: balena-etcher-2.1.12-1.x86_64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-14'
-we_checked: d19e7e4672fa
+we_checked: a31ebfa50e23
 emudhra:
   status: blocked
   found: 8
@@ -85,3 +85,16 @@ emudhra:
   found_in: balena-etcher-2.1.12-1.x86_64.rpm
   checked: '2026-12-10'
   checked_for: 44.9.1@v2.1.12
+aur:
+- balena-etcher-bin
+aur_downloads:
+- url: https://github.com/balena-io/etcher/releases/download/v2.1.4/balenaEtcher-linux-x64-2.1.4.zip
+  name: balenaEtcher-linux-x64-2.1.4.zip
+  arch: any
+  source: aur-bin
+- url: https://raw.githubusercontent.com/balena-io/etcher/refs/heads/master/assets/icon.png
+  name: icon.png
+  arch: any
+  source: aur-bin
+aur_bin_versions:
+  balena-etcher-bin: 2.1.4-1

@@ -46,7 +46,7 @@ evidence:
   source: https://github.com/KunAgent/Kun/releases/download/v0.4.11/Kun-0.4.11-mac-arm64.zip
   found_in: Kun-0.4.11-mac-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-19'
+last_commit: '2026-12-20'
 we_checked: 10c3e8355e70
 emudhra:
   status: blocked
