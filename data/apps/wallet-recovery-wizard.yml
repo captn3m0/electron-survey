@@ -30,14 +30,14 @@ evidence:
   source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-5.18.0-arm64.dmg
   found_in: Wallet.Recovery.Wizard-5.18.0-arm64.dmg
   signal: which-electron rg signal
-last_commit: '2026-12-18'
+last_commit: '2026-12-21'
 aur_downloads:
-- url: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.17.0/Wallet.Recovery.Wizard-Linux-5.17.0.deb
-  name: Wallet.Recovery.Wizard-Linux-5.17.0.deb
+- url: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-Linux-5.18.0.deb
+  name: Wallet.Recovery.Wizard-Linux-5.18.0.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  wallet-recovery-wizard-bin: 5.17.0-1
+  wallet-recovery-wizard-bin: 5.18.0-1
 emudhra:
   status: blocked
   found: 8
@@ -45,6 +45,6 @@ emudhra:
   electron: 45.2.3
   source: https://github.com/BitGo/wallet-recovery-wizard/releases/download/v5.18.0/Wallet.Recovery.Wizard-5.18.0-arm64.dmg
   found_in: Wallet.Recovery.Wizard-5.18.0-arm64.dmg
-  checked: '2026-12-20'
+  checked: '2026-12-22'
   checked_for: 45.2.3@v5.18.0
-we_checked: d0235200e661
+we_checked: 02e6bee8a644

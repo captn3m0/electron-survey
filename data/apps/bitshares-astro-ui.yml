@@ -24,16 +24,16 @@ downloads:
 we_tried: we1.2.1+p1:v0.6.30
 last_commit: '2026-12-18'
 aur_downloads:
-- url: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.30/BTSAstroUI.deb
+- url: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.40/BTSAstroUI.deb
   name: BTSAstroUI.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/BTS-CM/astro-ui/v0.6.30/LICENSE
+- url: https://raw.githubusercontent.com/BTS-CM/astro-ui/v0.6.40/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  bitshares-astro-ui-bin: 0.6.30-1
+  bitshares-astro-ui-bin: 0.6.40-1
 evidence:
   kind: binary
   source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.40/BTSAstroUI.AppImage
@@ -46,6 +46,6 @@ emudhra:
   electron: 44.4.1
   source: https://github.com/BTS-CM/astro-ui/releases/download/v0.6.40/BTSAstroUI.AppImage
   found_in: BTSAstroUI.AppImage
-  checked: '2026-12-20'
+  checked: '2026-12-22'
   checked_for: 44.4.1@v0.6.40
-we_checked: 96aca160a713
+we_checked: 01d24cc89d3b

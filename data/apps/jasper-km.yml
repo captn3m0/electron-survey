@@ -4,7 +4,7 @@ website: https://github.com/cjmalloy/jasper-app
 repository: https://github.com/cjmalloy/jasper-app
 aur:
 - jasper-km-bin
-electron: 45.8.1
+electron: 45.8.2
 method: which-electron-rg
 latest: v1.3.20
 src: https://github.com/cjmalloy/jasper-app/archive/refs/tags/v1.3.20.zip
@@ -33,28 +33,28 @@ downloads:
   url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.19/Jasper-1.3.18.AppImage
-  found_in: Jasper-1.3.18.AppImage
+  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.AppImage
+  found_in: Jasper-1.3.20.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-18'
 aur_downloads:
-- url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.19/Jasper-1.3.18.AppImage
-  name: Jasper-1.3.18.AppImage
+- url: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.AppImage
+  name: Jasper-1.3.20.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/cjmalloy/jasper-app/v1.3.19/LICENSE
+- url: https://raw.githubusercontent.com/cjmalloy/jasper-app/v1.3.20/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  jasper-km-bin: 1.3.19-1
+  jasper-km-bin: 1.3.20-1
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.8.1
-  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.19/Jasper-1.3.18.AppImage
-  found_in: Jasper-1.3.18.AppImage
-  checked: '2026-12-20'
-  checked_for: 45.8.1@v1.3.20
-we_checked: 214a0ec6f5a8
+  electron: 45.8.2
+  source: https://github.com/cjmalloy/jasper-app/releases/download/v1.3.20/Jasper-1.3.20.AppImage
+  found_in: Jasper-1.3.20.AppImage
+  checked: '2026-12-22'
+  checked_for: 45.8.2@v1.3.20
+we_checked: 405cdcec45fa

@@ -105,9 +105,9 @@ emudhra:
   electron: 43.8.13
   source: https://update.code.visualstudio.com/1.151.1/darwin-arm64/stable
   found_in: stable
-  checked: '2026-12-20'
+  checked: '2026-12-22'
   checked_for: 43.8.13@
-we_checked: f1a06bfcba36
+we_checked: 2b026361fd30
 prefer: homebrew
 prefer_reason: cask visual-studio-code ships the vendor's own macOS build, so its
   binary shows the Electron actually released
@@ -120,11 +120,11 @@ aur_downloads:
   name: stable
   arch: aarch64
   source: aur-bin
-- url: https://update.code.visualstudio.com/1.151.0/linux-rpm-arm64/stable
+- url: https://update.code.visualstudio.com/1.151.1/linux-rpm-arm64/stable
   name: stable
   arch: aarch64
   source: aur-bin
-- url: https://update.code.visualstudio.com/1.151.0/linux-rpm-x64/stable
+- url: https://update.code.visualstudio.com/1.151.1/linux-rpm-x64/stable
   name: stable
   arch: x86_64
   source: aur-bin
@@ -154,6 +154,6 @@ aur_downloads:
   source: aur-bin
 aur_bin_versions:
   visual-studio-code-bin: 1.151.1-1
-  visual-studio-code-electron-bin: 1.151.0-1
+  visual-studio-code-electron-bin: 1.151.1-1
   visual-studio-code-live-bin: 1.117.0-1
 aur_votes: 1000

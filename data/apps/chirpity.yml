@@ -3,31 +3,31 @@ name: Chirpity
 website: https://chirpity.mattkirkland.co.uk/
 aur:
 - chirpity-bin
-electron: 43.10.0
+electron: 43.10.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.1/Chirpity-x86_64.AppImage
+  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.2/Chirpity-x86_64.AppImage
   found_in: Chirpity-x86_64.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.1/Chirpity-x86_64.AppImage
+- url: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.2/Chirpity-x86_64.AppImage
   name: Chirpity-x86_64.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/Mattk70/Chirpity-Electron/v6.4.1/license.txt
+- url: https://raw.githubusercontent.com/Mattk70/Chirpity-Electron/v6.4.2/license.txt
   name: license.txt
   arch: any
   source: aur-bin
 aur_bin_versions:
-  chirpity-bin: 6.4.1-1
+  chirpity-bin: 6.4.2-1
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.10.0
-  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.1/Chirpity-x86_64.AppImage
+  electron: 43.10.1
+  source: https://github.com/Mattk70/Chirpity-Electron/releases/download/v6.4.2/Chirpity-x86_64.AppImage
   found_in: Chirpity-x86_64.AppImage
-  checked: '2026-12-18'
-  checked_for: 43.10.0@
-we_checked: e7e22f658a99
+  checked: '2026-12-22'
+  checked_for: 43.10.1@
+we_checked: f431098160c2

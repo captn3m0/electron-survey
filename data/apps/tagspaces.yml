@@ -1,60 +1,60 @@
 id: tagspaces
 repository: https://github.com/tagspaces/tagspaces
 website: https://www.tagspaces.org/
-latest: v6.15.1
-src: https://github.com/tagspaces/tagspaces/archive/refs/tags/v6.15.1.zip
+latest: v6.15.2
+src: https://github.com/tagspaces/tagspaces/archive/refs/tags/v6.15.2.zip
 downloads:
 - name: SHA256SUMS.txt
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/SHA256SUMS.txt
-- name: tagspaces-android-6.15.1.apk
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-android-6.15.1.apk
-  checksum: 2f91a07b91a1e46b949e1e9c5db80d43f26bcf487f7decc598e18bccbf3ffa77
-- name: tagspaces-linux-amd64-6.15.1.deb
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-amd64-6.15.1.deb
-  checksum: 62cc9533c2df9268d188894b8f77769e38552dd7bd7977c8337f4f073b6e0420
-- name: tagspaces-linux-arm64-6.15.1.AppImage
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-arm64-6.15.1.AppImage
-  checksum: 7ad786675cbd70772dd74d7ccb152f1eca4a0d8b9e4c6c75f49976cbe1f01c8d
-- name: tagspaces-linux-arm64-6.15.1.deb
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-arm64-6.15.1.deb
-  checksum: d668cc3a5bf4dabe2de20765f475dd90518438f884df4604de9f9807897230d3
-- name: tagspaces-linux-arm64-6.15.1.tar.gz
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-arm64-6.15.1.tar.gz
-  checksum: eaa0b445212e53f15733842cd1b066f81ef2a345046b3d99bf2fe6b15c995155
-- name: tagspaces-linux-x64-6.15.1.tar.gz
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-x64-6.15.1.tar.gz
-  checksum: 96e3973fad8ef3b5f15bc1fb89e6d966bea358fc82165d61ba664ebbbca535ea
-- name: tagspaces-linux-x86_64-6.15.1.AppImage
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-x86_64-6.15.1.AppImage
-  checksum: a2ca0b2f33049e24fb61325265171256c37eb5746a301f5a79db67c257b5cf09
-- name: tagspaces-mac-arm64-6.15.1.dmg
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.dmg
-  checksum: dbff1fe428fa0a838b3f2c72b24722b853e8a7b0472194d92cb22ba9225d573d
-- name: tagspaces-mac-arm64-6.15.1.pkg
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.pkg
-  checksum: 5f230a949b798fc86de68161d321e28dcb1d9945da6c8c7a909727409d1f22eb
-- name: tagspaces-mac-x64-6.15.1.dmg
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-x64-6.15.1.dmg
-  checksum: 21df56d1e0eb2b1944ff8079b98a54d544be82209cd899e832338811690c598d
-- name: tagspaces-mac-x64-6.15.1.pkg
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-x64-6.15.1.pkg
-  checksum: fb3f7779c2c759bd5ddac53b5e76f104cba02c1d6097a690331478c73d59ac29
-- name: tagspaces-web-6.15.1.zip
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-web-6.15.1.zip
-  checksum: acf12dec868bf9c5aa5008274735f8342723fda1ff2cbb73a6c0dcd389a5cfb5
-- name: tagspaces-win-arm64-6.15.1.exe
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-arm64-6.15.1.exe
-  checksum: 718f4883270cc720188643bbd8ec8995402908e5c5c42a0130f861e5c51a9606
-- name: tagspaces-win-arm64-6.15.1.zip
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-arm64-6.15.1.zip
-  checksum: 38e1f08bca141367d7b9e38c65b2c133cb3ea507b1d7fb66bd3ee2e987f7de22
-- name: tagspaces-win-x64-6.15.1.exe
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-x64-6.15.1.exe
-  checksum: 1c4e7af23d8a7a463eecff4c2654a7a8a90cc7d19e030ac654b96401c45416a7
-- name: tagspaces-win-x64-6.15.1.zip
-  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-win-x64-6.15.1.zip
-  checksum: 93c161ed851ee53ee5991be10376f781c130ec0d9079634108090e9fe1335f07
-electron: 45.2.1
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/SHA256SUMS.txt
+- name: tagspaces-android-6.15.2.apk
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-android-6.15.2.apk
+  checksum: a8923671d9fc27c0cb2bd25bd68a549b84562537d7691460ea01625b7c9cff80
+- name: tagspaces-linux-amd64-6.15.2.deb
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-amd64-6.15.2.deb
+  checksum: d9a1c31a4dd3693c53577432d0020de2393fc14304e2ec79874acd83cdf5ec8a
+- name: tagspaces-linux-arm64-6.15.2.AppImage
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-arm64-6.15.2.AppImage
+  checksum: b9a0ba2b86b240f425cf23c582d07d332e51637f00c617b3288f3477adb00656
+- name: tagspaces-linux-arm64-6.15.2.deb
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-arm64-6.15.2.deb
+  checksum: b3913091e08e698f0777c83e8d28eeb872d235a7d7ae61e3ea00328fae385fc1
+- name: tagspaces-linux-arm64-6.15.2.tar.gz
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-arm64-6.15.2.tar.gz
+  checksum: 3912bf0c4c66d4ed04788c261c65e8c55f0b0a9906e230b636286ddeb895de65
+- name: tagspaces-linux-x64-6.15.2.tar.gz
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-x64-6.15.2.tar.gz
+  checksum: abe653e62dffc9ca43cf7c2893d7b4851de5ed8bb0bb43b28bd4934d9924a469
+- name: tagspaces-linux-x86_64-6.15.2.AppImage
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-x86_64-6.15.2.AppImage
+  checksum: 3e230bd2ef591843fae962f92dadab75d501f99ebb4dcbc4e02be94df7e42222
+- name: tagspaces-mac-arm64-6.15.2.dmg
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-arm64-6.15.2.dmg
+  checksum: f653689e646f2bad8264a1f2a908184c9f0847beea857673f13e3102fa3ad184
+- name: tagspaces-mac-arm64-6.15.2.pkg
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-arm64-6.15.2.pkg
+  checksum: dcaeec40f2858c82531f968ca07d9e53e3d3ddc36042615b9d0b450939bb245c
+- name: tagspaces-mac-x64-6.15.2.dmg
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-x64-6.15.2.dmg
+  checksum: 94e3c31ace2a3215efacb2e6a2b561af4f41ede6fa0f0d5d31125f1a30329c56
+- name: tagspaces-mac-x64-6.15.2.pkg
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-x64-6.15.2.pkg
+  checksum: 72978a2c245d44d7fa41e72d3badad612d617a0a74821ae7e89046027bf93510
+- name: tagspaces-web-6.15.2.zip
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-web-6.15.2.zip
+  checksum: b6b088816491c0a981243b795ba24250e60c49b70e46595ca7aba6cc97165f92
+- name: tagspaces-win-arm64-6.15.2.exe
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-win-arm64-6.15.2.exe
+  checksum: 3a22607441dae1d9cf2a9ce21bd328d19b2ff7e2263bf662b982c403e2ceb8b5
+- name: tagspaces-win-arm64-6.15.2.zip
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-win-arm64-6.15.2.zip
+  checksum: dd5d51fa810ec205fc1fce5ab25fe22ad2ecdc519949bbb67525d408046d37e8
+- name: tagspaces-win-x64-6.15.2.exe
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-win-x64-6.15.2.exe
+  checksum: b0919d28a7b343c93961613aba4d792aae9aed141e39ccc2138e05641f5258da
+- name: tagspaces-win-x64-6.15.2.zip
+  url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-win-x64-6.15.2.zip
+  checksum: 6969baaf9724b9b2d1b8e0fb4e7e552d471af7f513fa92aee7f2b451c341822d
+electron: 45.7.0
 method: which-electron-rg
 aur:
 - tagspaces
@@ -69,27 +69,27 @@ packages:
 electron_src: https://github.com/tagspaces/tagspaces/archive/refs/tags/v6.14.0.zip
 evidence:
   kind: binary
-  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.dmg
-  found_in: tagspaces-mac-arm64-6.15.1.dmg
+  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-arm64-6.15.2.dmg
+  found_in: tagspaces-mac-arm64-6.15.2.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-19'
+last_commit: '2026-12-21'
 aur_downloads:
-- url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-linux-amd64-6.15.1.deb
-  name: tagspaces-linux-amd64-6.15.1.deb
+- url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-amd64-6.15.2.deb
+  name: tagspaces-linux-amd64-6.15.2.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  tagspaces-bin: 6.15.1-1
+  tagspaces-bin: 6.15.2-1
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.2.1
-  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-arm64-6.15.1.dmg
-  found_in: tagspaces-mac-arm64-6.15.1.dmg
-  checked: '2026-12-03'
-  checked_for: 45.2.1@v6.15.1
-we_checked: 0015d5816c46
+  electron: 45.7.0
+  source: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-mac-arm64-6.15.2.dmg
+  found_in: tagspaces-mac-arm64-6.15.2.dmg
+  checked: '2026-12-22'
+  checked_for: 45.7.0@v6.15.2
+we_checked: b4a2e2e54d2a

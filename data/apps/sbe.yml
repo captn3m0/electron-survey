@@ -22,7 +22,7 @@ evidence:
   source: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
   found_in: sbe-3.9.4.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-20'
+last_commit: '2026-12-21'
 aur_downloads:
 - url: https://github.com/kondoumh/sbe/releases/download/v3.9.4/sbe-3.9.4.AppImage
   name: sbe-3.9.4.AppImage

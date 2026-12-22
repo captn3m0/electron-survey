@@ -30,7 +30,7 @@ homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
-last_commit: '2026-12-20'
+last_commit: '2026-12-21'
 latest: windows/3.47.5383
 src: https://github.com/wireapp/wire-desktop/archive/refs/tags/windows/3.47.5383.zip
 pinned:

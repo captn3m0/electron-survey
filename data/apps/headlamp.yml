@@ -24,58 +24,60 @@ aur:
 homebrew: headlamp
 downloads:
 - name: checksums.txt
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/checksums.txt
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/checksums.txt
 - name: checksums.txt.sigstore.json
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/checksums.txt.sigstore.json
-- name: Headlamp-0.46.0-linux-arm64.AppImage
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-arm64.AppImage
-  checksum: 224a8415a5342774abd3b51248b882e982f11ff7757193485d5775a01ae5b3e9
-- name: Headlamp-0.46.0-linux-arm64.tar.gz
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-arm64.tar.gz
-  checksum: f209486c188b386f558aea39a860929f5f65d40d6546043062182a471b048ff3
-- name: Headlamp-0.46.0-linux-armv7l.AppImage
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-armv7l.AppImage
-  checksum: 082204f4b657a4740293daf8f4e989560be0f1fc9ad204b8f8822217d0a566a7
-- name: Headlamp-0.46.0-linux-armv7l.tar.gz
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-armv7l.tar.gz
-  checksum: 43fc60ac7da815e38297b850d7dfc560a065c90fae61cea5bfbf5e082f638e48
-- name: Headlamp-0.46.0-linux-x64.AppImage
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-x64.AppImage
-  checksum: d0aa9ca6a80d7f9f40a9d383f3293501f7d88a63573fbc75cef079c405c97dda
-- name: Headlamp-0.46.0-linux-x64.tar.gz
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-x64.tar.gz
-  checksum: 1747c5de63963be925ded64dc2a5308144d260e43452855169bc771f03846434
-- name: Headlamp-0.46.0-mac-arm64.dmg
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-arm64.dmg
-  checksum: 20294a2f1e92aa98c2a90aa0717b6b8e730ed55a0300c03db18c2f779ed7b564
-- name: Headlamp-0.46.0-mac-x64.dmg
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-x64.dmg
-  checksum: 946c72185732295fefe48e52efdb210a029eaa3fc443813bc8cbbb81b05f87ac
-- name: Headlamp-0.46.0-win-arm64.exe
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-win-arm64.exe
-  checksum: eab7bff734b3cafdbc8c2a4525bd0be6aefed6a66b1e4f4ea870f1fa7159c817
-- name: Headlamp-0.46.0-win-x64.exe
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-win-x64.exe
-  checksum: 8169fadd6291c125266182e8566ecdef835d6e0e7b0a7c9ec16be660ee02c67a
-- name: Headlamp-0.46.0-win-x64.msi
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-win-x64.msi
-  checksum: 595e97a2046bd29faba0c2ffdab6679e030d6b44e1bba79f1d24120a989d8667
-- name: headlamp_0.46.0-1_amd64.deb
-  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/headlamp_0.46.0-1_amd64.deb
-  checksum: e4a59e6e60afcc0eabb5c7d4f029820acee765dc69790e366b16164306fc0dc9
-electron: 38.8.6
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/checksums.txt.sigstore.json
+- name: Headlamp-0.47.0-linux-arm64.AppImage
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-arm64.AppImage
+  checksum: 99e3490fb4fb4df2e57024b0a5248bdef4a0d33c3cbd4cf5e03b018e1a656edf
+- name: Headlamp-0.47.0-linux-arm64.tar.gz
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-arm64.tar.gz
+  checksum: 5a64db917e0242d7c46aac19260deaa02cd4cbefa62f02a75a49173237739302
+- name: Headlamp-0.47.0-linux-armv7l.AppImage
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-armv7l.AppImage
+  checksum: 82c10b18d931def1c8e9103adabc09a636c1c7c3298d5059ccd1824496c40f3e
+- name: Headlamp-0.47.0-linux-armv7l.tar.gz
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-armv7l.tar.gz
+  checksum: 53ff0fe8d6b2236a6da9fd498ac712d392a122452123598df9d47de34584d289
+- name: Headlamp-0.47.0-linux-x64.AppImage
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-x64.AppImage
+  checksum: f7ec4af28eba0646e07b63d20be2e2a4f178fdd621493afaf6e4c3e463af4eaf
+- name: Headlamp-0.47.0-linux-x64.tar.gz
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-x64.tar.gz
+  checksum: 76b4ca798be7eb2540a03c83c0d6aab0e2961a5a9a3b6f6dea7ec92aac9b66d7
+- name: Headlamp-0.47.0-mac-arm64.dmg
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-mac-arm64.dmg
+  checksum: 21c663601f237140225c98decf75000c65992eadc47466a17d95f7666122dded
+- name: Headlamp-0.47.0-mac-x64.dmg
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-mac-x64.dmg
+  checksum: 57361c44bd6365d982ffd39b693bb54298eaf3c0f8a7c43396a44e4fca56a6f6
+- name: Headlamp-0.47.0-win-arm64.exe
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-win-arm64.exe
+  checksum: 8d96e0f0ed9ef6e607b8fa0ef96b57246406bd2d6c47b46672aad39d9534cf23
+- name: Headlamp-0.47.0-win-x64.exe
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-win-x64.exe
+  checksum: 0237684abe4ee8b8e8ab9acc2c524b2d92cc26cf2ca926ea734c18be377dd45d
+- name: Headlamp-0.47.0-win-x64.msi
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-win-x64.msi
+  checksum: 968fdc4a879e7947a79b69bf2b0a775034cd34e08a143fe56169e3b8f6781ab4
+- name: headlamp-0.47.0.intoto.jsonl
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/headlamp-0.47.0.intoto.jsonl
+- name: headlamp_0.47.0-1_amd64.deb
+  url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/headlamp_0.47.0-1_amd64.deb
+  checksum: 03d2f1be82b175a36241ff944e58efd0e9d15f116f84ff27a07967b310476470
+electron: 43.8.1
 method: which-electron-rg
-latest: v0.46.0
-src: https://github.com/kubernetes-sigs/headlamp/archive/refs/tags/v0.46.0.zip
+latest: v0.47.0
+src: https://github.com/kubernetes-sigs/headlamp/archive/refs/tags/v0.47.0.zip
 evidence:
   kind: binary
-  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-arm64.dmg
-  found_in: Headlamp-0.46.0-mac-arm64.dmg
+  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-mac-arm64.dmg
+  found_in: Headlamp-0.47.0-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
 brew_installs: 10000
-last_commit: '2026-12-18'
+last_commit: '2026-12-22'
 aur_downloads:
 - url: https://raw.githubusercontent.com/kubernetes-sigs/headlamp/main/frontend/src/resources/icon-dark.svg
   name: icon-dark.svg
@@ -92,12 +94,12 @@ aur_downloads:
 aur_bin_versions:
   headlamp-bin: 0.46.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 38.8.6
-  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-arm64.dmg
-  found_in: Headlamp-0.46.0-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 38.8.6@v0.46.0
-we_checked: ed8ef5a21220
+  electron: 43.8.1
+  source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-mac-arm64.dmg
+  found_in: Headlamp-0.47.0-mac-arm64.dmg
+  checked: '2026-12-22'
+  checked_for: 43.8.1@v0.47.0
+we_checked: 712edca0d973

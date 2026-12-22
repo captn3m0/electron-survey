@@ -7,27 +7,27 @@ electron: 44.10.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
-  found_in: backend.ai-desktop-26.10.3-linux-arm64.deb
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.4/backend.ai-desktop-26.10.4-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.4-linux-arm64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
-  name: backend.ai-desktop-26.10.3-linux-arm64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.4/backend.ai-desktop-26.10.4-linux-arm64.deb
+  name: backend.ai-desktop-26.10.4-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-x64.deb
-  name: backend.ai-desktop-26.10.3-linux-x64.deb
+- url: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.4/backend.ai-desktop-26.10.4-linux-x64.deb
+  name: backend.ai-desktop-26.10.4-linux-x64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  backend-ai-desktop-bin: 26.10.3-1
+  backend-ai-desktop-bin: 26.10.4-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.10.0
-  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.3/backend.ai-desktop-26.10.3-linux-arm64.deb
-  found_in: backend.ai-desktop-26.10.3-linux-arm64.deb
-  checked: '2026-12-20'
+  source: https://github.com/lablup/backend.ai-webui/releases/download/v26.10.4/backend.ai-desktop-26.10.4-linux-arm64.deb
+  found_in: backend.ai-desktop-26.10.4-linux-arm64.deb
+  checked: '2026-12-22'
   checked_for: 44.10.0@
-we_checked: e1d208dd8455
+we_checked: b249f57aa70d

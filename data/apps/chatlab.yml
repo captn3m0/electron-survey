@@ -30,7 +30,7 @@ evidence:
   source: https://github.com/ChatLab/ChatLab/releases/download/v0.38.0/ChatLab-0.38.0-arm64.zip
   found_in: ChatLab-0.38.0-arm64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-19'
+last_commit: '2026-12-21'
 emudhra:
   status: missing
   found: 0

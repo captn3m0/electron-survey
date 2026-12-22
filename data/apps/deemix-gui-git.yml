@@ -6,29 +6,29 @@ aur:
 repository: https://github.com/bambanah/deemix
 additionalAUR:
 - deemix-gui-git
-latest: deemix-webui@5.0.1
-src: https://github.com/bambanah/deemix/archive/refs/tags/deemix-webui@5.0.1.zip
+latest: deemix-gui@0.6.2
+src: https://github.com/bambanah/deemix/archive/refs/tags/deemix-gui@0.6.2.zip
 electron: 37.2.6
 method: src-pnpm-lock
-electron_src: https://github.com/bambanah/deemix/archive/refs/tags/deemix-webui@5.0.1.zip
+electron_src: https://github.com/bambanah/deemix/archive/refs/tags/deemix-gui@0.6.2.zip
 evidence:
   kind: lockfile
-  found_in: deemix-deemix-webui-5.0.1/pnpm-lock.yaml
+  found_in: deemix-deemix-gui-0.6.2/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/bambanah/deemix/archive/refs/tags/deemix-webui@5.0.1.zip
+  source: https://github.com/bambanah/deemix/archive/refs/tags/deemix-gui@0.6.2.zip
 aur_votes: 1
 last_commit: '2026-12-21'
 downloads:
-- name: Deemix-0.5.3.Setup.exe
-  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/Deemix-0.5.3.Setup.exe
-- name: Deemix-darwin-arm64-0.5.3.zip
-  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/Deemix-darwin-arm64-0.5.3.zip
-- name: Deemix-linux-x64-0.5.3.zip
-  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/Deemix-linux-x64-0.5.3.zip
-- name: Deemix-win32-x64-0.5.3.zip
-  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/Deemix-win32-x64-0.5.3.zip
-- name: deemix_0.5.3_amd64.deb
-  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.5.3/deemix_0.5.3_amd64.deb
+- name: Deemix-0.6.2.Setup.exe
+  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.6.2/Deemix-0.6.2.Setup.exe
+- name: Deemix-darwin-arm64-0.6.2.zip
+  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.6.2/Deemix-darwin-arm64-0.6.2.zip
+- name: Deemix-linux-x64-0.6.2.zip
+  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.6.2/Deemix-linux-x64-0.6.2.zip
+- name: Deemix-win32-x64-0.6.2.zip
+  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.6.2/Deemix-win32-x64-0.6.2.zip
+- name: deemix_0.6.2_amd64.deb
+  url: https://github.com/bambanah/deemix/releases/download/deemix-gui%400.6.2/deemix_0.6.2_amd64.deb
 emudhra:
   status: missing
   found: 0

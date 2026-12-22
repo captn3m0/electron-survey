@@ -6,25 +6,31 @@ aur:
 - snippet-notes
 electron: 22.0.0
 method: which-electron-rg
-latest: 0.7.6
-src: https://github.com/xunxun10/snippet-notes/archive/refs/tags/0.7.6.zip
+latest: 0.7.7
+src: https://github.com/xunxun10/snippet-notes/archive/refs/tags/0.7.7.zip
 downloads:
-- name: snippet-notes-linux-arm64-0.7.6.zip
-  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
+- name: snippet-notes-linux-arm64-0.7.7.zip
+  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-linux-arm64-0.7.7.zip
+- name: snippet-notes-linux-arm64.files.md5.txt
+  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-linux-arm64.files.md5.txt
+- name: snippet-notes-win32-x64-0.7.7.zip
+  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-win32-x64-0.7.7.zip
+- name: snippet-notes-win32-x64.files.md5.txt
+  url: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-win32-x64.files.md5.txt
 evidence:
   kind: binary
-  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
-  found_in: snippet-notes-linux-arm64-0.7.6.zip
+  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-linux-arm64-0.7.7.zip
+  found_in: snippet-notes-linux-arm64-0.7.7.zip
   signal: which-electron rg signal
-last_commit: '2026-12-19'
+last_commit: '2026-12-21'
 we_tried: we1.2.1+p1:0.6.2
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 22.0.0
-  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.6/snippet-notes-linux-arm64-0.7.6.zip
-  found_in: snippet-notes-linux-arm64-0.7.6.zip
-  checked: '2026-12-20'
-  checked_for: 22.0.0@0.7.6
-we_checked: f926d8157b3e
+  source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-linux-arm64-0.7.7.zip
+  found_in: snippet-notes-linux-arm64-0.7.7.zip
+  checked: '2026-12-22'
+  checked_for: 22.0.0@0.7.7
+we_checked: e633519ccc43

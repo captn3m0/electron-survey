@@ -14,51 +14,51 @@ additionalAUR:
 - vesktop-electron-git
 electron: 40.4.0
 method: which-electron-rg
-latest: v1.7.2
-src: https://github.com/Vencord/Vesktop/archive/refs/tags/v1.7.2.zip
+latest: v1.7.3
+src: https://github.com/Vencord/Vesktop/archive/refs/tags/v1.7.3.zip
 downloads:
 - name: dev.vencord.Vesktop.metainfo.xml
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/dev.vencord.Vesktop.metainfo.xml
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/dev.vencord.Vesktop.metainfo.xml
 - name: latest-linux-arm64.yml
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/latest-linux-arm64.yml
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/latest-linux.yml
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/latest-mac.yml
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/latest.yml
-- name: Vesktop-1.7.2-arm64-win.zip
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-arm64-win.zip
-- name: Vesktop-1.7.2-arm64.AppImage
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-arm64.AppImage
-- name: vesktop-1.7.2-arm64.tar.gz
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop-1.7.2-arm64.tar.gz
-- name: Vesktop-1.7.2-universal-mac.zip
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-universal-mac.zip
-- name: Vesktop-1.7.2-universal-mac.zip.blockmap
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-universal-mac.zip.blockmap
-- name: Vesktop-1.7.2-universal.dmg
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-universal.dmg
-- name: Vesktop-1.7.2-universal.dmg.blockmap
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-universal.dmg.blockmap
-- name: Vesktop-1.7.2-win.zip
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2-win.zip
-- name: vesktop-1.7.2.aarch64.rpm
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop-1.7.2.aarch64.rpm
-- name: Vesktop-1.7.2.AppImage
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-1.7.2.AppImage
-- name: vesktop-1.7.2.tar.gz
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop-1.7.2.tar.gz
-- name: vesktop-1.7.2.x86_64.rpm
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop-1.7.2.x86_64.rpm
-- name: Vesktop-Setup-1.7.2.exe
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-Setup-1.7.2.exe
-- name: Vesktop-Setup-1.7.2.exe.blockmap
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/Vesktop-Setup-1.7.2.exe.blockmap
-- name: vesktop_1.7.2_amd64.deb
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop_1.7.2_amd64.deb
-- name: vesktop_1.7.2_arm64.deb
-  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/vesktop_1.7.2_arm64.deb
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/latest.yml
+- name: Vesktop-1.7.3-arm64-win.zip
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-arm64-win.zip
+- name: Vesktop-1.7.3-arm64.AppImage
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-arm64.AppImage
+- name: vesktop-1.7.3-arm64.tar.gz
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop-1.7.3-arm64.tar.gz
+- name: Vesktop-1.7.3-universal-mac.zip
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-universal-mac.zip
+- name: Vesktop-1.7.3-universal-mac.zip.blockmap
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-universal-mac.zip.blockmap
+- name: Vesktop-1.7.3-universal.dmg
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-universal.dmg
+- name: Vesktop-1.7.3-universal.dmg.blockmap
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-universal.dmg.blockmap
+- name: Vesktop-1.7.3-win.zip
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3-win.zip
+- name: vesktop-1.7.3.aarch64.rpm
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop-1.7.3.aarch64.rpm
+- name: Vesktop-1.7.3.AppImage
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-1.7.3.AppImage
+- name: vesktop-1.7.3.tar.gz
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop-1.7.3.tar.gz
+- name: vesktop-1.7.3.x86_64.rpm
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop-1.7.3.x86_64.rpm
+- name: Vesktop-Setup-1.7.3.exe
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-Setup-1.7.3.exe
+- name: Vesktop-Setup-1.7.3.exe.blockmap
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/Vesktop-Setup-1.7.3.exe.blockmap
+- name: vesktop_1.7.3_amd64.deb
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop_1.7.3_amd64.deb
+- name: vesktop_1.7.3_arm64.deb
+  url: https://github.com/Vencord/Vesktop/releases/download/v1.7.3/vesktop_1.7.3_arm64.deb
 evidence:
   kind: binary
   source: https://github.com/Vencord/Vesktop/releases/download/v1.6.5/vesktop-1.6.5.aarch64.rpm
@@ -84,6 +84,6 @@ emudhra:
   electron: 40.4.0
   source: https://github.com/Vencord/Vesktop/releases/download/v1.6.5/vesktop-1.6.5.aarch64.rpm
   found_in: vesktop-1.6.5.aarch64.rpm
-  checked: '2026-12-07'
-  checked_for: 40.4.0@v1.7.2
-we_checked: f0f9664e86e3
+  checked: '2026-12-22'
+  checked_for: 40.4.0@v1.7.3
+we_checked: b1245377f077
