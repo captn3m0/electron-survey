@@ -7,24 +7,24 @@ electron: 40.8.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/mudita/mudita-center/releases/download/4.0.0/Mudita-Center.AppImage
+  source: https://github.com/mudita/mudita-center/releases/download/4.0.1/Mudita-Center.AppImage
   found_in: Mudita-Center.AppImage
   signal: which-electron rg signal
 aur_votes: 1
 aur_downloads:
-- url: https://github.com/mudita/mudita-center/releases/download/4.0.0/Mudita-Center.AppImage
+- url: https://github.com/mudita/mudita-center/releases/download/4.0.1/Mudita-Center.AppImage
   name: Mudita-Center.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  mudita-center-bin: 4.0.0-4
+  mudita-center-bin: 4.0.1-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 40.8.0
-  source: https://github.com/mudita/mudita-center/releases/download/4.0.0/Mudita-Center.AppImage
+  source: https://github.com/mudita/mudita-center/releases/download/4.0.1/Mudita-Center.AppImage
   found_in: Mudita-Center.AppImage
-  checked: '2026-12-05'
+  checked: '2026-12-23'
   checked_for: 40.8.0@
-we_checked: 1f8d558604b1
+we_checked: b9cf1f841433

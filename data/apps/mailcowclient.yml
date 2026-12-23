@@ -8,25 +8,25 @@ electron: 33.2.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.10/mailcowclient-0.0.10.AppImage
-  found_in: mailcowclient-0.0.10.AppImage
+  source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
+  found_in: mailcowclient-0.0.11.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-12'
+last_commit: '2026-12-22'
 src: https://github.com/JAWS-Developers-Opensource/MailcowClient/archive/refs/heads/master.zip
 aur_downloads:
-- url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.10/mailcowclient-0.0.10.AppImage
-  name: mailcowclient-0.0.10.AppImage
+- url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
+  name: mailcowclient-0.0.11.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  mailcowclient-bin: 0.0.10-1
+  mailcowclient-bin: 0.0.11-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 33.2.1
-  source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.10/mailcowclient-0.0.10.AppImage
-  found_in: mailcowclient-0.0.10.AppImage
-  checked: '2026-12-10'
+  source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
+  found_in: mailcowclient-0.0.11.AppImage
+  checked: '2026-12-23'
   checked_for: 33.2.1@
-we_checked: 4922fd9329fb
+we_checked: d86301fd8517

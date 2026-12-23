@@ -14,55 +14,55 @@ packages:
 homebrew: zo
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/latest-linux-arm64.yml
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/latest-linux.yml
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/latest-mac.yml
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/latest.yml
-- name: Zo-1.5.17-amd64.deb
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-amd64.deb
-- name: Zo-1.5.17-arm64.deb
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-arm64.deb
-- name: Zo-1.5.17-setup.exe
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-setup.exe
-- name: Zo-1.5.17-setup.exe.blockmap
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-setup.exe.blockmap
-- name: Zo-1.5.17-universal-mac.zip
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal-mac.zip
-- name: Zo-1.5.17-universal-mac.zip.blockmap
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal-mac.zip.blockmap
-- name: Zo-1.5.17-universal.dmg
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal.dmg
-- name: Zo-1.5.17-universal.dmg.blockmap
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal.dmg.blockmap
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/latest.yml
+- name: Zo-1.5.18-amd64.deb
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-amd64.deb
+- name: Zo-1.5.18-arm64.deb
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-arm64.deb
+- name: Zo-1.5.18-setup.exe
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-setup.exe
+- name: Zo-1.5.18-setup.exe.blockmap
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-setup.exe.blockmap
+- name: Zo-1.5.18-universal-mac.zip
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal-mac.zip
+- name: Zo-1.5.18-universal-mac.zip.blockmap
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal-mac.zip.blockmap
+- name: Zo-1.5.18-universal.dmg
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal.dmg
+- name: Zo-1.5.18-universal.dmg.blockmap
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal.dmg.blockmap
 - name: Zo-arm64.deb
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-arm64.deb
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-arm64.deb
 - name: Zo-setup.exe
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-setup.exe
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-setup.exe
 - name: Zo.deb
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo.deb
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo.deb
 - name: Zo.dmg
-  url: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo.dmg
-latest: v1.5.17
-src: https://github.com/zocomputer/Zo/archive/refs/tags/v1.5.17.zip
-electron: 43.8.4
+  url: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo.dmg
+latest: v1.5.18
+src: https://github.com/zocomputer/Zo/archive/refs/tags/v1.5.18.zip
+electron: 45.7.0
 method: which-electron-rg
 brew_installs: 10
-last_commit: '2026-12-07'
+last_commit: '2026-12-23'
 evidence:
   kind: binary
-  source: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal-mac.zip
-  found_in: Zo-1.5.17-universal-mac.zip
+  source: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal-mac.zip
+  found_in: Zo-1.5.18-universal-mac.zip
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.4
-  source: https://github.com/zocomputer/Zo/releases/download/v1.5.17/Zo-1.5.17-universal-mac.zip
-  found_in: Zo-1.5.17-universal-mac.zip
-  checked: '2026-12-09'
-  checked_for: 43.8.4@v1.5.17
-we_checked: a4ab7170b702
+  electron: 45.7.0
+  source: https://github.com/zocomputer/Zo/releases/download/v1.5.18/Zo-1.5.18-universal-mac.zip
+  found_in: Zo-1.5.18-universal-mac.zip
+  checked: '2026-12-23'
+  checked_for: 45.7.0@v1.5.18
+we_checked: 7601628db2de

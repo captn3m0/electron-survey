@@ -17,8 +17,8 @@ electron: 44.11.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://curseforge.overwolf.com/electron/mac/CurseForge-1.341.0-45244-universal-mac.zip
-  found_in: CurseForge-1.341.0-45244-universal-mac.zip
+  source: https://curseforge.overwolf.com/electron/mac/CurseForge-1.342.0-45837-universal-mac.zip
+  found_in: CurseForge-1.342.0-45837-universal-mac.zip
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
@@ -27,8 +27,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.3
-  source: https://curseforge.overwolf.com/electron/mac/CurseForge-1.341.0-45244-universal-mac.zip
-  found_in: CurseForge-1.341.0-45244-universal-mac.zip
-  checked: '2026-12-17'
+  source: https://curseforge.overwolf.com/electron/mac/CurseForge-1.342.0-45837-universal-mac.zip
+  found_in: CurseForge-1.342.0-45837-universal-mac.zip
+  checked: '2026-12-23'
   checked_for: 44.11.3@
-we_checked: 51da9cb614d6
+we_checked: b509c028ba44

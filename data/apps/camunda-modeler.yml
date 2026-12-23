@@ -1,31 +1,31 @@
 id: camunda-modeler
 repository: https://github.com/camunda/camunda-modeler/
 website: https://camunda.com/products/modeler/
-latest: v5.54.0
-src: https://github.com/camunda/camunda-modeler/archive/refs/tags/v5.54.0.zip
+latest: v5.55.0
+src: https://github.com/camunda/camunda-modeler/archive/refs/tags/v5.55.0.zip
 downloads:
-- name: camunda-modeler-5.54.0-linux-x64.tar.gz
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-linux-x64.tar.gz
-- name: camunda-modeler-5.54.0-mac-arm64.dmg
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-arm64.dmg
-- name: camunda-modeler-5.54.0-mac-arm64.dmg.blockmap
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-arm64.dmg.blockmap
-- name: camunda-modeler-5.54.0-mac-arm64.zip
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-arm64.zip
-- name: camunda-modeler-5.54.0-mac-arm64.zip.blockmap
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-arm64.zip.blockmap
-- name: camunda-modeler-5.54.0-mac-x64.dmg
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-x64.dmg
-- name: camunda-modeler-5.54.0-mac-x64.dmg.blockmap
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-x64.dmg.blockmap
-- name: camunda-modeler-5.54.0-mac-x64.zip
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-x64.zip
-- name: camunda-modeler-5.54.0-mac-x64.zip.blockmap
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-mac-x64.zip.blockmap
-- name: camunda-modeler-5.54.0-win-x64.zip
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/camunda-modeler-5.54.0-win-x64.zip
+- name: camunda-modeler-5.55.0-linux-x64.tar.gz
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-linux-x64.tar.gz
+- name: camunda-modeler-5.55.0-mac-arm64.dmg
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-arm64.dmg
+- name: camunda-modeler-5.55.0-mac-arm64.dmg.blockmap
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-arm64.dmg.blockmap
+- name: camunda-modeler-5.55.0-mac-arm64.zip
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-arm64.zip
+- name: camunda-modeler-5.55.0-mac-arm64.zip.blockmap
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-arm64.zip.blockmap
+- name: camunda-modeler-5.55.0-mac-x64.dmg
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-x64.dmg
+- name: camunda-modeler-5.55.0-mac-x64.dmg.blockmap
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-x64.dmg.blockmap
+- name: camunda-modeler-5.55.0-mac-x64.zip
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-x64.zip
+- name: camunda-modeler-5.55.0-mac-x64.zip.blockmap
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-mac-x64.zip.blockmap
+- name: camunda-modeler-5.55.0-win-x64.zip
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/camunda-modeler-5.55.0-win-x64.zip
 - name: latest-mac.yml
-  url: https://github.com/camunda/camunda-modeler/releases/download/v5.54.0/latest-mac.yml
+  url: https://github.com/camunda/camunda-modeler/releases/download/v5.55.0/latest-mac.yml
 electron: 45.2.1
 method: which-electron-rg
 aur: false
@@ -43,7 +43,7 @@ evidence:
   found_in: camunda-modeler-5.54.0-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-18'
+last_commit: '2026-12-22'
 emudhra:
   status: blocked
   found: 8
@@ -51,9 +51,9 @@ emudhra:
   electron: 45.2.1
   source: https://downloads.camunda.cloud/release/camunda-modeler/5.54.0/camunda-modeler-5.54.0-mac-arm64.dmg
   found_in: camunda-modeler-5.54.0-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 45.2.1@v5.54.0
-we_checked: a28a4a53d798
+  checked: '2026-12-23'
+  checked_for: 45.2.1@v5.55.0
+we_checked: 5352550ca564
 prefer: homebrew
 prefer_reason: cask camunda-modeler ships the vendor's own macOS build, so its binary
   shows the Electron actually released

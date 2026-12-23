@@ -77,7 +77,7 @@ evidence:
   source: https://github.com/purocean/yn/releases/download/v3.93.1/Yank-Note-linux-arm64-3.93.1.AppImage
   found_in: Yank-Note-linux-arm64-3.93.1.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-21'
+last_commit: '2026-12-23'
 emudhra:
   status: missing
   found: 0

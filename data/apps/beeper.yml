@@ -36,8 +36,8 @@ evidence:
 aur_votes: 10
 brew_installs: 1000
 aur_downloads:
-- url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.448-x86_64.AppImage
-  name: Beeper-4.3.448-x86_64.AppImage
+- url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.462-x86_64.AppImage
+  name: Beeper-4.3.462-x86_64.AppImage
   arch: any
   source: aur-bin
 - url: https://api.beeper.com/desktop/download/linux/x64/stable/com.automattic.beeper.desktop
@@ -45,7 +45,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 aur_bin_versions:
-  beeper-bin: 1:4.3.448-1
+  beeper-bin: 1:4.3.462-1
 emudhra:
   status: blocked
   found: 8
@@ -53,6 +53,6 @@ emudhra:
   electron: 45.6.1
   source: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.448-arm64-mac.zip
   found_in: Beeper-4.3.448-arm64-mac.zip
-  checked: '2026-12-22'
+  checked: '2026-12-23'
   checked_for: 45.6.1@
-we_checked: d48504514f84
+we_checked: 45682fd2f8c8

@@ -51,7 +51,7 @@ aur_votes: 1
 brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
-last_commit: '2025-10-03'
+last_commit: '2026-12-22'
 evidence:
   kind: binary
   source: https://github.com/ifedapoolarewaju/igdm/releases/download/v3.0.4/IGdm-3.0.4.dmg

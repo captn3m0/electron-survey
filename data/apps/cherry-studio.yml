@@ -20,8 +20,8 @@ downloads:
   version: 1.9.12
 evidence:
   kind: binary
-  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-arm64.dmg
-  found_in: Cherry-Studio-2.2.10-mac-arm64.dmg
+  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-arm64.dmg
+  found_in: Cherry-Studio-2.2.11-mac-arm64.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 1
@@ -31,8 +31,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.8.2
-  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.10/Cherry-Studio-2.2.10-mac-arm64.dmg
-  found_in: Cherry-Studio-2.2.10-mac-arm64.dmg
-  checked: '2026-12-22'
+  source: https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.11/Cherry-Studio-2.2.11-mac-arm64.dmg
+  found_in: Cherry-Studio-2.2.11-mac-arm64.dmg
+  checked: '2026-12-23'
   checked_for: 45.8.2@
-we_checked: 0cdde81f21fe
+we_checked: ca89a07dcd1f

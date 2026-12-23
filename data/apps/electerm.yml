@@ -139,7 +139,7 @@ evidence:
   found_in: electerm-6.8.6-mac-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
-last_commit: '2026-12-22'
+last_commit: '2026-12-23'
 aur_votes: 1
 emudhra:
   status: blocked

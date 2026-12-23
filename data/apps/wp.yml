@@ -14,8 +14,8 @@ evidence:
 aur_votes: 10
 brew_installs: 100
 aur_downloads:
-- url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.7/wordpress.com-linux-deb-8.2.7.deb
-  name: wordpress.com-linux-deb-8.2.7.deb
+- url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.8/wordpress.com-linux-deb-8.2.8.deb
+  name: wordpress.com-linux-deb-8.2.8.deb
   arch: any
   source: aur-bin
 repository: https://github.com/Automattic/wp-desktop
@@ -60,7 +60,7 @@ downloads:
 - name: wordpress.com-win32-setup-8.2.8.exe.blockmap
   url: https://github.com/Automattic/wp-desktop/releases/download/v8.2.8/wordpress.com-win32-setup-8.2.8.exe.blockmap
 aur_bin_versions:
-  wp-desktop-bin: 8.2.7-1
+  wp-desktop-bin: 8.2.8-1
 prefer: homebrew
 prefer_reason: cask wordpresscom ships the vendor's own macOS build, so its binary
   shows the Electron actually released
@@ -71,6 +71,6 @@ emudhra:
   electron: 42.11.18
   source: https://github.com/Automattic/wp-desktop/releases/download/v8.2.8/wordpress.com-macOS-dmg-8.2.8-arm64.dmg
   found_in: wordpress.com-macOS-dmg-8.2.8-arm64.dmg
-  checked: '2026-12-22'
+  checked: '2026-12-23'
   checked_for: 42.11.18@v8.2.8
-we_checked: 6819e70d538e
+we_checked: 46f169ad3463

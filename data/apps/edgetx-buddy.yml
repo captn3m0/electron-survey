@@ -3,22 +3,32 @@ name: Edgetx Buddy
 website: https://buddy.edgetx.org/
 aur:
 - edgetx-buddy-bin
-electron: 29.3.0
+electron: 45.8.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/EdgeTX/buddy/releases/download/latest/edgetx-buddy-0.1.0.AppImage
-  found_in: edgetx-buddy-0.1.0.AppImage
+  source: https://github.com/EdgeTX/buddy/releases/download/v0.3.0/edgetx-buddy-0.3.0.AppImage
+  found_in: edgetx-buddy-0.3.0.AppImage
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/EdgeTX/buddy/releases/download/latest/edgetx-buddy-0.1.0.AppImage
-  name: edgetx-buddy-0.1.0.AppImage
+- url: https://github.com/EdgeTX/buddy/releases/download/v0.3.0/edgetx-buddy-0.3.0.AppImage
+  name: edgetx-buddy-0.3.0.AppImage
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/EdgeTX/buddy/latest/LICENSE
+- url: https://raw.githubusercontent.com/EdgeTX/buddy/v0.3.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_votes: 1
 aur_bin_versions:
-  edgetx-buddy-bin: 0.1.0-14
+  edgetx-buddy-bin: 0.3.0-1
+emudhra:
+  status: blocked
+  found: 8
+  of: 8
+  electron: 45.8.2
+  source: https://github.com/EdgeTX/buddy/releases/download/v0.3.0/edgetx-buddy-0.3.0.AppImage
+  found_in: edgetx-buddy-0.3.0.AppImage
+  checked: '2026-12-23'
+  checked_for: 45.8.2@
+we_checked: 7a24a13aa2ec

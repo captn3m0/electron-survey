@@ -13,12 +13,12 @@ downloads:
 - url: https://downloads.claude.ai/releases/darwin/universal/1.22209.3/Claude-babe11577dfefe3e209c06bd674628d862f0dbae.zip
   name: Claude-babe11577dfefe3e209c06bd674628d862f0dbae.zip
   version: 1.22209.3,babe11577dfefe3e209c06bd674628d862f0dbae
-electron: 45.7.0
+electron: 45.8.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip
-  found_in: Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip
+  source: https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
+  found_in: Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 100000
@@ -26,12 +26,12 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.7.0
-  source: https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip
-  found_in: Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip
-  checked: '2026-12-22'
-  checked_for: 45.7.0@
-we_checked: 678b7b8cc41f
+  electron: 45.8.2
+  source: https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
+  found_in: Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
+  checked: '2026-12-23'
+  checked_for: 45.8.2@
+we_checked: 85b926ca5db9
 prefer: homebrew
 prefer_reason: cask claude ships the vendor's own macOS build, so its binary shows
   the Electron actually released

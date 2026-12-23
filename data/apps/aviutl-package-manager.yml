@@ -3,27 +3,27 @@ name: Aviutl Package Manager
 website: https://team-apm.github.io/apm/
 aur:
 - aviutl-package-manager-bin
-electron: 43.4.1
+electron: 44.13.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/team-apm/apm/releases/download/v3.15.0/apm-3.15.0-1.x86_64.rpm
-  found_in: apm-3.15.0-1.x86_64.rpm
+  source: https://github.com/team-apm/apm/releases/download/v3.16.0/apm_3.16.0_amd64.deb
+  found_in: apm_3.16.0_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/team-apm/apm/releases/download/v3.15.0/apm-3.15.0-1.x86_64.rpm
-  name: apm-3.15.0-1.x86_64.rpm
+- url: https://github.com/team-apm/apm/releases/download/v3.16.0/apm_3.16.0_amd64.deb
+  name: apm_3.16.0_amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  aviutl-package-manager-bin: 3.15.0-1
+  aviutl-package-manager-bin: 3.16.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 43.4.1
-  source: https://github.com/team-apm/apm/releases/download/v3.15.0/apm-3.15.0-1.x86_64.rpm
-  found_in: apm-3.15.0-1.x86_64.rpm
-  checked: '2026-12-07'
-  checked_for: 43.4.1@
-we_checked: 88e537679315
+  electron: 44.13.3
+  source: https://github.com/team-apm/apm/releases/download/v3.16.0/apm_3.16.0_amd64.deb
+  found_in: apm_3.16.0_amd64.deb
+  checked: '2026-12-23'
+  checked_for: 44.13.3@
+we_checked: 3a57d8a6b39d

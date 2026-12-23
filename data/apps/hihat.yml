@@ -24,7 +24,7 @@ evidence:
   source: https://github.com/johnnyshankman/hihat/releases/download/2.7.0/hihat-2.7.0-arm64-mac.zip
   found_in: hihat-2.7.0-arm64-mac.zip
   signal: which-electron rg signal
-last_commit: '2026-12-21'
+last_commit: '2026-12-23'
 emudhra:
   status: blocked
   found: 8
