@@ -23,4 +23,4 @@ aur_downloads:
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  stoat-desktop-bin: 1.7.0-2
+  stoat-desktop-bin: 1.7.0-3

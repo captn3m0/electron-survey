@@ -13,5 +13,5 @@ evidence:
   signal: depends on electron43; reported as the newest 43.x release (43.8.13)
 homepage: true
 aur_votes: 10
-brew_installs: 1000
+brew_installs: 10000
 we_tried: we1.2.1+p2:urls:499372a5e203

@@ -48,7 +48,7 @@ packages:
   os: macos
   arch: arm64
 aur_votes: 1
-brew_installs: 100
+brew_installs: 10
 last_commit: '2026-12-22'
 evidence:
   kind: binary
@@ -60,16 +60,16 @@ aur_downloads:
   name: cgu.html
   arch: any
   source: aur-bin
-- url: https://github.com/alagrede/znote-app/releases/download/v4.17.0/znote-4.17.0-arm64.AppImage
-  name: znote-4.17.0-arm64.AppImage
+- url: https://github.com/alagrede/znote-app/releases/download/v4.18.0/znote-4.18.0-arm64.AppImage
+  name: znote-4.18.0-arm64.AppImage
   arch: aarch64
   source: aur-bin
-- url: https://github.com/alagrede/znote-app/releases/download/v4.17.0/znote-4.17.0.AppImage
-  name: znote-4.17.0.AppImage
+- url: https://github.com/alagrede/znote-app/releases/download/v4.18.0/znote-4.18.0.AppImage
+  name: znote-4.18.0.AppImage
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  znote-bin: 4.17.0-1
+  znote-bin: 4.18.0-1
 emudhra:
   status: missing
   found: 0
@@ -77,6 +77,6 @@ emudhra:
   electron: 36.9.5
   source: https://github.com/alagrede/znote-app/releases/download/v4.18.0/znote-4.18.0-arm64.dmg
   found_in: znote-4.18.0-arm64.dmg
-  checked: '2026-12-23'
+  checked: '2026-12-24'
   checked_for: 36.9.5@v4.18.0
-we_checked: 30d00a607c13
+we_checked: 1091dc15952a

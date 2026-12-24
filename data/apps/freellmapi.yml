@@ -4,66 +4,66 @@ website: https://github.com/tashfeenahmed/freellmapi
 repository: https://github.com/tashfeenahmed/freellmapi
 aur:
 - freellmapi-desktop-git
-latest: v0.16.82
-src: https://github.com/tashfeenahmed/freellmapi/archive/refs/tags/v0.16.82.zip
+latest: v0.16.84
+src: https://github.com/tashfeenahmed/freellmapi/archive/refs/tags/v0.16.84.zip
 downloads:
-- name: FreeLLMAPI-0.16.82-macos-arm64.dmg
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-arm64.dmg
-  checksum: afbd9c3e2ba530675549f9035982a522ea7af939d99284400601d5efdf106d1c
-- name: FreeLLMAPI-0.16.82-macos-arm64.dmg.blockmap
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-arm64.dmg.blockmap
-- name: FreeLLMAPI-0.16.82-macos-arm64.zip
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-arm64.zip
-  checksum: 67774e49b5b05d8d1573a95313c4c2723ff335a522bc462b882a92c28fa9b8ba
-- name: FreeLLMAPI-0.16.82-macos-arm64.zip.blockmap
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-arm64.zip.blockmap
-- name: FreeLLMAPI-0.16.82-macos-x64.dmg
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-x64.dmg
-  checksum: b03482797786a06626ac07ef54a759c86e2dd2dd6961dc38ca77d7f8103300da
-- name: FreeLLMAPI-0.16.82-macos-x64.dmg.blockmap
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-x64.dmg.blockmap
-- name: FreeLLMAPI-0.16.82-macos-x64.zip
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-x64.zip
-  checksum: 336bf42f6bdaead467c621b4f1c4f09a44be44560d4795aa2e4868863666cef1
-- name: FreeLLMAPI-0.16.82-macos-x64.zip.blockmap
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-macos-x64.zip.blockmap
-- name: FreeLLMAPI-0.16.82-win.zip
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82-win.zip
-  checksum: f0b8ba3526b018075b8423efb9bb63da285bedc0b92442125193f09750c2a32b
-- name: FreeLLMAPI-0.16.82.AppImage
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-0.16.82.AppImage
-  checksum: d64a3ac8499bdd1354d991736cb5beebf574ab958adaefee285a25fc10010755
-- name: freellmapi-desktop-0.16.82.tar.xz
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/freellmapi-desktop-0.16.82.tar.xz
-  checksum: f3d8a4658b05e50359fe82652c9dd33267237fafce7eccf101b084a47d709691
-- name: freellmapi-desktop-0.16.82.x86_64.rpm
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/freellmapi-desktop-0.16.82.x86_64.rpm
-  checksum: 5b4e18fbb91349c6b0f2f3d2d5b0306d7bbad840578a2de86615909060ccecf0
-- name: freellmapi-desktop_0.16.82_amd64.deb
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/freellmapi-desktop_0.16.82_amd64.deb
-  checksum: 194191bfc1dad1b6475bff7c5a602d7c72a676b7f62e4b393e3afc0793d498bd
-- name: FreeLLMAPI-Setup-0.16.82.exe
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-Setup-0.16.82.exe
-  checksum: 1328859a8df03855b6ec1dfb99ec823cedf068bc20f42ed721819f004bde7dfc
-- name: FreeLLMAPI-Setup-0.16.82.exe.blockmap
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/FreeLLMAPI-Setup-0.16.82.exe.blockmap
+- name: FreeLLMAPI-0.16.84-macos-arm64.dmg
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-arm64.dmg
+  checksum: b63b908997e28da480c45d4bf907064c427491937164cb994eb4c3187054324c
+- name: FreeLLMAPI-0.16.84-macos-arm64.dmg.blockmap
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-arm64.dmg.blockmap
+- name: FreeLLMAPI-0.16.84-macos-arm64.zip
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-arm64.zip
+  checksum: c986cf0bb62080bcea1cfb9d8cd92912485f97dc41f4f165f69addca697a201f
+- name: FreeLLMAPI-0.16.84-macos-arm64.zip.blockmap
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-arm64.zip.blockmap
+- name: FreeLLMAPI-0.16.84-macos-x64.dmg
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-x64.dmg
+  checksum: 54361da73072e0867c52a95c75584ea2c7874ad5bd9bdb774b99de10968e2aed
+- name: FreeLLMAPI-0.16.84-macos-x64.dmg.blockmap
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-x64.dmg.blockmap
+- name: FreeLLMAPI-0.16.84-macos-x64.zip
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-x64.zip
+  checksum: 1bf22fbb12249c27287c5db71601dd2b536df77c0e53af25d13708dffcd1b8f2
+- name: FreeLLMAPI-0.16.84-macos-x64.zip.blockmap
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-macos-x64.zip.blockmap
+- name: FreeLLMAPI-0.16.84-win.zip
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84-win.zip
+  checksum: d7efa6b882c1476f7285c487759333e748435421b81a2b829514c6876385c0cd
+- name: FreeLLMAPI-0.16.84.AppImage
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-0.16.84.AppImage
+  checksum: ebd4d2cad6c179261e2d4046759fecdf8a6c6549a3b5ad9f75dc39a47e20efc5
+- name: freellmapi-desktop-0.16.84.tar.xz
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/freellmapi-desktop-0.16.84.tar.xz
+  checksum: 897e0c16cb7735da731a58b6e7dd6135c59dc21ec860568b72a3102e9bc2460d
+- name: freellmapi-desktop-0.16.84.x86_64.rpm
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/freellmapi-desktop-0.16.84.x86_64.rpm
+  checksum: 8d1fbf2428dcf461f4df1db0efbf76a406b599dbc30a49e7706c987c8f03a8ff
+- name: freellmapi-desktop_0.16.84_amd64.deb
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/freellmapi-desktop_0.16.84_amd64.deb
+  checksum: 397792b9a143ed6560f804faeff6959cbe82bd5f538bba109096f49c5e186401
+- name: FreeLLMAPI-Setup-0.16.84.exe
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-Setup-0.16.84.exe
+  checksum: 99fe1ecab8c066b6c451e7ee7dc60db9d1792539b2f925641446070125729b3b
+- name: FreeLLMAPI-Setup-0.16.84.exe.blockmap
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/FreeLLMAPI-Setup-0.16.84.exe.blockmap
 - name: latest-linux.yml
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/latest-linux.yml
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/latest-mac.yml
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/latest.yml
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/latest.yml
 - name: SHA256SUMS.txt
-  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/SHA256SUMS.txt
+  url: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/SHA256SUMS.txt
 electron: 38.8.6
 method: which-electron-rg
 electron_src: https://github.com/tashfeenahmed/freellmapi/archive/refs/tags/v0.16.20.zip
 evidence:
   kind: binary
-  source: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/freellmapi-desktop-0.16.82.x86_64.rpm
-  found_in: freellmapi-desktop-0.16.82.x86_64.rpm
+  source: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/freellmapi-desktop-0.16.84.x86_64.rpm
+  found_in: freellmapi-desktop-0.16.84.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-22'
+last_commit: '2026-12-23'
 homebrew: false
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
@@ -72,8 +72,8 @@ emudhra:
   found: 0
   of: 8
   electron: 38.8.6
-  source: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.82/freellmapi-desktop-0.16.82.x86_64.rpm
-  found_in: freellmapi-desktop-0.16.82.x86_64.rpm
-  checked: '2026-12-23'
-  checked_for: 38.8.6@v0.16.82
-we_checked: adc2abdfaec3
+  source: https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.84/freellmapi-desktop-0.16.84.x86_64.rpm
+  found_in: freellmapi-desktop-0.16.84.x86_64.rpm
+  checked: '2026-12-24'
+  checked_for: 38.8.6@v0.16.84
+we_checked: cd451212c009

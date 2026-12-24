@@ -48,7 +48,7 @@ evidence:
   source: https://github.com/muffinista/before-dawn/releases/download/v0.37.0/Before-Dawn-0.37.0-mac.zip
   found_in: Before-Dawn-0.37.0-mac.zip
   signal: which-electron rg signal
-last_commit: '2026-12-17'
+last_commit: '2026-12-24'
 emudhra:
   status: missing
   found: 0

@@ -36,158 +36,155 @@ electron: 39.2.7
 method: which-electron-rg
 homebrew: mqttx
 downloads:
-- name: builder-debug.yml
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/builder-debug.yml
-  checksum: 9a6accdb019552b2d1f1519aa91d2a984ca7fbd4ca93cbb450d92cb3d712a1bd
 - name: latest-linux-arm64.yml
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/latest-linux-arm64.yml
-  checksum: b77dd61284ace15754bc2996ef66206555732323c73d15e39bcb84ee925dbff8
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/latest-linux-arm64.yml
+  checksum: bd93fd931aa0cee88cae4fc5d6c31292b2706f83e66483f0fb639c245fbc2c83
 - name: latest-linux.yml
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/latest-linux.yml
-  checksum: 04ffa028d90a6ced9f914ed766854258d9e8c19bd59756123b02b7f4cc2896c1
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/latest-linux.yml
+  checksum: 7276d05372fa99b3288832da7ed9865eb003aaa3776d659cd271f122e4497f7d
 - name: latest-mac.yml
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/latest-mac.yml
-  checksum: 8d307d467560231015ed93862fd0597766fae47fdafd61336875b46a061b75cb
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/latest-mac.yml
+  checksum: 5321e8ecc7941b1f0d7c36505f1cbffd9442c54ed55039be7ad938583cc4783b
 - name: latest.yml
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/latest.yml
-  checksum: 06b638a263ce7720eec086f0e1279df4f859ff6e25ed88799637f7e80e273c47
-- name: MQTTX-1.13.3-arm64-mac.zip
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64-mac.zip
-  checksum: f11805cdd8e80c20dd667ed96a6c3e28a1d3a7d2ba85a7ef28799334416575e0
-- name: MQTTX-1.13.3-arm64-mac.zip.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64-mac.zip.blockmap
-  checksum: 725f47d8811a61816f4e457e0f21da808c6be5d8cbd5c91480ecf23b446764e2
-- name: MQTTX-1.13.3-arm64.AppImage
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.AppImage
-  checksum: 6f56a0d9466dcb465880bf64daec044ff962c86a3131a75c09aee140bb8f1bcf
-- name: MQTTX-1.13.3-arm64.dmg
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg
-  checksum: 1113d6f099665ac51b867444032be40f6dd14d3b7c6e7340c675238d36116ecc
-- name: MQTTX-1.13.3-arm64.dmg.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg.blockmap
-  checksum: 723fa0444f2b096a1e4b9e1e829b72a70086892ea7a700567261894fea3bef39
-- name: MQTTX-1.13.3-ia32-win.zip
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-ia32-win.zip
-  checksum: a5cd868bc630d04223b9e3e9f4ee2f99dbb517c945075d02156bfd1775586608
-- name: MQTTX-1.13.3-mac.zip
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-mac.zip
-  checksum: 41e8a6d7652bb6a34e962aa4daa701c811579a802df7c5d94a353f7a380e02e2
-- name: MQTTX-1.13.3-mac.zip.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-mac.zip.blockmap
-  checksum: 1fbb3b61e696e4eeaaeac0572a90b90303bae7871e40dec5af84e9744cfa0118
-- name: MQTTX-1.13.3-x64-win.zip
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-x64-win.zip
-  checksum: f242df2240b933cf1eb1542343c2547f459f5714f7040be47744d8a403814c56
-- name: MQTTX-1.13.3.aarch64.rpm
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.aarch64.rpm
-  checksum: 4de6cbee497c012102702d8350c47f01e4c9337187a3f64b4a02640991205eed
-- name: MQTTX-1.13.3.AppImage
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.AppImage
-  checksum: 72562eae4423e845b30a284b147652146f1bb3b0607ecfddbb9cce2d3fabf209
-- name: MQTTX-1.13.3.dmg
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.dmg
-  checksum: 182339f7c8e3bdcf6e14fd2d39114980acec509bb4bb16d3a158bedb931f90bd
-- name: MQTTX-1.13.3.dmg.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.dmg.blockmap
-  checksum: f7787df84fe5553fb6aa9405ecd38977addf25232b4476dd1986b6c0e7c41a83
-- name: MQTTX-1.13.3.x86_64.rpm
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.x86_64.rpm
-  checksum: c2d4e01db879edf9a4d998124cf146ee1aac21353fd6a3c8cb5933b3f227b4e0
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/latest.yml
+  checksum: bf0643f9881dac9c8da699f9526a63e82b80b59192634aa0533abadc2c6f4029
+- name: MQTTX-1.14.1-arm64-mac.zip
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64-mac.zip
+  checksum: f8df5eb618455fcdb9cb2c79724883964bc874b707a10986aeff32a003c241d6
+- name: MQTTX-1.14.1-arm64-mac.zip.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64-mac.zip.blockmap
+  checksum: f2cfe40184bd9b4e3be41642d18be89a3ec4db9bd997c5291ad087bd654fe7a6
+- name: MQTTX-1.14.1-arm64.AppImage
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64.AppImage
+  checksum: ed3b6b5bbcea871a18ee6dd3d8e0784d1c5ce9c60df749d138d58580455066a0
+- name: MQTTX-1.14.1-arm64.dmg
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64.dmg
+  checksum: 246cd4661a645277bafa7b4cefd31435eb369212a80723857216d5a55826b16e
+- name: MQTTX-1.14.1-arm64.dmg.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64.dmg.blockmap
+  checksum: 6a1418fc502f88eae7cdd42e79aed563f600ca7ecea88e2c27f038b3f8e3adc7
+- name: MQTTX-1.14.1-ia32-win.zip
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-ia32-win.zip
+  checksum: 1568b3490e7a98e1667d1265560629bbf2d9043dad8ada39e953242fe840a117
+- name: MQTTX-1.14.1-mac.zip
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-mac.zip
+  checksum: 1f71dd9500bf9887a29d3c6d16b689f0e5609c589144634b3fab79c8cf844540
+- name: MQTTX-1.14.1-mac.zip.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-mac.zip.blockmap
+  checksum: 8c0019f79fa3caec939d22636035a4831b09b7d3b7ee5195c6dee61db9711cca
+- name: MQTTX-1.14.1-x64-win.zip
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-x64-win.zip
+  checksum: 2e32c7b70defa71347be0a25fad2e401024a448b8b6b1f909a51e84e3d56d642
+- name: MQTTX-1.14.1.aarch64.rpm
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.aarch64.rpm
+  checksum: d19c54944d6971703d6987ebffde7c0118ef3ceadc0e91426e722b2a35bb2afd
+- name: MQTTX-1.14.1.AppImage
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.AppImage
+  checksum: 86f95c6d5b1c8c73509fc4237ff03b0ca1f93faf4e68204707c8f1688f05f1f7
+- name: MQTTX-1.14.1.dmg
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.dmg
+  checksum: ed3f11522d186e0461aea171401605644ef2ad407e6ab07935a9d67b8eed3de7
+- name: MQTTX-1.14.1.dmg.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.dmg.blockmap
+  checksum: 8716683a127bc227982bb7f2cba097ea127d9b4dc64adb9cdcffab0d8a3d16b2
+- name: MQTTX-1.14.1.x86_64.rpm
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1.x86_64.rpm
+  checksum: 3b81fd458b43ec9044d64e9cb4f200d7a54224f539972e7f0ff8f9357ab3b2db
 - name: mqttx-cli-alpine-arm64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-alpine-arm64
-  checksum: 647f8ee2fa5a9bed1253c2b6f4cd7c8da985be913ca77230cd3dac6744598ce4
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-alpine-arm64
+  checksum: cf2202ac79bfd63627b2a342f0b22654da044509bf0bc2754d2e68f91e66f4d4
 - name: mqttx-cli-alpine-x64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-alpine-x64
-  checksum: f55a5b7643b95e2252c1331281c0a6cd1a9e1da521fde791dfe6d34fe1b7cd5d
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-alpine-x64
+  checksum: f26ab609ba4d3b0b95abebce9ca567ca106874513d738307ce03e6932d11eb8b
 - name: mqttx-cli-linux-arm64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-linux-arm64
-  checksum: 5c5b615ad0cf4b2f20d76c9a984cd363a08c3878221ecb241e138faa69a1f5a7
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-linux-arm64
+  checksum: 00b197420909e8738d31cba2623f8947a3944710eff674c1bcd5999d1ba97a0e
 - name: mqttx-cli-linux-x64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-linux-x64
-  checksum: c584158987ac46318448fe2907357a7eb2f0c23aa10cb6e0bf93be026bf64580
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-linux-x64
+  checksum: 37700f62bef8393e830f64904975bbd5b51875cd9f922ad02c6012dee01586cd
 - name: mqttx-cli-macos-arm64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-macos-arm64
-  checksum: a5bdb7bb425ccf8c00bb15a07c3475fbbd9cc2cf77917402b78d794e66ddc1b7
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-arm64
+  checksum: 0b0c30c3e8e760da47e19e560ca5f93c2b3c2f1c92e916a39009edded7d9a172
 - name: mqttx-cli-macos-arm64.tar.gz
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-macos-arm64.tar.gz
-  checksum: eeadf3b057c434fc408f4e446e5178d267f05fe5e0bb74c5e38e8a7d05e5d47a
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-arm64.tar.gz
+  checksum: 8c052bf54aa0e4c38664c3222c41de53b2008fe28f079eed8ebba271c3fdba66
 - name: mqttx-cli-macos-x64
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-macos-x64
-  checksum: e8c3e2b3908cfa9d485148f647db3b98b4b6af3ee5082724c4bde4246aafa33c
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-x64
+  checksum: dfb944fa17cc26de8d18df5f7c200dc29c7c04c4b12511cac92f9ea1d37cd086
 - name: mqttx-cli-macos-x64.tar.gz
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-macos-x64.tar.gz
-  checksum: c63a3dbed37defc9c71a1bfe0196f0b4cf9881bdfeba12b335233e8638dd99e2
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-macos-x64.tar.gz
+  checksum: 609fdc63f9165e0ead57d1146966c9a82dbb65fca3935404320985a050a99068
 - name: mqttx-cli-win-arm64.exe
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-win-arm64.exe
-  checksum: d5c401bbab8aab4d42646a4b40763844450ec074be2759c0626e965b25dc60a8
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-win-arm64.exe
+  checksum: 53dc9bc7e8ec6c61f6588acd869a86505f7ab40ada55494035276679e544b767
 - name: mqttx-cli-win-x64.exe
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli-win-x64.exe
-  checksum: 035aad4aeb4f2fffeab607afca276bc02908a84a28a952f399769a5a678258a6
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli-win-x64.exe
+  checksum: cc22b309570fae15c1c80a3eeb194094b2dce3d7e6a8b99e8ee57ac618e69cb2
 - name: mqttx-cli.tar.gz
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/mqttx-cli.tar.gz
-  checksum: 176d6e04b68678212ee2f7181db78c44e7b0cc867e13c9716838bf27b0425498
-- name: MQTTX-Setup-1.13.3-ia32.exe
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3-ia32.exe
-  checksum: 0586df706c8c47c337ebb578cf853e341e63669c80e9a0b8920f407a79815966
-- name: MQTTX-Setup-1.13.3-ia32.exe.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3-ia32.exe.blockmap
-  checksum: 9a885ebff4df3e130b55dbb423abd94a9fdb570c58f600d3fa88fe9c534b3d19
-- name: MQTTX-Setup-1.13.3-x64.exe
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3-x64.exe
-  checksum: 3609ffa2a63f3e558dabd1d2755024738714dd243924aa44825a21f74b65f9cd
-- name: MQTTX-Setup-1.13.3-x64.exe.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3-x64.exe.blockmap
-  checksum: 052eacd80df8b755031f1a9a227cdf59cfa7cfdeb363e921b2a4d5284c40be85
-- name: MQTTX-Setup-1.13.3.exe
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3.exe
-  checksum: 967659e443c414d8571a35dd73d9562251e7a890ce78d2e40e2d30fc3953af26
-- name: MQTTX-Setup-1.13.3.exe.blockmap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-Setup-1.13.3.exe.blockmap
-  checksum: 918ff0eb480e78bd325d74ad05f15b993e5b39a477c41f47e615e251afcdc03d
-- name: MQTTX_1.13.3_amd64.deb
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX_1.13.3_amd64.deb
-  checksum: 8ae30177345219b5c661defc1f4e2f225453e554d2f89e7c03de47cd40c495f0
-- name: MQTTX_1.13.3_amd64.snap
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX_1.13.3_amd64.snap
-  checksum: 980776d387c1e27f78631d5875a78cdbe867611e01697490b419ac59eaf92830
-- name: MQTTX_1.13.3_arm64.deb
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX_1.13.3_arm64.deb
-  checksum: eca59030bc594ec9500592647b31b59a43598911d495eb8bda0ea9dab424b584
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/mqttx-cli.tar.gz
+  checksum: 609fdc63f9165e0ead57d1146966c9a82dbb65fca3935404320985a050a99068
+- name: MQTTX-Setup-1.14.1-ia32.exe
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1-ia32.exe
+  checksum: ebc02b208072e151cacdf8cd387331036a0913bc97262d006f49ee9aff67c949
+- name: MQTTX-Setup-1.14.1-ia32.exe.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1-ia32.exe.blockmap
+  checksum: 611bf5eb04df17a530e39caa8ecf1553d7245dd818e66a3c3fc8dbb337f9d78c
+- name: MQTTX-Setup-1.14.1-x64.exe
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1-x64.exe
+  checksum: 7e9ce6c8e6f3cc3eebfce05bcc4b505286bd3a983e8853050ccf4f326fa6bfaa
+- name: MQTTX-Setup-1.14.1-x64.exe.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1-x64.exe.blockmap
+  checksum: 7b105df2e67954ba14edc1363d30e153f9fcd6dfb57c159f14a5f9a017a65f9c
+- name: MQTTX-Setup-1.14.1.exe
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1.exe
+  checksum: 4913d40ba1b065aa9ac3db1e2f92b7fe0a6f02fca3ac0f083537dbb2893e04bf
+- name: MQTTX-Setup-1.14.1.exe.blockmap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-Setup-1.14.1.exe.blockmap
+  checksum: 076efa34593d94852802994d6041fd7ad7ab4b02bffb809d608fbbfaf6fa7a06
+- name: MQTTX_1.14.1_amd64.deb
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_amd64.deb
+  checksum: 415a61ea46f1927d4b116d5eb697814f81c067d2ec76d18ac798b0f9eaee5a8b
+- name: MQTTX_1.14.1_amd64.snap
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_amd64.snap
+  checksum: e11f0f698c2ffd1285b0f021e51a3b08e58e08d6a901f88837fbbd5ff154b809
+- name: MQTTX_1.14.1_arm64.deb
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_arm64.deb
+  checksum: 9e1ac7d81f56da1e6ba5fd4680991883758dc3fe701c903e45c487cbdc0ea201
 - name: SHA256SUMS
-  url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/SHA256SUMS
-latest: v1.13.3
-src: https://github.com/emqx/MQTTX/archive/refs/tags/v1.13.3.zip
+  url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/SHA256SUMS
+latest: v1.14.1
+src: https://github.com/emqx/MQTTX/archive/refs/tags/v1.14.1.zip
 evidence:
   kind: binary
-  source: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg
-  found_in: MQTTX-1.13.3-arm64.dmg
+  source: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64.dmg
+  found_in: MQTTX-1.14.1-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-23'
+last_commit: '2026-12-24'
 aur_downloads:
-- url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.aarch64.rpm
-  name: MQTTX-1.13.3.aarch64.rpm
+- url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_arm64.deb
+  name: MQTTX_1.14.1_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3.x86_64.rpm
-  name: MQTTX-1.13.3.x86_64.rpm
+- url: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX_1.14.1_amd64.deb
+  name: MQTTX_1.14.1_amd64.deb
   arch: x86_64
   source: aur-bin
-- url: https://www.emqx.com/en/downloads/MQTTX/v1.13.0/MQTTX_1.13.0_amd64.deb
-  name: MQTTX_1.13.0_amd64.deb
+- url: https://www.emqx.com/en/downloads/MQTTX/v1.14.1/MQTTX_1.14.1_amd64.deb
+  name: MQTTX_1.14.1_amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  mqttx-bin: 1.13.3-1
-  mqttx-clean-bin: 1.13.0-1
+  mqttx-bin: 1.14.1-1
+  mqttx-clean-bin: 1.14.1-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 39.2.7
-  source: https://github.com/emqx/MQTTX/releases/download/v1.13.3/MQTTX-1.13.3-arm64.dmg
-  found_in: MQTTX-1.13.3-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 39.2.7@v1.13.3
-we_checked: f33bc1af6076
+  source: https://github.com/emqx/MQTTX/releases/download/v1.14.1/MQTTX-1.14.1-arm64.dmg
+  found_in: MQTTX-1.14.1-arm64.dmg
+  checked: '2026-12-24'
+  checked_for: 39.2.7@v1.14.1
+we_checked: 2b99209d7de3

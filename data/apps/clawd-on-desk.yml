@@ -6,50 +6,50 @@ aur:
 - clawd-on-desk-bin
 electron: 41.10.4
 method: which-electron-rg
-latest: v1.8.0
-src: https://github.com/rullerzhou-afk/clawd-on-desk/archive/refs/tags/v1.8.0.zip
+latest: v1.8.1
+src: https://github.com/rullerzhou-afk/clawd-on-desk/archive/refs/tags/v1.8.1.zip
 downloads:
-- name: Clawd-on-Desk-1.8.0-amd64.deb
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-amd64.deb
-- name: Clawd-on-Desk-1.8.0-arm64.dmg
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-arm64.dmg
-- name: Clawd-on-Desk-1.8.0-arm64.zip
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-arm64.zip
-- name: Clawd-on-Desk-1.8.0-arm64.zip.blockmap
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-arm64.zip.blockmap
-- name: Clawd-on-Desk-1.8.0-x64.dmg
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x64.dmg
-- name: Clawd-on-Desk-1.8.0-x64.zip
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x64.zip
-- name: Clawd-on-Desk-1.8.0-x64.zip.blockmap
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x64.zip.blockmap
-- name: Clawd-on-Desk-1.8.0-x86_64.AppImage
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x86_64.AppImage
-- name: Clawd-on-Desk-Setup-1.8.0-arm64.exe
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-Setup-1.8.0-arm64.exe
-- name: Clawd-on-Desk-Setup-1.8.0-x64.exe
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-Setup-1.8.0-x64.exe
+- name: Clawd-on-Desk-1.8.1-amd64.deb
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-amd64.deb
+- name: Clawd-on-Desk-1.8.1-arm64.dmg
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-arm64.dmg
+- name: Clawd-on-Desk-1.8.1-arm64.zip
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-arm64.zip
+- name: Clawd-on-Desk-1.8.1-arm64.zip.blockmap
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-arm64.zip.blockmap
+- name: Clawd-on-Desk-1.8.1-x64.dmg
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x64.dmg
+- name: Clawd-on-Desk-1.8.1-x64.zip
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x64.zip
+- name: Clawd-on-Desk-1.8.1-x64.zip.blockmap
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x64.zip.blockmap
+- name: Clawd-on-Desk-1.8.1-x86_64.AppImage
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x86_64.AppImage
+- name: Clawd-on-Desk-Setup-1.8.1-arm64.exe
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-Setup-1.8.1-arm64.exe
+- name: Clawd-on-Desk-Setup-1.8.1-x64.exe
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-Setup-1.8.1-x64.exe
 - name: latest-linux.yml
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/latest-linux.yml
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/latest-mac.yml
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/latest.yml
+  url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/latest.yml
 evidence:
   kind: binary
-  source: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x86_64.AppImage
-  found_in: Clawd-on-Desk-1.8.0-x86_64.AppImage
+  source: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x86_64.AppImage
+  found_in: Clawd-on-Desk-1.8.1-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-22'
+last_commit: '2026-12-23'
 aur_downloads:
-- url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.7.0/Clawd-on-Desk-1.7.0-amd64.deb
-  name: Clawd-on-Desk-1.7.0-amd64.deb
+- url: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-amd64.deb
+  name: Clawd-on-Desk-1.8.1-amd64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v1.7.0
 homebrew: false
 aur_bin_versions:
-  clawd-on-desk-bin: 1.7.0-1
+  clawd-on-desk-bin: 1.8.1-1
 prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (clawd-on-desk-bin) repackages
   the vendor binary
@@ -58,8 +58,8 @@ emudhra:
   found: 0
   of: 8
   electron: 41.10.4
-  source: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.0/Clawd-on-Desk-1.8.0-x86_64.AppImage
-  found_in: Clawd-on-Desk-1.8.0-x86_64.AppImage
-  checked: '2026-12-23'
-  checked_for: 41.10.4@v1.8.0
-we_checked: e51f23f66212
+  source: https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.8.1/Clawd-on-Desk-1.8.1-x86_64.AppImage
+  found_in: Clawd-on-Desk-1.8.1-x86_64.AppImage
+  checked: '2026-12-24'
+  checked_for: 41.10.4@v1.8.1
+we_checked: a4a8e10d782e

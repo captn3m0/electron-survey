@@ -11,8 +11,8 @@ evidence:
   source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
   found_in: mailcowclient-0.0.11.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-22'
-src: https://github.com/JAWS-Developers-Opensource/MailcowClient/archive/refs/heads/master.zip
+last_commit: '2026-12-24'
+src: https://github.com/JAWS-Developers-Opensource/MailcowClient/archive/refs/tags/v0.0.11.zip
 aur_downloads:
 - url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
   name: mailcowclient-0.0.11.AppImage
@@ -27,6 +27,22 @@ emudhra:
   electron: 33.2.1
   source: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.1/mailcowclient-0.0.11.AppImage
   found_in: mailcowclient-0.0.11.AppImage
-  checked: '2026-12-23'
-  checked_for: 33.2.1@
-we_checked: d86301fd8517
+  checked: '2026-12-24'
+  checked_for: 33.2.1@v0.0.11
+we_checked: 2bebcd5038ac
+latest: v0.0.11
+downloads:
+- name: Mailcow.Client-0.0.11-arm64.dmg
+  url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.11/Mailcow.Client-0.0.11-arm64.dmg
+  checksum: 6768660a105a60bd0bb9f8f1f5cc370d8f2307f384bfce34321d86d55848d4d7
+- name: Mailcow.Client.0.0.11.exe
+  url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.11/Mailcow.Client.0.0.11.exe
+  checksum: 144f3ba7456d1fdd8f9a6ab6a09d9c12a4a44f69362c0580263d0271041929cd
+- name: Mailcow.Client.Setup.0.0.11.exe
+  url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.11/Mailcow.Client.Setup.0.0.11.exe
+  checksum: 0c0a509f4adbfc3e5a17bfae35385dfbb8d5155f23bca89452cfa741ab7624d6
+- name: mailcowclient_0.0.11_amd64.deb
+  url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.11/mailcowclient_0.0.11_amd64.deb
+  checksum: 9d7e2302ad30094b531526cfcab7919582194ac58fd6b8713b10770a1930dec2
+- name: SHA256SUMS.txt
+  url: https://github.com/JAWS-Developers-Opensource/MailcowClient/releases/download/v0.0.11/SHA256SUMS.txt

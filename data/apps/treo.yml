@@ -19,3 +19,7 @@ evidence:
   found_in: treo-git
   signal: depends on electron35; reported as the newest 35.x release (35.7.5)
 last_commit: '2025-12-22'
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/Your-Ehsan/Treo
+unmaintained_checked: '2026-12-24'

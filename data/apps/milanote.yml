@@ -15,16 +15,16 @@ method: which-electron-rg
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.160.dmg
-  found_in: Milanote-3.18.160.dmg
+  source: https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.161.dmg
+  found_in: Milanote-3.18.161.dmg
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.2.0
-  source: https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.160.dmg
-  found_in: Milanote-3.18.160.dmg
-  checked: '2026-12-23'
+  source: https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.161.dmg
+  found_in: Milanote-3.18.161.dmg
+  checked: '2026-12-24'
   checked_for: 38.2.0@
-we_checked: 473d32d8b566
+we_checked: 25e1191b197d

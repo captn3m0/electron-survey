@@ -1,46 +1,46 @@
 id: dopamine
 repository: https://github.com/digimezzo/dopamine
 website: https://github.com/digimezzo/dopamine
-latest: v3.0.13
-src: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.13.zip
+latest: v3.0.14
+src: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.14.zip
 downloads:
-- name: Dopamine-3.0.13-arm.dmg
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13-arm.dmg
-  checksum: 90d381969dd57db04f275c2b5d49349ae4156cc2ad0faf6179d9237ab49cb08d
-- name: Dopamine-3.0.13-intel.dmg
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13-intel.dmg
-  checksum: e02ca6b3d8025005cc7e8d1e596c2985a305810d6b1f4f4da3263abe8f8b0152
-- name: Dopamine-3.0.13.AppImage
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.AppImage
-  checksum: 651fb93cfe3b224da23e065cb157705fb2f8759dbf7fe587ce037066c17a3df4
-- name: Dopamine-3.0.13.deb
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.deb
-  checksum: 80a080a49d713e5e8275b26153ed191ac5ec67b25f1521076375b392c9ee5939
-- name: Dopamine-3.0.13.exe
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.exe
-  checksum: 2eebd143cf284cecd90b41031bf35e09bbaecb434c4d0699da04974570f1e764
-- name: Dopamine-3.0.13.pacman
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.pacman
-  checksum: 73c9d4a0e31e1c485acdbe64e9fc7f7a93f178117d586804ab058b7616060854
-- name: Dopamine-3.0.13.rpm
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.rpm
-  checksum: 7465ae8431c3f3ddc5680cad1a1491e9aa4576625c8a6a618501037c726814e0
-- name: Dopamine-3.0.13.snap
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/Dopamine-3.0.13.snap
-  checksum: ac2220171342c904566806f695ed2423444362a68d9a6ac2e66c72299f654c54
+- name: Dopamine-3.0.14-arm.dmg
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14-arm.dmg
+  checksum: e0ee3baba493a8371ad0db629c7e8aa375c2cbb99f3ac0dbb8ef84f3ce95de79
+- name: Dopamine-3.0.14-intel.dmg
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14-intel.dmg
+  checksum: e00788e658a62a8f3e76d24ec5a55289541184e885300151f61e4a0b626c6383
+- name: Dopamine-3.0.14.AppImage
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.AppImage
+  checksum: aff439f343155333e22b1154c2d0708db8d299c593b8903006ea8571f46ee684
+- name: Dopamine-3.0.14.deb
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.deb
+  checksum: 8817908bb0d7ff4f0cb613862b203483df8066c87037bd78ec748d2e0da62c5a
+- name: Dopamine-3.0.14.exe
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.exe
+  checksum: d9e2933062d51b28bb2da9de48de139b281b0e36c75f421f039d5b425c33d8ff
+- name: Dopamine-3.0.14.pacman
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.pacman
+  checksum: 188137342b969d94aa8a88e35cb5f9056bc3c19638b9dcd3d61bb40fd46266e2
+- name: Dopamine-3.0.14.rpm
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.rpm
+  checksum: 2f313c0121a7e18e79011d235815fe4d35fa3ebbd9b36ece301efbaebc9706aa
+- name: Dopamine-3.0.14.snap
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/Dopamine-3.0.14.snap
+  checksum: ac3db642313d2a767123af0f209e4b369239f1da63bd50ad274bceabeb1f5185
 - name: SHA256SUMS.txt
-  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.13/SHA256SUMS.txt
+  url: https://github.com/digimezzo/dopamine/releases/download/v3.0.14/SHA256SUMS.txt
 electron: 43.8.13
 method: src-package-lock
 aur: false
 name: Dopamine
-electron_src: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.13.zip
+electron_src: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.14.zip
 evidence:
   kind: lockfile
-  found_in: dopamine-3.0.13/package-lock.json
+  found_in: dopamine-3.0.14/package-lock.json
   signal: electron pinned in package-lock.json
-  source: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.13.zip
-last_commit: '2026-12-22'
+  source: https://github.com/digimezzo/dopamine/archive/refs/tags/v3.0.14.zip
+last_commit: '2026-12-23'
 prefer: source
 prefer_reason: no cask or -bin package; the lockfile in the repository is the best
   remaining evidence

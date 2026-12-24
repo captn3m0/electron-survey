@@ -18,8 +18,8 @@ electron: 45.6.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://download.akiflow.com/builds/Akiflow-2.88.5-9bf86f0a-universal.dmg
-  found_in: Akiflow-2.88.5-9bf86f0a-universal.dmg
+  source: https://download.akiflow.com/builds/Akiflow-2.88.9-0e061240-universal.dmg
+  found_in: Akiflow-2.88.9-0e061240-universal.dmg
   signal: which-electron rg signal
 brew_installs: 100
 aur_downloads:
@@ -66,8 +66,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.6.2
-  source: https://download.akiflow.com/builds/Akiflow-2.88.5-9bf86f0a-universal.dmg
-  found_in: Akiflow-2.88.5-9bf86f0a-universal.dmg
-  checked: '2026-12-18'
+  source: https://download.akiflow.com/builds/Akiflow-2.88.9-0e061240-universal.dmg
+  found_in: Akiflow-2.88.9-0e061240-universal.dmg
+  checked: '2026-12-24'
   checked_for: 45.6.2@
-we_checked: 55ff8602f856
+we_checked: 46a299f24d9c

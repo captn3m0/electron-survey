@@ -61,7 +61,7 @@ evidence:
   source: https://github.com/Automattic/simplenote-electron/releases/download/v2.27.3/Simplenote-macOS-2.27.3.dmg
   found_in: Simplenote-macOS-2.27.3.dmg
   signal: which-electron rg signal
-brew_installs: 100
+brew_installs: 1000
 last_commit: '2026-12-23'
 prefer: homebrew
 prefer_reason: cask simplenote ships the vendor's own macOS build, so its binary shows

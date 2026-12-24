@@ -52,3 +52,5 @@ emudhra:
   checked: '2026-12-17'
   checked_for: 45.1.0@v5.0.3
 we_checked: 611ac45edfe3
+homebrew_disabled: true
+homebrew_disable_reason: no_longer_available

@@ -146,21 +146,21 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.6.0
-  source: https://downloads.mongodb.com/compass/mongodb-compass-1.54.1-darwin-arm64.dmg
-  found_in: mongodb-compass-1.54.1-darwin-arm64.dmg
-  checked: '2026-12-17'
-  checked_for: 45.6.0@
-we_checked: 67ec85a1cf26
+  electron: 45.8.2
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.55.0-darwin-arm64.dmg
+  found_in: mongodb-compass-1.55.0-darwin-arm64.dmg
+  checked: '2026-12-24'
+  checked_for: 45.8.2@
+we_checked: 8cb58560113f
 src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
-electron: 45.6.0
+electron: 45.8.2
 method: which-electron-rg
 electron_src: https://github.com/mongodb-js/compass/archive/refs/heads/main.zip
 electron_src_commit: '2026-11-20'
 evidence:
   kind: binary
-  source: https://downloads.mongodb.com/compass/mongodb-compass-1.54.1-darwin-arm64.dmg
-  found_in: mongodb-compass-1.54.1-darwin-arm64.dmg
+  source: https://downloads.mongodb.com/compass/mongodb-compass-1.55.0-darwin-arm64.dmg
+  found_in: mongodb-compass-1.55.0-darwin-arm64.dmg
   signal: which-electron rg signal
 prefer: homebrew
 prefer_reason: cask mongodb-compass ships the vendor's own macOS build, so its binary

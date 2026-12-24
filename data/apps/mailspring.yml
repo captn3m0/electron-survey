@@ -1,27 +1,27 @@
 id: mailspring
 repository: https://github.com/Foundry376/Mailspring
 website: https://getmailspring.com/
-latest: 2.0.2
-src: https://github.com/Foundry376/Mailspring/archive/refs/tags/2.0.2.zip
+latest: 2.0.3
+src: https://github.com/Foundry376/Mailspring/archive/refs/tags/2.0.3.zip
 downloads:
-- name: mailspring-2.0.2-0.1.aarch64.rpm
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-0.1.aarch64.rpm
-- name: mailspring-2.0.2-0.1.x86_64.rpm
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-0.1.x86_64.rpm
-- name: mailspring-2.0.2-amd64.deb
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-amd64.deb
-- name: mailspring-2.0.2-arm64.deb
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-arm64.deb
-- name: Mailspring-2.0.2-full.nupkg
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring-2.0.2-full.nupkg
+- name: mailspring-2.0.3-0.1.aarch64.rpm
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-0.1.aarch64.rpm
+- name: mailspring-2.0.3-0.1.x86_64.rpm
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-0.1.x86_64.rpm
+- name: mailspring-2.0.3-amd64.deb
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-amd64.deb
+- name: mailspring-2.0.3-arm64.deb
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-arm64.deb
+- name: Mailspring-2.0.3-full.nupkg
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/Mailspring-2.0.3-full.nupkg
 - name: Mailspring-AppleSilicon.zip
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring-AppleSilicon.zip
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/Mailspring-AppleSilicon.zip
 - name: Mailspring.zip
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring.zip
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/Mailspring.zip
 - name: MailspringSetup.exe
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/MailspringSetup.exe
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/MailspringSetup.exe
 - name: RELEASES
-  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/RELEASES
+  url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/RELEASES
 electron: 45.6.1
 method: which-electron-rg
 aur:
@@ -52,31 +52,31 @@ name: Mailspring
 electron_src: https://github.com/Foundry376/Mailspring/archive/refs/tags/1.24.0.zip
 evidence:
   kind: binary
-  source: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring-AppleSilicon.zip
+  source: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/Mailspring-AppleSilicon.zip
   found_in: Mailspring-AppleSilicon.zip
   signal: which-electron rg signal
 homepage: true
 aur_votes: 100
 brew_installs: 1000
-last_commit: '2026-12-22'
+last_commit: '2026-12-24'
 aur_downloads:
-- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-arm64.deb
-  name: mailspring-2.0.2-arm64.deb
+- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-arm64.deb
+  name: mailspring-2.0.3-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/mailspring-2.0.2-amd64.deb
-  name: mailspring-2.0.2-amd64.deb
+- url: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/mailspring-2.0.3-amd64.deb
+  name: mailspring-2.0.3-amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  mailspring-bin: 2.0.2-1
+  mailspring-bin: 2.0.3-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.6.1
-  source: https://github.com/Foundry376/Mailspring/releases/download/2.0.2/Mailspring-AppleSilicon.zip
+  source: https://github.com/Foundry376/Mailspring/releases/download/2.0.3/Mailspring-AppleSilicon.zip
   found_in: Mailspring-AppleSilicon.zip
-  checked: '2026-12-18'
-  checked_for: 45.6.1@2.0.2
-we_checked: aae6cac6152e
+  checked: '2026-12-24'
+  checked_for: 45.6.1@2.0.3
+we_checked: 24be01eb4621

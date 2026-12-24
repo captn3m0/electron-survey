@@ -17,8 +17,8 @@ electron: 44.10.1
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.18-arm64-mac.zip
-  found_in: RemNote-1.30.18-arm64-mac.zip
+  source: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.24-arm64-mac.zip
+  found_in: RemNote-1.30.24-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -27,8 +27,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.10.1
-  source: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.18-arm64-mac.zip
-  found_in: RemNote-1.30.18-arm64-mac.zip
-  checked: '2026-12-16'
+  source: https://download2.remnote.io/remnote-desktop2/RemNote-1.30.24-arm64-mac.zip
+  found_in: RemNote-1.30.24-arm64-mac.zip
+  checked: '2026-12-24'
   checked_for: 44.10.1@
-we_checked: ecbc7871cfbd
+we_checked: 6108e6481bd7

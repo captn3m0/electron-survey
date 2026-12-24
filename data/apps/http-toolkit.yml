@@ -9,40 +9,40 @@ packages:
   os: macos
   arch: arm64
 brew_installs: 1000
-last_commit: '2026-12-16'
-latest: v1.27.4
-src: https://github.com/httptoolkit/httptoolkit-desktop/archive/refs/tags/v1.27.4.zip
+last_commit: '2026-12-23'
+latest: v1.28.0
+src: https://github.com/httptoolkit/httptoolkit-desktop/archive/refs/tags/v1.28.0.zip
 downloads:
-- name: HttpToolkit-1.27.4-arm64.AppImage
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.AppImage
-- name: HttpToolkit-1.27.4-arm64.deb
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.deb
-- name: HttpToolkit-1.27.4-arm64.dmg
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.dmg
-- name: HttpToolkit-1.27.4-arm64.rpm
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.rpm
-- name: HttpToolkit-1.27.4-linux-arm64.zip
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-linux-arm64.zip
-- name: HttpToolkit-1.27.4-linux-x64.zip
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-linux-x64.zip
-- name: HttpToolkit-1.27.4-win-x64.zip
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-win-x64.zip
-- name: HttpToolkit-1.27.4-x64.AppImage
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-x64.AppImage
-- name: HttpToolkit-1.27.4-x64.deb
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-x64.deb
-- name: HttpToolkit-1.27.4-x64.dmg
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-x64.dmg
-- name: HttpToolkit-1.27.4-x64.rpm
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-x64.rpm
-- name: HttpToolkit-1.27.4.exe
-  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4.exe
+- name: HttpToolkit-1.28.0-arm64.AppImage
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.AppImage
+- name: HttpToolkit-1.28.0-arm64.deb
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.deb
+- name: HttpToolkit-1.28.0-arm64.dmg
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.dmg
+- name: HttpToolkit-1.28.0-arm64.rpm
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.rpm
+- name: HttpToolkit-1.28.0-linux-arm64.zip
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-linux-arm64.zip
+- name: HttpToolkit-1.28.0-linux-x64.zip
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-linux-x64.zip
+- name: HttpToolkit-1.28.0-win-x64.zip
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-win-x64.zip
+- name: HttpToolkit-1.28.0-x64.AppImage
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-x64.AppImage
+- name: HttpToolkit-1.28.0-x64.deb
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-x64.deb
+- name: HttpToolkit-1.28.0-x64.dmg
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-x64.dmg
+- name: HttpToolkit-1.28.0-x64.rpm
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-x64.rpm
+- name: HttpToolkit-1.28.0.exe
+  url: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0.exe
 electron: 42.11.16
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.dmg
-  found_in: HttpToolkit-1.27.4-arm64.dmg
+  source: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.dmg
+  found_in: HttpToolkit-1.28.0-arm64.dmg
   signal: which-electron rg signal
 electron_src: https://github.com/httptoolkit/httptoolkit-desktop/archive/refs/tags/v1.27.4.zip
 emudhra:
@@ -50,11 +50,11 @@ emudhra:
   found: 8
   of: 8
   electron: 42.11.16
-  source: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-arm64.dmg
-  found_in: HttpToolkit-1.27.4-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 42.11.16@v1.27.4
-we_checked: 842507f607aa
+  source: https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.28.0/HttpToolkit-1.28.0-arm64.dmg
+  found_in: HttpToolkit-1.28.0-arm64.dmg
+  checked: '2026-12-24'
+  checked_for: 42.11.16@v1.28.0
+we_checked: c3d27a980ddc
 prefer: homebrew
 prefer_reason: cask http-toolkit ships the vendor's own macOS build, so its binary
   shows the Electron actually released
