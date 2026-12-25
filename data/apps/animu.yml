@@ -6,33 +6,33 @@ aur:
 - animu-bin
 electron: 45.8.2
 method: which-electron-rg
-latest: v0.8.9
-src: https://github.com/Owca525/animu/archive/refs/tags/v0.8.9.zip
+latest: v0.8.10
+src: https://github.com/Owca525/animu/archive/refs/tags/v0.8.10.zip
 downloads:
-- name: animu-0.8.9-linux.rpm
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-linux.rpm
-- name: animu-0.8.9-linux.zip
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-linux.zip
-- name: animu-0.8.9-setup.exe
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-setup.exe
-- name: animu-0.8.9-win.zip
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-win.zip
-- name: animu-0.8.9.AppImage
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9.AppImage
-- name: animu-0.8.9.deb
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9.deb
+- name: animu-0.8.10-linux.rpm
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-linux.rpm
+- name: animu-0.8.10-linux.zip
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-linux.zip
+- name: animu-0.8.10-setup.exe
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-setup.exe
+- name: animu-0.8.10-win.zip
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-win.zip
+- name: animu-0.8.10.AppImage
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10.AppImage
+- name: animu-0.8.10.deb
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10.deb
 - name: latest-linux.yml
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/latest-linux.yml
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/latest-linux.yml
 - name: latest.yml
-  url: https://github.com/Owca525/animu/releases/download/v0.8.9/latest.yml
+  url: https://github.com/Owca525/animu/releases/download/v0.8.10/latest.yml
 we_tried: we0:v0.7.16
 evidence:
   kind: binary
-  source: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-linux.rpm
-  found_in: animu-0.8.9-linux.rpm
+  source: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-linux.rpm
+  found_in: animu-0.8.10-linux.rpm
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-23'
+last_commit: '2026-12-24'
 aur_downloads:
 - url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9.deb
   name: animu-0.8.9.deb
@@ -45,8 +45,8 @@ emudhra:
   found: 8
   of: 8
   electron: 45.8.2
-  source: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9-linux.rpm
-  found_in: animu-0.8.9-linux.rpm
-  checked: '2026-12-22'
-  checked_for: 45.8.2@v0.8.9
-we_checked: 5b7b74d715a9
+  source: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-linux.rpm
+  found_in: animu-0.8.10-linux.rpm
+  checked: '2026-12-25'
+  checked_for: 45.8.2@v0.8.10
+we_checked: 58fb10ae1df2

@@ -11,7 +11,7 @@ evidence:
   source: https://github.com/Dotneteer/kliveide/releases/download/v0.72.0/KliveIde-Portable-0.72.0-x64.zip
   found_in: KliveIde-Portable-0.72.0-x64.zip
   signal: which-electron rg signal
-last_commit: '2026-12-23'
+last_commit: '2026-12-24'
 src: https://github.com/Dotneteer/kliveide/archive/refs/tags/v0.72.0.zip
 aur_downloads:
 - url: https://raw.githubusercontent.com/Dotneteer/kliveide/v0.72.0/LICENSE

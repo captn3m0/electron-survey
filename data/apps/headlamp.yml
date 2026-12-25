@@ -83,16 +83,16 @@ aur_downloads:
   name: icon-dark.svg
   arch: any
   source: aur-bin
-- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-x64.tar.gz
-  name: Headlamp-0.46.0-linux-x64.tar.gz
+- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-x64.tar.gz
+  name: Headlamp-0.47.0-linux-x64.tar.gz
   arch: x86_64
   source: aur-bin
-- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-linux-arm64.tar.gz
-  name: Headlamp-0.46.0-linux-arm64.tar.gz
+- url: https://github.com/kubernetes-sigs/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-linux-arm64.tar.gz
+  name: Headlamp-0.47.0-linux-arm64.tar.gz
   arch: aarch64
   source: aur-bin
 aur_bin_versions:
-  headlamp-bin: 0.46.0-1
+  headlamp-bin: 0.47.0-1
 emudhra:
   status: blocked
   found: 8
@@ -100,6 +100,6 @@ emudhra:
   electron: 43.8.1
   source: https://github.com/headlamp-k8s/headlamp/releases/download/v0.47.0/Headlamp-0.47.0-mac-arm64.dmg
   found_in: Headlamp-0.47.0-mac-arm64.dmg
-  checked: '2026-12-22'
+  checked: '2026-12-25'
   checked_for: 43.8.1@v0.47.0
-we_checked: 712edca0d973
+we_checked: 97bbc3d9d629

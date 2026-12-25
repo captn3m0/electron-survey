@@ -75,7 +75,7 @@ evidence:
 homepage: true
 aur_votes: 10
 brew_installs: 100
-last_commit: '2026-12-23'
+last_commit: '2026-12-24'
 aur_downloads:
 - url: https://github.com/tagspaces/tagspaces/releases/download/v6.15.2/tagspaces-linux-amd64-6.15.2.deb
   name: tagspaces-linux-amd64-6.15.2.deb

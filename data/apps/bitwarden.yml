@@ -131,7 +131,7 @@ latest: desktop-v2026.11.2
 src: https://github.com/bitwarden/clients/archive/refs/tags/desktop-v2026.11.2.zip
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-23'
+last_commit: '2026-12-25'
 evidence:
   kind: binary
   source: https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-2026.11.2-universal.dmg

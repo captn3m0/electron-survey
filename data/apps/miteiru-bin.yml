@@ -8,27 +8,25 @@ additionalAUR:
 - miteiru-bin
 electron: 41.10.1
 method: which-electron-rg
-latest: v8.11.1
-src: https://github.com/hockyy/miteiru/archive/refs/tags/v8.11.1.zip
+latest: v8.11.3
+src: https://github.com/hockyy/miteiru/archive/refs/tags/v8.11.3.zip
 downloads:
 - name: language-packs.json
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/language-packs.json
-- name: Miteiru-language-notes-en.mtrpack
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/Miteiru-language-notes-en.mtrpack
-- name: Miteiru_8.11.1_aarch64.dmg
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/Miteiru_8.11.1_aarch64.dmg
-- name: Miteiru_8.11.1_amd64.AppImage
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/Miteiru_8.11.1_amd64.AppImage
-- name: Miteiru_8.11.1_amd64.deb
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/Miteiru_8.11.1_amd64.deb
-- name: Miteiru_8.11.1_x64-setup.exe
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/Miteiru_8.11.1_x64-setup.exe
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/language-packs.json
+- name: Miteiru_8.11.3_aarch64.dmg
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/Miteiru_8.11.3_aarch64.dmg
+- name: Miteiru_8.11.3_amd64.AppImage
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/Miteiru_8.11.3_amd64.AppImage
+- name: Miteiru_8.11.3_amd64.deb
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/Miteiru_8.11.3_amd64.deb
+- name: Miteiru_8.11.3_x64-setup.exe
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/Miteiru_8.11.3_x64-setup.exe
 - name: windows-verification.json
-  url: https://github.com/hockyy/miteiru/releases/download/v8.11.1/windows-verification.json
+  url: https://github.com/hockyy/miteiru/releases/download/v8.11.3/windows-verification.json
 evidence:
   kind: binary
   source: https://github.com/hockyy/miteiru/releases/download/v7.4.9/miteiru-7.4.9-linux-22.04-x86_64.AppImage
   found_in: miteiru-7.4.9-linux-22.04-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-23'
+last_commit: '2026-12-25'
 we_tried: we1.2.1+p1:v7.4.4

@@ -17,8 +17,8 @@ electron: 45.8.2
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
-  found_in: Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
+  source: https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip
+  found_in: Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip
   signal: which-electron rg signal
 homepage: true
 brew_installs: 100000
@@ -27,11 +27,11 @@ emudhra:
   found: 8
   of: 8
   electron: 45.8.2
-  source: https://downloads.claude.ai/releases/darwin/universal/19.56994.1/Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
-  found_in: Claude-2725f49e33ce3f892f8eaae5d66e86c1209260b5.zip
-  checked: '2026-12-23'
+  source: https://downloads.claude.ai/releases/darwin/universal/20.3155.1/Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip
+  found_in: Claude-36341367c8cb1f07dc05a61b28902830e86018f4.zip
+  checked: '2026-12-25'
   checked_for: 45.8.2@
-we_checked: 85b926ca5db9
+we_checked: 02fc7fb9e239
 prefer: homebrew
 prefer_reason: cask claude ships the vendor's own macOS build, so its binary shows
   the Electron actually released

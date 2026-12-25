@@ -16,8 +16,8 @@ electron: 46.0.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.38/1797965145469470/Replit-1.1.38-arm64-mac.zip
-  found_in: Replit-1.1.38-arm64-mac.zip
+  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.39/1798092791008993/Replit-1.1.39-arm64-mac.zip
+  found_in: Replit-1.1.39-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -26,8 +26,8 @@ emudhra:
   found: 8
   of: 8
   electron: 46.0.0
-  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.38/1797965145469470/Replit-1.1.38-arm64-mac.zip
-  found_in: Replit-1.1.38-arm64-mac.zip
-  checked: '2026-12-23'
+  source: https://desktop-updates.replit.com/desktop-app/updates/stable/darwin/arm64/artifacts/1.1.39/1798092791008993/Replit-1.1.39-arm64-mac.zip
+  found_in: Replit-1.1.39-arm64-mac.zip
+  checked: '2026-12-25'
   checked_for: 46.0.0@
-we_checked: 969161599ce0
+we_checked: 186dd6747b65

@@ -12,8 +12,8 @@ electron: 46.0.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/firstversionist/polypane/releases/download/v32.1.1/Polypane-32.1.1-arm64.dmg
-  found_in: Polypane-32.1.1-arm64.dmg
+  source: https://github.com/firstversionist/polypane/releases/download/v32.1.2/Polypane-32.1.2-arm64.dmg
+  found_in: Polypane-32.1.2-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -22,8 +22,8 @@ emudhra:
   found: 8
   of: 8
   electron: 46.0.0
-  source: https://github.com/firstversionist/polypane/releases/download/v32.1.1/Polypane-32.1.1-arm64.dmg
-  found_in: Polypane-32.1.1-arm64.dmg
-  checked: '2026-12-23'
+  source: https://github.com/firstversionist/polypane/releases/download/v32.1.2/Polypane-32.1.2-arm64.dmg
+  found_in: Polypane-32.1.2-arm64.dmg
+  checked: '2026-12-25'
   checked_for: 46.0.0@
-we_checked: 7cb17f981d46
+we_checked: eca0ac999c19

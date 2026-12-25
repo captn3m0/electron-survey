@@ -17,8 +17,8 @@ downloads:
   version: 0.11.3
 evidence:
   kind: binary
-  source: https://github.com/moeru-ai/airi/releases/download/v0.17.0/AIRI-0.17.0-darwin-arm64.dmg
-  found_in: AIRI-0.17.0-darwin-arm64.dmg
+  source: https://github.com/moeru-ai/airi/releases/download/v0.17.1/AIRI-0.17.1-darwin-arm64.dmg
+  found_in: AIRI-0.17.1-darwin-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -42,8 +42,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.10.1
-  source: https://github.com/moeru-ai/airi/releases/download/v0.17.0/AIRI-0.17.0-darwin-arm64.dmg
-  found_in: AIRI-0.17.0-darwin-arm64.dmg
-  checked: '2026-12-24'
+  source: https://github.com/moeru-ai/airi/releases/download/v0.17.1/AIRI-0.17.1-darwin-arm64.dmg
+  found_in: AIRI-0.17.1-darwin-arm64.dmg
+  checked: '2026-12-25'
   checked_for: 43.10.1@
-we_checked: 410e3de0786e
+we_checked: 0394eee7b1ca

@@ -153,7 +153,7 @@ aur_downloads:
   arch: armv7h
   source: aur-bin
 aur_bin_versions:
-  visual-studio-code-bin: 1.151.1-1
+  visual-studio-code-bin: 1.151.1-2
   visual-studio-code-electron-bin: 1.151.1-1
   visual-studio-code-live-bin: 1.117.0-1
 aur_votes: 1000

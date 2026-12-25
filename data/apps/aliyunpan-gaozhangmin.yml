@@ -6,55 +6,55 @@ aur:
 - aliyunpan-gaozhangmin-bin
 electron: 21.4.4
 method: which-electron-rg
-latest: v6.0.10
-src: https://github.com/gaozhangmin/aliyunpan/archive/refs/tags/v6.0.10.zip
+latest: v6.0.11
+src: https://github.com/gaozhangmin/aliyunpan/archive/refs/tags/v6.0.11.zip
 downloads:
-- name: boxplayer-6.0.10-linux-aarch64.rpm
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-aarch64.rpm
-  checksum: 74427257dd47db88ed5829156aa6a632ca9899a49bf8205fc8a2e8ef3f2ad937
-- name: boxplayer-6.0.10-linux-amd64.deb
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-amd64.deb
-  checksum: 768d7df4cfdaf562fa94778e0e0818cfaff522f15e4013044fc2d2b33ebec89a
-- name: boxplayer-6.0.10-linux-arm64.AppImage
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-arm64.AppImage
-  checksum: 68042bb41595c953d689b71a110d1306c8de45c0e3604c3d5c6ceb54e641351c
-- name: boxplayer-6.0.10-linux-arm64.AppImage.sig
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-arm64.AppImage.sig
-  checksum: 21df1257754b73a7fed688c2ffe67f9003ed7992865a002df5d30efc4276bfea
-- name: boxplayer-6.0.10-linux-arm64.deb
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-arm64.deb
-  checksum: d40a46ef340d7594ca2d69b632fa4df40be22fe2e02c760a601018110bf1542e
-- name: boxplayer-6.0.10-linux-x86_64.AppImage
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-x86_64.AppImage
-  checksum: 4f0ad4cbc4202cc8a26619777373e9040ee6383e5ea650e6e0595217fa9a46d5
-- name: boxplayer-6.0.10-linux-x86_64.AppImage.sig
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-x86_64.AppImage.sig
-  checksum: 2c015270fb09e56179666734a13f77359fef058e4056c7c5c800ad1334da6ca9
-- name: boxplayer-6.0.10-linux-x86_64.rpm
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-linux-x86_64.rpm
-  checksum: dff036d929854c1d052d4d07cb99c2c052c2a836b54ba342b991a7bf2057e06a
-- name: boxplayer-6.0.10-win-arm64.exe
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-arm64.exe
-  checksum: 7da5a9ac167b7b488f62f80771bcbf9d0ce5b802da641f0da5022e9eff4b8fb6
-- name: boxplayer-6.0.10-win-arm64.exe.sig
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-arm64.exe.sig
-  checksum: 6306e7aa7e8c06938eb6eab0e3a740a64bd5bf65ff4576bf42534300c263aa0f
-- name: boxplayer-6.0.10-win-x64.exe
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-x64.exe
-  checksum: 30ecbb45ef835580ff3b64ba872af3a4e23f3c5dc66b14d91a925ee515f9b98b
-- name: boxplayer-6.0.10-win-x64.exe.sig
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-x64.exe.sig
-  checksum: 58fa68f59666b6d33d146f6fe4300c09f1fe4b85292b85da0388f25f34364c9f
+- name: boxplayer-6.0.11-linux-aarch64.rpm
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-aarch64.rpm
+  checksum: 58f0e0ec72d04efdb010315b32b99fb7254c32d176d9ee83c90d2657a0244c0a
+- name: boxplayer-6.0.11-linux-amd64.deb
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-amd64.deb
+  checksum: 20036ce7886f1379f814347efd342e5f8f3bfe0e2da4ae9815dc86e35196644d
+- name: boxplayer-6.0.11-linux-arm64.AppImage
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-arm64.AppImage
+  checksum: bddf25289b2a30666ae8ffea8c22ed4b2a0b61d98c58a6557b02cdad22c70baa
+- name: boxplayer-6.0.11-linux-arm64.AppImage.sig
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-arm64.AppImage.sig
+  checksum: e9c1d5a8f77aee6c9bcb9c6dc7182a3c83226270b8221f8e1a82f45f2825b1fd
+- name: boxplayer-6.0.11-linux-arm64.deb
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-arm64.deb
+  checksum: 10f6366710b8645fd590392617af6b5bfdf9908fc4b5c8c7c93bd4163bef49d9
+- name: boxplayer-6.0.11-linux-x86_64.AppImage
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-x86_64.AppImage
+  checksum: 5b53dc85affc6aa78f3326e1889d0e225cca4ae6dd303268f5b9ce45b8108430
+- name: boxplayer-6.0.11-linux-x86_64.AppImage.sig
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-x86_64.AppImage.sig
+  checksum: ea62802aabd406bf4a548aeba9e4165a117dca851777d433e9c8efd933f865a4
+- name: boxplayer-6.0.11-linux-x86_64.rpm
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-linux-x86_64.rpm
+  checksum: 2ba9bff7d3b7539a028567f014a6c194f17ebb535892504134936798672e97cb
+- name: boxplayer-6.0.11-win-arm64.exe
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-arm64.exe
+  checksum: c69e44f8d6862de4ffd01426c18fb709ae70f0f495b256e2659086cc68973c5f
+- name: boxplayer-6.0.11-win-arm64.exe.sig
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-arm64.exe.sig
+  checksum: b7f8e9306967683e670c0b8a8ffbf8082ad351259b036bd9a1b14e922e746ed5
+- name: boxplayer-6.0.11-win-x64.exe
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-x64.exe
+  checksum: 8168f4065ee1854ccdc48490afa60bccb4ab2bca3c1eaf9d95889bc56315a790
+- name: boxplayer-6.0.11-win-x64.exe.sig
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-x64.exe.sig
+  checksum: 8dec279342380aae6ba34de56a47e47e26d90298a2feb7d0509659aa84fa21f9
 - name: latest.json
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/latest.json
-  checksum: 9926d6136771b28d779172f4f56cc56bd040f7b0db3922e6a622d0599e102daf
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/latest.json
+  checksum: 4c75610384e3265a5519c51249ff875727fdff61fb2a7919bf296a245cd38e57
 - name: LICENSE
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/LICENSE
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/LICENSE
   checksum: 230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809
 - name: SHA256SUMS.txt
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/SHA256SUMS.txt
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/SHA256SUMS.txt
 - name: THIRD_PARTY_NOTICES.md
-  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/THIRD_PARTY_NOTICES.md
+  url: https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/THIRD_PARTY_NOTICES.md
   checksum: 5cec403edc0f7030ca51c0d6a753025d4a2e5a0e02ad840cc178a7fce3a10cc0
 we_tried: we0:v5.0.5
 evidence:
@@ -63,7 +63,7 @@ evidence:
   found_in: XBYDriver-3.13.5-linux-amd64.deb
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-24'
+last_commit: '2026-12-25'
 aur_downloads:
 - url: https://github.com/gaozhangmin/aliyunpan/releases/download/v3.13.5/XBYDriver-3.13.5-linux-amd64.deb
   name: XBYDriver-3.13.5-linux-amd64.deb
@@ -78,6 +78,6 @@ emudhra:
   electron: 21.4.4
   source: https://github.com/gaozhangmin/aliyunpan/releases/download/v3.13.5/XBYDriver-3.13.5-linux-amd64.deb
   found_in: XBYDriver-3.13.5-linux-amd64.deb
-  checked: '2026-12-24'
-  checked_for: 21.4.4@v6.0.10
-we_checked: 86b9a603a00e
+  checked: '2026-12-25'
+  checked_for: 21.4.4@v6.0.11
+we_checked: c6a86669861f
