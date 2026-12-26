@@ -17,8 +17,8 @@ downloads:
   version: 1.21.1
 evidence:
   kind: binary
-  source: https://download.chatboxai.app/releases/Chatbox-1.25.1-arm64.dmg
-  found_in: Chatbox-1.25.1-arm64.dmg
+  source: https://download.chatboxai.app/releases/Chatbox-1.25.2-arm64.dmg
+  found_in: Chatbox-1.25.2-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 1000
 emudhra:
@@ -26,8 +26,8 @@ emudhra:
   found: 0
   of: 8
   electron: 35.7.5
-  source: https://download.chatboxai.app/releases/Chatbox-1.25.1-arm64.dmg
-  found_in: Chatbox-1.25.1-arm64.dmg
-  checked: '2026-12-20'
+  source: https://download.chatboxai.app/releases/Chatbox-1.25.2-arm64.dmg
+  found_in: Chatbox-1.25.2-arm64.dmg
+  checked: '2026-12-26'
   checked_for: 35.7.5@
-we_checked: 6c040000d250
+we_checked: a080e54e2bab

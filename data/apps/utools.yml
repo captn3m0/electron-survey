@@ -17,8 +17,8 @@ downloads:
   version: 7.8.0
 evidence:
   kind: binary
-  source: https://open.u-tools.cn/download/uTools-8.0.2-arm64.dmg
-  found_in: uTools-8.0.2-arm64.dmg
+  source: https://open.u-tools.cn/download/uTools-8.1.1-arm64.dmg
+  found_in: uTools-8.1.1-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
@@ -38,8 +38,8 @@ emudhra:
   found: 0
   of: 8
   electron: 34.5.8
-  source: https://open.u-tools.cn/download/uTools-8.0.2-arm64.dmg
-  found_in: uTools-8.0.2-arm64.dmg
-  checked: '2026-12-04'
+  source: https://open.u-tools.cn/download/uTools-8.1.1-arm64.dmg
+  found_in: uTools-8.1.1-arm64.dmg
+  checked: '2026-12-26'
   checked_for: 34.5.8@
-we_checked: 8e22e6f2d1d8
+we_checked: 2f8c429c3295

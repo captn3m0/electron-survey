@@ -6,37 +6,37 @@ aur:
 - harmony-bin
 electron: 43.4.1
 method: which-electron-rg
-latest: v2.2.1
-src: https://github.com/jvegaf/harmony/archive/refs/tags/v2.2.1.zip
+latest: v2.3.0
+src: https://github.com/jvegaf/harmony/archive/refs/tags/v2.3.0.zip
 downloads:
-- name: Harmony-2.2.1-1.x86_64.rpm
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony-2.2.1-1.x86_64.rpm
-- name: Harmony-2.2.1-1.x86_64.rpm.sig
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony-2.2.1-1.x86_64.rpm.sig
-- name: Harmony_2.2.1_amd64.AppImage
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_amd64.AppImage
-- name: Harmony_2.2.1_amd64.AppImage.sig
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_amd64.AppImage.sig
-- name: Harmony_2.2.1_amd64.deb
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_amd64.deb
-- name: Harmony_2.2.1_amd64.deb.sig
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_amd64.deb.sig
-- name: Harmony_2.2.1_x64-setup.exe
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_x64-setup.exe
-- name: Harmony_2.2.1_x64-setup.exe.sig
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_x64-setup.exe.sig
-- name: Harmony_2.2.1_x64_en-US.msi
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_x64_en-US.msi
-- name: Harmony_2.2.1_x64_en-US.msi.sig
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/Harmony_2.2.1_x64_en-US.msi.sig
+- name: Harmony-2.3.0-1.x86_64.rpm
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony-2.3.0-1.x86_64.rpm
+- name: Harmony-2.3.0-1.x86_64.rpm.sig
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony-2.3.0-1.x86_64.rpm.sig
+- name: Harmony_2.3.0_amd64.AppImage
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_amd64.AppImage
+- name: Harmony_2.3.0_amd64.AppImage.sig
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_amd64.AppImage.sig
+- name: Harmony_2.3.0_amd64.deb
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_amd64.deb
+- name: Harmony_2.3.0_amd64.deb.sig
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_amd64.deb.sig
+- name: Harmony_2.3.0_x64-setup.exe
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_x64-setup.exe
+- name: Harmony_2.3.0_x64-setup.exe.sig
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_x64-setup.exe.sig
+- name: Harmony_2.3.0_x64_en-US.msi
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_x64_en-US.msi
+- name: Harmony_2.3.0_x64_en-US.msi.sig
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/Harmony_2.3.0_x64_en-US.msi.sig
 - name: latest.json
-  url: https://github.com/jvegaf/harmony/releases/download/v2.2.1/latest.json
+  url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/latest.json
 evidence:
   kind: binary
   source: https://github.com/jvegaf/harmony/releases/download/v1.6.5/harmony-1.6.5.AppImage
   found_in: harmony-1.6.5.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-24'
+last_commit: '2026-12-25'
 aur_downloads:
 - url: https://github.com/jvegaf/harmony/releases/download/v2.1.0/harmony_2.1.0_amd64.deb
   name: harmony_2.1.0_amd64.deb

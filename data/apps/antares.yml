@@ -59,7 +59,7 @@ evidence:
   signal: electron pinned in package-lock.json
   source: https://github.com/antares-sql/antares/archive/refs/tags/v1.0.0.zip
 aur_votes: 1
-last_commit: '2026-12-24'
+last_commit: '2026-12-25'
 aur_downloads:
 - url: https://github.com/antares-sql/antares/releases/download/v1.0.0/Antares-1.0.0-linux_amd64.deb
   name: Antares-1.0.0-linux_amd64.deb

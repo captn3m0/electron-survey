@@ -93,7 +93,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-25'
+last_commit: '2026-12-26'
 aur_downloads:
 - url: https://github.com/siyuan-note/siyuan/releases/download/v3.9.1/siyuan-3.9.1-linux.AppImage
   name: siyuan-3.9.1-linux.AppImage

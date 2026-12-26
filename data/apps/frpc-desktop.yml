@@ -50,7 +50,7 @@ downloads:
   url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.2.0/Frpc-Desktop_universal.app.tar.gz.sig
 - name: latest.json
   url: https://github.com/luckjiawei/frpc-desktop/releases/download/v2.2.0/latest.json
-last_commit: '2026-12-18'
+last_commit: '2026-12-25'
 evidence:
   kind: binary
   source: https://github.com/luckjiawei/frpc-desktop/releases/download/v1.2.5/Frpc-Desktop-1.2.5-arm64.AppImage
