@@ -40,7 +40,7 @@ evidence:
   source: https://github.com/tgxn/lemmy-modder/releases/download/v0.4.0/LemmyModder-0.4.0-linux-x86_64.rpm
   found_in: LemmyModder-0.4.0-linux-x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2024-02-02'
+last_commit: '2026-12-26'
 aur_downloads:
 - url: https://github.com/tgxn/lemmy-modder/releases/download/v0.4.0/LemmyModder-0.4.0-linux-amd64.deb
   name: LemmyModder-0.4.0-linux-amd64.deb

@@ -78,7 +78,7 @@ prefer: homebrew
 prefer_reason: cask blockbench ships the vendor's own macOS build, so its binary shows
   the Electron actually released
 aur_bin_versions:
-  blockbench-bin: 5.2.4-1
+  blockbench-bin: 5.2.4-2
 emudhra:
   status: missing
   found: 0

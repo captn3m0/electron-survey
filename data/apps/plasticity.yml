@@ -38,7 +38,7 @@ method: which-electron-rg
 latest: v26.2.14
 src: https://github.com/nkallen/plasticity/archive/refs/tags/v26.2.14.zip
 brew_installs: 100
-last_commit: '2026-12-11'
+last_commit: '2026-12-26'
 evidence:
   kind: binary
   source: https://github.com/nkallen/plasticity/releases/download/v26.2.14/Plasticity-darwin-arm64-26.2.14.zip

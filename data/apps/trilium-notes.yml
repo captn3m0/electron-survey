@@ -9,7 +9,7 @@ packages:
   os: macos
   arch: arm64
 brew_installs: 1000
-last_commit: '2026-12-25'
+last_commit: '2026-12-26'
 latest: v0.109.0
 src: https://github.com/TriliumNext/Trilium/archive/refs/tags/v0.109.0.zip
 downloads:

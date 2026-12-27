@@ -22,7 +22,7 @@ evidence:
   source: https://github.com/xunxun10/snippet-notes/releases/download/0.7.7/snippet-notes-linux-arm64-0.7.7.zip
   found_in: snippet-notes-linux-arm64-0.7.7.zip
   signal: which-electron rg signal
-last_commit: '2026-12-21'
+last_commit: '2026-12-26'
 we_tried: we1.2.1+p1:0.6.2
 emudhra:
   status: missing

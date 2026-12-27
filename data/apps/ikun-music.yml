@@ -64,7 +64,7 @@ evidence:
   source: https://github.com/ikunshare/ikun-music-desktop/releases/download/v3.3.0-fix.7/ikun-music-desktop-3.3.0-fix.7.x64.rpm
   found_in: ikun-music-desktop-3.3.0-fix.7.x64.rpm
   signal: which-electron rg signal
-last_commit: '2026-04-06'
+last_commit: '2026-12-26'
 aur_downloads:
 - url: https://github.com/ikunshare/ikun-music-desktop/releases/download/v3.3.0-fix.7/ikun-music-desktop_3.3.0-fix.7_arm64.deb
   name: ikun-music-desktop_3.3.0-fix.7_arm64.deb
