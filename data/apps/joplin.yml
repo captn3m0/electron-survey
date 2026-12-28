@@ -78,8 +78,8 @@ evidence:
   found_in: Joplin-3.7.27-arm64.DMG
   signal: which-electron rg signal
 homepage: true
-brew_installs: 1000
-last_commit: '2026-12-26'
+brew_installs: 10000
+last_commit: '2026-12-28'
 emudhra:
   status: blocked
   found: 8

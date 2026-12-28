@@ -58,12 +58,12 @@ evidence:
   found_in: FreeShow-1.6.8-arm64.zip
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.7/FreeShow-1.6.7-amd64.deb
-  name: FreeShow-1.6.7-amd64.deb
+- url: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-amd64.deb
+  name: FreeShow-1.6.8-amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  freeshow-electron-bin: 1.6.7-1
+  freeshow-electron-bin: 1.6.8-1
 emudhra:
   status: blocked
   found: 8
@@ -71,6 +71,6 @@ emudhra:
   electron: 45.6.1
   source: https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-arm64.zip
   found_in: FreeShow-1.6.8-arm64.zip
-  checked: '2026-12-11'
+  checked: '2026-12-28'
   checked_for: 45.6.1@v1.6.8
-we_checked: 9fee8328c0a7
+we_checked: 49ba99438c9d

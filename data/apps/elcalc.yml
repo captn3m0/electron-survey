@@ -23,3 +23,12 @@ aur:
 name: elcalc
 aur_votes: 1
 last_commit: '2020-07-07'
+emudhra:
+  status: missing
+  found: 0
+  of: 8
+  electron: 6.0.7
+  source: https://github.com/elcalc/elcalc/releases/download/6.1.3/elcalc-6.1.3.AppImage
+  found_in: elcalc-6.1.3.AppImage
+  checked: '2026-12-28'
+  checked_for: 6.0.7@6.1.3

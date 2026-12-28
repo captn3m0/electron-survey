@@ -6,62 +6,62 @@ aur:
 - next-ai-draw-io-bin-autoupdate
 additionalAUR:
 - next-ai-draw-io-bin
-electron: 45.2.3
+electron: 45.6.1
 method: which-electron-rg
-latest: v0.5.2
-src: https://github.com/DayuanJiang/next-ai-draw-io/archive/refs/tags/v0.5.2.zip
+latest: v0.5.3
+src: https://github.com/DayuanJiang/next-ai-draw-io/archive/refs/tags/v0.5.3.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-linux-arm64.yml
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-linux.yml
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-mac.yml
-- name: next-ai-draw-io-0.5.2.aarch64.rpm
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
-- name: next-ai-draw-io-0.5.2.x86_64.rpm
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.x86_64.rpm
-- name: next-ai-draw-io_0.5.2_amd64.deb
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io_0.5.2_amd64.deb
-- name: next-ai-draw-io_0.5.2_arm64.deb
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io_0.5.2_arm64.deb
-- name: Next-AI-Draw.io-0.5.2-arm64-mac.zip
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64-mac.zip
-- name: Next-AI-Draw.io-0.5.2-arm64.AppImage
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.AppImage
-- name: Next-AI-Draw.io-0.5.2-arm64.dmg
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.dmg
-- name: Next-AI-Draw.io-0.5.2-arm64.dmg.blockmap
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.dmg.blockmap
-- name: Next-AI-Draw.io-0.5.2-mac.zip
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-mac.zip
-- name: Next-AI-Draw.io-0.5.2.AppImage
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.AppImage
-- name: Next-AI-Draw.io-0.5.2.dmg
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.dmg
-- name: Next-AI-Draw.io-0.5.2.dmg.blockmap
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.dmg.blockmap
-- name: Next.AI.Draw.io-0.5.2-arm64-mac.zip.blockmap
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io-0.5.2-arm64-mac.zip.blockmap
-- name: Next.AI.Draw.io-0.5.2-mac.zip.blockmap
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io-0.5.2-mac.zip.blockmap
-- name: Next.AI.Draw.io.0.5.2.exe
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io.0.5.2.exe
-- name: Next.AI.Draw.io.Setup.0.5.2.exe
-  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io.Setup.0.5.2.exe
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-mac.yml
+- name: next-ai-draw-io-0.5.3.aarch64.rpm
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.aarch64.rpm
+- name: next-ai-draw-io-0.5.3.x86_64.rpm
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.x86_64.rpm
+- name: next-ai-draw-io_0.5.3_amd64.deb
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io_0.5.3_amd64.deb
+- name: next-ai-draw-io_0.5.3_arm64.deb
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io_0.5.3_arm64.deb
+- name: Next-AI-Draw.io-0.5.3-arm64-mac.zip
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64-mac.zip
+- name: Next-AI-Draw.io-0.5.3-arm64.AppImage
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.AppImage
+- name: Next-AI-Draw.io-0.5.3-arm64.dmg
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.dmg
+- name: Next-AI-Draw.io-0.5.3-arm64.dmg.blockmap
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.dmg.blockmap
+- name: Next-AI-Draw.io-0.5.3-mac.zip
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-mac.zip
+- name: Next-AI-Draw.io-0.5.3.AppImage
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.AppImage
+- name: Next-AI-Draw.io-0.5.3.dmg
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.dmg
+- name: Next-AI-Draw.io-0.5.3.dmg.blockmap
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.dmg.blockmap
+- name: Next.AI.Draw.io-0.5.3-arm64-mac.zip.blockmap
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io-0.5.3-arm64-mac.zip.blockmap
+- name: Next.AI.Draw.io-0.5.3-mac.zip.blockmap
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io-0.5.3-mac.zip.blockmap
+- name: Next.AI.Draw.io.0.5.3.exe
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io.0.5.3.exe
+- name: Next.AI.Draw.io.Setup.0.5.3.exe
+  url: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io.Setup.0.5.3.exe
 evidence:
   kind: binary
-  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
-  found_in: next-ai-draw-io-0.5.2.aarch64.rpm
+  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.aarch64.rpm
+  found_in: next-ai-draw-io-0.5.3.aarch64.rpm
   signal: which-electron rg signal
 last_commit: '2026-12-27'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.2.3
-  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm
-  found_in: next-ai-draw-io-0.5.2.aarch64.rpm
-  checked: '2026-12-10'
-  checked_for: 45.2.3@v0.5.2
-we_checked: ccab5b84b917
+  electron: 45.6.1
+  source: https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.aarch64.rpm
+  found_in: next-ai-draw-io-0.5.3.aarch64.rpm
+  checked: '2026-12-28'
+  checked_for: 45.6.1@v0.5.3
+we_checked: e19c8b05d9c2

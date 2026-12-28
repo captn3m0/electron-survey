@@ -53,7 +53,7 @@ evidence:
   found_in: Sokuji-0.61.0-arm64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-26'
+last_commit: '2026-12-27'
 aur_downloads:
 - url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.59.1/sokuji_0.59.1_arm64.deb
   name: sokuji_0.59.1_arm64.deb

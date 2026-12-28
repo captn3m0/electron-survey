@@ -38,8 +38,8 @@ homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-12-21'
 aur_downloads:
-- url: https://pencil.evolus.vn/dl/V3.1.1.ga/Pencil_3.1.1.ga_amd64.deb
-  name: Pencil_3.1.1.ga_amd64.deb
+- url: https://pencil.evolus.vn/dl/V4.1.0.ga/Pencil_4.1.0.ga_amd64.deb
+  name: Pencil_4.1.0.ga_amd64.deb
   arch: any
   source: aur-bin
 we_tried: we1.2.1+p1:v4.0.0
@@ -49,7 +49,7 @@ prefer: aur
 prefer_reason: no usable cask; the AUR -bin package (pencil-bin) repackages the vendor
   binary
 aur_bin_versions:
-  pencil-bin: 3.1.1-1
+  pencil-bin: 4.1.0-1
 emudhra:
   status: missing
   found: 0
@@ -57,6 +57,6 @@ emudhra:
   electron: 16.0.0
   source: https://github.com/evolus/pencil/releases/download/v4.0.0/Pencil-4.0.0.ga.x86_64.rpm
   found_in: Pencil-4.0.0.ga.x86_64.rpm
-  checked: '2026-12-08'
+  checked: '2026-12-28'
   checked_for: 16.0.0@4.1.0
-we_checked: 7ab414f793ce
+we_checked: 96d7a059f69b

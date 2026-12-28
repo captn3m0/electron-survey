@@ -19,16 +19,16 @@ aur_votes: 1
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://github.com/tanainc/tana-desktop-releases/releases/download/v1.543.528/Tana.Outliner-1.543.528-universal.dmg
-  found_in: Tana.Outliner-1.543.528-universal.dmg
+  source: https://github.com/tanainc/tana-desktop-releases/releases/download/v1.544.413/Tana.Outliner-1.544.413-universal.dmg
+  found_in: Tana.Outliner-1.544.413-universal.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.9.2
-  source: https://github.com/tanainc/tana-desktop-releases/releases/download/v1.543.528/Tana.Outliner-1.543.528-universal.dmg
-  found_in: Tana.Outliner-1.543.528-universal.dmg
-  checked: '2026-12-22'
+  source: https://github.com/tanainc/tana-desktop-releases/releases/download/v1.544.413/Tana.Outliner-1.544.413-universal.dmg
+  found_in: Tana.Outliner-1.544.413-universal.dmg
+  checked: '2026-12-28'
   checked_for: 43.9.2@
-we_checked: 1eefd631a2e3
+we_checked: 9866a43a88e7
