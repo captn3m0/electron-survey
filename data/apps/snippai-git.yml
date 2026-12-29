@@ -9,31 +9,27 @@ electron: 43.7.7
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/xyTom/snippai/releases/download/v0.7.0/Snippai-linux-arm64-snippai_0.7.0_arm64.deb
-  found_in: Snippai-linux-arm64-snippai_0.7.0_arm64.deb
+  source: https://github.com/xyTom/snippai/releases/download/untagged-678070a4545cea2728b7/Snippai-linux-arm64-snippai_1.0.0_arm64.deb
+  found_in: Snippai-linux-arm64-snippai_1.0.0_arm64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://raw.githubusercontent.com/xyTom/snippai/v0.7.0/docs/public/logo.svg
-  name: logo.svg
-  arch: any
-  source: aur-bin
-- url: https://github.com/xyTom/snippai/releases/download/v0.7.0/Snippai-linux-arm64-snippai_0.7.0_arm64.deb
-  name: Snippai-linux-arm64-snippai_0.7.0_arm64.deb
+- url: https://github.com/xyTom/snippai/releases/download/untagged-678070a4545cea2728b7/Snippai-linux-arm64-snippai_1.0.0_arm64.deb
+  name: Snippai-linux-arm64-snippai_1.0.0_arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/xyTom/snippai/releases/download/v0.7.0/Snippai-linux-x64-snippai_0.7.0_amd64.deb
-  name: Snippai-linux-x64-snippai_0.7.0_amd64.deb
+- url: https://github.com/xyTom/snippai/releases/download/untagged-678070a4545cea2728b7/Snippai-linux-x64-snippai_1.0.0_amd64.deb
+  name: Snippai-linux-x64-snippai_1.0.0_amd64.deb
   arch: x86_64
   source: aur-bin
 aur_bin_versions:
-  snippai-bin: 0.7.0-1
+  snippai-bin: 1.0.0-1
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 43.7.7
-  source: https://github.com/xyTom/snippai/releases/download/v0.7.0/Snippai-linux-arm64-snippai_0.7.0_arm64.deb
-  found_in: Snippai-linux-arm64-snippai_0.7.0_arm64.deb
-  checked: '2026-12-11'
+  source: https://github.com/xyTom/snippai/releases/download/untagged-678070a4545cea2728b7/Snippai-linux-arm64-snippai_1.0.0_arm64.deb
+  found_in: Snippai-linux-arm64-snippai_1.0.0_arm64.deb
+  checked: '2026-12-29'
   checked_for: 43.7.7@
-we_checked: c6e6df9d4287
+we_checked: 41256067d577

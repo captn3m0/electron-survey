@@ -17,54 +17,60 @@ aur:
 homebrew: parsify
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/latest-linux.yml
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/latest-mac.yml
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/latest.yml
-- name: Parsify-2.0.1-linux-amd64.deb
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-linux-amd64.deb
-- name: Parsify-2.0.1-linux-x86_64.AppImage
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-linux-x86_64.AppImage
-- name: Parsify-2.0.1-mac-arm64.dmg
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.dmg
-- name: Parsify-2.0.1-mac-arm64.dmg.blockmap
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.dmg.blockmap
-- name: Parsify-2.0.1-mac-arm64.zip
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip
-- name: Parsify-2.0.1-mac-arm64.zip.blockmap
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip.blockmap
-- name: Parsify-2.0.1-mac-x64.dmg
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-x64.dmg
-- name: Parsify-2.0.1-mac-x64.dmg.blockmap
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-x64.dmg.blockmap
-- name: Parsify-2.0.1-mac-x64.zip
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-x64.zip
-- name: Parsify-2.0.1-mac-x64.zip.blockmap
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-x64.zip.blockmap
-- name: Parsify-2.0.1-win-x64.exe
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-win-x64.exe
-- name: Parsify-2.0.1-win-x64.exe.blockmap
-  url: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-win-x64.exe.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/latest.yml
+- name: Parsify-2.1.0-linux-amd64.deb
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-linux-amd64.deb
+- name: Parsify-2.1.0-linux-x86_64.AppImage
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-linux-x86_64.AppImage
+- name: Parsify-2.1.0-mac-arm64.dmg
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.dmg
+- name: Parsify-2.1.0-mac-arm64.dmg.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.dmg.blockmap
+- name: Parsify-2.1.0-mac-arm64.zip
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.zip
+- name: Parsify-2.1.0-mac-arm64.zip.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.zip.blockmap
+- name: Parsify-2.1.0-mac-x64.dmg
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-x64.dmg
+- name: Parsify-2.1.0-mac-x64.dmg.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-x64.dmg.blockmap
+- name: Parsify-2.1.0-mac-x64.zip
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-x64.zip
+- name: Parsify-2.1.0-mac-x64.zip.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-x64.zip.blockmap
+- name: Parsify-2.1.0-win-x64.exe
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-win-x64.exe
+- name: Parsify-2.1.0-win-x64.exe.blockmap
+  url: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-win-x64.exe.blockmap
 electron: 21.4.4
 method: which-electron-rg
-latest: v2.0.1
-src: https://github.com/parsify-dev/desktop/archive/refs/tags/v2.0.1.zip
+latest: v2.1.0
+src: https://github.com/parsify-dev/desktop/archive/refs/tags/v2.1.0.zip
 brew_installs: 10
-last_commit: '2023-12-16'
+last_commit: '2026-12-29'
 evidence:
   kind: binary
-  source: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip
-  found_in: Parsify-2.0.1-mac-arm64.zip
+  source: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.zip
+  found_in: Parsify-2.1.0-mac-arm64.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 21.4.4
-  source: https://github.com/parsify-dev/desktop/releases/download/v2.0.1/Parsify-2.0.1-mac-arm64.zip
-  found_in: Parsify-2.0.1-mac-arm64.zip
-  checked: '2026-12-04'
-  checked_for: 21.4.4@v2.0.1
-we_checked: e8112dbb8edd
+  source: https://github.com/parsify-dev/desktop/releases/download/v2.1.0/Parsify-2.1.0-mac-arm64.zip
+  found_in: Parsify-2.1.0-mac-arm64.zip
+  checked: '2026-12-29'
+  checked_for: 21.4.4@v2.1.0
+we_checked: b1cf287cfaf5
 aur_votes: 1
+unmaintained: true
+unmaintained_reason: repository archived upstream
+unmaintained_source: https://github.com/parsify-dev/desktop
+unmaintained_checked: '2026-12-29'
+homebrew_deprecated: true
+homebrew_deprecation_reason: discontinued

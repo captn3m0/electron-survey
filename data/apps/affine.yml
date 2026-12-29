@@ -81,22 +81,26 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-28'
+last_commit: '2026-12-29'
 aur_downloads:
-- url: https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-linux-x64.deb
-  name: affine-0.27.4-stable-linux-x64.deb
-  arch: any
-  source: aur-bin
-- url: https://raw.githubusercontent.com/toeverything/AFFiNE/v0.27.4/LICENSE
+- url: https://raw.githubusercontent.com/toeverything/AFFiNE/v0.27.5/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/toeverything/AFFiNE/v0.27.4/LICENSE-MIT
+- url: https://raw.githubusercontent.com/toeverything/AFFiNE/v0.27.5/LICENSE-MIT
   name: LICENSE-MIT
   arch: any
   source: aur-bin
+- url: https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-linux-arm64.deb
+  name: affine-0.27.5-stable-linux-arm64.deb
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-linux-x64.deb
+  name: affine-0.27.5-stable-linux-x64.deb
+  arch: x86_64
+  source: aur-bin
 aur_bin_versions:
-  affine-bin: 0.27.4-1
+  affine-bin: 0.27.5-1
 emudhra:
   status: blocked
   found: 8
@@ -104,6 +108,6 @@ emudhra:
   electron: 43.8.3
   source: https://github.com/toeverything/AFFiNE/releases/download/v0.27.5/affine-0.27.5-stable-macos-arm64.zip
   found_in: affine-0.27.5-stable-macos-arm64.zip
-  checked: '2026-12-27'
+  checked: '2026-12-29'
   checked_for: 43.8.3@v0.27.5
-we_checked: 8ae46f11c007
+we_checked: e36985569a3c

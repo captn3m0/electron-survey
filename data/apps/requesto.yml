@@ -11,14 +11,14 @@ evidence:
   found_in: requesto-bin
   signal: depends on electron42; reported as the newest 42.x release (42.7.0)
 aur_downloads:
-- url: https://github.com/t3rr11/Requesto/releases/download/v1.19.0/requesto-electron_1.19.0_amd64.deb
-  name: requesto-electron_1.19.0_amd64.deb
+- url: https://github.com/t3rr11/Requesto/releases/download/v1.19.1/requesto-electron_1.19.1_amd64.deb
+  name: requesto-electron_1.19.1_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/t3rr11/Requesto/v1.19.0/LICENSE
+- url: https://raw.githubusercontent.com/t3rr11/Requesto/v1.19.1/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p2:urls:8e5859642f0f
+we_tried: we1.2.1+p2:urls:e2e699a3e6ca
 aur_bin_versions:
-  requesto-bin: 1.19.0-1
+  requesto-bin: 1.19.1-1

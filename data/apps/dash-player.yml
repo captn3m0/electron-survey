@@ -9,27 +9,27 @@ electron: 45.2.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/solidSpoon/DashPlayer/releases/download/v7.3.0/dashplayer_7.3.0_amd64.deb
-  found_in: dashplayer_7.3.0_amd64.deb
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v7.6.0/dashplayer_7.6.0_amd64.deb
+  found_in: dashplayer_7.6.0_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/solidSpoon/DashPlayer/releases/download/v7.3.0/dashplayer_7.3.0_amd64.deb
-  name: dashplayer_7.3.0_amd64.deb
+- url: https://github.com/solidSpoon/DashPlayer/releases/download/v7.6.0/dashplayer_7.6.0_amd64.deb
+  name: dashplayer_7.6.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v7.3.0/LICENSE
+- url: https://raw.githubusercontent.com/solidSpoon/DashPlayer/v7.6.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  dash-player-bin: 7.3.0-1
+  dash-player-bin: 7.6.0-1
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 45.2.3
-  source: https://github.com/solidSpoon/DashPlayer/releases/download/v7.3.0/dashplayer_7.3.0_amd64.deb
-  found_in: dashplayer_7.3.0_amd64.deb
-  checked: '2026-12-21'
+  source: https://github.com/solidSpoon/DashPlayer/releases/download/v7.6.0/dashplayer_7.6.0_amd64.deb
+  found_in: dashplayer_7.6.0_amd64.deb
+  checked: '2026-12-29'
   checked_for: 45.2.3@
-we_checked: 377ad67b1a97
+we_checked: 3477728863a7

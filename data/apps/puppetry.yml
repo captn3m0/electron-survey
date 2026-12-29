@@ -22,7 +22,7 @@ evidence:
   source: https://github.com/dsheiko/puppetry/releases/download/v3.2.6/puppetry-mac-v3.2.6.zip
   found_in: puppetry-mac-v3.2.6.zip
   signal: which-electron rg signal
-brew_installs: 100
+brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
 last_commit: '2026-06-19'

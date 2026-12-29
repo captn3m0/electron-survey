@@ -34,12 +34,12 @@ evidence:
 aur_votes: 1
 last_commit: '2026-12-24'
 aur_downloads:
-- url: https://github.com/Owca525/animu/releases/download/v0.8.9/animu-0.8.9.deb
-  name: animu-0.8.9.deb
+- url: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10.deb
+  name: animu-0.8.10.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  animu-bin: 0.8.9-1
+  animu-bin: 0.8.10-1
 emudhra:
   status: blocked
   found: 8
@@ -47,6 +47,6 @@ emudhra:
   electron: 45.8.2
   source: https://github.com/Owca525/animu/releases/download/v0.8.10/animu-0.8.10-linux.rpm
   found_in: animu-0.8.10-linux.rpm
-  checked: '2026-12-25'
+  checked: '2026-12-29'
   checked_for: 45.8.2@v0.8.10
-we_checked: 58fb10ae1df2
+we_checked: e068ed92f611

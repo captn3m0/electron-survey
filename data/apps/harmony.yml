@@ -36,14 +36,14 @@ evidence:
   source: https://github.com/jvegaf/harmony/releases/download/v1.6.5/harmony-1.6.5.AppImage
   found_in: harmony-1.6.5.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-25'
+last_commit: '2026-12-28'
 aur_downloads:
-- url: https://github.com/jvegaf/harmony/releases/download/v2.1.0/harmony_2.1.0_amd64.deb
-  name: harmony_2.1.0_amd64.deb
+- url: https://github.com/jvegaf/harmony/releases/download/v2.3.0/harmony_2.3.0_amd64.deb
+  name: harmony_2.3.0_amd64.deb
   arch: any
   source: aur-bin
 aur_bin_versions:
-  harmony-bin: 2.1.0-1
+  harmony-bin: 2.3.0-1
 emudhra:
   status: missing
   found: 0

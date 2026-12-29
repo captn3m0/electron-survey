@@ -28,7 +28,7 @@ evidence:
   source: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/dbptk-desktop-4.4.0-linux-x86_64.AppImage
   found_in: dbptk-desktop-4.4.0-linux-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-04'
+last_commit: '2026-12-28'
 aur_downloads:
 - url: https://github.com/keeps/dbptk-desktop/releases/download/v4.4.0/dbptk-desktop-4.4.0-linux-x86_64.AppImage
   name: dbptk-desktop-4.4.0-linux-x86_64.AppImage

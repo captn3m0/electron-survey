@@ -6,45 +6,45 @@ aur:
 - r2modman
 electron: 38.8.6
 method: which-electron-rg
-latest: v3.2.22
-src: https://github.com/ebkr/r2modmanPlus/archive/refs/tags/v3.2.22.zip
+latest: v3.2.23
+src: https://github.com/ebkr/r2modmanPlus/archive/refs/tags/v3.2.23.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/latest-linux.yml
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/latest-linux.yml
 - name: latest.yml
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/latest.yml
-- name: r2modman-3.2.22.AppImage
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.AppImage
-- name: r2modman-3.2.22.exe
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.exe
-- name: r2modman-3.2.22.pacman
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.pacman
-- name: r2modman-3.2.22.tar.gz
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.tar.gz
-- name: r2modman-3.2.22.x86_64.rpm
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.x86_64.rpm
-- name: r2modman-Setup-3.2.22.exe
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-Setup-3.2.22.exe
-- name: r2modman-Setup-3.2.22.exe.blockmap
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-Setup-3.2.22.exe.blockmap
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/latest.yml
+- name: r2modman-3.2.23.AppImage
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.AppImage
+- name: r2modman-3.2.23.exe
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.exe
+- name: r2modman-3.2.23.pacman
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.pacman
+- name: r2modman-3.2.23.tar.gz
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.tar.gz
+- name: r2modman-3.2.23.x86_64.rpm
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.x86_64.rpm
+- name: r2modman-Setup-3.2.23.exe
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-Setup-3.2.23.exe
+- name: r2modman-Setup-3.2.23.exe.blockmap
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-Setup-3.2.23.exe.blockmap
 - name: r2modman.flatpak
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman.flatpak
-- name: r2modman_3.2.22_amd64.deb
-  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman_3.2.22_amd64.deb
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman.flatpak
+- name: r2modman_3.2.23_amd64.deb
+  url: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman_3.2.23_amd64.deb
 aur_votes: 1
-last_commit: '2026-12-23'
+last_commit: '2026-12-28'
 evidence:
   kind: binary
-  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.x86_64.rpm
-  found_in: r2modman-3.2.22.x86_64.rpm
+  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.x86_64.rpm
+  found_in: r2modman-3.2.23.x86_64.rpm
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.8.6
-  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.22/r2modman-3.2.22.x86_64.rpm
-  found_in: r2modman-3.2.22.x86_64.rpm
-  checked: '2026-12-14'
-  checked_for: 38.8.6@v3.2.22
-we_checked: 5a0ef13e6627
+  source: https://github.com/ebkr/r2modmanPlus/releases/download/v3.2.23/r2modman-3.2.23.x86_64.rpm
+  found_in: r2modman-3.2.23.x86_64.rpm
+  checked: '2026-12-29'
+  checked_for: 38.8.6@v3.2.23
+we_checked: 5611629a65e0
