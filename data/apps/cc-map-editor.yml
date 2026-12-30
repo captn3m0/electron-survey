@@ -38,7 +38,7 @@ evidence:
   found_in: cc-map-editor-2.10.0-linux.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-01'
+last_commit: '2026-12-29'
 aur_downloads:
 - url: https://github.com/CCDirectLink/crosscode-map-editor/releases/download/v2.10.0/cc-map-editor-2.10.0-linux.AppImage
   name: cc-map-editor-2.10.0-linux.AppImage

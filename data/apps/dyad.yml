@@ -52,18 +52,18 @@ downloads:
   url: https://github.com/dyad-sh/dyad/releases/download/v1.27.0/release-provenance-windows.json
 - name: RELEASES
   url: https://github.com/dyad-sh/dyad/releases/download/v1.27.0/RELEASES
-electron: 40.0.0
+electron: 45.3.2
 method: which-electron-rg
 latest: v1.27.0
 src: https://github.com/dyad-sh/dyad/archive/refs/tags/v1.27.0.zip
 evidence:
   kind: binary
-  source: https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-darwin-arm64-1.26.0.zip
-  found_in: dyad-darwin-arm64-1.26.0.zip
+  source: https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad-darwin-arm64-1.27.0.zip
+  found_in: dyad-darwin-arm64-1.27.0.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-28'
+last_commit: '2026-12-30'
 aur_downloads:
 - url: https://github.com/dyad-sh/dyad/releases/download/v1.1.0/dyad_1.1.0_amd64.deb
   name: dyad_1.1.0_amd64.deb
@@ -72,12 +72,12 @@ aur_downloads:
 aur_bin_versions:
   dyad-bin: 1.1.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 40.0.0
-  source: https://github.com/dyad-sh/dyad/releases/download/v1.26.0/dyad-darwin-arm64-1.26.0.zip
-  found_in: dyad-darwin-arm64-1.26.0.zip
-  checked: '2026-12-29'
-  checked_for: 40.0.0@v1.27.0
-we_checked: 5bb3ffa2c67e
+  electron: 45.3.2
+  source: https://github.com/dyad-sh/dyad/releases/download/v1.27.0/dyad-darwin-arm64-1.27.0.zip
+  found_in: dyad-darwin-arm64-1.27.0.zip
+  checked: '2026-12-30'
+  checked_for: 45.3.2@v1.27.0
+we_checked: 3f16ce2412fc

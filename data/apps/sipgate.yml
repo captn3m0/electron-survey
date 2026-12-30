@@ -18,16 +18,16 @@ aur_votes: 1
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-2.46.2.zip
-  found_in: sipgate-2.46.2.zip
+  source: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-2.46.6.zip
+  found_in: sipgate-2.46.6.zip
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 44.9.3
-  source: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-2.46.2.zip
-  found_in: sipgate-2.46.2.zip
-  checked: '2026-12-04'
+  source: https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-2.46.6.zip
+  found_in: sipgate-2.46.6.zip
+  checked: '2026-12-30'
   checked_for: 44.9.3@
-we_checked: d954bb85e578
+we_checked: 6bdcd842a597

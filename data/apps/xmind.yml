@@ -16,8 +16,8 @@ electron: 39.8.10
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://dl3.xmind.net/Xmind-for-macOS-27.01.05089-202611160640.dmg
-  found_in: Xmind-for-macOS-27.01.05089-202611160640.dmg
+  source: https://dl3.xmind.net/Xmind-for-macOS-27.02.04042-202612281847.dmg
+  found_in: Xmind-for-macOS-27.02.04042-202612281847.dmg
   signal: which-electron rg signal
 homepage: true
 aur_votes: 10
@@ -27,8 +27,8 @@ emudhra:
   found: 0
   of: 8
   electron: 39.8.10
-  source: https://dl3.xmind.net/Xmind-for-macOS-27.01.05089-202611160640.dmg
-  found_in: Xmind-for-macOS-27.01.05089-202611160640.dmg
-  checked: '2026-12-03'
+  source: https://dl3.xmind.net/Xmind-for-macOS-27.02.04042-202612281847.dmg
+  found_in: Xmind-for-macOS-27.02.04042-202612281847.dmg
+  checked: '2026-12-30'
   checked_for: 39.8.10@
-we_checked: c56af85b8b2c
+we_checked: f89df209040a

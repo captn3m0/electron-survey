@@ -20,98 +20,98 @@ aur:
 - pritunl-client-electron
 homebrew: pritunl
 downloads:
-- name: pritunl-client-1.4.4823.50-1-x86_64.pkg.tar.zst
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1-x86_64.pkg.tar.zst
-- name: pritunl-client-1.4.4823.50-1.amzn2.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.amzn2.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.amzn2023.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.amzn2023.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el10.oraclelinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el10.oraclelinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el10.rockylinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el10.rockylinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el7.oraclelinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el7.oraclelinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el8.almalinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el8.almalinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el8.oraclelinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el8.oraclelinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el8.rockylinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el8.rockylinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el9.almalinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el9.almalinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el9.oraclelinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el9.oraclelinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.el9.rockylinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.el9.rockylinux.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.fc43.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.fc43.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.fc44.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.fc44.x86_64.rpm
-- name: pritunl-client-1.4.4823.50-1.fc45.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1.fc45.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1-x86_64.pkg.tar.zst
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1-x86_64.pkg.tar.zst
-- name: pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1.el10.oraclelinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.el10.oraclelinux.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1.el10.rockylinux.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.el10.rockylinux.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1.fc43.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.fc43.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1.fc44.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.fc44.x86_64.rpm
-- name: pritunl-client-electron-1.4.4823.50-1.fc45.x86_64.rpm
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.fc45.x86_64.rpm
-- name: pritunl-client-electron_1.4.4823.50-0debian1.bookworm_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron_1.4.4823.50-0debian1.bookworm_amd64.deb
-- name: pritunl-client-electron_1.4.4823.50-0debian1.trixie_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron_1.4.4823.50-0debian1.trixie_amd64.deb
-- name: pritunl-client-electron_1.4.4823.50-0ubuntu1.noble_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron_1.4.4823.50-0ubuntu1.noble_amd64.deb
-- name: pritunl-client-electron_1.4.4823.50-0ubuntu1.resolute_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron_1.4.4823.50-0ubuntu1.resolute_amd64.deb
-- name: pritunl-client-electron_1.4.4823.50-0ubuntu1.stonking_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron_1.4.4823.50-0ubuntu1.stonking_amd64.deb
-- name: pritunl-client_1.4.4823.50-0debian1.bookworm_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0debian1.bookworm_amd64.deb
-- name: pritunl-client_1.4.4823.50-0debian1.trixie_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0debian1.trixie_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.bionic_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.bionic_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.focal_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.focal_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.jammy_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.jammy_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.noble_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.noble_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.resolute_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.resolute_amd64.deb
-- name: pritunl-client_1.4.4823.50-0ubuntu1.stonking_amd64.deb
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client_1.4.4823.50-0ubuntu1.stonking_amd64.deb
+- name: pritunl-client-1.4.4856.96-1-x86_64.pkg.tar.zst
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1-x86_64.pkg.tar.zst
+- name: pritunl-client-1.4.4856.96-1.amzn2.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.amzn2.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.amzn2023.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.amzn2023.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el10.oraclelinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el10.oraclelinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el10.rockylinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el10.rockylinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el7.oraclelinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el7.oraclelinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el8.almalinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el8.almalinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el8.oraclelinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el8.oraclelinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el8.rockylinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el8.rockylinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el9.almalinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el9.almalinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el9.oraclelinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el9.oraclelinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.el9.rockylinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.el9.rockylinux.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.fc43.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.fc43.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.fc44.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.fc44.x86_64.rpm
+- name: pritunl-client-1.4.4856.96-1.fc45.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-1.4.4856.96-1.fc45.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1-x86_64.pkg.tar.zst
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1-x86_64.pkg.tar.zst
+- name: pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1.el10.oraclelinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.el10.oraclelinux.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1.el10.rockylinux.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.el10.rockylinux.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1.fc43.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.fc43.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1.fc44.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.fc44.x86_64.rpm
+- name: pritunl-client-electron-1.4.4856.96-1.fc45.x86_64.rpm
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.fc45.x86_64.rpm
+- name: pritunl-client-electron_1.4.4856.96-0debian1.bookworm_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron_1.4.4856.96-0debian1.bookworm_amd64.deb
+- name: pritunl-client-electron_1.4.4856.96-0debian1.trixie_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron_1.4.4856.96-0debian1.trixie_amd64.deb
+- name: pritunl-client-electron_1.4.4856.96-0ubuntu1.noble_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron_1.4.4856.96-0ubuntu1.noble_amd64.deb
+- name: pritunl-client-electron_1.4.4856.96-0ubuntu1.resolute_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron_1.4.4856.96-0ubuntu1.resolute_amd64.deb
+- name: pritunl-client-electron_1.4.4856.96-0ubuntu1.stonking_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron_1.4.4856.96-0ubuntu1.stonking_amd64.deb
+- name: pritunl-client_1.4.4856.96-0debian1.bookworm_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0debian1.bookworm_amd64.deb
+- name: pritunl-client_1.4.4856.96-0debian1.trixie_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0debian1.trixie_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.bionic_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.bionic_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.focal_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.focal_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.jammy_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.jammy_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.noble_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.noble_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.resolute_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.resolute_amd64.deb
+- name: pritunl-client_1.4.4856.96-0ubuntu1.stonking_amd64.deb
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client_1.4.4856.96-0ubuntu1.stonking_amd64.deb
 - name: Pritunl.exe
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/Pritunl.exe
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/Pritunl.exe
 - name: Pritunl.exe.sig
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/Pritunl.exe.sig
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/Pritunl.exe.sig
 - name: Pritunl.pkg.zip
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/Pritunl.pkg.zip
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/Pritunl.pkg.zip
 - name: Pritunl.pkg.zip.sig
-  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/Pritunl.pkg.zip.sig
-electron: 45.5.0
+  url: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/Pritunl.pkg.zip.sig
+electron: 45.7.0
 method: which-electron-rg
-latest: 1.4.4823.50
-src: https://github.com/pritunl/pritunl-client-electron/archive/refs/tags/1.4.4823.50.zip
+latest: 1.4.4856.96
+src: https://github.com/pritunl/pritunl-client-electron/archive/refs/tags/1.4.4856.96.zip
 evidence:
   kind: binary
-  source: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-  found_in: pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
+  source: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+  found_in: pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-28'
+last_commit: '2026-12-29'
 aur_downloads:
 - url: https://github.com/pritunl/pritunl-client-electron/releases/download/1.4.4823.50/pritunl-client-1.4.4823.50-1-x86_64.pkg.tar.zst
   name: pritunl-client-1.4.4823.50-1-x86_64.pkg.tar.zst
@@ -127,9 +127,9 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.5.0
-  source: https://github.com/pritunl/pritunl-client/releases/download/1.4.4823.50/pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-  found_in: pritunl-client-electron-1.4.4823.50-1.el10.almalinux.x86_64.rpm
-  checked: '2026-12-03'
-  checked_for: 45.5.0@1.4.4823.50
-we_checked: 9df27de68d9f
+  electron: 45.7.0
+  source: https://github.com/pritunl/pritunl-client/releases/download/1.4.4856.96/pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+  found_in: pritunl-client-electron-1.4.4856.96-1.el10.almalinux.x86_64.rpm
+  checked: '2026-12-30'
+  checked_for: 45.7.0@1.4.4856.96
+we_checked: 541ad6e680dc

@@ -90,17 +90,17 @@ aur_votes: 1
 brew_installs: 1000
 last_commit: '2026-12-29'
 aur_downloads:
-- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-linux-aarch64.rpm
-  name: SwitchHosts-5.0.3-linux-aarch64.rpm
+- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.4/SwitchHosts-5.0.4-linux-arm64.deb
+  name: SwitchHosts-5.0.4-linux-arm64.deb
   arch: aarch64
   source: aur-bin
-- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.3/SwitchHosts-5.0.3-linux-x86_64.rpm
-  name: SwitchHosts-5.0.3-linux-x86_64.rpm
+- url: https://github.com/oldj/SwitchHosts/releases/download/v5.0.4/SwitchHosts-5.0.4-linux-amd64.deb
+  name: SwitchHosts-5.0.4-linux-amd64.deb
   arch: x86_64
   source: aur-bin
 we_tried: we1.2.1+p2:v5.0.4
 aur_bin_versions:
-  switchhosts-bin: 5.0.3-1
+  switchhosts-bin: 5.0.4-1
 electron_src: https://github.com/oldj/SwitchHosts/archive/refs/tags/v5.0.3.zip
 prefer: homebrew
 prefer_reason: cask switchhosts ships the vendor's own macOS build, so its binary

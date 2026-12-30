@@ -26,6 +26,6 @@ emudhra:
   electron: 43.4.1
   source: https://pkg.zeplin.io/macos/latest/zeplin-darwin-universal.zip
   found_in: zeplin-darwin-universal.zip
-  checked: '2026-12-04'
+  checked: '2026-12-30'
   checked_for: 43.4.1@
-we_checked: 9025d8944cbc
+we_checked: e07b1a23e629
