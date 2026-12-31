@@ -8,33 +8,23 @@ additionalAUR:
 - miteiru-bin
 electron: 41.10.1
 method: which-electron-rg
-latest: v8.12.1
-src: https://github.com/hockyy/miteiru/archive/refs/tags/v8.12.1.zip
+latest: v8.13.0
+src: https://github.com/hockyy/miteiru/archive/refs/tags/v8.13.0.zip
 downloads:
 - name: language-packs.json
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/language-packs.json
-- name: Miteiru-language-captions-sensevoice-ja-win-x64.mtrpack
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru-language-captions-sensevoice-ja-win-x64.mtrpack
-- name: Miteiru-language-captions-sensevoice-win-x64.mtrpack
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru-language-captions-sensevoice-win-x64.mtrpack
-- name: Miteiru-language-captions-sensevoice-yue-win-x64.mtrpack
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru-language-captions-sensevoice-yue-win-x64.mtrpack
-- name: Miteiru-language-captions-sensevoice-zh-win-x64.mtrpack
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru-language-captions-sensevoice-zh-win-x64.mtrpack
-- name: Miteiru_8.12.1_aarch64.dmg
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru_8.12.1_aarch64.dmg
-- name: Miteiru_8.12.1_amd64.AppImage
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru_8.12.1_amd64.AppImage
-- name: Miteiru_8.12.1_amd64.deb
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru_8.12.1_amd64.deb
-- name: Miteiru_8.12.1_x64-setup.exe
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/Miteiru_8.12.1_x64-setup.exe
+  url: https://github.com/hockyy/miteiru/releases/download/v8.13.0/language-packs.json
+- name: Miteiru_8.13.0_amd64.AppImage
+  url: https://github.com/hockyy/miteiru/releases/download/v8.13.0/Miteiru_8.13.0_amd64.AppImage
+- name: Miteiru_8.13.0_amd64.deb
+  url: https://github.com/hockyy/miteiru/releases/download/v8.13.0/Miteiru_8.13.0_amd64.deb
+- name: Miteiru_8.13.0_x64-setup.exe
+  url: https://github.com/hockyy/miteiru/releases/download/v8.13.0/Miteiru_8.13.0_x64-setup.exe
 - name: windows-verification.json
-  url: https://github.com/hockyy/miteiru/releases/download/v8.12.1/windows-verification.json
+  url: https://github.com/hockyy/miteiru/releases/download/v8.13.0/windows-verification.json
 evidence:
   kind: binary
   source: https://github.com/hockyy/miteiru/releases/download/v7.4.9/miteiru-7.4.9-linux-22.04-x86_64.AppImage
   found_in: miteiru-7.4.9-linux-22.04-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-29'
+last_commit: '2026-12-31'
 we_tried: we1.2.1+p1:v7.4.4

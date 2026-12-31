@@ -5,31 +5,31 @@ aur:
 - pharmaspot-bin
 additionalAUR:
 - pharmaspot-git
-electron: 41.2.2
+electron: 45.8.3
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.5.3/PharmaSpot-1.5.3-1.x86_64.rpm
-  found_in: PharmaSpot-1.5.3-1.x86_64.rpm
+  source: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.6.0/pharmaspot_1.6.0_amd64.deb
+  found_in: pharmaspot_1.6.0_amd64.deb
   signal: which-electron rg signal
 aur_downloads:
-- url: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.5.3/PharmaSpot-1.5.3-1.x86_64.rpm
-  name: PharmaSpot-1.5.3-1.x86_64.rpm
+- url: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.6.0/pharmaspot_1.6.0_amd64.deb
+  name: pharmaspot_1.6.0_amd64.deb
   arch: any
   source: aur-bin
-- url: https://raw.githubusercontent.com/drkNsubuga/PharmaSpot/v1.5.3/LICENSE
+- url: https://raw.githubusercontent.com/drkNsubuga/PharmaSpot/v1.6.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
 aur_bin_versions:
-  pharmaspot-bin: 1.5.3-1
+  pharmaspot-bin: 1.6.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 41.2.2
-  source: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.5.3/PharmaSpot-1.5.3-1.x86_64.rpm
-  found_in: PharmaSpot-1.5.3-1.x86_64.rpm
-  checked: '2026-12-11'
-  checked_for: 41.2.2@
-we_checked: 6d50f5cba83a
+  electron: 45.8.3
+  source: https://github.com/drkNsubuga/PharmaSpot/releases/download/v1.6.0/pharmaspot_1.6.0_amd64.deb
+  found_in: pharmaspot_1.6.0_amd64.deb
+  checked: '2026-12-31'
+  checked_for: 45.8.3@
+we_checked: 9d5a41e3b980

@@ -74,7 +74,7 @@ evidence:
   source: https://github.com/balena-io/etcher/releases/download/v2.1.12/balena-etcher-2.1.12-1.x86_64.rpm
   found_in: balena-etcher-2.1.12-1.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-29'
+last_commit: '2026-12-30'
 we_checked: a31ebfa50e23
 emudhra:
   status: blocked

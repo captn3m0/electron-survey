@@ -19,16 +19,16 @@ aur_votes: 10
 brew_installs: 100
 evidence:
   kind: binary
-  source: https://releases.atomicwallet.io/AtomicWallet-2.106.13.dmg
-  found_in: AtomicWallet-2.106.13.dmg
+  source: https://releases.atomicwallet.io/AtomicWallet-2.107.11.dmg
+  found_in: AtomicWallet-2.107.11.dmg
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
   electron: 43.10.1
-  source: https://releases.atomicwallet.io/AtomicWallet-2.106.13.dmg
-  found_in: AtomicWallet-2.106.13.dmg
-  checked: '2026-12-20'
+  source: https://releases.atomicwallet.io/AtomicWallet-2.107.11.dmg
+  found_in: AtomicWallet-2.107.11.dmg
+  checked: '2026-12-31'
   checked_for: 43.10.1@
-we_checked: 8c500113037a
+we_checked: a672e9721251

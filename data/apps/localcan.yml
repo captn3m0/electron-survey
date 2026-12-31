@@ -17,8 +17,8 @@ electron: 43.2.0
 method: which-electron-rg
 evidence:
   kind: binary
-  source: https://assets.localcan.com/download/LocalCan-3.4.0-arm64.dmg
-  found_in: LocalCan-3.4.0-arm64.dmg
+  source: https://assets.localcan.com/download/LocalCan-3.5.0-arm64.dmg
+  found_in: LocalCan-3.5.0-arm64.dmg
   signal: which-electron rg signal
 brew_installs: 100
 emudhra:
@@ -26,8 +26,8 @@ emudhra:
   found: 0
   of: 8
   electron: 43.2.0
-  source: https://assets.localcan.com/download/LocalCan-3.4.0-arm64.dmg
-  found_in: LocalCan-3.4.0-arm64.dmg
-  checked: '2026-12-04'
+  source: https://assets.localcan.com/download/LocalCan-3.5.0-arm64.dmg
+  found_in: LocalCan-3.5.0-arm64.dmg
+  checked: '2026-12-31'
   checked_for: 43.2.0@
-we_checked: c8b847ce3f4d
+we_checked: 20181411b60e

@@ -1,51 +1,51 @@
 id: tidgi
 repository: https://github.com/tiddly-gittly/TidGi-Desktop
 website: https://github.com/tiddly-gittly/TidGi-Desktop
-latest: v0.20.0
-src: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.20.0.zip
+latest: v0.22.0
+src: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.22.0.zip
 downloads:
 - name: Install-TidGi-Windows-arm64.exe
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/Install-TidGi-Windows-arm64.exe
-  checksum: 521d1151477094682878199d331e0def20999793ace0ac398b076c7c40a72a7d
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/Install-TidGi-Windows-arm64.exe
+  checksum: 7b2d25e1238b13a5bc98af0f3d613a230b3fc5f06d87bae8c10f04afbae4cf23
 - name: Install-TidGi-Windows-x64.exe
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/Install-TidGi-Windows-x64.exe
-  checksum: 7b31b9165907da0226fb923aa40eb244332a845a2191510a9a0b6ebdbd7aac86
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/Install-TidGi-Windows-x64.exe
+  checksum: b5a9601c82e3c65edff36ed98bdf8b39cc1deb2d17a02f82651dce5e42b25eb5
 - name: SHA256SUMS-linux-arm64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-linux-arm64.txt
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-linux-arm64.txt
 - name: SHA256SUMS-linux-x64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-linux-x64.txt
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-linux-x64.txt
 - name: SHA256SUMS-mac-arm64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-mac-arm64.txt
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-mac-arm64.txt
 - name: SHA256SUMS-mac-x64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-mac-x64.txt
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-mac-x64.txt
 - name: SHA256SUMS-win-arm64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-win-arm64.txt
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-win-arm64.txt
 - name: SHA256SUMS-win-x64.txt
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/SHA256SUMS-win-x64.txt
-- name: tidgi-0.20.0-1.arm64.rpm
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/tidgi-0.20.0-1.arm64.rpm
-  checksum: 11e23eeaa0cb65fc2dd06a46489b67799057f0814d58787969e2144bfc0657eb
-- name: tidgi-0.20.0-1.x86_64.rpm
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/tidgi-0.20.0-1.x86_64.rpm
-  checksum: a3ac28143754510a49b058cf854785bf442f1fe7f8e5ba8d477d9650f8d0a143
-- name: TidGi-darwin-arm64-0.20.0.zip
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/TidGi-darwin-arm64-0.20.0.zip
-  checksum: d6936f2f86514bcd68045f7a69d5b4294511790bd903bd6dc12fa9a1582bfed3
-- name: TidGi-darwin-x64-0.20.0.zip
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/TidGi-darwin-x64-0.20.0.zip
-  checksum: 87b3c909f84ee44dc99ab0d2c934ca92ea46c2dd8363fba8b4355ff78b88d127
-- name: TidGi-win32-arm64-0.20.0.msix
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/TidGi-win32-arm64-0.20.0.msix
-  checksum: a1352f86c887edd7d783ef9d2435f3b16513c5cdc5f1dd52a81969d0bedb5096
-- name: TidGi-win32-x64-0.20.0.msix
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/TidGi-win32-x64-0.20.0.msix
-  checksum: a3228423efceb8cf13eb3b474514b1cb50dc476aa4c9b12b0206d2ce418d61fd
-- name: tidgi_0.20.0_amd64.deb
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/tidgi_0.20.0_amd64.deb
-  checksum: 733aebe45a2e874b53919102494f2d5516a1b47db37bd258db0ee932feed2a64
-- name: tidgi_0.20.0_arm64.deb
-  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.20.0/tidgi_0.20.0_arm64.deb
-  checksum: fb3b3c3f062890bf1a84cb62c48a83d1b452bcbc5c22595db82e11efa4f42d33
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/SHA256SUMS-win-x64.txt
+- name: tidgi-0.22.0-1.arm64.rpm
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/tidgi-0.22.0-1.arm64.rpm
+  checksum: 6fab3d5cd3f4f3a6c729eae7f12d3936a57ddf1fb974badffa7f97d76a4b575e
+- name: tidgi-0.22.0-1.x86_64.rpm
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/tidgi-0.22.0-1.x86_64.rpm
+  checksum: fea050bb51eaa54fc2134fcb0c144aad897b1e3d9e04a67be453743b8ca35a72
+- name: TidGi-darwin-arm64-0.22.0.zip
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/TidGi-darwin-arm64-0.22.0.zip
+  checksum: f3e15cea89d1a94f6ffe786a98e21960591217d6119fef9388ca964a20d00aff
+- name: TidGi-darwin-x64-0.22.0.zip
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/TidGi-darwin-x64-0.22.0.zip
+  checksum: 1fc8ac108a69eddf47145319a4b882cfbb31a7206bda8a4b0572a1e4e90ae670
+- name: TidGi-win32-arm64-0.22.0.msix
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/TidGi-win32-arm64-0.22.0.msix
+  checksum: b18b9ac079f15a4b73a17a87f6c775c951ddc4ac8ee5f78c9f5633a3b4fb6d8b
+- name: TidGi-win32-x64-0.22.0.msix
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/TidGi-win32-x64-0.22.0.msix
+  checksum: 9662688a38f2e4d938435eb519f316c8b1ee7121953a637d8403eedd31fbb95c
+- name: tidgi_0.22.0_amd64.deb
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/tidgi_0.22.0_amd64.deb
+  checksum: 84b5b5d7550522be18537ee494e83d79657ae9931c84947bda623a6960a79772
+- name: tidgi_0.22.0_arm64.deb
+  url: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.22.0/tidgi_0.22.0_arm64.deb
+  checksum: 4087336525dc78b95c25a6e19f69b26dd4d6725168f9a18ab207cb5e3e8bb7b6
 electron: 43.2.0
 method: src-pnpm-lock
 homebrew: tidgi
@@ -79,16 +79,16 @@ packages:
   os: macos
   arch: arm64
 name: TidGi
-electron_src: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.20.0.zip
+electron_src: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.22.0.zip
 evidence:
   kind: lockfile
-  found_in: TidGi-Desktop-0.20.0/pnpm-lock.yaml
+  found_in: TidGi-Desktop-0.22.0/pnpm-lock.yaml
   signal: electron pinned in pnpm-lock.yaml
-  source: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.20.0.zip
+  source: https://github.com/tiddly-gittly/TidGi-Desktop/archive/refs/tags/v0.22.0.zip
 brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: fails_gatekeeper_check
-last_commit: '2026-12-29'
+last_commit: '2026-12-30'
 homebrew_disabled: true
 homebrew_disable_reason: fails_gatekeeper_check
 prefer: source
@@ -101,5 +101,5 @@ emudhra:
   electron: 43.2.0
   source: https://github.com/tiddly-gittly/TidGi-Desktop/releases/download/v0.14.2/TidGi-darwin-arm64-0.14.2.zip
   found_in: TidGi-darwin-arm64-0.14.2.zip
-  checked: '2026-12-29'
-  checked_for: 43.2.0@v0.20.0
+  checked: '2026-12-31'
+  checked_for: 43.2.0@v0.22.0

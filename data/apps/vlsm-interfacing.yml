@@ -8,15 +8,15 @@ additionalAUR:
 - vlsm-interfacing-git
 electron: 41.10.2
 method: aur-depends
-latest: v4.8.5
-src: https://github.com/deforay/vlsm-interfacing/archive/refs/tags/v4.8.5.zip
+latest: v5.0.2
+src: https://github.com/deforay/vlsm-interfacing/archive/refs/tags/v5.0.2.zip
 downloads:
-- name: intelis-interfacing-4.8.5-linux-amd64.deb
-  url: https://github.com/deforay/intelis-interfacing/releases/download/v4.8.5/intelis-interfacing-4.8.5-linux-amd64.deb
-- name: intelis-interfacing-4.8.5-win-x64-portable.exe
-  url: https://github.com/deforay/intelis-interfacing/releases/download/v4.8.5/intelis-interfacing-4.8.5-win-x64-portable.exe
-- name: intelis-interfacing-4.8.5-win-x64-setup.exe
-  url: https://github.com/deforay/intelis-interfacing/releases/download/v4.8.5/intelis-interfacing-4.8.5-win-x64-setup.exe
+- name: intelis-interfacing-5.0.2-linux-amd64.deb
+  url: https://github.com/deforay/intelis-interfacing/releases/download/v5.0.2/intelis-interfacing-5.0.2-linux-amd64.deb
+- name: intelis-interfacing-5.0.2-win-x64-portable.exe
+  url: https://github.com/deforay/intelis-interfacing/releases/download/v5.0.2/intelis-interfacing-5.0.2-win-x64-portable.exe
+- name: intelis-interfacing-5.0.2-win-x64-setup.exe
+  url: https://github.com/deforay/intelis-interfacing/releases/download/v5.0.2/intelis-interfacing-5.0.2-win-x64-setup.exe
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/vlsm-interfacing-bin

@@ -12,19 +12,19 @@ downloads:
   version: 1.0.461
 electron: 41.3.0
 method: which-electron-rg
-brew_installs: 10
+brew_installs: 100
 evidence:
   kind: binary
-  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.495-arm64-mac.zip
-  found_in: Mathcha%20Notebook-1.0.495-arm64-mac.zip
+  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.496-arm64-mac.zip
+  found_in: Mathcha%20Notebook-1.0.496-arm64-mac.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 41.3.0
-  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.495-arm64-mac.zip
-  found_in: Mathcha%20Notebook-1.0.495-arm64-mac.zip
-  checked: '2026-12-30'
+  source: https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.496-arm64-mac.zip
+  found_in: Mathcha%20Notebook-1.0.496-arm64-mac.zip
+  checked: '2026-12-31'
   checked_for: 41.3.0@
-we_checked: fe3351f8a86e
+we_checked: 7b63f2e5bedf

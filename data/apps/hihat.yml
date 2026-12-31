@@ -8,21 +8,21 @@ additionalAUR:
 - hihat-git
 electron: 42.11.18
 method: which-electron-rg
-latest: 2.10.1
-src: https://github.com/johnnyshankman/hihat/archive/refs/tags/2.10.1.zip
+latest: 2.10.2
+src: https://github.com/johnnyshankman/hihat/archive/refs/tags/2.10.2.zip
 downloads:
-- name: hihat-2.10.1-arm64-mac.zip
-  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1-arm64-mac.zip
-- name: hihat-2.10.1-arm64.dmg
-  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1-arm64.dmg
-- name: hihat-2.10.1-mac.zip
-  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1-mac.zip
-- name: hihat-2.10.1.dmg
-  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1.dmg
+- name: hihat-2.10.2-arm64-mac.zip
+  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2-arm64-mac.zip
+- name: hihat-2.10.2-arm64.dmg
+  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2-arm64.dmg
+- name: hihat-2.10.2-mac.zip
+  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2-mac.zip
+- name: hihat-2.10.2.dmg
+  url: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2.dmg
 evidence:
   kind: binary
-  source: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1-arm64-mac.zip
-  found_in: hihat-2.10.1-arm64-mac.zip
+  source: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2-arm64-mac.zip
+  found_in: hihat-2.10.2-arm64-mac.zip
   signal: which-electron rg signal
 last_commit: '2026-12-30'
 emudhra:
@@ -30,8 +30,8 @@ emudhra:
   found: 8
   of: 8
   electron: 42.11.18
-  source: https://github.com/johnnyshankman/hihat/releases/download/2.10.1/hihat-2.10.1-arm64-mac.zip
-  found_in: hihat-2.10.1-arm64-mac.zip
-  checked: '2026-12-30'
-  checked_for: 42.11.18@2.10.1
-we_checked: ebc5c2012b8d
+  source: https://github.com/johnnyshankman/hihat/releases/download/2.10.2/hihat-2.10.2-arm64-mac.zip
+  found_in: hihat-2.10.2-arm64-mac.zip
+  checked: '2026-12-31'
+  checked_for: 42.11.18@2.10.2
+we_checked: afc182b53921

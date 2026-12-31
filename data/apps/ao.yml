@@ -16,7 +16,7 @@ downloads:
   version: 6.9.0
 we_tried: we0:urls:32403b3a14db
 aur_votes: 1
-brew_installs: 100
+brew_installs: 10
 homebrew_deprecated: true
 homebrew_deprecation_reason: unmaintained
 homebrew_disabled: true

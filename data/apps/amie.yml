@@ -13,34 +13,34 @@ packages:
   arch: x64
 homebrew: amie
 downloads:
-- name: Amie-261223.1.0-arm64-mac.zip
-  url: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-arm64-mac.zip
-- name: Amie-261223.1.0-arm64-mac.zip.blockmap
-  url: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-arm64-mac.zip.blockmap
-- name: Amie-261223.1.0-mac.zip
-  url: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-mac.zip
-- name: Amie-261223.1.0-mac.zip.blockmap
-  url: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-mac.zip.blockmap
+- name: Amie-261230.3.0-arm64-mac.zip
+  url: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-arm64-mac.zip
+- name: Amie-261230.3.0-arm64-mac.zip.blockmap
+  url: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-arm64-mac.zip.blockmap
+- name: Amie-261230.3.0-mac.zip
+  url: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-mac.zip
+- name: Amie-261230.3.0-mac.zip.blockmap
+  url: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-mac.zip.blockmap
 - name: latest-mac.yml
-  url: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/latest-mac.yml
+  url: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/latest-mac.yml
 electron: 38.7.1
 method: which-electron-rg
-latest: v261223.1.0
-src: https://github.com/amieso/electron-releases/archive/refs/tags/v261223.1.0.zip
+latest: v261230.3.0
+src: https://github.com/amieso/electron-releases/archive/refs/tags/v261230.3.0.zip
 brew_installs: 100
-last_commit: '2026-12-23'
+last_commit: '2026-12-30'
 evidence:
   kind: binary
-  source: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-arm64-mac.zip
-  found_in: Amie-261223.1.0-arm64-mac.zip
+  source: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-arm64-mac.zip
+  found_in: Amie-261230.3.0-arm64-mac.zip
   signal: which-electron rg signal
 emudhra:
   status: missing
   found: 0
   of: 8
   electron: 38.7.1
-  source: https://github.com/amieso/electron-releases/releases/download/v261223.1.0/Amie-261223.1.0-arm64-mac.zip
-  found_in: Amie-261223.1.0-arm64-mac.zip
-  checked: '2026-12-24'
-  checked_for: 38.7.1@v261223.1.0
-we_checked: 5a49bd777a31
+  source: https://github.com/amieso/electron-releases/releases/download/v261230.3.0/Amie-261230.3.0-arm64-mac.zip
+  found_in: Amie-261230.3.0-arm64-mac.zip
+  checked: '2026-12-31'
+  checked_for: 38.7.1@v261230.3.0
+we_checked: 59bb93300e33
