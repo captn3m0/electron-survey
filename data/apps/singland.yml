@@ -11,12 +11,56 @@ evidence:
   source: https://aur.archlinux.org/packages/singland-bin
   found_in: singland-bin
   signal: depends on electron23; reported as the newest 23.x release (23.3.13)
-last_commit: '2026-12-31'
-src: https://github.com/net-breaker/sing-land/archive/refs/heads/main.zip
+last_commit: '2027-01-01'
+src: https://github.com/net-breaker/sing-land/archive/refs/tags/v0.2.0.zip
 aur_downloads:
-- url: https://raw.githubusercontent.com/net-breaker/sing-land/pre-alpha-4/LICENSE
+- url: https://raw.githubusercontent.com/net-breaker/sing-land/v0.1.0/LICENSE
   name: LICENSE
   arch: any
   source: aur-bin
+- url: https://github.com/net-breaker/sing-land/releases/download/v0.1.0/Singland_0.1.0_arm64.deb
+  name: Singland_0.1.0_arm64.deb
+  arch: aarch64
+  source: aur-bin
+- url: https://github.com/net-breaker/sing-land/releases/download/v0.1.0/Singland_0.1.0_amd64.deb
+  name: Singland_0.1.0_amd64.deb
+  arch: x86_64
+  source: aur-bin
 aur_bin_versions:
-  singland-bin: pre_alpha_4-5
+  singland-bin: 0.1.0-1
+latest: v0.2.0
+downloads:
+- name: latest.json
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/latest.json
+- name: Singland_0.2.0_linux_arm64.AppImage
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_arm64.AppImage
+- name: Singland_0.2.0_linux_arm64.deb
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_arm64.deb
+- name: Singland_0.2.0_linux_arm64.pkg.tar.zst
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_arm64.pkg.tar.zst
+- name: Singland_0.2.0_linux_arm64.rpm
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_arm64.rpm
+- name: Singland_0.2.0_linux_x64.AppImage
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_x64.AppImage
+- name: Singland_0.2.0_linux_x64.deb
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_x64.deb
+- name: Singland_0.2.0_linux_x64.pkg.tar.zst
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_x64.pkg.tar.zst
+- name: Singland_0.2.0_linux_x64.rpm
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_linux_x64.rpm
+- name: Singland_0.2.0_macos_arm64.app.tar.gz
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_macos_arm64.app.tar.gz
+- name: Singland_0.2.0_macos_arm64.dmg
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_macos_arm64.dmg
+- name: Singland_0.2.0_macos_x64.app.tar.gz
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_macos_x64.app.tar.gz
+- name: Singland_0.2.0_macos_x64.dmg
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_macos_x64.dmg
+- name: Singland_0.2.0_windows_arm64.exe
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_windows_arm64.exe
+- name: Singland_0.2.0_windows_arm64.msi
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_windows_arm64.msi
+- name: Singland_0.2.0_windows_x64.exe
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_windows_x64.exe
+- name: Singland_0.2.0_windows_x64.msi
+  url: https://github.com/anonysoul/Singland/releases/download/v0.2.0/Singland_0.2.0_windows_x64.msi

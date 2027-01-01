@@ -4,7 +4,7 @@ website: https://github.com/NeilYXIN/WeRead_Desktop
 repository: https://github.com/NeilYXIN/WeRead_Desktop
 aur:
 - weread-bin
-electron: 44.7.2
+electron: 45.8.2
 method: which-electron-rg
 latest: v1.2.0
 src: https://github.com/NeilYXIN/WeRead_Desktop/archive/refs/tags/v1.2.0.zip
@@ -38,8 +38,8 @@ downloads:
   checksum: ab1a96f3ffb00be518c4eb5d0598abb9af11be4fd224fe3032c6f1460597c0ff
 evidence:
   kind: binary
-  source: https://github.com/NeilYXIN/WeRead_Desktop/releases/download/v1.1.3/WeRead-1.1.3-x86_64.AppImage
-  found_in: WeRead-1.1.3-x86_64.AppImage
+  source: https://github.com/NeilYXIN/WeRead_Desktop/releases/download/v1.2.0/WeRead-1.2.0-x86_64.AppImage
+  found_in: WeRead-1.2.0-x86_64.AppImage
   signal: which-electron rg signal
 last_commit: '2026-12-29'
 aur_downloads:
@@ -54,12 +54,12 @@ aur_downloads:
 aur_bin_versions:
   weread-bin: 1.2.0-1
 emudhra:
-  status: missing
-  found: 0
+  status: blocked
+  found: 8
   of: 8
-  electron: 44.7.2
-  source: https://github.com/NeilYXIN/WeRead_Desktop/releases/download/v1.1.3/WeRead-1.1.3-x86_64.AppImage
-  found_in: WeRead-1.1.3-x86_64.AppImage
-  checked: '2026-12-13'
-  checked_for: 44.7.2@v1.1.3
-we_checked: c9cd304273f5
+  electron: 45.8.2
+  source: https://github.com/NeilYXIN/WeRead_Desktop/releases/download/v1.2.0/WeRead-1.2.0-x86_64.AppImage
+  found_in: WeRead-1.2.0-x86_64.AppImage
+  checked: '2027-01-01'
+  checked_for: 45.8.2@v1.2.0
+we_checked: a6af28ec86fc

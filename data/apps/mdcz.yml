@@ -6,33 +6,33 @@ aur:
 - mdcz-desktop
 electron: 39.8.9
 method: which-electron-rg
-latest: v0.25.3
-src: https://github.com/ShotHeadman/mdcz/archive/refs/tags/v0.25.3.zip
+latest: v0.25.4
+src: https://github.com/ShotHeadman/mdcz/archive/refs/tags/v0.25.4.zip
 downloads:
 - name: latest-linux.yml
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/latest-linux.yml
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/latest-linux.yml
 - name: latest.yml
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/latest.yml
-- name: MDCz-0.25.3-linux-x86_64.AppImage
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-linux-x86_64.AppImage
-- name: MDCz-0.25.3-mac-arm64.dmg
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-mac-arm64.dmg
-- name: MDCz-0.25.3-win-x64-portable.zip
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-win-x64-portable.zip
-- name: MDCz-0.25.3-win-x64-setup.exe
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-win-x64-setup.exe
-- name: MDCz-0.25.3-win-x64-setup.exe.blockmap
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-win-x64-setup.exe.blockmap
-- name: mdcz-0.25.3.tar.gz
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/mdcz-0.25.3.tar.gz
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/latest.yml
+- name: MDCz-0.25.4-linux-x86_64.AppImage
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-linux-x86_64.AppImage
+- name: MDCz-0.25.4-mac-arm64.dmg
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-mac-arm64.dmg
+- name: MDCz-0.25.4-win-x64-portable.zip
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-win-x64-portable.zip
+- name: MDCz-0.25.4-win-x64-setup.exe
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-win-x64-setup.exe
+- name: MDCz-0.25.4-win-x64-setup.exe.blockmap
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-win-x64-setup.exe.blockmap
+- name: mdcz-0.25.4.tar.gz
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/mdcz-0.25.4.tar.gz
 - name: SHA256SUMS.txt
-  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/SHA256SUMS.txt
+  url: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/SHA256SUMS.txt
 evidence:
   kind: binary
-  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-linux-x86_64.AppImage
-  found_in: MDCz-0.25.3-linux-x86_64.AppImage
+  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-linux-x86_64.AppImage
+  found_in: MDCz-0.25.4-linux-x86_64.AppImage
   signal: which-electron rg signal
-last_commit: '2026-12-30'
+last_commit: '2026-12-31'
 prefer: github
 prefer_reason: no cask or -bin package; the vendor's release assets are the only binaries
 emudhra:
@@ -40,8 +40,8 @@ emudhra:
   found: 0
   of: 8
   electron: 39.8.9
-  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.3/MDCz-0.25.3-linux-x86_64.AppImage
-  found_in: MDCz-0.25.3-linux-x86_64.AppImage
-  checked: '2026-12-28'
-  checked_for: 39.8.9@v0.25.3
-we_checked: 88c67f7675b6
+  source: https://github.com/ShotHeadman/mdcz/releases/download/v0.25.4/MDCz-0.25.4-linux-x86_64.AppImage
+  found_in: MDCz-0.25.4-linux-x86_64.AppImage
+  checked: '2027-01-01'
+  checked_for: 39.8.9@v0.25.4
+we_checked: c1795bd45084

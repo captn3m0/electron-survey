@@ -1,26 +1,28 @@
 id: elephicon
 repository: https://github.com/sprout2000/elephicon
 website: https://github.com/sprout2000/elephicon
-latest: v5.0.3
-src: https://github.com/sprout2000/elephicon/archive/refs/tags/v5.0.3.zip
+latest: v4.3.3
+src: https://github.com/sprout2000/elephicon/archive/refs/tags/v4.3.3.zip
 downloads:
-- name: Elephicon-5.0.3-1.x86_64.rpm
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon-5.0.3-1.x86_64.rpm
-- name: Elephicon_5.0.3_aarch64.dmg
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_aarch64.dmg
-- name: Elephicon_5.0.3_amd64.AppImage
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_amd64.AppImage
-- name: Elephicon_5.0.3_amd64.deb
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_amd64.deb
-- name: Elephicon_5.0.3_macos_aarch64.zip
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_macos_aarch64.zip
-- name: Elephicon_5.0.3_windows_x64.zip
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_windows_x64.zip
-- name: Elephicon_5.0.3_x64-setup.exe
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_x64-setup.exe
-- name: Elephicon_5.0.3_x64_en-US.msi
-  url: https://github.com/sprout2000/elephicon/releases/download/v5.0.3/Elephicon_5.0.3_x64_en-US.msi
-electron: 45.1.0
+- name: Elephicon-4.3.3-darwin-arm64.dmg
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.dmg
+- name: Elephicon-4.3.3-darwin-arm64.dmg.blockmap
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.dmg.blockmap
+- name: Elephicon-4.3.3-darwin-arm64.zip
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.zip
+- name: Elephicon-4.3.3-darwin-arm64.zip.blockmap
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.zip.blockmap
+- name: Elephicon-4.3.3-win32-x64-installer.exe
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-win32-x64-installer.exe
+- name: Elephicon-4.3.3-win32-x64-installer.exe.blockmap
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-win32-x64-installer.exe.blockmap
+- name: Elephicon-4.3.3-win32-x64.zip
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-win32-x64.zip
+- name: latest-mac.yml
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/latest-mac.yml
+- name: latest.yml
+  url: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/latest.yml
+electron: 45.8.3
 method: which-electron-rg
 aur:
 - elephicon
@@ -34,11 +36,11 @@ packages:
 electron_src: https://github.com/sprout2000/elephicon/archive/refs/tags/v4.3.1.zip
 evidence:
   kind: binary
-  source: https://github.com/sprout2000/elephicon/releases/download/v4.3.1/Elephicon-4.3.1-darwin-arm64.dmg
-  found_in: Elephicon-4.3.1-darwin-arm64.dmg
+  source: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.zip
+  found_in: Elephicon-4.3.3-darwin-arm64.zip
   signal: which-electron rg signal
 brew_installs: 10
-last_commit: '2026-12-17'
+last_commit: '2027-01-01'
 prefer: homebrew
 prefer_reason: cask elephicon ships the vendor's own macOS build, so its binary shows
   the Electron actually released
@@ -46,11 +48,11 @@ emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 45.1.0
-  source: https://github.com/sprout2000/elephicon/releases/download/v4.3.1/Elephicon-4.3.1-darwin-arm64.dmg
-  found_in: Elephicon-4.3.1-darwin-arm64.dmg
-  checked: '2026-12-17'
-  checked_for: 45.1.0@v5.0.3
-we_checked: 611ac45edfe3
+  electron: 45.8.3
+  source: https://github.com/sprout2000/elephicon/releases/download/v4.3.3/Elephicon-4.3.3-darwin-arm64.zip
+  found_in: Elephicon-4.3.3-darwin-arm64.zip
+  checked: '2027-01-01'
+  checked_for: 45.8.3@v4.3.3
+we_checked: 8b8a40ec2a93
 homebrew_disabled: true
 homebrew_disable_reason: no_longer_available

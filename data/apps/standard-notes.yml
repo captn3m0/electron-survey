@@ -24,7 +24,7 @@ name: Standard Notes
 homepage: true
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-05'
+last_commit: '2026-12-31'
 downloads:
 - name: builder-debug.yml
   url: https://github.com/standardnotes/app/releases/download/%40standardnotes/desktop%403.203.0/builder-debug.yml

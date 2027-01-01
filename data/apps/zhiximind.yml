@@ -21,7 +21,7 @@ aur_downloads:
   arch: any
   source: aur-bin
 aur_bin_versions:
-  zhiximind-desktop-bin: 3.12.0.3104-1
+  zhiximind-desktop-bin: 3.13.0.3146-1
 emudhra:
   status: missing
   found: 0

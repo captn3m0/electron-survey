@@ -24,8 +24,8 @@ downloads:
   version: 3.11.0
 electron: 27.0.3
 method: which-electron-rg
-latest: reactotron-mst@4.0.1
-src: https://github.com/infinitered/reactotron/archive/refs/tags/reactotron-mst@4.0.1.zip
+latest: reactotron-apisauce@3.0.8
+src: https://github.com/infinitered/reactotron/archive/refs/tags/reactotron-apisauce@3.0.8.zip
 evidence:
   kind: binary
   source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.1/Reactotron-3.11.1-arm64-mac.zip
@@ -33,7 +33,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
-last_commit: '2026-12-31'
+last_commit: '2027-01-01'
 emudhra:
   status: missing
   found: 0
@@ -41,6 +41,6 @@ emudhra:
   electron: 27.0.3
   source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.1/Reactotron-3.11.1-arm64-mac.zip
   found_in: Reactotron-3.11.1-arm64-mac.zip
-  checked: '2026-12-31'
-  checked_for: 27.0.3@reactotron-mst@4.0.1
-we_checked: adc7d995319d
+  checked: '2027-01-01'
+  checked_for: 27.0.3@reactotron-apisauce@3.0.8
+we_checked: f6f2c1f53a6c

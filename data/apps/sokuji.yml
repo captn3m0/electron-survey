@@ -6,54 +6,54 @@ aur:
 - sokuji-bin
 electron: 44.11.5
 method: which-electron-rg
-latest: v0.62.0
-src: https://github.com/kizuna-ai-lab/sokuji/archive/refs/tags/v0.62.0.zip
+latest: v0.63.0
+src: https://github.com/kizuna-ai-lab/sokuji/archive/refs/tags/v0.63.0.zip
 downloads:
 - name: latest-linux-arm64.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/latest-linux-arm64.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/latest-linux.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/latest-mac.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/latest.yml
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/latest.yml
 - name: RELEASES
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/RELEASES
-- name: Sokuji-0.62.0-arm64-mac.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64-mac.zip
-- name: Sokuji-0.62.0-arm64-mac.zip.blockmap
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64-mac.zip.blockmap
-- name: Sokuji-0.62.0-arm64.AppImage
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64.AppImage
-- name: Sokuji-0.62.0-arm64.pkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64.pkg
-- name: Sokuji-0.62.0-full.nupkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-full.nupkg
-- name: Sokuji-0.62.0-mac.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-mac.zip
-- name: Sokuji-0.62.0-mac.zip.blockmap
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-mac.zip.blockmap
-- name: Sokuji-0.62.0-store-installer.exe
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-store-installer.exe
-- name: Sokuji-0.62.0-x64.pkg
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-x64.pkg
-- name: Sokuji-0.62.0-x86_64.AppImage
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-x86_64.AppImage
-- name: Sokuji-0.62.0.Setup.exe
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0.Setup.exe
-- name: sokuji-extension-0.62.0.zip
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/sokuji-extension-0.62.0.zip
-- name: sokuji_0.62.0_amd64.deb
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/sokuji_0.62.0_amd64.deb
-- name: sokuji_0.62.0_arm64.deb
-  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/sokuji_0.62.0_arm64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/RELEASES
+- name: Sokuji-0.63.0-arm64-mac.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64-mac.zip
+- name: Sokuji-0.63.0-arm64-mac.zip.blockmap
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64-mac.zip.blockmap
+- name: Sokuji-0.63.0-arm64.AppImage
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64.AppImage
+- name: Sokuji-0.63.0-arm64.pkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64.pkg
+- name: Sokuji-0.63.0-full.nupkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-full.nupkg
+- name: Sokuji-0.63.0-mac.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-mac.zip
+- name: Sokuji-0.63.0-mac.zip.blockmap
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-mac.zip.blockmap
+- name: Sokuji-0.63.0-store-installer.exe
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-store-installer.exe
+- name: Sokuji-0.63.0-x64.pkg
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-x64.pkg
+- name: Sokuji-0.63.0-x86_64.AppImage
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-x86_64.AppImage
+- name: Sokuji-0.63.0.Setup.exe
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0.Setup.exe
+- name: sokuji-extension-0.63.0.zip
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/sokuji-extension-0.63.0.zip
+- name: sokuji_0.63.0_amd64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/sokuji_0.63.0_amd64.deb
+- name: sokuji_0.63.0_arm64.deb
+  url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/sokuji_0.63.0_arm64.deb
 evidence:
   kind: binary
-  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64.AppImage
-  found_in: Sokuji-0.62.0-arm64.AppImage
+  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64.AppImage
+  found_in: Sokuji-0.63.0-arm64.AppImage
   signal: which-electron rg signal
 aur_votes: 1
-last_commit: '2026-12-30'
+last_commit: '2026-12-31'
 aur_downloads:
 - url: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/sokuji_0.62.0_arm64.deb
   name: sokuji_0.62.0_arm64.deb
@@ -71,8 +71,8 @@ emudhra:
   found: 8
   of: 8
   electron: 44.11.5
-  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.62.0/Sokuji-0.62.0-arm64.AppImage
-  found_in: Sokuji-0.62.0-arm64.AppImage
-  checked: '2026-12-29'
-  checked_for: 44.11.5@v0.62.0
-we_checked: 4abfeee3c805
+  source: https://github.com/kizuna-ai-lab/sokuji/releases/download/v0.63.0/Sokuji-0.63.0-arm64.AppImage
+  found_in: Sokuji-0.63.0-arm64.AppImage
+  checked: '2027-01-01'
+  checked_for: 44.11.5@v0.63.0
+we_checked: 685529812ec7

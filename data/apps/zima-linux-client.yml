@@ -4,44 +4,44 @@ website: https://github.com/chicohaager/zima-linux-client
 repository: https://github.com/chicohaager/zima-linux-client
 aur:
 - zima-linux-client
-latest: v2.0.7
-src: https://github.com/chicohaager/zima-linux-client/archive/refs/tags/v2.0.7.zip
+latest: v2.0.8
+src: https://github.com/chicohaager/zima-linux-client/archive/refs/tags/v2.0.8.zip
 downloads:
 - name: install.sh
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/install.sh
-- name: SHA256SUMS-2.0.7.txt
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/SHA256SUMS-2.0.7.txt
-- name: zima-linux-client-2.0.7.pacman
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.pacman
-  checksum: e8fa0b93855c4fc419d1e8dad1565d2df8b9a9c10c7d034d650b48b084bb2136
-- name: zima-linux-client-2.0.7.tar.gz
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.tar.gz
-  checksum: 47d792ce508f056df90d0aa6f1bb71c7a94c0a8c26fc7c4da5a44bcda60646c4
-- name: zima-linux-client-2.0.7.x86_64.rpm
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.x86_64.rpm
-  checksum: 7da5b210fa2778b0182d40991e48d3111fcafe26bc10ef1be0a93257efc273cb
-- name: zima-linux-client_2.0.7_amd64.deb
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client_2.0.7_amd64.deb
-  checksum: 90f5e8c2773c31d9ccca8612e40fdd7cbcbf5a5ae09c5a54503a0dca7778de6f
-- name: ZimaOS.Client-2.0.7.AppImage
-  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/ZimaOS.Client-2.0.7.AppImage
-  checksum: 64a5c07c18f562b8396acfbdd6aba4a02999ad7f7d38cad5c8d9a3c46e98e564
-electron: 43.8.4
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/install.sh
+- name: SHA256SUMS-2.0.8.txt
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/SHA256SUMS-2.0.8.txt
+- name: zima-linux-client-2.0.8.pacman
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client-2.0.8.pacman
+  checksum: 03450bca7382a713a2b0d4641d3d605d91e2fe62d335b65dc85024288a1254b0
+- name: zima-linux-client-2.0.8.tar.gz
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client-2.0.8.tar.gz
+  checksum: fcd1a759df2282bec025610ea790ffa24e575a5a4a54fe38223f83ebfc42397e
+- name: zima-linux-client-2.0.8.x86_64.rpm
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client-2.0.8.x86_64.rpm
+  checksum: 531e827356669f1800821c44521fcdfa66b3c49924b96e6f018c45b25b3851b3
+- name: zima-linux-client_2.0.8_amd64.deb
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client_2.0.8_amd64.deb
+  checksum: 70de4ae53eb629d09e4f39f13e202106714a0dbf1d7812b20e3d2be8acc18dbf
+- name: ZimaOS.Client-2.0.8.AppImage
+  url: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/ZimaOS.Client-2.0.8.AppImage
+  checksum: 834bf6509c426d959e3b63643376364aab11af2d8b24740ac575a5218b4a9f23
+electron: 43.10.1
 method: which-electron-rg
 electron_src: https://github.com/chicohaager/zima-linux-client/archive/refs/tags/v0.9.23.zip
 evidence:
   kind: binary
-  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.x86_64.rpm
-  found_in: zima-linux-client-2.0.7.x86_64.rpm
+  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client-2.0.8.x86_64.rpm
+  found_in: zima-linux-client-2.0.8.x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-11-10'
+last_commit: '2026-12-31'
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.4
-  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.7/zima-linux-client-2.0.7.x86_64.rpm
-  found_in: zima-linux-client-2.0.7.x86_64.rpm
-  checked: '2026-12-13'
-  checked_for: 43.8.4@v2.0.7
-we_checked: 553febe86328
+  electron: 43.10.1
+  source: https://github.com/chicohaager/zima-linux-client/releases/download/v2.0.8/zima-linux-client-2.0.8.x86_64.rpm
+  found_in: zima-linux-client-2.0.8.x86_64.rpm
+  checked: '2027-01-01'
+  checked_for: 43.10.1@v2.0.8
+we_checked: 4ce41dfc40cf

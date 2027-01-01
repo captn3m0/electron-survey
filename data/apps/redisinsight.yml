@@ -41,18 +41,18 @@ evidence:
   signal: which-electron rg signal
 homepage: true
 brew_installs: 10000
-last_commit: '2026-12-30'
+last_commit: '2026-12-31'
 aur:
 - redisinsight-bin
 - redisinsight-git
 aur_votes: 10
 aur_downloads:
-- url: https://download.redisinsight.redis.com/releases/3.10.2/Redis-Insight-linux-x86_64.AppImage
+- url: https://download.redisinsight.redis.com/releases/3.12.0/Redis-Insight-linux-x86_64.AppImage
   name: Redis-Insight-linux-x86_64.AppImage
   arch: any
   source: aur-bin
 aur_bin_versions:
-  redisinsight-bin: 3.10.2-1
+  redisinsight-bin: 3.12.0-1
 emudhra:
   status: blocked
   found: 8
@@ -60,6 +60,6 @@ emudhra:
   electron: 43.9.1
   source: https://s3.amazonaws.com/redisinsight.download/public/releases/3.12.0/Redis-Insight-mac-arm64.dmg
   found_in: Redis-Insight-mac-arm64.dmg
-  checked: '2026-12-16'
+  checked: '2027-01-01'
   checked_for: 43.9.1@3.12.0
-we_checked: af493b418d68
+we_checked: f61120d4f1d2
