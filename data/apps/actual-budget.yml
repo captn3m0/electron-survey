@@ -13,39 +13,43 @@ aur:
 - actual-server-runit
 electron: 43.8.1
 method: which-electron-rg
-latest: v26.12.0
-src: https://github.com/actualbudget/actual/archive/refs/tags/v26.12.0.zip
+latest: v27.1.0
+src: https://github.com/actualbudget/actual/archive/refs/tags/v27.1.0.zip
 downloads:
+- name: Actual-android.aab
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-android.aab
+- name: Actual-android.apk
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-android.apk
 - name: Actual-linux-arm64.AppImage
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-arm64.AppImage
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-linux-arm64.AppImage
 - name: Actual-linux-x86_64.AppImage
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-linux-x86_64.AppImage
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-linux-x86_64.AppImage
 - name: Actual-mac-arm64.dmg
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-mac-arm64.dmg
 - name: Actual-mac-x64.dmg
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-x64.dmg
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-mac-x64.dmg
 - name: Actual-windows-arm64.appx
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-arm64.appx
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-arm64.appx
 - name: Actual-windows-arm64.exe
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-arm64.exe
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-arm64.exe
 - name: Actual-windows-ia32.appx
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-ia32.appx
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-ia32.appx
 - name: Actual-windows-ia32.exe
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-ia32.exe
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-ia32.exe
 - name: Actual-windows-x64.appx
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-x64.appx
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-x64.appx
 - name: Actual-windows-x64.exe
-  url: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-windows-x64.exe
+  url: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-windows-x64.exe
 homebrew: actual
 we_tried: we0:v26.7.0
 evidence:
   kind: binary
-  source: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg
+  source: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-mac-arm64.dmg
   found_in: Actual-mac-arm64.dmg
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-31'
+last_commit: '2027-01-02'
 aur_downloads:
 - url: https://raw.githubusercontent.com/actualbudget/actual/v26.12.0/LICENSE.txt
   name: LICENSE.txt
@@ -66,8 +70,8 @@ emudhra:
   found: 8
   of: 8
   electron: 43.8.1
-  source: https://github.com/actualbudget/actual/releases/download/v26.12.0/Actual-mac-arm64.dmg
+  source: https://github.com/actualbudget/actual/releases/download/v27.1.0/Actual-mac-arm64.dmg
   found_in: Actual-mac-arm64.dmg
-  checked: '2026-12-03'
-  checked_for: 43.8.1@v26.12.0
-we_checked: 59f89de52127
+  checked: '2027-01-02'
+  checked_for: 43.8.1@v27.1.0
+we_checked: df25afaddd79

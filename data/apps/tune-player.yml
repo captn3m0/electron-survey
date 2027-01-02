@@ -9,14 +9,14 @@ method: which-electron-rg
 latest: v1.0.0
 src: https://github.com/Moebytes/Tune-Player/archive/refs/tags/v1.0.0.zip
 downloads:
-- name: Tune-Player-1.0.6.AppImage
-  url: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.6.AppImage
+- name: Tune-Player-1.0.7.AppImage
+  url: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.7.AppImage
 evidence:
   kind: binary
-  source: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.6.AppImage
-  found_in: Tune-Player-1.0.6.AppImage
+  source: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.7.AppImage
+  found_in: Tune-Player-1.0.7.AppImage
   signal: which-electron rg signal
-last_commit: '2026-10-29'
+last_commit: '2027-01-01'
 aur_downloads:
 - url: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.0.AppImage
   name: Tune-Player-1.0.0.AppImage
@@ -33,8 +33,8 @@ emudhra:
   found: 0
   of: 8
   electron: 40.4.1
-  source: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.6.AppImage
-  found_in: Tune-Player-1.0.6.AppImage
-  checked: '2026-12-12'
+  source: https://github.com/Moebytes/Tune-Player/releases/download/v1.0.0/Tune-Player-1.0.7.AppImage
+  found_in: Tune-Player-1.0.7.AppImage
+  checked: '2027-01-02'
   checked_for: 40.4.1@v1.0.0
-we_checked: 033bfab64c25
+we_checked: c63804b7a0a5

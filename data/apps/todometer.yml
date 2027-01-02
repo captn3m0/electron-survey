@@ -46,7 +46,7 @@ evidence:
   found_in: todometer-3.0.3-arm64-mac.zip
   signal: which-electron rg signal
 brew_installs: 10
-last_commit: '2026-11-01'
+last_commit: '2027-01-01'
 aur_downloads:
 - url: https://github.com/cassidoo/todometer/releases/download/v3.0.3/todometer-3.0.3.AppImage
   name: todometer-3.0.3.AppImage

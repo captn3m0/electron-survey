@@ -6,36 +6,52 @@ aur:
 - brs-desktop-bin
 electron: 39.8.10
 method: aur-depends
-latest: v2.7.0
-src: https://github.com/lvcabral/brs-desktop/archive/refs/tags/v2.7.0.zip
+latest: v2.7.1
+src: https://github.com/lvcabral/brs-desktop/archive/refs/tags/v2.7.1.zip
 downloads:
-- name: brs-desktop-2.7.0-linux-amd64.deb
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-amd64.deb
-- name: brs-desktop-2.7.0-linux-armv7l.AppImage
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-armv7l.AppImage
-- name: brs-desktop-2.7.0-linux-x86_64.AppImage
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-linux-x86_64.AppImage
-- name: brs-desktop-2.7.0-macOS-arm64.dmg
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-arm64.dmg
-- name: brs-desktop-2.7.0-macOS-arm64.zip
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-arm64.zip
-- name: brs-desktop-2.7.0-macOS-x64.dmg
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-x64.dmg
-- name: brs-desktop-2.7.0-macOS-x64.zip
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-macOS-x64.zip
-- name: brs-desktop-2.7.0-windows.exe
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-windows.exe
-- name: brs-desktop-2.7.0-windows.exe.blockmap
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/brs-desktop-2.7.0-windows.exe.blockmap
+- name: brs-desktop-2.7.1-linux-amd64.deb
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-linux-amd64.deb
+- name: brs-desktop-2.7.1-linux-armv7l.AppImage
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-linux-armv7l.AppImage
+- name: brs-desktop-2.7.1-linux-x86_64.AppImage
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-linux-x86_64.AppImage
+- name: brs-desktop-2.7.1-macOS-arm64.dmg
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-arm64.dmg
+- name: brs-desktop-2.7.1-macOS-arm64.dmg.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-arm64.dmg.blockmap
+- name: brs-desktop-2.7.1-macOS-arm64.zip
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-arm64.zip
+- name: brs-desktop-2.7.1-macOS-arm64.zip.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-arm64.zip.blockmap
+- name: brs-desktop-2.7.1-macOS-x64.dmg
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-x64.dmg
+- name: brs-desktop-2.7.1-macOS-x64.dmg.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-x64.dmg.blockmap
+- name: brs-desktop-2.7.1-macOS-x64.zip
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-x64.zip
+- name: brs-desktop-2.7.1-macOS-x64.zip.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-macOS-x64.zip.blockmap
+- name: brs-desktop-2.7.1-windows.exe
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-windows.exe
+- name: brs-desktop-2.7.1-windows.exe.blockmap
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/brs-desktop-2.7.1-windows.exe.blockmap
+- name: latest-linux-arm.yml
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/latest-linux-arm.yml
+- name: latest-linux.yml
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/latest-linux.yml
+- name: latest-mac.yml
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.0/latest.yml
-we_tried: we1.2.1+p2:v2.7.0
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/latest.yml
+- name: orb-hunt.zip
+  url: https://github.com/lvcabral/brs-desktop/releases/download/v2.7.1/orb-hunt.zip
+we_tried: we1.2.1+p2:v2.7.1
 evidence:
   kind: aur-depends
   source: https://aur.archlinux.org/packages/brs-desktop-bin
   found_in: brs-desktop-bin
   signal: depends on electron39; reported as the newest 39.x release (39.8.10)
-last_commit: '2026-12-23'
+last_commit: '2027-01-01'
 aur_downloads:
 - url: https://raw.githubusercontent.com/lvcabral/brs-desktop/v2.6.1/LICENSE
   name: LICENSE

@@ -31,32 +31,32 @@ packages:
   format: deb
   os: linux
   arch: arm64
-latest: v2.0.2
-src: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.2.zip
+latest: v2.0.3
+src: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.3.zip
 downloads:
 - name: SHA256SUMS.txt
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/SHA256SUMS.txt
-- name: WitNote-2.0.2-amd64.deb
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/WitNote-2.0.2-amd64.deb
-  checksum: 05affc7dfca202c8cb5e82d733de76bbf6d2bfbe9b90ab1db033adb2be27cd4a
-- name: WitNote-2.0.2-setup-arm64.exe
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/WitNote-2.0.2-setup-arm64.exe
-  checksum: 105ad5b1b3fb78dc4d12dab0fdf87436a5991554462181d281c91205996b1ee6
-- name: WitNote-2.0.2-setup-x64.exe
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/WitNote-2.0.2-setup-x64.exe
-  checksum: ce1f841ad3d851c1ab609d5f31b65b4808874be2e3c5c2d27b0f0bcfd9b9ec18
-- name: WitNote-2.0.2-x86_64.AppImage
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/WitNote-2.0.2-x86_64.AppImage
-  checksum: 4e73db5a9e152c47358c69d01413f0e23ba23ebcd2c26b78a4b941549f3ddc59
-- name: WitNote-2.0.2.dmg
-  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.2/WitNote-2.0.2.dmg
-  checksum: 4c636ab95c8c4b25214cdf5bc8d2c660fbfef1ef096a821fd75f434f4c1010c6
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/SHA256SUMS.txt
+- name: WitNote-2.0.3-setup-x64.exe
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/WitNote-2.0.3-setup-x64.exe
+  checksum: a8bf0896848e414a49a2bc32f55d3c88f7db222850956e067877d51b17cb15a9
+- name: WitNote-2.0.3-x86_64.AppImage
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/WitNote-2.0.3-x86_64.AppImage
+  checksum: b70c6de7c9ad66b3195a4b7ccbbe0481dca9c72dd89828715e2d4017638de57e
+- name: WitNote-2.0.3-setup-arm64.exe
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/WitNote-2.0.3-setup-arm64.exe
+  checksum: a95e39e2d4c27cb509bff18620ce600c88f2b3595fbee854edf112ca19d33f7e
+- name: WitNote-2.0.3.dmg
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/WitNote-2.0.3.dmg
+  checksum: 478d8100c9b5df34797c3519f21c58c28a4f0c32a191c9d7ab321c75754c2f0a
+- name: WitNote-2.0.3-amd64.deb
+  url: https://github.com/hooosberg/WitNote/releases/download/v2.0.3/WitNote-2.0.3-amd64.deb
+  checksum: 0c9b04cfb4d2e4a4fe0cd1216084b50361f9f387189c93ec30713e177724eb96
 electron: 28.3.3
 method: src-package-lock
-electron_src: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.2.zip
+electron_src: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.3.zip
 evidence:
   kind: lockfile
-  found_in: WitNote-2.0.2/package-lock.json
+  found_in: WitNote-2.0.3/package-lock.json
   signal: electron pinned in package-lock.json
-  source: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.2.zip
-last_commit: '2026-12-31'
+  source: https://github.com/hooosberg/WitNote/archive/refs/tags/v2.0.3.zip
+last_commit: '2027-01-01'

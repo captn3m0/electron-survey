@@ -81,7 +81,7 @@ evidence:
   signal: which-electron rg signal
 aur_votes: 10
 brew_installs: 1000
-last_commit: '2026-12-31'
+last_commit: '2027-01-02'
 aur_downloads:
 - url: https://raw.githubusercontent.com/toeverything/AFFiNE/v0.27.5/LICENSE
   name: LICENSE

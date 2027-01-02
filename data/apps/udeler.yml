@@ -50,7 +50,7 @@ evidence:
   source: https://github.com/heliomarpm/udemy-downloader-gui/releases/download/v1.14.0/Udeler_Setup-v1.14.0_linux-x86_64.rpm
   found_in: Udeler_Setup-v1.14.0_linux-x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-10-25'
+last_commit: '2027-01-01'
 emudhra:
   status: missing
   found: 0

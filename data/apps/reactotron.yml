@@ -19,17 +19,34 @@ aur:
 - reactotron
 homebrew: reactotron
 downloads:
-- url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.0/Reactotron-3.11.0-arm64-mac.zip
-  name: Reactotron-3.11.0-arm64-mac.zip
-  version: 3.11.0
+- name: Reactotron-4.2.6-arm64-mac.zip
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6-arm64-mac.zip
+- name: Reactotron-4.2.6-arm64.dmg
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6-arm64.dmg
+- name: Reactotron-4.2.6-mac.zip
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6-mac.zip
+- name: Reactotron-4.2.6.AppImage
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6.AppImage
+- name: Reactotron-4.2.6.dmg
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6.dmg
+- name: reactotron-app-4.2.6.x86_64.rpm
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/reactotron-app-4.2.6.x86_64.rpm
+- name: reactotron-app_4.2.6_amd64.deb
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/reactotron-app_4.2.6_amd64.deb
+- name: reactotron-app_4.2.6_amd64.snap
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/reactotron-app_4.2.6_amd64.snap
+- name: Reactotron.4.2.6.msi
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron.4.2.6.msi
+- name: Reactotron.Setup.4.2.6.exe
+  url: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron.Setup.4.2.6.exe
 electron: 27.0.3
 method: which-electron-rg
-latest: reactotron-apisauce@3.0.8
-src: https://github.com/infinitered/reactotron/archive/refs/tags/reactotron-apisauce@3.0.8.zip
+latest: reactotron-app@4.2.6
+src: https://github.com/infinitered/reactotron/archive/refs/tags/reactotron-app@4.2.6.zip
 evidence:
   kind: binary
-  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.1/Reactotron-3.11.1-arm64-mac.zip
-  found_in: Reactotron-3.11.1-arm64-mac.zip
+  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6-arm64-mac.zip
+  found_in: Reactotron-4.2.6-arm64-mac.zip
   signal: which-electron rg signal
 aur_votes: 1
 brew_installs: 1000
@@ -39,8 +56,8 @@ emudhra:
   found: 0
   of: 8
   electron: 27.0.3
-  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.1/Reactotron-3.11.1-arm64-mac.zip
-  found_in: Reactotron-3.11.1-arm64-mac.zip
-  checked: '2027-01-01'
-  checked_for: 27.0.3@reactotron-apisauce@3.0.8
-we_checked: f6f2c1f53a6c
+  source: https://github.com/infinitered/reactotron/releases/download/reactotron-app%404.2.6/Reactotron-4.2.6-arm64-mac.zip
+  found_in: Reactotron-4.2.6-arm64-mac.zip
+  checked: '2027-01-02'
+  checked_for: 27.0.3@reactotron-app@4.2.6
+we_checked: 3d7e55aae565

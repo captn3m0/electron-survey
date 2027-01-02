@@ -1,8 +1,8 @@
 id: encrypt0r
 repository: https://github.com/kunalnagar/encrypt0r
 website: https://kunalnagar.in/blog/encryptor-encrypt-decrypt-files-passphrase/
-latest: v3.12.72
-src: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.72.zip
+latest: v3.12.73
+src: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.73.zip
 electron: 39.8.10
 method: src-yarn-lock
 aur:
@@ -10,25 +10,25 @@ aur:
 name: encrypt0r
 downloads:
 - name: encrypt0r-linux-deb.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-linux-deb.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-linux-deb.zip
 - name: encrypt0r-linux-x64.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-linux-x64.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-linux-x64.zip
 - name: encrypt0r-mac-m1.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-mac-m1.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-mac-m1.zip
 - name: encrypt0r-mac.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-mac.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-mac.zip
 - name: encrypt0r-windows-x64.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-windows-x64.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-windows-x64.zip
 - name: encrypt0r-windows-x86.zip
-  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-windows-x86.zip
-electron_src: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.72.zip
+  url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.73/encrypt0r-windows-x86.zip
+electron_src: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.73.zip
 evidence:
   kind: lockfile
-  found_in: encrypt0r-3.12.72/yarn.lock
+  found_in: encrypt0r-3.12.73/yarn.lock
   signal: electron pinned in yarn.lock
-  source: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.72.zip
+  source: https://github.com/kunalnagar/encrypt0r/archive/refs/tags/v3.12.73.zip
 aur_votes: 1
-last_commit: '2027-01-01'
+last_commit: '2027-01-02'
 aur_downloads:
 - url: https://github.com/kunalnagar/encrypt0r/releases/download/v3.12.72/encrypt0r-linux-deb.zip
   name: encrypt0r-linux-deb.zip
@@ -38,6 +38,6 @@ aur_downloads:
   name: LICENSE.md
   arch: any
   source: aur-bin
-we_tried: we1.2.1+p1:v3.12.72
+we_tried: we1.2.1+p2:v3.12.73
 aur_bin_versions:
   encrypt0r-bin: 3.12.72-1

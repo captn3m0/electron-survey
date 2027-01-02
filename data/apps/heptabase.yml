@@ -62,7 +62,7 @@ evidence:
   signal: which-electron rg signal (2 signals agreed)
 aur_votes: 1
 brew_installs: 100
-last_commit: '2026-12-31'
+last_commit: '2027-01-01'
 aur_downloads:
 - url: https://github.com/heptameta/project-meta/releases/download/v1.112.7/Heptabase-1.112.7.appimage
   name: Heptabase-1.112.7.appimage

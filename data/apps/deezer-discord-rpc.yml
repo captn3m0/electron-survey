@@ -31,7 +31,7 @@ evidence:
   source: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-x86_64.rpm
   found_in: DeezerDiscordRPC-linux-x86_64.rpm
   signal: which-electron rg signal
-last_commit: '2026-12-02'
+last_commit: '2027-01-01'
 aur_downloads:
 - url: https://github.com/CuteTenshii/deezer-discord-rpc/releases/download/1.5.1/DeezerDiscordRPC-linux-amd64.deb
   name: DeezerDiscordRPC-linux-amd64.deb

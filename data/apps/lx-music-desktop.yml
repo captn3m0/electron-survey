@@ -31,74 +31,70 @@ packages:
   format: dmg
   os: macos
   arch: arm64
-electron: 43.8.13
+electron: 44.13.4
 method: which-electron-rg
-latest: v2.12.7
-src: https://github.com/lyswhut/lx-music-desktop/archive/refs/tags/v2.12.7.zip
+latest: v2.12.8
+src: https://github.com/lyswhut/lx-music-desktop/archive/refs/tags/v2.12.8.zip
 downloads:
-- name: latest-linux-arm.yml
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/latest-linux-arm.yml
 - name: latest-linux-arm64.yml
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/latest-linux-arm64.yml
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/latest-linux-arm64.yml
 - name: latest-linux.yml
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/latest-linux.yml
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/latest-linux.yml
 - name: latest-mac.yml
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/latest-mac.yml
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/latest-mac.yml
 - name: latest.yml
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/latest.yml
-- name: lx-music-desktop-2.12.7-arm64.dmg
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-arm64.dmg
-- name: lx-music-desktop-2.12.7-arm64.dmg.blockmap
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-arm64.dmg.blockmap
-- name: lx-music-desktop-2.12.7-x64.dmg
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-x64.dmg
-- name: lx-music-desktop-2.12.7-x64.dmg.blockmap
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7-x64.dmg.blockmap
-- name: lx-music-desktop-2.12.7.x64.rpm
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7.x64.rpm
-- name: lx-music-desktop-v2.12.7-arm64-Setup.exe
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-arm64-Setup.exe
-- name: lx-music-desktop-v2.12.7-arm64-Setup.exe.blockmap
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-arm64-Setup.exe.blockmap
-- name: lx-music-desktop-v2.12.7-win7_x64-green.7z
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x64-green.7z
-- name: lx-music-desktop-v2.12.7-win7_x64-Setup.exe
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x64-Setup.exe
-- name: lx-music-desktop-v2.12.7-win7_x64-Setup.exe.blockmap
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x64-Setup.exe.blockmap
-- name: lx-music-desktop-v2.12.7-win7_x86-green.7z
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win7_x86-green.7z
-- name: lx-music-desktop-v2.12.7-win_arm64-green.7z
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_arm64-green.7z
-- name: lx-music-desktop-v2.12.7-win_x64-green.7z
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z
-- name: lx-music-desktop-v2.12.7-x64-Setup.exe
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-x64-Setup.exe
-- name: lx-music-desktop-v2.12.7-x64-Setup.exe.blockmap
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-x64-Setup.exe.blockmap
-- name: lx-music-desktop_2.12.7_amd64.deb
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_amd64.deb
-- name: lx-music-desktop_2.12.7_arm64.deb
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_arm64.deb
-- name: lx-music-desktop_2.12.7_armv7l.deb
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_armv7l.deb
-- name: lx-music-desktop_2.12.7_x64.AppImage
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_x64.AppImage
-- name: lx-music-desktop_2.12.7_x64.pacman
-  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop_2.12.7_x64.pacman
-last_commit: '2026-12-29'
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/latest.yml
+- name: lx-music-desktop-2.12.8-arm64.dmg
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8-arm64.dmg
+- name: lx-music-desktop-2.12.8-arm64.dmg.blockmap
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8-arm64.dmg.blockmap
+- name: lx-music-desktop-2.12.8-x64.dmg
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8-x64.dmg
+- name: lx-music-desktop-2.12.8-x64.dmg.blockmap
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8-x64.dmg.blockmap
+- name: lx-music-desktop-2.12.8.x64.rpm
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8.x64.rpm
+- name: lx-music-desktop-v2.12.8-arm64-Setup.exe
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-arm64-Setup.exe
+- name: lx-music-desktop-v2.12.8-arm64-Setup.exe.blockmap
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-arm64-Setup.exe.blockmap
+- name: lx-music-desktop-v2.12.8-win7_x64-green.7z
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win7_x64-green.7z
+- name: lx-music-desktop-v2.12.8-win7_x64-Setup.exe
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win7_x64-Setup.exe
+- name: lx-music-desktop-v2.12.8-win7_x64-Setup.exe.blockmap
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win7_x64-Setup.exe.blockmap
+- name: lx-music-desktop-v2.12.8-win7_x86-green.7z
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win7_x86-green.7z
+- name: lx-music-desktop-v2.12.8-win_arm64-green.7z
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win_arm64-green.7z
+- name: lx-music-desktop-v2.12.8-win_x64-green.7z
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win_x64-green.7z
+- name: lx-music-desktop-v2.12.8-x64-Setup.exe
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-x64-Setup.exe
+- name: lx-music-desktop-v2.12.8-x64-Setup.exe.blockmap
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-x64-Setup.exe.blockmap
+- name: lx-music-desktop_2.12.8_amd64.deb
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_amd64.deb
+- name: lx-music-desktop_2.12.8_arm64.deb
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_arm64.deb
+- name: lx-music-desktop_2.12.8_x64.AppImage
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_x64.AppImage
+- name: lx-music-desktop_2.12.8_x64.pacman
+  url: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop_2.12.8_x64.pacman
+last_commit: '2027-01-01'
 evidence:
   kind: binary
-  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7.x64.rpm
-  found_in: lx-music-desktop-2.12.7.x64.rpm
+  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8.x64.rpm
+  found_in: lx-music-desktop-2.12.8.x64.rpm
   signal: which-electron rg signal
 emudhra:
   status: blocked
   found: 8
   of: 8
-  electron: 43.8.13
-  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-2.12.7.x64.rpm
-  found_in: lx-music-desktop-2.12.7.x64.rpm
-  checked: '2026-12-10'
-  checked_for: 43.8.13@v2.12.7
-we_checked: d5808469dc86
+  electron: 44.13.4
+  source: https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-2.12.8.x64.rpm
+  found_in: lx-music-desktop-2.12.8.x64.rpm
+  checked: '2027-01-02'
+  checked_for: 44.13.4@v2.12.8
+we_checked: 52c852cbf9d7

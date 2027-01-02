@@ -40,7 +40,7 @@ evidence:
   found_in: Elephicon-4.3.3-darwin-arm64.zip
   signal: which-electron rg signal
 brew_installs: 10
-last_commit: '2027-01-01'
+last_commit: '2027-01-02'
 prefer: homebrew
 prefer_reason: cask elephicon ships the vendor's own macOS build, so its binary shows
   the Electron actually released
