@@ -3,4 +3,3 @@ website: https://rememberapp.co.kr
 name: Remember
 aur:
 - remember
-repository: https://github.com/timbeach/remember
